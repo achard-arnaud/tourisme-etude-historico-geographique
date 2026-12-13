@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.2",
+  "class": "side_story",
+  "id": "SS-LIL-004",
+  "kind": "comparator",
+  "status": "candidate",
+  "lineage_quality": "full",
+  "title": "Lille, Roubaix et Tourcoing face au textile",
+  "arc": "A05_industrialisation",
+  "related_arcs": [],
+  "purpose": "Éclairer une question causale sans l’ériger en fait établi",
+  "reason_off_trunk": "Hypothèse ciblée dont la preuve empirique reste à établir.",
+  "payoff": "Ramener la comparaison et ses limites au mécanisme local.",
+  "map_eligible": false,
+  "reader_policy": {
+    "min_age": 10
+  },
+  "lineage": {
+    "claim_ids": [],
+    "source_ids": [
+      "INSEE-INDUSTRIE"
+    ],
+    "bridge_ids": [],
+    "hil_ids": [
+      "HIL-03_economy-infrastructure"
+    ],
+    "drift_paths": [],
+    "origin_paths": []
+  },
+  "placement": {
+    "section_anchor": "Industriels, habitants et occupations",
+    "return_to": "anchor:Industriels, habitants et occupations"
+  },
+  "zoom_excursion": null,
+  "analysis": null,
+  "visual": null,
+  "content": {
+    "takeaway": "Comparer les filières plutôt que découper les villes en fonctions exclusives : Lille compte aussi des filatures, tandis que Roubaix et Tourcoing réunissent commerce et transformation lainière.",
+    "body_markdown": "Comparer les filières plutôt que découper les villes en fonctions exclusives : Lille compte aussi des filatures, tandis que Roubaix et Tourcoing réunissent commerce et transformation lainière. Les registres d’entreprises et d’emploi permettraient d’apprécier complémentarités et concurrence.",
+    "legacy_titles": []
+  },
+  "render": {
+    "label": "Comparaison",
+    "marker": "[SIDE-STORY:SS-LIL-004]",
+    "required_in_reader": false
+  }
+}
