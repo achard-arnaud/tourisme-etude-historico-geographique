@@ -97,6 +97,11 @@ python scripts/video_claim_contract.py --evidence <ledger.json...> --register <p
 9. Générer Word/PDF ; contrôler rétention baseline + side stories.
 10. Tracer chaque skill/handoff dans le manifest, puis tests/audits/QA avant promotion Git.
 
+L'initialisation accepte uniquement un dossier absent ou vide et refuse les liens
+symboliques : relancer la commande sur un voyage existant échoue sans réécrire
+ses données. Pour reprendre un voyage, utilisez son dossier existant avec les
+outils de recherche et de composition, sans réinitialisation.
+
 ## Arborescence
 
 ```text
