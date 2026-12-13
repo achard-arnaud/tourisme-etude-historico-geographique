@@ -133,7 +133,8 @@ Run9 a matérialisé le baseline E2E pré-1948. **Run10 ajoute la couche side-st
 pip install -r requirements.txt
 python -m unittest discover -s tests -v
 python scripts/audit_skill.py .
-python scripts/audit_workflow.py docs/RUN10_SIDE_STORIES_MANIFEST.json
+python scripts/audit_workflow.py --latest --project examples/sri_lanka_pre_1948
+python scripts/audit_workflow.py --latest-structural
 python scripts/qa_project.py examples/sri_lanka_pre_1948
 python scripts/qa_project.py examples/sri_lanka_post_1948
 python scripts/qa_functional_pre1948.py
@@ -141,6 +142,14 @@ python scripts/render_full_reader_v3.py --project all
 ```
 
 `qa_project.py` bloque notamment sources inconnues/dupliquées, claims/bridges invalides, wiki/graph sans provenance, side stories hors schéma ou sans lineage/return, dezoom sans mécanisme et side stories promues sans marker/label canonique.
+
+### Choisir le manifeste d’un voyage
+
+`python scripts/audit_workflow.py --latest --project examples/sri_lanka_pre_1948` cherche dans `docs/RUN*_MANIFEST.json` le plus grand numéro de run **marqué `reviewed`** pour cette racine exacte. Un run plus récent peut être en attente de revue. La CI contrôle aussi la structure du dernier run, quel que soit son statut, avec `--latest-structural`. Les deux commandes affichent le fichier, le `run_id`, le statut déclaré et les racines. Aucune ne modifie ces valeurs ni ne corrobore les affirmations historiques.
+
+- Sans argument, la commande équivaut à `--latest`. Sans `--project`, elle exige un seul manifeste gagnant commun à toutes les racines déclarées. Si les voyages divergent, préciser le voyage.
+- Utiliser un chemin relatif au dépôt. La sélection automatique refuse notamment une racine absente, un lien symbolique, un passage par `..`, deux racines équivalentes dans un même manifeste, une égalité au rang maximal ou un identifiant de run réutilisé dans les manifestes avec racines. Un JSON illisible bloque la découverte pour éviter de revenir silencieusement à un run antérieur.
+- Pour réexaminer une exécution précise, passer uniquement son chemin, par exemple `python scripts/audit_workflow.py docs/RUN56_MANIFEST.json`. Ce contrôle structurel accepte aussi les chemins des archives et des manifestes locaux `00_method/run_manifest.json`. Ces derniers ne participent pas au classement numérique. Un identifiant de modèle `run-id` doit être remplacé lors de la création du run.
 
 ## Git
 
