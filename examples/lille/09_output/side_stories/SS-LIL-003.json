@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.2",
+  "class": "side_story",
+  "id": "SS-LIL-003",
+  "kind": "dezoom",
+  "status": "candidate",
+  "lineage_quality": "full",
+  "title": "De la rue lilloise à la coopération européenne",
+  "arc": "A07_reconversion",
+  "related_arcs": [],
+  "purpose": "Éclairer une question causale sans l’ériger en fait établi",
+  "reason_off_trunk": "Hypothèse ciblée dont la preuve empirique reste à établir.",
+  "payoff": "Ramener la comparaison et ses limites au mécanisme local.",
+  "map_eligible": false,
+  "reader_policy": {
+    "min_age": 10
+  },
+  "lineage": {
+    "claim_ids": [],
+    "source_ids": [
+      "EUROMETROPOLE"
+    ],
+    "bridge_ids": [],
+    "hil_ids": [
+      "HIL-07_regional-global-system"
+    ],
+    "drift_paths": [],
+    "origin_paths": []
+  },
+  "placement": {
+    "section_anchor": "Reconversions et frontière coopérative",
+    "return_to": "anchor:Reconversions et frontière coopérative"
+  },
+  "zoom_excursion": {
+    "from": "Z1",
+    "to": "Z3",
+    "return_to": "Z1",
+    "mechanism": "infrastructures et coopération territoriale",
+    "local_payoff": "Comparer accessibilité et effets selon les quartiers"
+  },
+  "analysis": null,
+  "visual": null,
+  "content": {
+    "takeaway": "Les trains rapides et le GECT transfrontalier relient des territoires par des instruments distincts.",
+    "body_markdown": "Les trains rapides et le GECT transfrontalier relient des territoires par des instruments distincts. Pour revenir au quotidien d’un quartier, comparer accès réel aux gares, temps et coûts de déplacement ; la connexion européenne ne garantit pas une distribution égale des bénéfices.",
+    "legacy_titles": []
+  },
+  "render": {
+    "label": "Dézoom",
+    "marker": "[SIDE-STORY:SS-LIL-003]",
+    "required_in_reader": false
+  }
+}
