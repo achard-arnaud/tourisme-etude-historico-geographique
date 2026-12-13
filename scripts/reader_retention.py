@@ -7,11 +7,11 @@ from output_state import resolve_state_path
 
 def _baseline_path(project: Path) -> Path | None:
     """Resolve the configured retention baseline, with legacy fallback for fixtures."""
-    try:
+    if (project / "00_method" / "output_state.json").exists():
         return resolve_state_path(project, "baseline_markdown")
-    except (FileNotFoundError, ValueError):
-        legacy = project / "09_output" / "report_v1_full.md"
-        return legacy if legacy.exists() else None
+    legacy = project / "09_output" / "report_v1_full.md"
+    return legacy if legacy.exists() else None
+
 
 
 def enforce_advanced_retention(project: Path, text: str, allow_abridged: bool = False) -> None:
