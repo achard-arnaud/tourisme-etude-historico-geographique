@@ -104,5 +104,32 @@ class Run35StorytellingRefactorTests(unittest.TestCase):
             self.assertEqual("resolved", item["disposition"])
 
 
+    def test_missing_anchor_produces_unresolved_disposition(self):
+        from build_paragraph_review_plan import build_review_plan
+        with tempfile.TemporaryDirectory() as tmp:
+            p = self.fixture(tmp)
+            story = {"id":"SS-X", "status":"promoted", "arc":"A1",
+                     "placement":{"section_anchor":"absent anchor"},
+                     "render":{"required_in_reader":True}, "lineage":{"claim_ids":["C1"]}}
+            (p / "09_output/side_stories/SS-X.json").write_text(json.dumps(story), encoding="utf-8")
+            packets = Path(tmp) / "packets"
+            build_packets(p, packets, mode="iterative")
+            plan = build_review_plan(p, packets)
+            self.assertEqual(0, plan["counts"]["resolved_required_side_stories"])
+            self.assertIn("anchor_unresolved", plan["work_items"][0]["reasons"])
+
+    def test_candidate_story_is_not_promoted_by_plan(self):
+        from build_paragraph_review_plan import build_review_plan
+        with tempfile.TemporaryDirectory() as tmp:
+            p = self.fixture(tmp)
+            story = {"id":"SS-X", "status":"candidate", "arc":"A1",
+                     "placement":{"section_anchor":"Anchor paragraph for the story."},
+                     "render":{"required_in_reader":True}}
+            (p / "09_output/side_stories/SS-X.json").write_text(json.dumps(story), encoding="utf-8")
+            packets = Path(tmp) / "packets"
+            build_packets(p, packets, mode="iterative")
+            self.assertEqual(0, build_review_plan(p, packets)["counts"]["required_promoted_side_stories"])
+
+
 if __name__ == "__main__":
     unittest.main()
