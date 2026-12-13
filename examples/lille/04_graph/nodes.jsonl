@@ -17,3 +17,15 @@
 {"id": "CONSTR-BOURSE", "type": "event", "label": "Construction de la Vieille Bourse, 1652–1653", "last_reviewed": "2026-12-13"}
 {"id": "PAIX-MUNSTER", "type": "event", "label": "Paix de Münster, 1648", "last_reviewed": "2026-12-13"}
 {"id": "GUERRE80", "type": "event", "label": "Guerre de Quatre-Vingts Ans", "last_reviewed": "2026-12-13"}
+{"id": "DEULE", "type": "place", "label": "Deûle", "last_reviewed": "2026-12-13"}
+{"id": "LYS", "type": "place", "label": "Lys", "last_reviewed": "2026-12-13"}
+{"id": "ESCAUT", "type": "place", "label": "Escaut", "last_reviewed": "2026-12-13"}
+{"id": "GAND", "type": "place", "label": "Gand", "last_reviewed": "2026-12-13"}
+{"id": "ANVERS", "type": "place", "label": "Anvers", "last_reviewed": "2026-12-13"}
+{"id": "DUNKERQUE", "type": "place", "label": "Dunkerque", "last_reviewed": "2026-12-13"}
+{"id": "CALAIS", "type": "place", "label": "Calais", "last_reviewed": "2026-12-13"}
+{"id": "BOULOGNE", "type": "place", "label": "Boulogne-sur-Mer", "last_reviewed": "2026-12-13"}
+{"id": "TOURCOING", "type": "place", "label": "Tourcoing", "last_reviewed": "2026-12-13"}
+{"id": "ROUBAIX", "type": "place", "label": "Roubaix", "last_reviewed": "2026-12-13"}
+{"id": "DOUAI", "type": "place", "label": "Douai", "last_reviewed": "2026-12-13"}
+{"id": "COMINES", "type": "place", "label": "Comines", "last_reviewed": "2026-12-13"}

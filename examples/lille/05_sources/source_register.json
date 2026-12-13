@@ -213,5 +213,125 @@
     "claims_supported": [],
     "limitations": "Collections et dates à confronter aux archives militaires et correspondances.",
     "provenance": "direct"
+  },
+  {
+    "id": "RIVIERES-1990",
+    "title": "Rivières et canaux du Nord/Pas-de-Calais aux époques médiévale et moderne",
+    "url": "https://www.persee.fr/doc/rnord_0035-2624_1990_num_72_284_4508",
+    "tier": "T2",
+    "anchor_role": "étude historique ou synthèse scientifique",
+    "date": "consulté le 13 décembre 2026",
+    "author_or_institution": "Revue du Nord",
+    "scope": "Bassins de la Deûle, de la Lys et de l’Escaut",
+    "claims_supported": [
+      "C-LIL-011"
+    ],
+    "limitations": "Étude spécifique : ne prouve ni flux constants ni causalité générale hors du périmètre et de la période.",
+    "provenance": "direct"
+  },
+  {
+    "id": "VOIES-INDUS-1979",
+    "title": "Les voies navigables et l’industrialisation du Nord de la France",
+    "url": "https://www.persee.fr/doc/rnord_0035-2624_1979_num_61_240_3567",
+    "tier": "T2",
+    "anchor_role": "étude historique ou synthèse scientifique",
+    "date": "consulté le 13 décembre 2026",
+    "author_or_institution": "Revue du Nord",
+    "scope": "Nord de la France, XVIIe–XIXe siècles",
+    "claims_supported": [
+      "C-LIL-012"
+    ],
+    "limitations": "Étude spécifique : ne prouve ni flux constants ni causalité générale hors du périmètre et de la période.",
+    "provenance": "direct"
+  },
+  {
+    "id": "BLE-BOURGOGNE",
+    "title": "Le marché lillois du blé à l’époque bourguignonne",
+    "url": "https://www.persee.fr/doc/rnord_0035-2624_1977_num_59_232_3412",
+    "tier": "T2",
+    "anchor_role": "étude historique ou synthèse scientifique",
+    "date": "consulté le 13 décembre 2026",
+    "author_or_institution": "Revue du Nord",
+    "scope": "Lille, Lys et Gand à l’époque bourguignonne",
+    "claims_supported": [
+      "C-LIL-013"
+    ],
+    "limitations": "Étude spécifique : ne prouve ni flux constants ni causalité générale hors du périmètre et de la période.",
+    "provenance": "direct"
+  },
+  {
+    "id": "LILLE-ANVERS-XVI",
+    "title": "Le commerce de Lille par Anvers au XVIe siècle",
+    "url": "https://www.persee.fr/doc/rnord_0035-2624_1947_num_29_116_1921",
+    "tier": "T2",
+    "anchor_role": "étude historique ou synthèse scientifique",
+    "date": "consulté le 13 décembre 2026",
+    "author_or_institution": "Revue du Nord",
+    "scope": "Lille et Anvers, XVIe siècle",
+    "claims_supported": [
+      "C-LIL-014"
+    ],
+    "limitations": "Étude spécifique : ne prouve ni flux constants ni causalité générale hors du périmètre et de la période.",
+    "provenance": "direct"
+  },
+  {
+    "id": "BNF-TEXTILES",
+    "title": "Textile métropole lilloise : mécanisation et essor urbain",
+    "url": "https://gallica.bnf.fr/accueil/fr/html/lindustrie-textile-dans-la-metropole-lilloise-aux-19e-et-20e-siecles-mecanisation-et-essor-urbain",
+    "tier": "T2",
+    "anchor_role": "étude historique ou synthèse scientifique",
+    "date": "consulté le 13 décembre 2026",
+    "author_or_institution": "BnF / Université de Lille",
+    "scope": "Métropole lilloise et bassin minier, XIXe–XXe",
+    "claims_supported": [
+      "C-LIL-015"
+    ],
+    "limitations": "Étude spécifique : ne prouve ni flux constants ni causalité générale hors du périmètre et de la période.",
+    "provenance": "direct"
+  },
+  {
+    "id": "TOURCOING-1846",
+    "title": "La crise économique à Tourcoing, 1846–1850",
+    "url": "https://www.persee.fr/doc/rnord_0035-2624_1956_num_38_149_2198",
+    "tier": "T2",
+    "anchor_role": "étude historique ou synthèse scientifique",
+    "date": "consulté le 13 décembre 2026",
+    "author_or_institution": "Revue du Nord",
+    "scope": "Tourcoing et ports belges, années 1840",
+    "claims_supported": [
+      "C-LIL-016"
+    ],
+    "limitations": "Étude spécifique : ne prouve ni flux constants ni causalité générale hors du périmètre et de la période.",
+    "provenance": "direct"
+  },
+  {
+    "id": "SCALDIEN-XIII",
+    "title": "Le bassin scaldien et la géographie de la circulation au XIIIe siècle",
+    "url": "https://www.persee.fr/doc/rbph_0035-0818_1980_num_58_4_3300",
+    "tier": "T2",
+    "anchor_role": "étude historique ou synthèse scientifique",
+    "date": "consulté le 13 décembre 2026",
+    "author_or_institution": "Revue belge de philologie et d’histoire",
+    "scope": "Lille et bassin scaldien, XIIIe siècle",
+    "claims_supported": [
+      "C-LIL-017"
+    ],
+    "limitations": "Étude spécifique : ne prouve ni flux constants ni causalité générale hors du périmètre et de la période.",
+    "provenance": "direct"
+  },
+  {
+    "id": "COMINES-TONLIEU",
+    "title": "Le tarif du tonlieu et du winage de Comines de 1354 et son renouvellement en 1542",
+    "url": "https://www.persee.fr/doc/bcrh_0001-415x_2009_num_175_1_1618",
+    "tier": "T2",
+    "anchor_role": "étude historique ou synthèse scientifique",
+    "date": "consulté le 13 décembre 2026",
+    "author_or_institution": "Commission royale d’histoire",
+    "scope": "Comines, Lys et Deûle, 1354–1542",
+    "claims_supported": [
+      "C-LIL-018"
+    ],
+    "limitations": "Étude spécifique : ne prouve ni flux constants ni causalité générale hors du périmètre et de la période.",
+    "provenance": "direct"
   }
 ]
