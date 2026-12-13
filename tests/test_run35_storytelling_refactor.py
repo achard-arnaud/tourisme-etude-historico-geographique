@@ -150,6 +150,21 @@ class Run35StorytellingRefactorTests(unittest.TestCase):
             with self.assertRaises(FileNotFoundError):
                 enforce_advanced_retention(p, "one two three")
 
+    def test_sourced_thin_story_is_unresolved(self):
+        from build_paragraph_review_plan import build_review_plan
+        with tempfile.TemporaryDirectory() as tmp:
+            p = self.fixture(tmp)
+            story = {"id":"SS-X", "status":"promoted", "arc":"A1", "title":"Story", "kind":"detour", "lineage_quality":"sourced",
+                     "placement":{"section_anchor":"Anchor paragraph for the story."},
+                     "render":{"required_in_reader":True}, "lineage":{"claim_ids":["C1"]},
+                     "content":{"takeaway":"An insight", "body_markdown":"Too short."}}
+            (p / "09_output/side_stories/SS-X.json").write_text(json.dumps(story), encoding="utf-8")
+            packets = Path(tmp) / "packets"
+            build_packets(p, packets, mode="iterative")
+            plan = build_review_plan(p, packets)
+            self.assertEqual("unresolved", plan["work_items"][0]["disposition"])
+            self.assertTrue(any("narrative_not_ready" in reason for reason in plan["work_items"][0]["reasons"]))
+
 
 if __name__ == "__main__":
     unittest.main()
