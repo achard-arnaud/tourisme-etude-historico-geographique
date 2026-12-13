@@ -1,17 +1,27 @@
 flowchart TD
-%% 0 claims; 0 graph-orphan claims; 0 illustrations
+%% 10 claims; 10 graph-orphan claims; 0 illustrations
   n0["BOURSE"]
   n1["HOSPICE"]
-  n2["JEANNE"]
-  n3["LILLE"]
-  n4["LILLE1667"]
-  n5["LOUIS14"]
-  n6["PAYS-BAS"]
-  n7["PROVINCES"]
-  n2 -->|"FOUNDED"| n1
-  n1 -->|"LOCATED_IN"| n3
-  n0 -->|"LOCATED_IN"| n3
-  n3 -->|"PART_OF"| n6
-  n5 -->|"CONQUERED"| n4
-  n4 -->|"AFFECTED"| n3
-  n7 -->|"SEPARATED_FROM"| n6
+  n2["INSEEINDUSTRIE"]
+  n3["JEANNE"]
+  n4["LILLE"]
+  n5["LILLE1667"]
+  n6["LOUIS14"]
+  n7["MINES"]
+  n8["NORD"]
+  n9["OCC1914"]
+  n10["OCC1940"]
+  n11["PAYS-BAS"]
+  n12["PROVINCES"]
+  n13["SIEGE1792"]
+  n3 -->|"FOUNDED"| n1
+  n1 -->|"LOCATED_IN"| n4
+  n0 -->|"LOCATED_IN"| n4
+  n4 -->|"PART_OF"| n11
+  n6 -->|"CONQUERED"| n5
+  n5 -->|"AFFECTED"| n4
+  n12 -->|"SEPARATED_FROM"| n11
+  n13 -->|"AFFECTED"| n4
+  n9 -->|"AFFECTED"| n4
+  n10 -->|"AFFECTED"| n8
+  n2 -->|"INCLUDES"| n7

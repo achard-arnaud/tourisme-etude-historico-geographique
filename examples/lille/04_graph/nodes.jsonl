@@ -7,3 +7,10 @@
 {"id": "LOUIS14", "type": "person", "label": "Louis XIV", "last_reviewed": "2026-12-13"}
 {"id": "LILLE1667", "type": "event", "label": "Conquête de Lille en 1667", "last_reviewed": "2026-12-13"}
 {"id": "MINES", "type": "place", "label": "Bassin minier du Nord-Pas de Calais", "last_reviewed": "2026-12-13"}
+{"id": "SIEGE1792", "type": "event", "label": "Siège de Lille, 1792", "last_reviewed": "2026-12-13"}
+{"id": "VALMY1792", "type": "event", "label": "Bataille de Valmy, 1792", "last_reviewed": "2026-12-13"}
+{"id": "OCC1914", "type": "event", "label": "Occupation de Lille, 1914–1918", "last_reviewed": "2026-12-13"}
+{"id": "OCC1940", "type": "event", "label": "Occupation de Lille, 1940–1944", "last_reviewed": "2026-12-13"}
+{"id": "EUROMETROPOLE", "type": "institution", "label": "Eurométropole Lille-Kortrijk-Tournai", "last_reviewed": "2026-12-13"}
+{"id": "NORD", "type": "place", "label": "Département du Nord", "last_reviewed": "2026-12-13"}
+{"id": "INSEEINDUSTRIE", "type": "concept", "label": "Industries régionales", "last_reviewed": "2026-12-13"}

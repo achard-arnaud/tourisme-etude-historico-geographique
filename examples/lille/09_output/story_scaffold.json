@@ -9,9 +9,9 @@
     "final_pass": "hydrate unresolved coverage items, not the full corpus"
   },
   "coverage": {
-    "claims": 0,
+    "claims": 10,
     "bridges": 0,
-    "graph_edges": 7,
+    "graph_edges": 11,
     "side_stories": 0,
     "arc_recaps": 0,
     "maps": 0,
@@ -27,11 +27,32 @@
         "LILLE",
         "LILLE1667",
         "LOUIS14",
+        "OCC1914",
         "PAYS-BAS",
-        "PROVINCES"
+        "PROVINCES",
+        "SIEGE1792"
+      ],
+      [
+        "INSEEINDUSTRIE",
+        "MINES"
+      ],
+      [
+        "NORD",
+        "OCC1940"
       ]
     ],
-    "graph_orphan_claim_ids": [],
+    "graph_orphan_claim_ids": [
+      "C-LIL-001",
+      "C-LIL-002",
+      "C-LIL-003",
+      "C-LIL-004",
+      "C-LIL-005",
+      "C-LIL-006",
+      "C-LIL-007",
+      "C-LIL-008",
+      "C-LIL-009",
+      "C-LIL-010"
+    ],
     "illustration_missing_target_ids": []
   },
   "arcs": []
