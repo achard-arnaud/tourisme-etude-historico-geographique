@@ -11,7 +11,7 @@
   "coverage": {
     "claims": 10,
     "bridges": 0,
-    "graph_edges": 11,
+    "graph_edges": 13,
     "side_stories": 0,
     "arc_recaps": 0,
     "maps": 0,
@@ -22,6 +22,7 @@
     "graph_components": [
       [
         "BOURSE",
+        "CONSTR-BOURSE",
         "HOSPICE",
         "JEANNE",
         "LILLE",
@@ -31,6 +32,10 @@
         "PAYS-BAS",
         "PROVINCES",
         "SIEGE1792"
+      ],
+      [
+        "GUERRE80",
+        "PAIX-MUNSTER"
       ],
       [
         "INSEEINDUSTRIE",
@@ -55,5 +60,265 @@
     ],
     "illustration_missing_target_ids": []
   },
-  "arcs": []
+  "arcs": [
+    {
+      "arc": "A01_flandre_medievale",
+      "title": "Flandre et ville hospitalière",
+      "subsections": [
+        {
+          "level": 2,
+          "title": "Question causale"
+        },
+        {
+          "level": 2,
+          "title": "Repères étayés"
+        },
+        {
+          "level": 2,
+          "title": "Collecte et objections"
+        },
+        {
+          "level": 2,
+          "title": "Changement d’échelle"
+        }
+      ],
+      "evidence_status": "researched",
+      "spine_claim_ids": [
+        "C-LIL-001"
+      ],
+      "claim_count": 1,
+      "causal_roles": {
+        "context": 1
+      },
+      "bridge_ids": [],
+      "side_story_ids": [],
+      "candidate_side_story_ids": [],
+      "arc_recap_ids": [],
+      "illustration_ids": [],
+      "illustration_review_queue_ids": [],
+      "open_question_ids": []
+    },
+    {
+      "arc": "A02_bourgogne",
+      "title": "Pays-Bas bourguignons",
+      "subsections": [
+        {
+          "level": 2,
+          "title": "Question causale"
+        },
+        {
+          "level": 2,
+          "title": "Repères étayés"
+        },
+        {
+          "level": 2,
+          "title": "Collecte et objections"
+        },
+        {
+          "level": 2,
+          "title": "Changement d’échelle"
+        }
+      ],
+      "evidence_status": "researched",
+      "spine_claim_ids": [],
+      "claim_count": 0,
+      "causal_roles": {},
+      "bridge_ids": [],
+      "side_story_ids": [],
+      "candidate_side_story_ids": [],
+      "arc_recap_ids": [],
+      "illustration_ids": [],
+      "illustration_review_queue_ids": [],
+      "open_question_ids": []
+    },
+    {
+      "arc": "A03_lille_espagnole",
+      "title": "Pays-Bas espagnols et ville marchande",
+      "subsections": [
+        {
+          "level": 2,
+          "title": "Question causale"
+        },
+        {
+          "level": 2,
+          "title": "Repères étayés"
+        },
+        {
+          "level": 2,
+          "title": "Collecte et objections"
+        },
+        {
+          "level": 2,
+          "title": "Changement d’échelle"
+        }
+      ],
+      "evidence_status": "researched",
+      "spine_claim_ids": [
+        "C-LIL-002",
+        "C-LIL-003"
+      ],
+      "claim_count": 2,
+      "causal_roles": {
+        "context": 2
+      },
+      "bridge_ids": [],
+      "side_story_ids": [],
+      "candidate_side_story_ids": [],
+      "arc_recap_ids": [],
+      "illustration_ids": [],
+      "illustration_review_queue_ids": [],
+      "open_question_ids": []
+    },
+    {
+      "arc": "A04_revolution",
+      "title": "Révolution et guerre de frontière",
+      "subsections": [
+        {
+          "level": 2,
+          "title": "Question causale"
+        },
+        {
+          "level": 2,
+          "title": "Repères étayés"
+        },
+        {
+          "level": 2,
+          "title": "Collecte et objections"
+        },
+        {
+          "level": 2,
+          "title": "Changement d’échelle"
+        }
+      ],
+      "evidence_status": "researched",
+      "spine_claim_ids": [
+        "C-LIL-004",
+        "C-LIL-005"
+      ],
+      "claim_count": 2,
+      "causal_roles": {
+        "context": 2
+      },
+      "bridge_ids": [],
+      "side_story_ids": [],
+      "candidate_side_story_ids": [],
+      "arc_recap_ids": [],
+      "illustration_ids": [],
+      "illustration_review_queue_ids": [],
+      "open_question_ids": []
+    },
+    {
+      "arc": "A05_industrialisation",
+      "title": "Industrialisation et transformations sociales",
+      "subsections": [
+        {
+          "level": 2,
+          "title": "Question causale"
+        },
+        {
+          "level": 2,
+          "title": "Repères étayés"
+        },
+        {
+          "level": 2,
+          "title": "Collecte et objections"
+        },
+        {
+          "level": 2,
+          "title": "Changement d’échelle"
+        }
+      ],
+      "evidence_status": "researched",
+      "spine_claim_ids": [
+        "C-LIL-009"
+      ],
+      "claim_count": 1,
+      "causal_roles": {
+        "context": 1
+      },
+      "bridge_ids": [],
+      "side_story_ids": [],
+      "candidate_side_story_ids": [],
+      "arc_recap_ids": [],
+      "illustration_ids": [],
+      "illustration_review_queue_ids": [],
+      "open_question_ids": []
+    },
+    {
+      "arc": "A06_guerres_mondiales",
+      "title": "Guerres et occupations",
+      "subsections": [
+        {
+          "level": 2,
+          "title": "Question causale"
+        },
+        {
+          "level": 2,
+          "title": "Repères étayés"
+        },
+        {
+          "level": 2,
+          "title": "Collecte et objections"
+        },
+        {
+          "level": 2,
+          "title": "Changement d’échelle"
+        }
+      ],
+      "evidence_status": "researched",
+      "spine_claim_ids": [
+        "C-LIL-006",
+        "C-LIL-007"
+      ],
+      "claim_count": 2,
+      "causal_roles": {
+        "context": 2
+      },
+      "bridge_ids": [],
+      "side_story_ids": [],
+      "candidate_side_story_ids": [],
+      "arc_recap_ids": [],
+      "illustration_ids": [],
+      "illustration_review_queue_ids": [],
+      "open_question_ids": []
+    },
+    {
+      "arc": "A07_reconversion",
+      "title": "Reconversion et coopération transfrontalière",
+      "subsections": [
+        {
+          "level": 2,
+          "title": "Question causale"
+        },
+        {
+          "level": 2,
+          "title": "Repères étayés"
+        },
+        {
+          "level": 2,
+          "title": "Collecte et objections"
+        },
+        {
+          "level": 2,
+          "title": "Changement d’échelle"
+        }
+      ],
+      "evidence_status": "researched",
+      "spine_claim_ids": [
+        "C-LIL-008",
+        "C-LIL-010"
+      ],
+      "claim_count": 2,
+      "causal_roles": {
+        "context": 2
+      },
+      "bridge_ids": [],
+      "side_story_ids": [],
+      "candidate_side_story_ids": [],
+      "arc_recap_ids": [],
+      "illustration_ids": [],
+      "illustration_review_queue_ids": [],
+      "open_question_ids": []
+    }
+  ]
 }

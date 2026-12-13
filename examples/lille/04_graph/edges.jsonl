@@ -9,3 +9,5 @@
 {"from": "OCC1914", "relation": "AFFECTED", "to": "LILLE", "confidence": "B", "source_ids": ["LILLE1914"], "claim_ids": ["C-LIL-006"], "last_reviewed": "2026-12-13"}
 {"from": "OCC1940", "relation": "AFFECTED", "to": "NORD", "confidence": "B", "source_ids": ["LILLE3945"], "claim_ids": ["C-LIL-007"], "last_reviewed": "2026-12-13"}
 {"from": "INSEEINDUSTRIE", "relation": "INCLUDES", "to": "MINES", "confidence": "B", "source_ids": ["INSEE-INDUSTRIE"], "claim_ids": ["C-LIL-009"], "last_reviewed": "2026-12-13"}
+{"from": "CONSTR-BOURSE", "relation": "CREATED", "to": "BOURSE", "confidence": "B", "source_ids": ["VILLE-BOURSE"], "claim_ids": ["C-LIL-002"], "last_reviewed": "2026-12-13"}
+{"from": "PAIX-MUNSTER", "relation": "ENDED", "to": "GUERRE80", "confidence": "B", "source_ids": ["RIJKS-80"], "claim_ids": ["C-LIL-003"], "last_reviewed": "2026-12-13"}

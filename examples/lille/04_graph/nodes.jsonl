@@ -14,3 +14,6 @@
 {"id": "EUROMETROPOLE", "type": "institution", "label": "Eurométropole Lille-Kortrijk-Tournai", "last_reviewed": "2026-12-13"}
 {"id": "NORD", "type": "place", "label": "Département du Nord", "last_reviewed": "2026-12-13"}
 {"id": "INSEEINDUSTRIE", "type": "concept", "label": "Industries régionales", "last_reviewed": "2026-12-13"}
+{"id": "CONSTR-BOURSE", "type": "event", "label": "Construction de la Vieille Bourse, 1652–1653", "last_reviewed": "2026-12-13"}
+{"id": "PAIX-MUNSTER", "type": "event", "label": "Paix de Münster, 1648", "last_reviewed": "2026-12-13"}
+{"id": "GUERRE80", "type": "event", "label": "Guerre de Quatre-Vingts Ans", "last_reviewed": "2026-12-13"}
