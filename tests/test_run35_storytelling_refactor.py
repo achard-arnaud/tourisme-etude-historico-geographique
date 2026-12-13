@@ -130,6 +130,26 @@ class Run35StorytellingRefactorTests(unittest.TestCase):
             build_packets(p, packets, mode="iterative")
             self.assertEqual(0, build_review_plan(p, packets)["counts"]["required_promoted_side_stories"])
 
+    def test_existing_state_with_escaping_canonical_path_fails_closed(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            p = self.fixture(tmp)
+            state_path = p / "00_method/output_state.json"
+            state = json.loads(state_path.read_text(encoding="utf-8"))
+            state["canonical_markdown"] = "../../outside.md"
+            state_path.write_text(json.dumps(state), encoding="utf-8")
+            with self.assertRaises(ValueError):
+                build_packets(p, Path(tmp) / "packets", mode="iterative")
+
+    def test_existing_state_with_missing_baseline_fails_closed(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            p = self.fixture(tmp)
+            state_path = p / "00_method/output_state.json"
+            state = json.loads(state_path.read_text(encoding="utf-8"))
+            state["baseline_markdown"] = "09_output/missing.md"
+            state_path.write_text(json.dumps(state), encoding="utf-8")
+            with self.assertRaises(FileNotFoundError):
+                enforce_advanced_retention(p, "one two three")
+
 
 if __name__ == "__main__":
     unittest.main()
