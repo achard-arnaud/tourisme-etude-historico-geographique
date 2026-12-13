@@ -241,12 +241,10 @@ def _display_path(path: Path, project: Path) -> str:
 
 def _iterative_bootstrap(project: Path, ledger: ReadLedger, journal: Path | None) -> dict:
     """Load the reader selected by output_state; hard-coded names are fixture fallback only."""
-    manuscript = None
-    try:
+    state = project / "00_method" / "output_state.json"
+    if state.exists():
         manuscript = canonical_markdown_path(project)
-    except (FileNotFoundError, ValueError):
-        # Narrow backward-compatibility path for lightweight fixtures and legacy projects
-        # that have not adopted output_state yet. Production corpora must resolve state.
+    else:
         output = project / "09_output"
         candidates = [output/"report_v3_full.md", output/"report.md"]
         manuscript = next((p for p in candidates if p.exists()), None)
