@@ -1,17 +1,26 @@
 #!/usr/bin/env python3
-import json,os,re,sys
+import argparse,json,os,re,sys
 from pathlib import Path
 ALLOWED_EXECUTION_STATUS={"executed","verified"};DEBUG=bool(os.environ.get('SKILL_DEBUG'))
-def latest_manifest(repo:Path)->Path:
+def latest_manifest(repo:Path, project=None)->Path:
     found=[]
     for p in (repo/'docs').glob('RUN*_MANIFEST.json'):
         m=re.match(r'RUN(\d+)',p.name)
-        if m:found.append((int(m.group(1)),p.name,p))
+        if m:
+            if project is not None:
+                try:data=json.loads(p.read_text(encoding='utf-8'))
+                except (OSError,ValueError):continue
+                roots=data.get('project_roots') or []
+                if str(Path(project)) not in [str(Path(root)) for root in roots if isinstance(root,str)]:continue
+            found.append((int(m.group(1)),p.name,p))
     if not found:raise FileNotFoundError('no RUN*_MANIFEST.json found')
     return max(found)[2]
 def main():
-    repo=Path(__file__).resolve().parents[1];arg=sys.argv[1] if len(sys.argv)>1 else '--latest'
-    try:path=latest_manifest(repo) if arg=='--latest' else (Path(arg) if Path(arg).is_absolute() else repo/arg);data=json.loads(path.read_text(encoding='utf-8'))
+    repo=Path(__file__).resolve().parents[1]
+    parser=argparse.ArgumentParser();parser.add_argument('manifest',nargs='?',default='--latest');parser.add_argument('--latest',action='store_true');parser.add_argument('--project',help='exact project root recorded in project_roots');args=parser.parse_args()
+    if args.project and not (args.latest or args.manifest=='--latest'):parser.error('--project is only supported with --latest')
+    arg=args.manifest
+    try:path=latest_manifest(repo,args.project) if args.latest or arg=='--latest' else (Path(arg) if Path(arg).is_absolute() else repo/arg);data=json.loads(path.read_text(encoding='utf-8'))
     except Exception as exc:
         if DEBUG:raise
         print(f'ERROR: invalid workflow manifest: {exc}',file=sys.stderr);return 1
