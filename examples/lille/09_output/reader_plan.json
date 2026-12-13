@@ -1,0 +1,14 @@
+{
+  "profile_id": "educated_generalist",
+  "content_temperature": 3,
+  "story_template": "templates/storytelling/educated_generalist.md",
+  "story_scaffold": "09_output/story_scaffold.json",
+  "eligible_side_story_ids": [],
+  "arc_recap_ids": [],
+  "selected_map_ids": [],
+  "map_rule": "max one human-approved map per subsection/side-story slot",
+  "selected_illustration_ids": [],
+  "illustration_review_queue_ids": [],
+  "retired_illustration_ids": [],
+  "illustration_rule": "rank by evidence then vision confidence; relevance_rank is a human tie-breaker; embed only reader_eligible assets with a resolved target"
+}

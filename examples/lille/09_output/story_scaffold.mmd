@@ -1,0 +1,17 @@
+flowchart TD
+%% 0 claims; 0 graph-orphan claims; 0 illustrations
+  n0["BOURSE"]
+  n1["HOSPICE"]
+  n2["JEANNE"]
+  n3["LILLE"]
+  n4["LILLE1667"]
+  n5["LOUIS14"]
+  n6["PAYS-BAS"]
+  n7["PROVINCES"]
+  n2 -->|"FOUNDED"| n1
+  n1 -->|"LOCATED_IN"| n3
+  n0 -->|"LOCATED_IN"| n3
+  n3 -->|"PART_OF"| n6
+  n5 -->|"CONQUERED"| n4
+  n4 -->|"AFFECTED"| n3
+  n7 -->|"SEPARATED_FROM"| n6

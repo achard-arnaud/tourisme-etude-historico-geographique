@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "class": "story_scaffold",
+  "project": "lille",
+  "strategy": "global topology -> arc-local retrieval packs -> cross-arc stitch -> illustration pass -> coverage reconciliation",
+  "token_policy": {
+    "global_pass": "IDs, counts, headings and topology only",
+    "draft_pass": "hydrate only one arc plus adjacent bridges",
+    "final_pass": "hydrate unresolved coverage items, not the full corpus"
+  },
+  "coverage": {
+    "claims": 0,
+    "bridges": 0,
+    "graph_edges": 7,
+    "side_stories": 0,
+    "arc_recaps": 0,
+    "maps": 0,
+    "illustrations": 0,
+    "open_questions": 0
+  },
+  "diagnostics": {
+    "graph_components": [
+      [
+        "BOURSE",
+        "HOSPICE",
+        "JEANNE",
+        "LILLE",
+        "LILLE1667",
+        "LOUIS14",
+        "PAYS-BAS",
+        "PROVINCES"
+      ]
+    ],
+    "graph_orphan_claim_ids": [],
+    "illustration_missing_target_ids": []
+  },
+  "arcs": []
+}

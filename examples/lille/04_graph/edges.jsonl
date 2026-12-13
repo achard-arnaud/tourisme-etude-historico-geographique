@@ -1,0 +1,7 @@
+{"from": "JEANNE", "relation": "FOUNDED", "to": "HOSPICE", "confidence": "B", "source_ids": ["MUSEE-HOSPICE"], "claim_ids": [], "last_reviewed": "2026-12-13"}
+{"from": "HOSPICE", "relation": "LOCATED_IN", "to": "LILLE", "confidence": "B", "source_ids": ["MUSEE-HOSPICE"], "claim_ids": [], "last_reviewed": "2026-12-13"}
+{"from": "BOURSE", "relation": "LOCATED_IN", "to": "LILLE", "confidence": "B", "source_ids": ["VILLE-BOURSE"], "claim_ids": [], "last_reviewed": "2026-12-13"}
+{"from": "LILLE", "relation": "PART_OF", "to": "PAYS-BAS", "confidence": "B", "source_ids": ["LILLE-HISTOIRE"], "claim_ids": [], "last_reviewed": "2026-12-13"}
+{"from": "LOUIS14", "relation": "CONQUERED", "to": "LILLE1667", "confidence": "B", "source_ids": ["LILLE-HISTOIRE"], "claim_ids": [], "last_reviewed": "2026-12-13"}
+{"from": "LILLE1667", "relation": "AFFECTED", "to": "LILLE", "confidence": "B", "source_ids": ["LILLE-HISTOIRE"], "claim_ids": [], "last_reviewed": "2026-12-13"}
+{"from": "PROVINCES", "relation": "SEPARATED_FROM", "to": "PAYS-BAS", "confidence": "B", "source_ids": ["RIJKS-80"], "claim_ids": [], "last_reviewed": "2026-12-13"}

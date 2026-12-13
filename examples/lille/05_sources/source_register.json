@@ -1,0 +1,93 @@
+[
+  {
+    "id": "MUSEE-HOSPICE",
+    "title": "Hospice Comtesse, histoire du musée",
+    "url": "https://mhc.lille.fr/le-musee-dart-et-dhistoire-de-la-ville",
+    "tier": "T2",
+    "anchor_role": "institutional contextual anchor",
+    "date": "non précisée",
+    "author_or_institution": "Musée Hospice Comtesse",
+    "scope": "Lille et contexte régional",
+    "claims_supported": [],
+    "limitations": "Synthèse institutionnelle ; ne prouve pas seule les mécanismes causaux ou les quantifications.",
+    "provenance": "direct"
+  },
+  {
+    "id": "VILLE-BOURSE",
+    "title": "Vieille Bourse",
+    "url": "https://www.lille.fr/Nos-equipements/La-Vieille-Bourse",
+    "tier": "T2",
+    "anchor_role": "institutional contextual anchor",
+    "date": "non précisée",
+    "author_or_institution": "Ville de Lille",
+    "scope": "Lille et contexte régional",
+    "claims_supported": [],
+    "limitations": "Synthèse institutionnelle ; ne prouve pas seule les mécanismes causaux ou les quantifications.",
+    "provenance": "direct"
+  },
+  {
+    "id": "LILLE-HISTOIRE",
+    "title": "Histoire de Lille",
+    "url": "https://www.lilletourism.com/explorer/hello-architecture-patrimoine/histoire-de-lille/",
+    "tier": "T2",
+    "anchor_role": "institutional contextual anchor",
+    "date": "non précisée",
+    "author_or_institution": "Office de tourisme de Lille",
+    "scope": "Lille et contexte régional",
+    "claims_supported": [],
+    "limitations": "Synthèse institutionnelle ; ne prouve pas seule les mécanismes causaux ou les quantifications.",
+    "provenance": "direct"
+  },
+  {
+    "id": "RIJKS-80",
+    "title": "Guerre de Quatre-Vingts Ans",
+    "url": "https://www.rijksmuseum.nl/en/collection/node/Tachtigjarige-Oorlog--48df629bd498ec1a62faa562776a82fe",
+    "tier": "T2",
+    "anchor_role": "institutional contextual anchor",
+    "date": "non précisée",
+    "author_or_institution": "Rijksmuseum",
+    "scope": "Lille et contexte régional",
+    "claims_supported": [],
+    "limitations": "Synthèse institutionnelle ; ne prouve pas seule les mécanismes causaux ou les quantifications.",
+    "provenance": "direct"
+  },
+  {
+    "id": "VERSAILLES-ESPAGNE",
+    "title": "Versailles et Espagne",
+    "url": "https://www.chateauversailles.fr/decouvrir/histoire/les-grandes-dates/versailles-espagne",
+    "tier": "T2",
+    "anchor_role": "institutional contextual anchor",
+    "date": "non précisée",
+    "author_or_institution": "Château de Versailles",
+    "scope": "Lille et contexte régional",
+    "claims_supported": [],
+    "limitations": "Synthèse institutionnelle ; ne prouve pas seule les mécanismes causaux ou les quantifications.",
+    "provenance": "direct"
+  },
+  {
+    "id": "UNESCO-MINES",
+    "title": "Bassin minier du Nord-Pas de Calais",
+    "url": "https://whc.unesco.org/fr/list/1360/",
+    "tier": "T2",
+    "anchor_role": "institutional contextual anchor",
+    "date": "non précisée",
+    "author_or_institution": "UNESCO",
+    "scope": "Lille et contexte régional",
+    "claims_supported": [],
+    "limitations": "Synthèse institutionnelle ; ne prouve pas seule les mécanismes causaux ou les quantifications.",
+    "provenance": "direct"
+  },
+  {
+    "id": "GUIDE-HOSPICE",
+    "title": "Guide numérique du Musée Hospice Comtesse, version française",
+    "url": "https://www.wivisites.com/download_eguide?params=%7B%22language%22%3A%22fr%22%7D&project_id=crvbo3r7",
+    "tier": "T4",
+    "anchor_role": "field interpretation and research leads",
+    "date": "version consultée 2026-12-13",
+    "author_or_institution": "Guide numérique de visite",
+    "scope": "27 séquences de visite : espaces, collections, histoire urbaine",
+    "claims_supported": [],
+    "limitations": "Médiation muséale à corroborer par documentation indépendante ; contenu intégral non reproduit ; numérotation propre au guide.",
+    "provenance": "direct"
+  }
+]
