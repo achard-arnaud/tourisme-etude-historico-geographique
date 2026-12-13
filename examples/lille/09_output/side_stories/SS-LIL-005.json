@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.2",
+  "class": "side_story",
+  "id": "SS-LIL-005",
+  "kind": "object_focus",
+  "status": "candidate",
+  "lineage_quality": "full",
+  "title": "Le charbon du bassin à l’usine",
+  "arc": "A05_industrialisation",
+  "related_arcs": [],
+  "purpose": "Éclairer une question causale sans l’ériger en fait établi",
+  "reason_off_trunk": "Hypothèse ciblée dont la preuve empirique reste à établir.",
+  "payoff": "Ramener la comparaison et ses limites au mécanisme local.",
+  "map_eligible": false,
+  "reader_policy": {
+    "min_age": 10
+  },
+  "lineage": {
+    "claim_ids": [],
+    "source_ids": [
+      "UNESCO-MINES"
+    ],
+    "bridge_ids": [],
+    "hil_ids": [
+      "HIL-03_economy-infrastructure"
+    ],
+    "drift_paths": [],
+    "origin_paths": []
+  },
+  "placement": {
+    "section_anchor": "Industriels, habitants et occupations",
+    "return_to": "anchor:Industriels, habitants et occupations"
+  },
+  "zoom_excursion": null,
+  "analysis": null,
+  "visual": null,
+  "content": {
+    "takeaway": "Le bassin houiller régional et Lille sont deux espaces différents.",
+    "body_markdown": "Le bassin houiller régional et Lille sont deux espaces différents. Pour établir une dépendance énergétique, suivre les contrats, distances, droits et prix du charbon rendu à l’usine, ainsi que les alternatives et changements de transport.",
+    "legacy_titles": []
+  },
+  "render": {
+    "label": "Objet / terrain",
+    "marker": "[SIDE-STORY:SS-LIL-005]",
+    "required_in_reader": false
+  }
+}
