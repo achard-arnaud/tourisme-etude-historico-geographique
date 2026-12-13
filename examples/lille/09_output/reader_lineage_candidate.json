@@ -1,0 +1,438 @@
+{
+  "sections": [
+    {
+      "title": "Lille, une histoire de frontières et de circulations",
+      "level": 1,
+      "registered_sources": [],
+      "unregistered_urls": []
+    },
+    {
+      "title": "1. Une ville née de l’eau et du passage",
+      "level": 2,
+      "registered_sources": [
+        {
+          "id": "MUSEE-HOSPICE",
+          "tier": "T2",
+          "candidate_claims": [
+            "C-LIL-001"
+          ]
+        }
+      ],
+      "unregistered_urls": []
+    },
+    {
+      "title": "Entrer dans l’histoire par l’Hospice Comtesse",
+      "level": 3,
+      "registered_sources": [],
+      "unregistered_urls": [
+        "https://mhc-opacweb.lille.fr/fr/notice/d-2003-0-1-la-fondation-de-l-hopital-notre-dame-a98647c9-7c9f-4f2e-b5d9-2293651e4755"
+      ]
+    },
+    {
+      "title": "Une institution qui change, des murs reconstruits",
+      "level": 3,
+      "registered_sources": [],
+      "unregistered_urls": [
+        "https://pba.lille.fr/content/download/3890/44886/file/carnetd%C3%A9couvertemars2011.pdf"
+      ]
+    },
+    {
+      "title": "De l’hôpital au musée : ce que les objets racontent",
+      "level": 3,
+      "registered_sources": [
+        {
+          "id": "MUSEE-HOSPICE",
+          "tier": "T2",
+          "candidate_claims": [
+            "C-LIL-001"
+          ]
+        }
+      ],
+      "unregistered_urls": [
+        "https://www.lilletourism.com/explorer/hello-culture/musees-lieux-culturels/musee-hospice-comtesse/",
+        "https://mhc.lille.fr/les-differentes-collections-du-musee"
+      ]
+    },
+    {
+      "title": "Parcourir les œuvres : de la cuisine au monde",
+      "level": 3,
+      "registered_sources": [
+        {
+          "id": "LILLE-HISTOIRE",
+          "tier": "T2",
+          "candidate_claims": []
+        }
+      ],
+      "unregistered_urls": [
+        "https://www.wivisites.com/eguide_player?project_id=crvbo3r7&page=0&mode=sequence&lang=fr",
+        "https://www.wivisites.com/eguide_player?project_id=crvbo3r7&page=6&mode=sequence&lang=fr",
+        "https://www.wivisites.com/eguide_player?project_id=crvbo3r7&page=15&mode=sequence&lang=fr",
+        "https://www.wivisites.com/eguide_player?project_id=crvbo3r7&page=26&mode=sequence&lang=fr"
+      ]
+    },
+    {
+      "title": "2. La laine anglaise, les draps flamands et les marchands italiens",
+      "level": 2,
+      "registered_sources": [],
+      "unregistered_urls": [
+        "https://www.persee.fr/doc/noroi_0029-182x_1968_num_58_1_1628",
+        "https://www.persee.fr/doc/rnord_0035-2624_1939_num_25_97_1806"
+      ]
+    },
+    {
+      "title": "3. La guerre de Cent Ans et les ducs de Bourgogne",
+      "level": 2,
+      "registered_sources": [],
+      "unregistered_urls": []
+    },
+    {
+      "title": "La lignée des quatre ducs : une famille au cœur des guerres européennes",
+      "level": 3,
+      "registered_sources": [],
+      "unregistered_urls": [
+        "https://archivesdepartementales.lenord.fr/media/4d5e196f-462f-4856-8ea0-5b1951b66beb.pdf#page=82",
+        "https://www.musee-moyenage.fr/media/documents-pdf/dossiers-de-presse/dp%20larmes%20d%27albatre.pdf"
+      ]
+    },
+    {
+      "title": "4. Réformes, révoltes et frontière confessionnelle",
+      "level": 2,
+      "registered_sources": [],
+      "unregistered_urls": [
+        "https://www.persee.fr/doc/rnord_0035-2624_1984_num_66_261_4023",
+        "https://museeprotestant.org/notice/le-protestantisme-dans-le-nord/"
+      ]
+    },
+    {
+      "title": "5. Entre Anvers, Dunkerque et les Provinces-Unies",
+      "level": 2,
+      "registered_sources": [
+        {
+          "id": "LILLE-ANVERS-XVI",
+          "tier": "T2",
+          "candidate_claims": [
+            "C-LIL-014"
+          ]
+        },
+        {
+          "id": "LILLE-HISTOIRE",
+          "tier": "T2",
+          "candidate_claims": []
+        }
+      ],
+      "unregistered_urls": [
+        "https://www.rijksmuseum.nl/en/collection/publication/Gelukkige-stad-de-gouden-jaren-van-Antwerpen-1485-1585--ecb1d4a5151067deb5c0b98b2c840a8a"
+      ]
+    },
+    {
+      "title": "6. Renaissance, baroque et identité visuelle flamande",
+      "level": 2,
+      "registered_sources": [
+        {
+          "id": "VILLE-BOURSE",
+          "tier": "T2",
+          "candidate_claims": [
+            "C-LIL-002"
+          ]
+        }
+      ],
+      "unregistered_urls": [
+        "https://pba.lille.fr/content/download/2006/16172/file/Rubens%2C%20Descente%20de%20Croix.pdf"
+      ]
+    },
+    {
+      "title": "1792 : une ville frontière assiégée, après Valmy",
+      "level": 3,
+      "registered_sources": [],
+      "unregistered_urls": [
+        "https://histoire-image.org/etudes/siege-lille-septembre-octobre-1792",
+        "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise",
+        "https://www.lilletourism.com/explorer/lille-et-ses-environs/musees-et-sites-touristiques/grand-place-lille/"
+      ]
+    },
+    {
+      "title": "7. De l’artisanat à la ville industrielle",
+      "level": 2,
+      "registered_sources": [
+        {
+          "id": "LILLE-HISTOIRE",
+          "tier": "T2",
+          "candidate_claims": []
+        },
+        {
+          "id": "UNESCO-MINES",
+          "tier": "T2",
+          "candidate_claims": []
+        }
+      ],
+      "unregistered_urls": []
+    },
+    {
+      "title": "8. Les deux guerres mondiales : vivre derrière le front",
+      "level": 2,
+      "registered_sources": [],
+      "unregistered_urls": []
+    },
+    {
+      "title": "1914–1918 : une occupation longue",
+      "level": 3,
+      "registered_sources": [
+        {
+          "id": "LILLE1914",
+          "tier": "T2",
+          "candidate_claims": [
+            "C-LIL-006"
+          ]
+        }
+      ],
+      "unregistered_urls": [
+        "https://www.univ-lille.fr/universite/connaitre-les-engagements-qui-nous-guident/detail-portrait/louise-de-bettignies"
+      ]
+    },
+    {
+      "title": "1940–1944 : occupation, persécutions, résistances",
+      "level": 3,
+      "registered_sources": [],
+      "unregistered_urls": [
+        "https://archives.lille.fr/media/93de690b-2ac7-437e-a590-e27410f051e5.pdf#page=8",
+        "https://www.viesbrisees-viessauvees.fr/",
+        "https://www.lille.fr/Actualites/Il-y-a-82-ans-Lille-liberee"
+      ]
+    },
+    {
+      "title": "9. Désindustrialisation et reconversion : une métropole inégale",
+      "level": 2,
+      "registered_sources": [],
+      "unregistered_urls": [
+        "https://www.insee.fr/fr/statistiques/fichier/2045812/no_oldcol_18.pdf",
+        "https://www.insee.fr/fr/statistiques/1291788"
+      ]
+    },
+    {
+      "title": "Une frontière traversée au quotidien : l’Eurométropole",
+      "level": 3,
+      "registered_sources": [],
+      "unregistered_urls": [
+        "https://www.eurometropolis.eu/fr/leurometropole-lille-kortrijk-tournai",
+        "https://www.eurometropolis.eu/fr/actualite/leurometropole-presente-pour-la-creation-du-gect-east-gate"
+      ]
+    },
+    {
+      "title": "10. Quand situer l’apogée de Lille ?",
+      "level": 2,
+      "registered_sources": [
+        {
+          "id": "BNF-TEXTILES",
+          "tier": "T2",
+          "candidate_claims": [
+            "C-LIL-015"
+          ]
+        }
+      ],
+      "unregistered_urls": [
+        "https://www.insee.fr/fr/statistiques/6794926"
+      ]
+    },
+    {
+      "title": "11. Arbre des hypothèses et terrains de collecte",
+      "level": 2,
+      "registered_sources": [],
+      "unregistered_urls": []
+    },
+    {
+      "title": "Branche 1 — Situation et commerce",
+      "level": 3,
+      "registered_sources": [],
+      "unregistered_urls": []
+    },
+    {
+      "title": "Branche 2 — Guerre et innovations",
+      "level": 3,
+      "registered_sources": [],
+      "unregistered_urls": []
+    },
+    {
+      "title": "Branche 3 — Religions et migrations",
+      "level": 3,
+      "registered_sources": [],
+      "unregistered_urls": []
+    },
+    {
+      "title": "Branche 4 — Dynasties, défense et territoire",
+      "level": 3,
+      "registered_sources": [],
+      "unregistered_urls": []
+    },
+    {
+      "title": "Branche 5 — Décollage industriel",
+      "level": 3,
+      "registered_sources": [],
+      "unregistered_urls": []
+    },
+    {
+      "title": "Branche 6 — Art et commanditaires",
+      "level": 3,
+      "registered_sources": [],
+      "unregistered_urls": []
+    },
+    {
+      "title": "Branche 7 — Reconversion et inégalités",
+      "level": 3,
+      "registered_sources": [],
+      "unregistered_urls": []
+    },
+    {
+      "title": "Sources et pistes pour approfondir",
+      "level": 2,
+      "registered_sources": [
+        {
+          "id": "MUSEE-HOSPICE",
+          "tier": "T2",
+          "candidate_claims": [
+            "C-LIL-001"
+          ]
+        },
+        {
+          "id": "LILLE-ANVERS-XVI",
+          "tier": "T2",
+          "candidate_claims": [
+            "C-LIL-014"
+          ]
+        },
+        {
+          "id": "LILLE-HISTOIRE",
+          "tier": "T2",
+          "candidate_claims": []
+        },
+        {
+          "id": "VILLE-BOURSE",
+          "tier": "T2",
+          "candidate_claims": [
+            "C-LIL-002"
+          ]
+        },
+        {
+          "id": "UNESCO-MINES",
+          "tier": "T2",
+          "candidate_claims": []
+        },
+        {
+          "id": "LILLE1914",
+          "tier": "T2",
+          "candidate_claims": [
+            "C-LIL-006"
+          ]
+        }
+      ],
+      "unregistered_urls": [
+        "https://www.persee.fr/doc/noroi_0029-182x_1968_num_58_1_1628",
+        "https://www.persee.fr/doc/rnord_0035-2624_1939_num_25_97_1806",
+        "https://www.persee.fr/doc/rnord_0035-2624_1984_num_66_261_4023",
+        "https://museeprotestant.org/notice/le-protestantisme-dans-le-nord/",
+        "https://www.rijksmuseum.nl/en/collection/publication/Gelukkige-stad-de-gouden-jaren-van-Antwerpen-1485-1585--ecb1d4a5151067deb5c0b98b2c840a8a",
+        "https://pba.lille.fr/content/download/2006/16172/file/Rubens%2C%20Descente%20de%20Croix.pdf",
+        "https://www.insee.fr/fr/statistiques/fichier/2045812/no_oldcol_18.pdf",
+        "https://www.insee.fr/fr/statistiques/1291788"
+      ]
+    },
+    {
+      "title": "La Deûle : l’arrière-pays, les ports et les coûts",
+      "level": 2,
+      "registered_sources": [
+        {
+          "id": "RIVIERES-1990",
+          "tier": "T2",
+          "candidate_claims": [
+            "C-LIL-011"
+          ]
+        }
+      ],
+      "unregistered_urls": [
+        "https://www.persee.fr/doc/rnord_0035-2624_1990_num_72_284_4508?pageId=T1_6",
+        "https://www.portboulognecalais.fr/espace-presse/2025-entre-performance-et-resilience-le-port-boulogne-calais-consolide-sa-position/",
+        "https://www.persee.fr/doc/rnord_0035-2624_1990_num_72_284_4508?pageId=T1_16"
+      ]
+    },
+    {
+      "title": "Choisir une manière de raconter",
+      "level": 2,
+      "registered_sources": [],
+      "unregistered_urls": []
+    },
+    {
+      "title": "Détours en cours d’enquête",
+      "level": 2,
+      "registered_sources": [],
+      "unregistered_urls": []
+    },
+    {
+      "title": "Péages, douanes et réseaux après 1667",
+      "level": 3,
+      "registered_sources": [],
+      "unregistered_urls": []
+    },
+    {
+      "title": "La citadelle et l’économie urbaine",
+      "level": 3,
+      "registered_sources": [],
+      "unregistered_urls": []
+    },
+    {
+      "title": "De la rue lilloise à la coopération européenne",
+      "level": 3,
+      "registered_sources": [],
+      "unregistered_urls": []
+    },
+    {
+      "title": "Lille, Roubaix et Tourcoing face au textile",
+      "level": 3,
+      "registered_sources": [],
+      "unregistered_urls": []
+    },
+    {
+      "title": "Le charbon du bassin à l’usine",
+      "level": 3,
+      "registered_sources": [],
+      "unregistered_urls": []
+    },
+    {
+      "title": "Une friche peut-elle devenir une ressource ?",
+      "level": 3,
+      "registered_sources": [],
+      "unregistered_urls": []
+    },
+    {
+      "title": "Chartes et privilèges : lire les pouvoirs locaux",
+      "level": 3,
+      "registered_sources": [],
+      "unregistered_urls": []
+    },
+    {
+      "title": "Un départ signifie-t-il un déclin ?",
+      "level": 3,
+      "registered_sources": [],
+      "unregistered_urls": []
+    },
+    {
+      "title": "Vies sous occupation : engagements et survie",
+      "level": 3,
+      "registered_sources": [],
+      "unregistered_urls": []
+    },
+    {
+      "title": "Une œuvre, un indice, une preuve",
+      "level": 3,
+      "registered_sources": [],
+      "unregistered_urls": []
+    },
+    {
+      "title": "La vanne qui arrête les bateaux",
+      "level": 3,
+      "registered_sources": [],
+      "unregistered_urls": []
+    }
+  ],
+  "limitations": "URL matches identify possible sources, not verified support for any paragraph or claim; absence of a link is not evidence of inaccuracy.",
+  "reader_sha256": "ba8c40fa70479dec1e73367fe0f5b5e1b6fb9ceb8afec01a45ae9e27af27b69d",
+  "source_register_sha256": "8b536a0bc46ec1a75755ccdd656c7fe28c07f0a8b2198c68d7003fe0d21cf00b"
+}
