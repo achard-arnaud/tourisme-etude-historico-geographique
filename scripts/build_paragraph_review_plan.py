@@ -7,6 +7,7 @@ from pathlib import Path
 from output_state import canonical_markdown_path
 from side_story_contract import load_side_stories, _contains_anchor
 from build_drafting_packets import fragment_refs
+from materialize_side_stories import validate_narrative_depth, _validate_takeaway
 
 
 def build_review_plan(project: Path, packet_dir: Path) -> dict:
@@ -39,6 +40,16 @@ def build_review_plan(project: Path, packet_dir: Path) -> dict:
         if not packet: reasons.append('packet_missing')
         if missing_claims: reasons.append('claim_missing_from_packet')
         if set(source_ids) - known_sources: reasons.append('source_missing_from_packet')
+        if story.get('materialization_mode') != 'existing_fragment':
+            body = str((story.get('content') or {}).get('body_markdown') or '').strip()
+            if not body:
+                reasons.append('body_missing')
+            else:
+                try:
+                    _validate_takeaway(story)
+                    validate_narrative_depth(story, body)
+                except (RuntimeError, ValueError, KeyError) as error:
+                    reasons.append('narrative_not_ready: ' + str(error))
         items.append({'side_story_ids': [sid], 'arc': story.get('arc'), 'anchor': anchor,
                       'claim_control_ids': claim_ids, 'narrative_fragment_ids': fragment_ids,
                       'source_ids': source_ids, 'disposition': 'unresolved' if reasons else 'resolved',
