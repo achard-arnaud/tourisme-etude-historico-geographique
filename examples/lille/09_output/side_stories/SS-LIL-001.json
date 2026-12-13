@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.2",
+  "class": "side_story",
+  "id": "SS-LIL-001",
+  "kind": "comparator",
+  "status": "candidate",
+  "lineage_quality": "full",
+  "title": "Péages, douanes et réseaux après 1667",
+  "arc": "A03_lille_espagnole",
+  "related_arcs": [],
+  "purpose": "Éclairer une question causale sans l’ériger en fait établi",
+  "reason_off_trunk": "Hypothèse ciblée dont la preuve empirique reste à établir.",
+  "payoff": "Ramener la comparaison et ses limites au mécanisme local.",
+  "map_eligible": false,
+  "reader_policy": {
+    "min_age": 10
+  },
+  "lineage": {
+    "claim_ids": [],
+    "source_ids": [
+      "VERSAILLES-ESPAGNE"
+    ],
+    "bridge_ids": [],
+    "hil_ids": [
+      "HIL-03_economy-infrastructure"
+    ],
+    "drift_paths": [],
+    "origin_paths": []
+  },
+  "placement": {
+    "section_anchor": "La ville marchande des Pays-Bas",
+    "return_to": "anchor:La ville marchande des Pays-Bas"
+  },
+  "zoom_excursion": null,
+  "analysis": null,
+  "visual": null,
+  "content": {
+    "takeaway": "La souveraineté change en 1667 ; il reste à mesurer les droits, itinéraires et volumes avant et après.",
+    "body_markdown": "La souveraineté change en 1667 ; il reste à mesurer les droits, itinéraires et volumes avant et après. Une frontière peut renchérir un trajet sans interrompre tous les réseaux. Comparer registres douaniers, taux et provenances, à périmètre et monnaie constants.",
+    "legacy_titles": []
+  },
+  "render": {
+    "label": "Comparaison",
+    "marker": "[SIDE-STORY:SS-LIL-001]",
+    "required_in_reader": false
+  }
+}

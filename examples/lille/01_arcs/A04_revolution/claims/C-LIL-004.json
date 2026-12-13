@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-004",
+  "type": "source_fact",
+  "claim": "En 1792, une armée autrichienne assiège Lille et lui adresse un ultimatum.",
+  "confidence": "B",
+  "zoom": "Z2",
+  "causal_role": "context",
+  "arc": "A04_revolution",
+  "hil": "HIL-06_security-coercion",
+  "source_ids": [
+    "SIEGE1792"
+  ],
+  "bounded_by": "Le siège de Lille et la bataille de Valmy sont deux épisodes différents.",
+  "notes": "Proposition candidate établie sur synthèse institutionnelle ; compléter les mécanismes et points de vue."
+}

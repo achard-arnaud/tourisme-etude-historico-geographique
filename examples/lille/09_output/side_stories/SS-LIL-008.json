@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.2",
+  "class": "side_story",
+  "id": "SS-LIL-008",
+  "kind": "false_lead",
+  "status": "candidate",
+  "lineage_quality": "full",
+  "title": "Un départ signifie-t-il un déclin ?",
+  "arc": "A03_lille_espagnole",
+  "related_arcs": [],
+  "purpose": "Éclairer une question causale sans l’ériger en fait établi",
+  "reason_off_trunk": "Hypothèse ciblée dont la preuve empirique reste à établir.",
+  "payoff": "Ramener la comparaison et ses limites au mécanisme local.",
+  "map_eligible": false,
+  "reader_policy": {
+    "min_age": 10
+  },
+  "lineage": {
+    "claim_ids": [],
+    "source_ids": [
+      "RIJKS-80"
+    ],
+    "bridge_ids": [],
+    "hil_ids": [
+      "HIL-05_religion-culture-legitimacy"
+    ],
+    "drift_paths": [],
+    "origin_paths": []
+  },
+  "placement": {
+    "section_anchor": "La ville marchande des Pays-Bas",
+    "return_to": "anchor:La ville marchande des Pays-Bas"
+  },
+  "zoom_excursion": null,
+  "analysis": null,
+  "visual": null,
+  "content": {
+    "takeaway": "Une répression ou une migration peut rompre des réseaux ou les reconfigurer.",
+    "body_markdown": "Une répression ou une migration peut rompre des réseaux ou les reconfigurer. Les registres fiscaux et professionnels, les destinations et les créations d’entreprises sont nécessaires avant de quantifier l’effet pour une filière lilloise.",
+    "legacy_titles": []
+  },
+  "render": {
+    "label": "Fausse piste",
+    "marker": "[SIDE-STORY:SS-LIL-008]",
+    "required_in_reader": false
+  }
+}

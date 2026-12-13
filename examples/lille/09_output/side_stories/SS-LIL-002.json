@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.2",
+  "class": "side_story",
+  "id": "SS-LIL-002",
+  "kind": "object_focus",
+  "status": "candidate",
+  "lineage_quality": "full",
+  "title": "La citadelle et l’économie urbaine",
+  "arc": "A03_lille_espagnole",
+  "related_arcs": [],
+  "purpose": "Éclairer une question causale sans l’ériger en fait établi",
+  "reason_off_trunk": "Hypothèse ciblée dont la preuve empirique reste à établir.",
+  "payoff": "Ramener la comparaison et ses limites au mécanisme local.",
+  "map_eligible": false,
+  "reader_policy": {
+    "min_age": 10
+  },
+  "lineage": {
+    "claim_ids": [],
+    "source_ids": [
+      "LILLE-HISTOIRE"
+    ],
+    "bridge_ids": [],
+    "hil_ids": [
+      "HIL-06_security-coercion"
+    ],
+    "drift_paths": [],
+    "origin_paths": []
+  },
+  "placement": {
+    "section_anchor": "La ville marchande des Pays-Bas",
+    "return_to": "anchor:La ville marchande des Pays-Bas"
+  },
+  "zoom_excursion": null,
+  "analysis": null,
+  "visual": null,
+  "content": {
+    "takeaway": "La citadelle rend visible la fonction militaire de Lille.",
+    "body_markdown": "La citadelle rend visible la fonction militaire de Lille. Les paiements de construction, fournitures et garnison peuvent soutenir des métiers, tandis que fiscalité et contraintes pèsent sur les habitants. Les budgets et marchés sont à examiner avant de chiffrer cet effet.",
+    "legacy_titles": []
+  },
+  "render": {
+    "label": "Objet / terrain",
+    "marker": "[SIDE-STORY:SS-LIL-002]",
+    "required_in_reader": false
+  }
+}

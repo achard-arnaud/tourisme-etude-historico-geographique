@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.2",
+  "class": "side_story",
+  "id": "SS-LIL-006",
+  "kind": "detour",
+  "status": "candidate",
+  "lineage_quality": "full",
+  "title": "Une friche peut-elle devenir une ressource ?",
+  "arc": "A07_reconversion",
+  "related_arcs": [],
+  "purpose": "Éclairer une question causale sans l’ériger en fait établi",
+  "reason_off_trunk": "Hypothèse ciblée dont la preuve empirique reste à établir.",
+  "payoff": "Ramener la comparaison et ses limites au mécanisme local.",
+  "map_eligible": false,
+  "reader_policy": {
+    "min_age": 10
+  },
+  "lineage": {
+    "claim_ids": [],
+    "source_ids": [
+      "INSEE-SOCIAL"
+    ],
+    "bridge_ids": [],
+    "hil_ids": [
+      "HIL-03_economy-infrastructure"
+    ],
+    "drift_paths": [],
+    "origin_paths": []
+  },
+  "placement": {
+    "section_anchor": "Reconversions et frontière coopérative",
+    "return_to": "anchor:Reconversions et frontière coopérative"
+  },
+  "zoom_excursion": null,
+  "analysis": null,
+  "visual": null,
+  "content": {
+    "takeaway": "Un terrain industriel libéré peut accueillir de nouvelles activités mais ses pollutions, coûts de dépollution et situation peuvent également freiner le changement.",
+    "body_markdown": "Un terrain industriel libéré peut accueillir de nouvelles activités mais ses pollutions, coûts de dépollution et situation peuvent également freiner le changement. Les trajectoires doivent être établies site par site et non déduites du seul déclin textile.",
+    "legacy_titles": []
+  },
+  "render": {
+    "label": "Petit détour",
+    "marker": "[SIDE-STORY:SS-LIL-006]",
+    "required_in_reader": false
+  }
+}

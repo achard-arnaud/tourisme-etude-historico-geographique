@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-006",
+  "type": "source_fact",
+  "claim": "Lille subit une occupation allemande pendant la Première Guerre mondiale.",
+  "confidence": "B",
+  "zoom": "Z2",
+  "causal_role": "context",
+  "arc": "A06_guerres_mondiales",
+  "hil": "HIL-04_society-demography",
+  "source_ids": [
+    "LILLE1914"
+  ],
+  "bounded_by": "Le guide archivistique concerne Lille ; chaque expérience civile doit être étayée individuellement.",
+  "notes": "Proposition candidate établie sur synthèse institutionnelle ; compléter les mécanismes et points de vue."
+}
