@@ -1,5 +1,11 @@
 # Le blé arrivait-il plus difficilement à Lille en 1418 ?
 
+**Mise à jour de la recherche.** La lecture complémentaire de l’extrait indexé de Derville, p. 14 et note 56, apporte bien un passage sur l’envasement de la **Haute-Deûle** en 1418 et une demande d’entretien. L’auteur l’associe à la défense et au commerce des blés ; la pièce qu’il cite, Archives départementales du Nord B 17624, n’a pas été consultée directement. Les pages ci-dessous conservent le relevé de la première passe, dont les trois alinéas ne contenaient pas ce passage. Les volumes, sens des flux et effets nets restent ouverts. [Étude de Derville](https://www.persee.fr/doc/rnord_0035-2624_1990_num_72_284_4508?pageId=T1_13).
+
+---
+
+*Relevé initial ci-dessous ; ses constats de lecture et son budget décrivent la première passe, pas l’ensemble de la recherche actuelle.*
+
 **Question ouverte.** Pour répondre, il faut d’abord savoir dans quel sens passaient les bateaux. Un marché qui expédie du blé vers la Flandre peut recevoir son grain par un autre itinéraire. Même si la Basse-Deûle s’envasait, la gêne pouvait toucher les expéditions sans réduire les arrivages à Lille.
 
 Cette enquête HIL-03 suit le blé du marché lillois (Z1) au réseau de la Lys (Z2). Elle vise l’arc A02, de 1384 à 1477. Le [relevé de lecture](deule_1418.json) contient trois propositions de contexte à examiner. Aucun compte de 1418 n’a été consulté.

@@ -16,7 +16,9 @@
     "min_age": 10
   },
   "lineage": {
-    "claim_ids": [],
+    "claim_ids": [
+      "C-LIL-008"
+    ],
     "source_ids": [
       "EUROMETROPOLE"
     ],
@@ -28,8 +30,8 @@
     "origin_paths": []
   },
   "placement": {
-    "section_anchor": "Reconversions et frontière coopérative",
-    "return_to": "anchor:Reconversions et frontière coopérative"
+    "section_anchor": "Une frontière traversée au quotidien : l’Eurométropole",
+    "return_to": "anchor:Une frontière traversée au quotidien : l’Eurométropole"
   },
   "zoom_excursion": {
     "from": "Z1",
@@ -49,5 +51,10 @@
     "label": "Dézoom",
     "marker": "[SIDE-STORY:SS-LIL-003]",
     "required_in_reader": false
+  },
+  "research_review": {
+    "status": "reviewed_with_open_questions",
+    "audit": "08_questions/revue_individuelle_side_stories_001_011.md",
+    "limitation": "L’effet du TGV et l’accès des quartiers restent à étudier."
   }
 }

@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-037",
+  "type": "source_fact",
+  "claim": "Les assiégés d’Ath battent la chamade le 5 juin 1697.",
+  "confidence": "B",
+  "zoom": "Z3",
+  "causal_role": "context",
+  "arc": "A03_lille_espagnole",
+  "hil": "HIL-06_security-coercion",
+  "source_ids": [
+    "BNF-VAUBAN-JOURNAL-ATH"
+  ],
+  "bounded_by": "Chamade distincte de la signature de capitulation ; titre d’édition consulté.",
+  "notes": "Assertion bornée ; source et réserves indiquées, mécanismes causaux examinés séparément."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-030",
+  "type": "source_fact",
+  "claim": "Le 5 janvier 1477, Charles le Téméraire meurt à Nancy.",
+  "confidence": "B",
+  "zoom": "Z3",
+  "causal_role": "context",
+  "arc": "A02_bourgogne",
+  "hil": "HIL-01_institutions-chronology",
+  "source_ids": [
+    "DHS-CHARLES-1477"
+  ],
+  "bounded_by": "1477 ; le décès ne prouve pas à lui seul les conditions de chaque succession.",
+  "notes": "Assertion bornée ; source et réserves indiquées, mécanismes causaux examinés séparément."
+}

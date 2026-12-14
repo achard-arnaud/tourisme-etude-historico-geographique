@@ -1,0 +1,16 @@
+{
+  "id": "C-LIL-034",
+  "type": "source_fact",
+  "claim": "L’article XV du traité de paix France–Provinces-Unies d’Utrecht en 1713 prévoit la remise de Lille à la France.",
+  "confidence": "B",
+  "zoom": "Z3",
+  "causal_role": "context",
+  "arc": "A03_lille_espagnole",
+  "hil": "HIL-01_institutions-chronology",
+  "source_ids": [
+    "MUSEE-LILLE-HISTOIRE",
+    "UTRECHT-1713-ART15"
+  ],
+  "bounded_by": "Stipulation juridique ; ratification, évacuation et transfert effectif sont distincts et ne sont pas datés ici.",
+  "notes": "Assertion bornée ; source et réserves indiquées, mécanismes causaux examinés séparément. Source complémentaire : UTRECHT-1713-ART15. Transcription numérique d’un imprimé de 1713 ; l’article prévoit la remise de Lille, les ratifications et l’évacuation déterminent l’exécution."
+}

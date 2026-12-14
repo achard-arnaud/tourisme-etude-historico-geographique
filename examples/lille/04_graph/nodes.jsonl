@@ -29,3 +29,49 @@
 {"id": "ROUBAIX", "type": "place", "label": "Roubaix", "last_reviewed": "2026-12-13"}
 {"id": "DOUAI", "type": "place", "label": "Douai", "last_reviewed": "2026-12-13"}
 {"id": "COMINES", "type": "place", "label": "Comines", "last_reviewed": "2026-12-13"}
+{"id": "CITADELLE-LILLE", "type": "place", "label": "Citadelle de Lille", "last_reviewed": "2026-12-14"}
+{"id": "SIEGE-LILLE-1708", "type": "event", "label": "Siège de Lille, 1708", "last_reviewed": "2026-12-14"}
+{"id": "ACHAT-DUNKERQUE-1662", "type": "event", "label": "Rachat de Dunkerque, 1662", "last_reviewed": "2026-12-14"}
+{"id": "ATH", "type": "place", "label": "Ath", "last_reviewed": "2026-12-14"}
+{"id": "TRAITE-NIMEGUE-1678", "type": "event", "label": "Paix de Nimègue, 1678", "last_reviewed": "2026-12-14"}
+{"id": "UNION-ARRAS-1579", "type": "event", "label": "Union d’Arras, 1579", "last_reviewed": "2026-12-14"}
+{"id": "ENC-LILLE-1617", "type": "event", "label": "Enceinte bastionnée de Lille, 1617", "last_reviewed": "2026-12-14"}
+{"id": "PHILIPPE-HARDI", "type": "person", "label": "Philippe le Hardi", "last_reviewed": "2026-12-14"}
+{"id": "HERITAGE-FLANDRE-1384", "type": "event", "label": "Succession flamande en 1384", "last_reviewed": "2026-12-14"}
+{"id": "BOURGOGNE-VALOIS", "type": "institution", "label": "Possessions bourguignonnes", "last_reviewed": "2026-12-14"}
+{"id": "CREDIT-ANGLO-HOLLANDAIS", "type": "concept", "label": "Crédit militaire anglo-néerlandais, 1688–1713", "last_reviewed": "2026-12-14"}
+{"id": "WIJNENDALE-1708", "type": "event", "label": "Action de Wijnendale, 1708", "last_reviewed": "2026-12-14"}
+{"id": "CONVOI-LILLE-1708", "type": "event", "label": "Convoi allié de munitions pour Lille, 1708", "last_reviewed": "2026-12-14"}
+{"id": "TONLIEU-COMINES", "type": "institution", "label": "Tonlieu de Comines, 1354 et 1542", "last_reviewed": "2026-12-14"}
+{"id": "CHAMPAGNE-VALMY", "type": "place", "label": "Champagne — Valmy", "last_reviewed": "2026-12-14"}
+{"id": "OIGNIES-FOSSE-9", "type": "place", "label": "Fosse 9–9 bis, Oignies", "last_reviewed": "2026-12-14"}
+{"id": "ARTOIS-1579", "type": "place", "label": "Artois, 1579", "last_reviewed": "2026-12-14"}
+{"id": "RESEAUX-LILLE-XIII", "type": "concept", "label": "Réseaux fluviaux et terrestres de Lille au XIIIe siècle", "last_reviewed": "2026-12-14"}
+{"id": "BOULET-FER-XVE", "type": "concept", "label": "Boulet de fer en artillerie au XVe siècle", "last_reviewed": "2026-12-14"}
+{"id": "FORTIFICATION-ARTILLERIE", "type": "concept", "label": "Adaptation des fortifications à l’artillerie", "last_reviewed": "2026-12-14"}
+{"id": "CHARLES-TEMERAIRE", "type": "person", "label": "Charles le Téméraire", "last_reviewed": "2026-12-14"}
+{"id": "NANCY-1477", "type": "event", "label": "Mort de Charles à Nancy, 1477", "last_reviewed": "2026-12-14"}
+{"id": "MARIE-BOURGOGNE", "type": "person", "label": "Marie de Bourgogne", "last_reviewed": "2026-12-14"}
+{"id": "MAXIMILIEN-HABSBOURG", "type": "person", "label": "Maximilien de Habsbourg", "last_reviewed": "2026-12-14"}
+{"id": "CAPITULATION-LILLE-1667", "type": "event", "label": "Capitulation de Lille, août 1667", "last_reviewed": "2026-12-14"}
+{"id": "TRAITE-AIX-1668", "type": "event", "label": "Traité d’Aix-la-Chapelle, 1668", "last_reviewed": "2026-12-14"}
+{"id": "TRAITE-UTRECHT-1713", "type": "event", "label": "Traité d’Utrecht, 1713", "last_reviewed": "2026-12-14"}
+{"id": "VAUBAN", "type": "person", "label": "Sébastien Le Prestre de Vauban", "last_reviewed": "2026-12-14"}
+{"id": "SIEGE-ATH-1697", "type": "event", "label": "Siège d’Ath, 1697", "last_reviewed": "2026-12-14"}
+{"id": "TRANCHEE-ATH-1697", "type": "event", "label": "Ouverture de la tranchée à Ath", "last_reviewed": "2026-12-14"}
+{"id": "CHAMADE-ATH-1697", "type": "event", "label": "Chamade des assiégés d’Ath", "last_reviewed": "2026-12-14"}
+{"id": "CHAVATTE", "type": "person", "label": "Pierre-Ignace Chavatte", "last_reviewed": "2026-12-14"}
+{"id": "LIVRE-CHAVATTE", "type": "artifact", "label": "Livre de raison de Chavatte", "last_reviewed": "2026-12-14"}
+{"id": "WIC-ATLANTIQUE", "type": "institution", "label": "Compagnie néerlandaise des Indes occidentales", "last_reviewed": "2026-12-14"}
+{"id": "TRAITE-ATLANTIQUE", "type": "concept", "label": "Traite atlantique de personnes réduites en esclavage", "last_reviewed": "2026-12-14"}
+{"id": "COMPAGNIES-ORIENT", "type": "institution", "label": "Compagnies anglaise et néerlandaise des Indes orientales", "last_reviewed": "2026-12-14"}
+{"id": "COMMERCE-EPICES", "type": "concept", "label": "Commerce asiatique des épices", "last_reviewed": "2026-12-14"}
+{"id": "BATAILLE-MALPLAQUET", "type": "event", "label": "Bataille de Malplaquet, 1709", "last_reviewed": "2026-12-14"}
+{"id": "COALITION-ALLIEE", "type": "institution", "label": "Coalition alliée, Succession d’Espagne", "last_reviewed": "2026-12-14"}
+{"id": "PAIX-RYSWICK-1697", "type": "event", "label": "Paix de Ryswick, 1697", "last_reviewed": "2026-12-14"}
+{"id": "HAUTE-DEULE-1418", "type": "event", "label": "Demande d’entretien de la Haute-Deûle, 1418", "last_reviewed": "2026-12-14"}
+{"id": "VANNE-PONT-1679", "type": "event", "label": "Plainte sur les vannes de Pont-à-Vendin, 1679", "last_reviewed": "2026-12-14"}
+{"id": "CHRONIQUES-1054", "type": "document", "label": "Chroniques cambrésiennes, mention de 1054", "last_reviewed": "2026-12-14"}
+{"id": "PROCESSION-WATTEAU-1801", "type": "artifact", "label": "La Procession de Lille, Watteau, 1801", "last_reviewed": "2026-12-14"}
+{"id": "VILLERME-ENQUETE-LILLE", "type": "document", "label": "Enquête de Villermé sur Lille, 1840", "last_reviewed": "2026-12-14"}
+{"id": "AGGLO-LILLOISE-XIX", "type": "place", "label": "Agglomération lilloise au XIXe siècle", "last_reviewed": "2026-12-14"}

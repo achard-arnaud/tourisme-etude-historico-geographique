@@ -1,8 +1,8 @@
 {
   "canonical": "09_output/report.md",
-  "canonical_sha256": "a0a31f02ca21dab45f694fb7e0b929679fd39db6147500161248c04939576988",
-  "html_sha256": "d21ea07702d8a9a9febe5b2e765fe2b54ff055924c096e9dbb5f03056fee31d2",
-  "candidate_annex_included": true,
+  "canonical_sha256": "6ca93ecddd78b9a5c41c98343a75b2969cf5c3cd01bfb1240b10f3c48b19822c",
+  "html_sha256": "0cd1346ee349ed2dd3e2681e90ad58515a4e8d704971c2b014f4d108649a4b73",
+  "candidate_annex_included": false,
   "stories": {
     "SS-LIL-001": "candidate",
     "SS-LIL-002": "candidate",
@@ -14,11 +14,14 @@
     "SS-LIL-008": "candidate",
     "SS-LIL-009": "candidate",
     "SS-LIL-010": "candidate",
-    "SS-LIL-011": "candidate"
+    "SS-LIL-011": "promoted",
+    "SS-LIL-012": "promoted",
+    "SS-LIL-013": "promoted",
+    "SS-LIL-014": "promoted"
   },
-  "promoted_count": 0,
-  "candidate_count": 11,
-  "graph_sha256": "4cd865c398b47844d24d45ed6346c170c42906b57040a3ce89bc7dcad4d8ae6a",
+  "promoted_count": 4,
+  "candidate_count": 10,
+  "graph_sha256": "3c13dd492fc810ab8bdf1d2c011471dbead82ac432ff14c775229706f17b679b",
   "render": "pandoc gfm to standalone HTML",
   "human_validation": false
 }

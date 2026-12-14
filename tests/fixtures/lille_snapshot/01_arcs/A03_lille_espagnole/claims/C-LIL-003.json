@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-003",
+  "type": "source_fact",
+  "claim": "La guerre de Quatre-Vingts Ans prend fin en 1648 avec la paix de Münster.",
+  "confidence": "B",
+  "zoom": "Z3",
+  "causal_role": "context",
+  "arc": "A03_lille_espagnole",
+  "hil": "HIL-01_institutions-chronology",
+  "source_ids": [
+    "RIJKS-80"
+  ],
+  "bounded_by": "Le traité concerne la paix entre Espagne et Provinces-Unies ; Lille reste sous souveraineté espagnole.",
+  "notes": "Proposition initiale candidate ; analyse causale à compléter."
+}

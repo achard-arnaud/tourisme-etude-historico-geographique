@@ -8,8 +8,9 @@
   "arc": "A07_reconversion",
   "hil": "HIL-07_regional-global-system",
   "source_ids": [
-    "EUROMETROPOLE"
+    "EUROMETROPOLE",
+    "MEL-EUROMETROPOLE-2008"
   ],
   "bounded_by": "Coopération transfrontalière et Métropole européenne de Lille sont deux structures distinctes.",
-  "notes": "Proposition candidate établie sur synthèse institutionnelle ; compléter les mécanismes et points de vue."
+  "notes": "Proposition candidate établie sur synthèse institutionnelle ; compléter les mécanismes et points de vue. Source complémentaire ajoutée pour la création du GECT en 2008 ; distinction avec la MEL."
 }

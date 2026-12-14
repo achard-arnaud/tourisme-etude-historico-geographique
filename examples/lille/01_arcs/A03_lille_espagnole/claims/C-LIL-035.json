@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-035",
+  "type": "source_fact",
+  "claim": "À Ath, les travaux de fortification de Vauban ont lieu entre 1668 et 1674.",
+  "confidence": "B",
+  "zoom": "Z3",
+  "causal_role": "context",
+  "arc": "A03_lille_espagnole",
+  "hil": "HIL-06_security-coercion",
+  "source_ids": [
+    "ASSOC-VAUBAN-ATH"
+  ],
+  "bounded_by": "Ath ; travaux distincts du siège de 1697.",
+  "notes": "Assertion bornée ; source et réserves indiquées, mécanismes causaux examinés séparément."
+}

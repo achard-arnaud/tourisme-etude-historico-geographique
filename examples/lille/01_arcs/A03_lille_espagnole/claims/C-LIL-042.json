@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-042",
+  "type": "source_fact",
+  "claim": "La paix de Ryswick de 1697 prévoit la restitution d’Ath à l’Espagne.",
+  "confidence": "B",
+  "zoom": "Z3",
+  "causal_role": "context",
+  "arc": "A03_lille_espagnole",
+  "hil": "HIL-01_institutions-chronology",
+  "source_ids": [
+    "ENCYCLO-RYSWICK-ATH"
+  ],
+  "bounded_by": "Notice encyclopédique postérieure ; ne date pas l’exécution effective de la restitution.",
+  "notes": "Assertion bornée ; source et réserves indiquées, mécanismes causaux examinés séparément."
+}

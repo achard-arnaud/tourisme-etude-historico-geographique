@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.2",
+  "class": "side_story",
+  "id": "SS-LIL-012",
+  "kind": "detour",
+  "status": "promoted",
+  "lineage_quality": "full",
+  "title": "Ath : Vauban devant ses propres remparts",
+  "arc": "A03_lille_espagnole",
+  "related_arcs": [],
+  "purpose": "Distinguer occupation militaire, siège et souveraineté négociée",
+  "reason_off_trunk": "Le cas extérieur compare une place sans effacer l’histoire propre de Lille.",
+  "payoff": "Rendre visible le lien entre ingénierie, campagne et traité.",
+  "map_eligible": false,
+  "reader_policy": {
+    "min_age": 10
+  },
+  "lineage": {
+    "claim_ids": [
+      "C-LIL-020",
+      "C-LIL-035",
+      "C-LIL-036",
+      "C-LIL-037",
+      "C-LIL-042"
+    ],
+    "source_ids": [
+      "WALLONIE-NIMEGUE",
+      "ASSOC-VAUBAN-ATH",
+      "ATH-JOURNAL-1697",
+      "ENCYCLO-RYSWICK-ATH"
+    ],
+    "bridge_ids": [],
+    "hil_ids": [
+      "HIL-06_security-coercion"
+    ],
+    "drift_paths": [],
+    "origin_paths": []
+  },
+  "placement": {
+    "section_anchor": "Mise en regard — Ath, 1697 : Vauban attaque ce qu'il avait fortifié",
+    "return_to": "anchor:Mise en regard — Lille, 1708 : une forteresse peut ralentir sans être imprenable"
+  },
+  "zoom_excursion": null,
+  "analysis": null,
+  "visual": null,
+  "content": {
+    "takeaway": "Prendre une place et la conserver à la paix sont deux résultats différents.",
+    "body_markdown": "En 1678, la France rend Ath à l’Espagne. Les fortifications de la ville avaient été construites quelques années plus tôt sous la direction de Vauban. En 1697, c’est lui qui conduit les approches françaises contre cette même place : la tranchée est ouverte le 22 mai et la garnison demande à négocier le 5 juin. Le traité de Ryswick prévoit ensuite la restitution d’Ath. Une place peut ainsi être tour à tour ouvrage défensif, objectif militaire et enjeu de négociation. Sa prise ne démontre ni sa possession durable ni l’absence de pertes. [Association Vauban](https://www.association-vauban.org/category/non-classe/page/2/) ; [journal de Vauban](https://sites-vauban.org/ressources/references-bibliographiques/journal-du-siege-de-la-ville-dath-investie-le-15-mai-1697). Sur la restitution : [article « Ryswick » de l’Encyclopédie](https://fr.wikisource.org/wiki/Page:Diderot_-_Encyclopedie_1ere_edition_tome_14.djvu/450).",
+    "legacy_titles": []
+  },
+  "render": {
+    "label": "Petit détour",
+    "marker": "[SIDE-STORY:SS-LIL-012]",
+    "required_in_reader": true
+  },
+  "materialization_mode": "existing_fragment"
+}

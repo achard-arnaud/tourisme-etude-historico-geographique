@@ -28,8 +28,8 @@
     "origin_paths": []
   },
   "placement": {
-    "section_anchor": "Reconversions et frontière coopérative",
-    "return_to": "anchor:Reconversions et frontière coopérative"
+    "section_anchor": "Désindustrialisation et reconversion : une métropole inégale",
+    "return_to": "anchor:Désindustrialisation et reconversion : une métropole inégale"
   },
   "zoom_excursion": null,
   "analysis": null,
@@ -43,5 +43,10 @@
     "label": "Petit détour",
     "marker": "[SIDE-STORY:SS-LIL-006]",
     "required_in_reader": false
+  },
+  "research_review": {
+    "status": "reviewed_with_open_questions",
+    "audit": "08_questions/revue_individuelle_side_stories_001_011.md",
+    "limitation": "L’approbation du cadrage ne prouve pas les mécanismes ou les effets locaux non documentés."
   }
 }
