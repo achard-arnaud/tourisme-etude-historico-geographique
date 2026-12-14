@@ -1,7 +1,7 @@
 {
   "canonical": "09_output/report.md",
-  "canonical_sha256": "43cc54286d7f64b0d324b8bf5c47e453d8858ec60362c2e36473281c47171a77",
-  "html_sha256": "e41fdecce377b07feed7eb769755774ff315ccfac2d84ee66d87bdc9903ab820",
+  "canonical_sha256": "6ca93ecddd78b9a5c41c98343a75b2969cf5c3cd01bfb1240b10f3c48b19822c",
+  "html_sha256": "0cd1346ee349ed2dd3e2681e90ad58515a4e8d704971c2b014f4d108649a4b73",
   "candidate_annex_included": false,
   "stories": {
     "SS-LIL-001": "candidate",
@@ -14,14 +14,14 @@
     "SS-LIL-008": "candidate",
     "SS-LIL-009": "candidate",
     "SS-LIL-010": "candidate",
-    "SS-LIL-011": "candidate",
+    "SS-LIL-011": "promoted",
     "SS-LIL-012": "promoted",
     "SS-LIL-013": "promoted",
     "SS-LIL-014": "promoted"
   },
-  "promoted_count": 3,
-  "candidate_count": 11,
-  "graph_sha256": "6e0657ba6faae742a1f9972ef3206f5cf1e9eb8640c9982c433f7bef329ae419",
+  "promoted_count": 4,
+  "candidate_count": 10,
+  "graph_sha256": "3c13dd492fc810ab8bdf1d2c011471dbead82ac432ff14c775229706f17b679b",
   "render": "pandoc gfm to standalone HTML",
   "human_validation": false
 }

@@ -8,8 +8,9 @@
   "arc": "A01_flandre_medievale",
   "hil": "HIL-01_institutions-chronology",
   "source_ids": [
-    "MUSEE-HOSPICE"
+    "MUSEE-HOSPICE",
+    "HOSPICE-INVENTAIRE"
   ],
   "bounded_by": "Date attribuée par le musée ; une notice municipale donne 1236, divergence à examiner. La fondation ne date pas les bâtiments actuellement visibles.",
-  "notes": "Étayé à l’échelle de la source institutionnelle consultée ; divergence de date maintenue, lien causal et mécanismes de soin distincts."
+  "notes": "Étayé à l’échelle de la source institutionnelle consultée ; divergence de date maintenue, lien causal et mécanismes de soin distincts. Source complémentaire : HOSPICE-INVENTAIRE. Notice de l’inventaire : février 1237 ; divergence documentaire 1236 / 1237 non résolue par consultation de l’acte fondateur."
 }

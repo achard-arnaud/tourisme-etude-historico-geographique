@@ -1,15 +1,16 @@
 {
   "id": "C-LIL-038",
   "type": "source_fact",
-  "claim": "Le tisserand lillois Pierre-Ignace Chavatte a rédigé un livre de raison de 1657 à 1693.",
+  "claim": "Le tisserand Pierre-Ignace Chavatte a laissé une chronique couvrant les années 1657 à 1693.",
   "confidence": "B",
   "zoom": "Z3",
   "causal_role": "context",
   "arc": "A03_lille_espagnole",
   "hil": "HIL-04_society-demography",
   "source_ids": [
-    "DEYON-LOTTIN-CHAVATTE"
+    "DEYON-LOTTIN-CHAVATTE",
+    "CHAVATTE-EDITION"
   ],
-  "bounded_by": "Compte rendu d’étude secondaire ; le témoin ne représente pas tous les habitants.",
-  "notes": "Assertion bornée ; source et réserves indiquées, mécanismes causaux examinés séparément."
+  "bounded_by": "Édition d’un témoin situé ; rythme et dates effectives de rédaction inconnus, non représentatif de tous les habitants.",
+  "notes": "Assertion bornée ; source et réserves indiquées, mécanismes causaux examinés séparément. Source complémentaire : CHAVATTE-EDITION. Édition d’un témoignage situé ; extrait d’édition consulté, lecture rétrospective, non représentatif de tous les habitants. Vérification documentaire et bornes dans les audits de sources."
 }

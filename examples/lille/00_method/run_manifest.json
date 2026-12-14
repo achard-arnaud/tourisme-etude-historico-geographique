@@ -27,15 +27,15 @@
     "visual browser check unavailable: Chromium binary missing"
   ],
   "state_after": {
-    "research": "43 claims; 57 sources; 71 nodes; 55 edges; 13 components",
-    "canonical_markdown": "09_output/report.md — integrated candidate narrative, not historiographically validated",
-    "reader_export": "09_output/Lille_canonical_reader.html — generated and hash recorded; 3 promoted side stories, 11 candidates"
+    "research": "52 claims; 75 sources; 77 nodes; 59 edges; 15 components",
+    "canonical_markdown": "09_output/report.md — récit candidat révisé, de nombreuses limites documentaires subsistent",
+    "reader_export": "09_output/Lille_canonical_reader.html — lecteur synchronisé ; 4 détours intégrés, 10 candidats"
   },
-  "promotion_decision": "Three side stories promoted as existing sourced fragments; complete manuscript remains candidate; no branch merge performed.",
+  "promotion_decision": "Quatre détours intégrés sous réserve de leurs limites ; dix gardés candidats. Le récit reste candidat ; fusion dev autorisée par utilisateur, résultat à vérifier séparément.",
   "next": [
-    "Review the original long reader’s unverified statements and source passages",
-    "Resolve analytical bridges and open comparisons without inventing causal connections",
-    "Review HTML visually on desktop and mobile when a browser is available"
+    "Consulter les pièces originales localisées et les passages qui restent inaccessibles.",
+    "Résoudre les hypothèses, divergences et comparaisons ouvertes sans présumer une causalité.",
+    "Effectuer une vérification visuelle du lecteur sur ordinateur et mobile dès qu’un navigateur est disponible."
   ],
   "routing_note": "Work followed the local SKILL.md process via direct repository inspection, research and scripts; no individual repository skill is claimed as dispatched."
 }

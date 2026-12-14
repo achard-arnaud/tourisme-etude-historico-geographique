@@ -1,13 +1,16 @@
 {
   "hil": "HIL-03_economy-infrastructure",
-  "question": "En 1418, l’envasement de la Basse-Deûle a-t-il perturbé l’approvisionnement de Lille en blé ?",
+  "question": "En 1418, l’envasement rapporté sur la Haute-Deûle a-t-il perturbé l’approvisionnement en blé de Lille ?",
   "target_arc": "A02_bourgogne",
-  "zoom": ["Z1", "Z2"],
+  "zoom": [
+    "Z1",
+    "Z2"
+  ],
   "status": "incomplete",
   "approved": false,
   "contemporary_account": null,
   "consulted_on": "2026-12-14",
-  "scope": "Premières pages sur Persée. Identifiants locaux à cette fiche hors du graphe et du registre des preuves.",
+  "scope": "Les premières lectures R5 et B45 datent de la passe initiale ; la lecture complémentaire R14 de l’extrait indexé est postérieure. La pièce primaire ADN B 17624 n’a pas été lue.",
   "readings": [
     {
       "source": "RIVIERES-1990",
@@ -19,7 +22,11 @@
       "html_sha256": "345367adfb474ececf85922c14578216de8d9789548e72014c4175324b87bf79",
       "claim": "C-LIL-011",
       "arc": "A01_flandre_medievale",
-      "edge": ["LILLE", "LOCATED_ON", "DEULE"],
+      "edge": [
+        "LILLE",
+        "LOCATED_ON",
+        "DEULE"
+      ],
       "supports_1418": false,
       "passages": [
         {
@@ -40,7 +47,11 @@
       "html_sha256": "be02598254d50faac6b5dbde9f1aecb63f29310ea91205a02dd5a812636ab674",
       "claim": "C-LIL-013",
       "arc": "A02_bourgogne",
-      "edge": ["GAND", "REGULATED_GRAIN_TRADE", "LYS"],
+      "edge": [
+        "GAND",
+        "REGULATED_GRAIN_TRADE",
+        "LYS"
+      ],
       "supports_1418": false,
       "passages": [
         {
@@ -54,6 +65,30 @@
           "locator": "p. 45, alinéa 2, Gand et desserte des marchés",
           "p_index": 6,
           "sha256": "84281980f2ad8eb14a5b938a032f7fa12a3619bc813e43ecd25f77be638ed9c0"
+        }
+      ]
+    },
+    {
+      "source": "RIVIERES-1990",
+      "tier": "T2",
+      "author": "Alain Derville",
+      "edition": "Revue du Nord, 72, 284, 1990, p. 14 note 56",
+      "url": "https://www.persee.fr/doc/rnord_0035-2624_1990_num_72_284_4508?pageId=T1_13",
+      "claim": "C-LIL-011",
+      "arc": "A01_flandre_medievale",
+      "edge": [
+        "LILLE",
+        "REQUESTED_MAINTENANCE",
+        "HAUTE-DEULE-1418"
+      ],
+      "supports_1418": true,
+      "access": "Extrait indexé des pages 13–14 consulté ; original ADN B 17624 référencé non consulté.",
+      "passages": [
+        {
+          "id": "R14",
+          "locator": "p. 14, passage 1418, note 56",
+          "p_index": null,
+          "sha256": null
         }
       ]
     }
@@ -79,9 +114,20 @@
       "type": "attribution",
       "statement": "Derville associe la position de Gand sur les voies d’eau à la desserte de marchés dont Lille par la Lys.",
       "limit": "Ni barème lillois daté ni mesure d’obstruction en Basse-Deûle."
+    },
+    {
+      "passage": "R14",
+      "status": "bounded_secondary",
+      "type": "attribution",
+      "statement": "Derville rapporte l’envasement de la Haute-Deûle et une demande de contribution en 1418, qu’il associe à la défense et au commerce des blés.",
+      "limit": "L’historien renvoie à ADN B 17624, pièce non lue ; aucun volume, coût ou effet net n’est établi."
     }
   ],
   "hypothesis": "Une profondeur réduite imposerait des chargements plus petits ou un transbordement supplémentaire, augmentant le coût unitaire des arrivées.",
-  "alternatives": ["récolte déficitaire", "variation des droits", "dépenses d’entretien induites par la demande"],
+  "alternatives": [
+    "récolte déficitaire",
+    "variation des droits",
+    "dépenses d’entretien induites par la demande"
+  ],
   "falsifier": "À obstruction attestée, des volumes et coûts stables au même point, en saison et unités comparables, affaibliraient le mécanisme proposé."
 }

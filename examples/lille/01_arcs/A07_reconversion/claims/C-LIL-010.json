@@ -1,7 +1,7 @@
 {
   "id": "C-LIL-010",
   "type": "source_fact",
-  "claim": "Les mutations régionales ont été accompagnées de pertes d’emplois industriels et de la fin de l’exploitation charbonnière dans les années 1990.",
+  "claim": "La dernière remontée charbonnière à Oignies date de 1990 ; la part industrielle de l’emploi du SCoT de Lille recule sur une période distincte, entre 1975 et 2008.",
   "confidence": "B",
   "zoom": "Z2",
   "causal_role": "context",
@@ -9,8 +9,9 @@
   "hil": "HIL-04_society-demography",
   "source_ids": [
     "INSEE-SOCIAL",
-    "INSEE-OIGNIES-1990"
+    "INSEE-OIGNIES-1990",
+    "INSEE-SCOT-TERTIARISATION"
   ],
-  "bounded_by": "Le périmètre est régional ; ce constat ne suffit pas à attribuer un effet à Euralille.",
-  "notes": "Proposition candidate établie sur synthèse institutionnelle ; compléter les mécanismes et points de vue. Source complémentaire ajoutée pour la dernière remontée à Oignies en 1990 ; la perte d’emplois dépend de l’autre source."
+  "bounded_by": "Deux constats et périodes distincts : dernière extraction en 1990, évolution de l’emploi dans le SCoT de Lille 1975–2008 ; externalisation et intérim influencent la classification.",
+  "notes": "Sources et périmètres séparés : INSEE Oignies et séries du SCoT de Lille ; ne pas inférer qu’une cause unique explique les deux constats."
 }

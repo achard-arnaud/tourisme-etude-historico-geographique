@@ -9,7 +9,8 @@
     "author_or_institution": "Musée Hospice Comtesse",
     "scope": "Lille et contexte régional",
     "claims_supported": [
-      "C-LIL-001"
+      "C-LIL-001",
+      "C-LIL-046"
     ],
     "limitations": "Synthèse institutionnelle ; ne prouve pas seule les mécanismes causaux ou les quantifications.",
     "provenance": "direct"
@@ -283,11 +284,9 @@
     "date": "consulté le 13 décembre 2026",
     "author_or_institution": "BnF / Université de Lille",
     "scope": "Métropole lilloise et bassin minier, XIXe–XXe",
-    "claims_supported": [
-      "C-LIL-015"
-    ],
-    "limitations": "Étude spécifique : ne prouve ni flux constants ni causalité générale hors du périmètre et de la période.",
-    "provenance": "direct"
+    "claims_supported": [],
+    "limitations": "Description indexée uniquement ; accès au texte intégral non obtenu. Ne démontre pas à elle seule une chaîne ni une part de marché précise.",
+    "provenance": "index_cache"
   },
   {
     "id": "TOURCOING-1846",
@@ -345,7 +344,8 @@
     "scope": "Lille, 1667–1713",
     "claims_supported": [
       "C-LIL-021",
-      "C-LIL-022"
+      "C-LIL-022",
+      "C-LIL-047"
     ],
     "limitations": "Brochure institutionnelle : interprétation du site, ne mesure pas les opinions individuelles.",
     "provenance": "direct"
@@ -527,7 +527,7 @@
     "claims_supported": [
       "C-LIL-011"
     ],
-    "limitations": "Passage contrôlé p. 13 ; limite : demande d’entretien de 1418, coûts et volumes non établis.",
+    "limitations": "Derville, Revue du Nord 1990, p. 14 note 56 : extrait indexé consulté ; cite AD Nord B 17624, pièce non lue. Haute-Deûle, ne quantifie ni pertes ni coûts.",
     "provenance": "direct"
   },
   {
@@ -732,7 +732,8 @@
     "scope": "Période et échelle explicitées par le claim",
     "claims_supported": [
       "C-LIL-032",
-      "C-LIL-034"
+      "C-LIL-034",
+      "C-LIL-048"
     ],
     "limitations": "Synthèse municipale ; distingue conquête militaire, restitution et ratification.",
     "provenance": "direct"
@@ -841,6 +842,275 @@
       "C-LIL-029"
     ],
     "limitations": "Confluences physiques : ne démontre ni navigabilité historique continue ni intensité des trafics.",
+    "provenance": "direct"
+  },
+  {
+    "id": "AIX-1668-ART3",
+    "title": "Traité de paix d’Aix-la-Chapelle, articles III–IV",
+    "url": "https://mjp.univ-perp.fr/traites/1668aix.htm",
+    "tier": "T1",
+    "anchor_role": "édition et source directement contemporaine",
+    "date": "1668",
+    "author_or_institution": "édition documentaire ou dépositaire indiqué par la notice",
+    "scope": "Lille, Flandre et traités ; limites précisées",
+    "claims_supported": [
+      "C-LIL-033"
+    ],
+    "limitations": "Transcription universitaire d’une édition du traité ; les stipulations ne prouvent pas à elles seules la date d’exécution ni les sentiments des habitants.",
+    "provenance": "direct"
+  },
+  {
+    "id": "NIMEGUE-1678-ART4",
+    "title": "Traité franco-espagnol de Nimègue, article IV et articles de cession",
+    "url": "https://mjp.univ-perp.fr/traites/1678nimegue.htm",
+    "tier": "T1",
+    "anchor_role": "édition et source directement contemporaine",
+    "date": "1678",
+    "author_or_institution": "édition documentaire ou dépositaire indiqué par la notice",
+    "scope": "Lille, Flandre et traités ; limites précisées",
+    "claims_supported": [
+      "C-LIL-020"
+    ],
+    "limitations": "Transcription universitaire ; Ath doit être remise après l’échange des ratifications, ce qui distingue texte et remise effective.",
+    "provenance": "direct"
+  },
+  {
+    "id": "UTRECHT-1713-ART15",
+    "title": "Traité France–Provinces-Unies du 11 avril 1713, article XV",
+    "url": "https://fr.wikisource.org/wiki/Trait%C3%A9_de_paix_conclu_%C3%A0_Utrecht_le_11_avril_1713",
+    "tier": "T1",
+    "anchor_role": "édition et source directement contemporaine",
+    "date": "1713",
+    "author_or_institution": "édition documentaire ou dépositaire indiqué par la notice",
+    "scope": "Lille, Flandre et traités ; limites précisées",
+    "claims_supported": [
+      "C-LIL-034"
+    ],
+    "limitations": "Transcription numérique d’un imprimé de 1713 ; l’article prévoit la remise de Lille, les ratifications et l’évacuation déterminent l’exécution.",
+    "provenance": "direct"
+  },
+  {
+    "id": "LILLE-1792-SOMMATION",
+    "title": "Sommation d’Albert de Saxe, 29 septembre 1792",
+    "url": "https://omekas-histoire.univ-lille.fr/omeka-s/s/le-siege-de-lille-de-1792/item/477",
+    "tier": "T1",
+    "anchor_role": "édition et source directement contemporaine",
+    "date": "1792",
+    "author_or_institution": "édition documentaire ou dépositaire indiqué par la notice",
+    "scope": "Lille, Flandre et traités ; limites précisées",
+    "claims_supported": [
+      "C-LIL-004"
+    ],
+    "limitations": "Correspondance conservée aux archives municipales et transcrite par l’Université ; document militaire situé, ne décrit pas l’ensemble du siège.",
+    "provenance": "direct"
+  },
+  {
+    "id": "CHAVATTE-EDITION",
+    "title": "Chronique de Pierre-Ignace Chavatte, édition de passages",
+    "url": "https://api.pageplace.de/preview/DT0400.9783110482003_A34060541/preview-9783110482003_A34060541.pdf",
+    "tier": "T1",
+    "anchor_role": "édition et source directement contemporaine",
+    "date": "témoignage couvrant 1657–1693 ; édition critique",
+    "author_or_institution": "édition documentaire ou dépositaire indiqué par la notice",
+    "scope": "Lille, Flandre et traités ; limites précisées",
+    "claims_supported": [
+      "C-LIL-038"
+    ],
+    "limitations": "Édition d’un témoignage situé ; extrait d’édition consulté, lecture rétrospective, non représentatif de tous les habitants.",
+    "provenance": "direct"
+  },
+  {
+    "id": "HOSPICE-INVENTAIRE",
+    "title": "Inventaire général, hospice Comtesse",
+    "url": "https://inventaire.hautsdefrance.fr/dossier/IA59000358",
+    "tier": "T2",
+    "anchor_role": "inventaire scientifique",
+    "date": "notice d’inventaire, date indiquée 1237",
+    "author_or_institution": "édition documentaire ou dépositaire indiqué par la notice",
+    "scope": "Lille, Flandre et traités ; limites précisées",
+    "claims_supported": [
+      "C-LIL-001"
+    ],
+    "limitations": "Notice de l’inventaire : février 1237 ; divergence documentaire 1236 / 1237 non résolue par consultation de l’acte fondateur.",
+    "provenance": "direct"
+  },
+  {
+    "id": "UNION-ARRAS-1579",
+    "title": "Union d’Arras, 6 janvier 1579, édition Gachard",
+    "url": "https://fr.wikisource.org/wiki/Union_d%E2%80%99Arras",
+    "tier": "T1",
+    "anchor_role": "document ou source situés ; voir limites",
+    "date": "variable ; date du document dans le titre ou la notice",
+    "author_or_institution": "institution ou auteur identifié par la notice",
+    "scope": "Lille et région, bornes du passage",
+    "claims_supported": [
+      "C-LIL-023"
+    ],
+    "limitations": "Transcription éditée, document politique situé ; ne décrit pas l’avis de tous les habitants ni le traité de mai.",
+    "provenance": "direct"
+  },
+  {
+    "id": "COMMUNE-LILLE-1792-REPONSE",
+    "title": "Réponse de la municipalité de Lille, 29 septembre 1792",
+    "url": "https://omekas-histoire.univ-lille.fr/omeka-s/s/epistreothea/item/475",
+    "tier": "T1",
+    "anchor_role": "document ou source situés ; voir limites",
+    "date": "variable ; date du document dans le titre ou la notice",
+    "author_or_institution": "institution ou auteur identifié par la notice",
+    "scope": "Lille et région, bornes du passage",
+    "claims_supported": [
+      "C-LIL-004"
+    ],
+    "limitations": "Correspondance municipale transcrite ; situation et voix institutionnelles.",
+    "provenance": "direct"
+  },
+  {
+    "id": "TOURNAI-COMINES-1354",
+    "title": "Inventaire de la cour féodale de Comines, article 116",
+    "url": "https://agatha.arch.be/data/ead/BE-A0527_723012_807143/annexes/EP6348.pdf#page=108",
+    "tier": "T2",
+    "anchor_role": "document ou source situés ; voir limites",
+    "date": "variable ; date du document dans le titre ou la notice",
+    "author_or_institution": "institution ou auteur identifié par la notice",
+    "scope": "Lille et région, bornes du passage",
+    "claims_supported": [
+      "C-LIL-018"
+    ],
+    "limitations": "Inventaire d’une pièce sur le tarif de 1354 ; le parchemin lui-même n’a pas été lu ; le renouvellement de 1542 est distinct.",
+    "provenance": "direct"
+  },
+  {
+    "id": "NORD-CHAMBRE-1386",
+    "title": "Archives départementales du Nord, inventaire de la chambre des comptes",
+    "url": "https://archivesdepartementales.lenord.fr/media/93ccaa4d-652c-405c-a73a-61b6be9b5d8f.pdf#page=5",
+    "tier": "T2",
+    "anchor_role": "document ou source situés ; voir limites",
+    "date": "variable ; date du document dans le titre ou la notice",
+    "author_or_institution": "institution ou auteur identifié par la notice",
+    "scope": "Lille et région, bornes du passage",
+    "claims_supported": [],
+    "limitations": "Inventaire d’archives : préparatifs 1385 et ordonnance de création 15 février 1386 nouveau style ; il ne remplace pas la lecture intégrale des actes.",
+    "provenance": "direct"
+  },
+  {
+    "id": "INSEE-SCOT-TERTIARISATION",
+    "title": "Insee, diagnostic territorial du SCoT de Lille, p. 42",
+    "url": "https://www.insee.fr/fr/statistiques/fichier/2045812/no_oldcol_18.pdf#page=42",
+    "tier": "T2",
+    "anchor_role": "document ou source situés ; voir limites",
+    "date": "variable ; date du document dans le titre ou la notice",
+    "author_or_institution": "institution ou auteur identifié par la notice",
+    "scope": "Lille et région, bornes du passage",
+    "claims_supported": [
+      "C-LIL-010"
+    ],
+    "limitations": "52,2 % en 1975 et 83,3 % en 2008 pour le SCoT ; l’externalisation et la classification de l’intérim influencent les parts observées.",
+    "provenance": "direct"
+  },
+  {
+    "id": "DERVILLE-LILLE-DEULE",
+    "title": "Duvosquel, tarif du tonlieu de Comines, 2009, p. 343",
+    "url": "https://www.persee.fr/doc/bcrh_0001-415x_2009_num_175_1_1618",
+    "tier": "T2",
+    "anchor_role": "document ou source situés ; voir limites",
+    "date": "variable ; date du document dans le titre ou la notice",
+    "author_or_institution": "institution ou auteur identifié par la notice",
+    "scope": "Lille et région, bornes du passage",
+    "claims_supported": [
+      "C-LIL-044"
+    ],
+    "limitations": "L’auteur indique que la Deûle arrose Lille ; l’énoncé ne prouve pas une navigabilité ou un flux constant.",
+    "provenance": "direct"
+  },
+  {
+    "id": "DERVILLE-VANNE-1679",
+    "title": "Derville, Rivières et canaux, 1990, p. 16 note 70",
+    "url": "https://www.persee.fr/doc/rnord_0035-2624_1990_num_72_284_4508?pageId=T1_16",
+    "tier": "T2",
+    "anchor_role": "document ou source situés ; voir limites",
+    "date": "variable ; date du document dans le titre ou la notice",
+    "author_or_institution": "institution ou auteur identifié par la notice",
+    "scope": "Lille et région, bornes du passage",
+    "claims_supported": [
+      "C-LIL-045"
+    ],
+    "limitations": "Selon l’historien, Lens accuse le seigneur de Pont-à-Vendin ; les pièces originales AD Nord C 983 et C 2048 n’ont pas été lues directement.",
+    "provenance": "direct"
+  },
+  {
+    "id": "MUNSTER-1648-ART1",
+    "title": "Traité de Münster Espagne–Provinces-Unies, 30 janvier 1648, article I",
+    "url": "https://mjp.univ-perp.fr/traites/1648pb.htm",
+    "tier": "T1",
+    "anchor_role": "transcription universitaire d’un traité primaire",
+    "date": "1648",
+    "author_or_institution": "Digithèque de l’Université de Perpignan",
+    "scope": "Espagne et Provinces-Unies",
+    "claims_supported": [
+      "C-LIL-003",
+      "C-LIL-049"
+    ],
+    "limitations": "L’article reconnaît les États ; il ne signifie pas la fin de la guerre franco-espagnole.",
+    "provenance": "direct"
+  },
+  {
+    "id": "DECLERCQ-LILLE-1054",
+    "title": "Georges Declercq, Le comte Baudouin V et les origines urbaines de Lille, 2011, p. 228",
+    "url": "https://www.persee.fr/doc/rbph_0035-0818_2011_num_89_1_8169?pageId=T12_228",
+    "tier": "T2",
+    "anchor_role": "étude comparée de témoignages médiévaux",
+    "date": "2011",
+    "author_or_institution": "Georges Declercq, Revue belge de philologie et d’histoire",
+    "scope": "Lille, mentions du milieu du XIe siècle",
+    "claims_supported": [
+      "C-LIL-050"
+    ],
+    "limitations": "L’étude décrit des chroniques cambrésiennes relatant 1054 ; éditions originales non consultées ici, dater l’événement ne date pas automatiquement le manuscrit.",
+    "provenance": "direct"
+  },
+  {
+    "id": "PBA-WATTEAU-PROCESSION",
+    "title": "Palais des Beaux-Arts de Lille, La Procession de Lille, notice d’œuvre",
+    "url": "https://pba-opacweb.lille.fr/fr/notice/p-896-la-procession-de-lille-a7f735a3-4640-4655-955b-e20849d6b054",
+    "tier": "T2",
+    "anchor_role": "notice de collection et transcription d’inscription",
+    "date": "notice de collection consultée",
+    "author_or_institution": "Palais des Beaux-Arts de Lille",
+    "scope": "Œuvre de François Watteau, Lille",
+    "claims_supported": [
+      "C-LIL-051"
+    ],
+    "limitations": "Notice date création de 1801 et mentionne église détruite en 1792 ; ne prouve pas une date précise de la scène représentée.",
+    "provenance": "direct"
+  },
+  {
+    "id": "VILLERME-1840-LILLE",
+    "title": "Louis-René Villermé, Tableau de l’état physique et moral des ouvriers, 1840, chapitre Lille",
+    "url": "https://gallica.bnf.fr/ark:/12148/bpt6k6503b.pdf",
+    "tier": "T1",
+    "anchor_role": "enquête contemporaine publiée",
+    "date": "1840",
+    "author_or_institution": "Louis-René Villermé ; BnF Gallica",
+    "scope": "Manufactures lilloises, observations des années 1830",
+    "claims_supported": [
+      "C-LIL-052"
+    ],
+    "limitations": "Témoignage et catégories situés ; pagination imprimée non vérifiée, passage OCR du chapitre Lille consulté ; durée rapportée non généralisable à toutes industries.",
+    "provenance": "direct"
+  },
+  {
+    "id": "LILLE-CHARBONS-COLLOQUE",
+    "title": "Actes de colloque, approvisionnements en charbons de l’agglomération lilloise, p. 12",
+    "url": "https://asap.univ-lille.fr/fileadmin/user_upload/asap/images_et_pdf/03_Histoire_et_Memoire/06_conferences_et_colloques/actes_colloque.pdf#page=12",
+    "tier": "T2",
+    "anchor_role": "étude historique des approvisionnements",
+    "date": "voir acte de colloque",
+    "author_or_institution": "Université de Lille",
+    "scope": "Agglomération lilloise et bassins de Belgique et d’Anzin, XIXe siècle",
+    "claims_supported": [
+      "C-LIL-015"
+    ],
+    "limitations": "Ne prouve pas l’importance relative de Dunkerque pour toutes les fibres et périodes ; pas de contrats ou prix au niveau d’une usine.",
     "provenance": "direct"
   }
 ]

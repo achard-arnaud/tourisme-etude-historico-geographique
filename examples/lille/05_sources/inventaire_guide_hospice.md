@@ -41,6 +41,6 @@ Référence : GUIDE-HOSPICE, guide numérique public, 27 étapes ; éléments ci
 ## Divergences et contrôles
 
 - Le guide donne deux dates pour un incendie ancien : 1467 et 1468 ; retrouver une source indépendante avant arbitrage.
-- 1066 est une première attestation écrite, non une date de fondation démontrée.
+- La charte de 1066 est une attestation ancienne, non une date de fondation démontrée ; Georges Declercq relève une mention relative à 1054 dans deux chroniques cambrésiennes. Distinguer datation de l’événement, rédaction et transmission : https://www.persee.fr/doc/rbph_0035-0818_2011_num_89_1_8169?pageId=T12_228.
 - La rupture des liens commerciaux après 1668 est une proposition du guide, à tester sur les archives et non un fait acquis.
 - Les œuvres du musée, leurs dates et provenances ne démontrent pas automatiquement leur usage dans l’hôpital.

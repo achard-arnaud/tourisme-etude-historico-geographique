@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-047",
+  "type": "source_fact",
+  "claim": "Lille appartient aux Pays-Bas espagnols avant la conquête française de 1667.",
+  "confidence": "B",
+  "zoom": "Z3",
+  "causal_role": "context",
+  "arc": "A03_lille_espagnole",
+  "hil": "HIL-01_institutions-chronology",
+  "source_ids": [
+    "LIL-CITADELLE-MUSEE"
+  ],
+  "bounded_by": "La souveraineté change dans une guerre ; prise militaire et traité de 1668 doivent être distingués.",
+  "notes": "Assertion élémentaire ajoutée pour rendre explicite le périmètre et la source du lien de graphe."
+}

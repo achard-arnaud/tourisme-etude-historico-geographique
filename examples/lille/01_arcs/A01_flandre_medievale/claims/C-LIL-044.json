@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-044",
+  "type": "source_fact",
+  "claim": "La ville de Lille est située sur la Deûle.",
+  "confidence": "B",
+  "zoom": "Z1",
+  "causal_role": "context",
+  "arc": "A01_flandre_medievale",
+  "hil": "HIL-02_geography-environment",
+  "source_ids": [
+    "DERVILLE-LILLE-DEULE"
+  ],
+  "bounded_by": "Hydrographie géographique ; ne démontre ni navigabilité continue ni volume de commerce.",
+  "notes": "Duvosquel, 2009, p.343 ; distinct du claim 011 relatif à la Haute-Deûle en 1418."
+}

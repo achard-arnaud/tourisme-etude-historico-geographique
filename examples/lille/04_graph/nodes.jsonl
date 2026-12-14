@@ -69,3 +69,9 @@
 {"id": "BATAILLE-MALPLAQUET", "type": "event", "label": "Bataille de Malplaquet, 1709", "last_reviewed": "2026-12-14"}
 {"id": "COALITION-ALLIEE", "type": "institution", "label": "Coalition alliée, Succession d’Espagne", "last_reviewed": "2026-12-14"}
 {"id": "PAIX-RYSWICK-1697", "type": "event", "label": "Paix de Ryswick, 1697", "last_reviewed": "2026-12-14"}
+{"id": "HAUTE-DEULE-1418", "type": "event", "label": "Demande d’entretien de la Haute-Deûle, 1418", "last_reviewed": "2026-12-14"}
+{"id": "VANNE-PONT-1679", "type": "event", "label": "Plainte sur les vannes de Pont-à-Vendin, 1679", "last_reviewed": "2026-12-14"}
+{"id": "CHRONIQUES-1054", "type": "document", "label": "Chroniques cambrésiennes, mention de 1054", "last_reviewed": "2026-12-14"}
+{"id": "PROCESSION-WATTEAU-1801", "type": "artifact", "label": "La Procession de Lille, Watteau, 1801", "last_reviewed": "2026-12-14"}
+{"id": "VILLERME-ENQUETE-LILLE", "type": "document", "label": "Enquête de Villermé sur Lille, 1840", "last_reviewed": "2026-12-14"}
+{"id": "AGGLO-LILLOISE-XIX", "type": "place", "label": "Agglomération lilloise au XIXe siècle", "last_reviewed": "2026-12-14"}

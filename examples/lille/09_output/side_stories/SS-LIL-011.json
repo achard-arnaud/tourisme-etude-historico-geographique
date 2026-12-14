@@ -3,7 +3,7 @@
   "class": "side_story",
   "id": "SS-LIL-011",
   "kind": "object_focus",
-  "status": "candidate",
+  "status": "promoted",
   "lineage_quality": "full",
   "title": "La vanne qui arrête les bateaux",
   "arc": "A03_lille_espagnole",
@@ -16,9 +16,11 @@
     "min_age": 10
   },
   "lineage": {
-    "claim_ids": [],
+    "claim_ids": [
+      "C-LIL-045"
+    ],
     "source_ids": [
-      "RIVIERES-1990"
+      "DERVILLE-VANNE-1679"
     ],
     "bridge_ids": [],
     "hil_ids": [
@@ -28,20 +30,26 @@
     "origin_paths": []
   },
   "placement": {
-    "section_anchor": "La ville marchande des Pays-Bas",
-    "return_to": "anchor:La ville marchande des Pays-Bas"
+    "section_anchor": "La vanne qui arrête les bateaux",
+    "return_to": "anchor:La Deûle : l’arrière-pays, les ports et les coûts"
   },
   "zoom_excursion": null,
   "analysis": null,
   "visual": null,
   "content": {
-    "takeaway": "La navigation dépend aussi de ceux qui contrôlent les vannes.",
-    "body_markdown": "À Pont-à-Vendin, en 1679, une vanne de moulin trop basse gêne la navigation ; les intérêts du moulin et ceux des usagers de la voie d’eau ne coïncident pas automatiquement. Ce conflit local donne à voir un mécanisme : contrôler un ouvrage peut modifier la circulation et déplacer des coûts. Pour savoir si ce cas reflète une contrainte régionale, il faudrait recenser les incidents, frais et accords sur d’autres tronçons.",
+    "takeaway": "Une plainte révèle des intérêts concurrents, mais ne prouve pas à elle seule une intention.",
+    "body_markdown": "Selon Derville, en 1679 Lens se plaint que le seigneur de Pont-à-Vendin maintienne basses les vannes de son moulin, ce qui gênerait la navigation et favoriserait son rivage de Courrières ; son intention est alléguée, non établie par une décision consultée. Ce conflit local donne à voir un mécanisme : contrôler un ouvrage peut modifier la circulation et déplacer des coûts. Pour savoir si ce cas reflète une contrainte régionale, il faudrait recenser les incidents, frais et accords sur d’autres tronçons.",
     "legacy_titles": []
   },
   "render": {
     "label": "Objet / terrain",
     "marker": "[SIDE-STORY:SS-LIL-011]",
-    "required_in_reader": false
-  }
+    "required_in_reader": true
+  },
+  "research_review": {
+    "status": "bounded_secondary_evidence",
+    "audit": "08_questions/revue_individuelle_side_stories_001_011.md",
+    "limitation": "Derville rapporte la plainte ; originaux ADN C 983 et C 2048 non lus."
+  },
+  "materialization_mode": "existing_fragment"
 }

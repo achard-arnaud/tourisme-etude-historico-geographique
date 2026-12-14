@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-051",
+  "type": "source_fact",
+  "claim": "Le Palais des Beaux-Arts date de 1801 La Procession de Lille de François Watteau ; l’œuvre représente l’église Saint-Étienne détruite en 1792.",
+  "confidence": "B",
+  "zoom": "Z1",
+  "causal_role": "context",
+  "arc": "A04_revolution",
+  "hil": "HIL-05_religion-culture-legitimacy",
+  "source_ids": [
+    "PBA-WATTEAU-PROCESSION"
+  ],
+  "bounded_by": "La représentation est rétrospective ; la date exacte de la procession représentée n’est pas fixée par cette seule notice.",
+  "notes": "Source consultée : étude historienne ou notice de collection, sans prétendre avoir examiné tous les originaux."
+}

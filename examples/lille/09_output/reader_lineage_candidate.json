@@ -14,7 +14,8 @@
           "id": "MUSEE-HOSPICE",
           "tier": "T2",
           "candidate_claims": [
-            "C-LIL-001"
+            "C-LIL-001",
+            "C-LIL-046"
           ]
         }
       ],
@@ -44,7 +45,8 @@
           "id": "MUSEE-HOSPICE",
           "tier": "T2",
           "candidate_claims": [
-            "C-LIL-001"
+            "C-LIL-001",
+            "C-LIL-046"
           ]
         }
       ],
@@ -58,15 +60,35 @@
       "level": 3,
       "registered_sources": [
         {
+          "id": "NORD-CHAMBRE-1386",
+          "tier": "T2",
+          "candidate_claims": []
+        },
+        {
+          "id": "DECLERCQ-LILLE-1054",
+          "tier": "T2",
+          "candidate_claims": [
+            "C-LIL-050"
+          ]
+        },
+        {
           "id": "LILLE-HISTOIRE",
           "tier": "T2",
           "candidate_claims": []
+        },
+        {
+          "id": "PBA-WATTEAU-PROCESSION",
+          "tier": "T2",
+          "candidate_claims": [
+            "C-LIL-051"
+          ]
         }
       ],
       "unregistered_urls": [
         "https://www.wivisites.com/eguide_player?project_id=crvbo3r7&page=0&mode=sequence&lang=fr",
         "https://www.wivisites.com/eguide_player?project_id=crvbo3r7&page=6&mode=sequence&lang=fr",
         "https://www.wivisites.com/eguide_player?project_id=crvbo3r7&page=15&mode=sequence&lang=fr",
+        "https://caro.huma-num.fr/corpus/France/Philippe_1/XXVaa",
         "https://www.wivisites.com/eguide_player?project_id=crvbo3r7&page=26&mode=sequence&lang=fr"
       ]
     },
@@ -82,7 +104,15 @@
     {
       "title": "Une ville au bout d'un siège",
       "level": 2,
-      "registered_sources": [],
+      "registered_sources": [
+        {
+          "id": "CHAVATTE-EDITION",
+          "tier": "T1",
+          "candidate_claims": [
+            "C-LIL-038"
+          ]
+        }
+      ],
       "unregistered_urls": []
     },
     {
@@ -103,7 +133,15 @@
     {
       "title": "Des Pays-Bas prospères aux Pays-Bas divisés",
       "level": 2,
-      "registered_sources": [],
+      "registered_sources": [
+        {
+          "id": "UNION-ARRAS-1579",
+          "tier": "T1",
+          "candidate_claims": [
+            "C-LIL-023"
+          ]
+        }
+      ],
       "unregistered_urls": []
     },
     {
@@ -151,7 +189,15 @@
     {
       "title": "Lille française : un gain militaire à consolider",
       "level": 2,
-      "registered_sources": [],
+      "registered_sources": [
+        {
+          "id": "AIX-1668-ART3",
+          "tier": "T1",
+          "candidate_claims": [
+            "C-LIL-033"
+          ]
+        }
+      ],
       "unregistered_urls": []
     },
     {
@@ -171,7 +217,15 @@
     {
       "title": "Mise en regard — Lille, 1708 : une forteresse peut ralentir sans être imprenable",
       "level": 3,
-      "registered_sources": [],
+      "registered_sources": [
+        {
+          "id": "UTRECHT-1713-ART15",
+          "tier": "T1",
+          "candidate_claims": [
+            "C-LIL-034"
+          ]
+        }
+      ],
       "unregistered_urls": []
     },
     {
@@ -228,7 +282,22 @@
     {
       "title": "1792 : une ville frontière assiégée, après Valmy",
       "level": 2,
-      "registered_sources": [],
+      "registered_sources": [
+        {
+          "id": "LILLE-1792-SOMMATION",
+          "tier": "T1",
+          "candidate_claims": [
+            "C-LIL-004"
+          ]
+        },
+        {
+          "id": "PBA-WATTEAU-PROCESSION",
+          "tier": "T2",
+          "candidate_claims": [
+            "C-LIL-051"
+          ]
+        }
+      ],
       "unregistered_urls": [
         "https://histoire-image.org/etudes/siege-lille-septembre-octobre-1792",
         "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise",
@@ -248,6 +317,13 @@
           "id": "UNESCO-MINES",
           "tier": "T2",
           "candidate_claims": []
+        },
+        {
+          "id": "VILLERME-1840-LILLE",
+          "tier": "T1",
+          "candidate_claims": [
+            "C-LIL-052"
+          ]
         }
       ],
       "unregistered_urls": []
@@ -287,9 +363,16 @@
     {
       "title": "Désindustrialisation et reconversion : une métropole inégale",
       "level": 2,
-      "registered_sources": [],
+      "registered_sources": [
+        {
+          "id": "INSEE-SCOT-TERTIARISATION",
+          "tier": "T2",
+          "candidate_claims": [
+            "C-LIL-010"
+          ]
+        }
+      ],
       "unregistered_urls": [
-        "https://www.insee.fr/fr/statistiques/fichier/2045812/no_oldcol_18.pdf",
         "https://www.insee.fr/fr/statistiques/1291788"
       ]
     },
@@ -309,9 +392,7 @@
         {
           "id": "BNF-TEXTILES",
           "tier": "T2",
-          "candidate_claims": [
-            "C-LIL-015"
-          ]
+          "candidate_claims": []
         }
       ],
       "unregistered_urls": [
@@ -374,7 +455,8 @@
           "id": "MUSEE-HOSPICE",
           "tier": "T2",
           "candidate_claims": [
-            "C-LIL-001"
+            "C-LIL-001",
+            "C-LIL-046"
           ]
         },
         {
@@ -407,6 +489,13 @@
           "candidate_claims": [
             "C-LIL-006"
           ]
+        },
+        {
+          "id": "INSEE-SCOT-TERTIARISATION",
+          "tier": "T2",
+          "candidate_claims": [
+            "C-LIL-010"
+          ]
         }
       ],
       "unregistered_urls": [
@@ -416,7 +505,6 @@
         "https://museeprotestant.org/notice/le-protestantisme-dans-le-nord/",
         "https://www.rijksmuseum.nl/en/collection/publication/Gelukkige-stad-de-gouden-jaren-van-Antwerpen-1485-1585--ecb1d4a5151067deb5c0b98b2c840a8a",
         "https://pba.lille.fr/content/download/2006/16172/file/Rubens%2C%20Descente%20de%20Croix.pdf",
-        "https://www.insee.fr/fr/statistiques/fichier/2045812/no_oldcol_18.pdf",
         "https://www.insee.fr/fr/statistiques/1291788"
       ]
     },
@@ -430,12 +518,18 @@
           "candidate_claims": [
             "C-LIL-011"
           ]
+        },
+        {
+          "id": "DERVILLE-VANNE-1679",
+          "tier": "T2",
+          "candidate_claims": [
+            "C-LIL-045"
+          ]
         }
       ],
       "unregistered_urls": [
         "https://www.persee.fr/doc/rnord_0035-2624_1990_num_72_284_4508?pageId=T1_6",
-        "https://www.portboulognecalais.fr/espace-presse/2025-entre-performance-et-resilience-le-port-boulogne-calais-consolide-sa-position/",
-        "https://www.persee.fr/doc/rnord_0035-2624_1990_num_72_284_4508?pageId=T1_16"
+        "https://www.portboulognecalais.fr/espace-presse/2025-entre-performance-et-resilience-le-port-boulogne-calais-consolide-sa-position/"
       ]
     },
     {
@@ -524,6 +618,6 @@
     }
   ],
   "limitations": "URL matches identify possible sources, not verified support for any paragraph or claim; absence of a link is not evidence of inaccuracy.",
-  "reader_sha256": "43cc54286d7f64b0d324b8bf5c47e453d8858ec60362c2e36473281c47171a77",
-  "source_register_sha256": "be4ffef68ffff3a1bb29c0d74f3fa6f47727411d61d4cab1400f247b7effff3a"
+  "reader_sha256": "6ca93ecddd78b9a5c41c98343a75b2969cf5c3cd01bfb1240b10f3c48b19822c",
+  "source_register_sha256": "b01da82e41573a2be6609af455f8e756c8b0083a50eeb464e2ee8209717f7d8d"
 }

@@ -16,9 +16,13 @@
     "min_age": 10
   },
   "lineage": {
-    "claim_ids": [],
+    "claim_ids": [
+      "C-LIL-032",
+      "C-LIL-033"
+    ],
     "source_ids": [
-      "VERSAILLES-ESPAGNE"
+      "MUSEE-LILLE-HISTOIRE",
+      "AIX-1668-ART3"
     ],
     "bridge_ids": [],
     "hil_ids": [
@@ -28,20 +32,25 @@
     "origin_paths": []
   },
   "placement": {
-    "section_anchor": "La ville marchande des Pays-Bas",
-    "return_to": "anchor:La ville marchande des Pays-Bas"
+    "section_anchor": "Entre Lille et Anvers : les réseaux du négoce",
+    "return_to": "anchor:Entre Lille et Anvers : les réseaux du négoce"
   },
   "zoom_excursion": null,
   "analysis": null,
   "visual": null,
   "content": {
     "takeaway": "La souveraineté change en 1667 ; il reste à mesurer les droits, itinéraires et volumes avant et après.",
-    "body_markdown": "La souveraineté change en 1667 ; il reste à mesurer les droits, itinéraires et volumes avant et après. Une frontière peut renchérir un trajet sans interrompre tous les réseaux. Comparer registres douaniers, taux et provenances, à périmètre et monnaie constants.",
+    "body_markdown": "La ville capitule en 1667 ; le traité d’Aix-la-Chapelle de 1668 règle son rattachement. Il reste à mesurer les droits, itinéraires et volumes avant et après. Une frontière peut renchérir un trajet sans interrompre tous les réseaux. Comparer registres douaniers, taux et provenances, à périmètre et monnaie constants.",
     "legacy_titles": []
   },
   "render": {
     "label": "Comparaison",
     "marker": "[SIDE-STORY:SS-LIL-001]",
     "required_in_reader": false
+  },
+  "research_review": {
+    "status": "reviewed_with_open_questions",
+    "audit": "08_questions/revue_individuelle_side_stories_001_011.md",
+    "limitation": "L’approbation du cadrage ne prouve pas les mécanismes ou les effets locaux non documentés."
   }
 }
