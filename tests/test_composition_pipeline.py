@@ -1,5 +1,8 @@
 import json,subprocess,sys,tempfile,unittest
 from pathlib import Path
+if __name__ == '__main__':
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from tests.corpus_fixture import isolated_repo
 ROOT=Path(__file__).resolve().parents[1];PRE=ROOT/'examples/sri_lanka_pre_1948';POST=ROOT/'examples/sri_lanka_post_1948'
 class CompositionPipelineTests(unittest.TestCase):
     def test_canonical_is_state_resolved_not_report_name(self):
@@ -44,5 +47,15 @@ class CompositionPipelineTests(unittest.TestCase):
             r=subprocess.run([sys.executable,str(ROOT/'scripts/materialize_side_stories.py'),'--project',str(project),'--source',str(source),'--output',str(output)],cwd=ROOT,text=True,capture_output=True);self.assertEqual(0,r.returncode,r.stdout+r.stderr);text=output.read_text(encoding='utf-8');self.assertIn('[SIDE-STORY:SS-X]',text);self.assertIn('Inserted body',text)
     def test_full_composition_preflight_passes(self):
         for project in (PRE,POST):
-            r=subprocess.run([sys.executable,'scripts/qa_composition_pipeline.py',str(project)],cwd=ROOT,text=True,capture_output=True);self.assertEqual(0,r.returncode,r.stdout+r.stderr);self.assertIn('COMPOSITION PREFLIGHT OK',r.stdout)
+            with self.subTest(project=project.name), isolated_repo() as repo:
+                target = repo / 'examples' / project.name
+                plan = target / '09_output/reader_plan.json'
+                plan.write_text('{}', encoding='utf-8')
+                r = subprocess.run(
+                    [sys.executable, 'scripts/qa_composition_pipeline.py', str(target)],
+                    cwd=repo, text=True, capture_output=True,
+                )
+                self.assertEqual(0, r.returncode, r.stdout + r.stderr)
+                self.assertIn('COMPOSITION PREFLIGHT OK', r.stdout)
+                self.assertIn('profile_id', json.loads(plan.read_text(encoding='utf-8')))
 if __name__=='__main__':unittest.main()

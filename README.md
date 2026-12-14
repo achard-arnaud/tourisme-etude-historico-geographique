@@ -129,9 +129,24 @@ Run9 a matérialisé le baseline E2E pré-1948. **Run10 ajoute la couche side-st
 
 ## Vérifier
 
+### Tests sans écriture dans les corpus
+
+Depuis la racine du dépôt Git, utiliser la même commande qu’en CI avec Python 3.12.
+
 ```bash
 pip install -r requirements.txt
-python -m unittest discover -s tests -v
+python scripts/check_test_isolation.py
+```
+
+Cette commande lance `python -m unittest discover -s tests -v`. Elle compare avant et après la suite les empreintes SHA-256 et les dates de modification des fichiers suivis, ainsi que des fichiers non suivis et non ignorés sous `examples/` et `docs/`. Elle signale les chemins modifiés et renvoie un code d’échec sans restaurer de fichiers. Les modifications locales préexistantes servent de point de départ. Éviter les autres écritures pendant la mesure.
+
+Les tests de composition et de rendu utilisent chacun une copie temporaire des scripts et des entrées nécessaires. Les scripts déduisent certaines destinations de leur propre emplacement. Pour ajouter un test qui écrit, utiliser `tests.corpus_fixture.isolated_repo()` et lancer le script de la copie avec `cwd=repo`. Comme [tmp_path de pytest](https://docs.pytest.org/en/stable/how-to/tmp_path.html), chaque contexte dispose d’un répertoire distinct. `tempfile.TemporaryDirectory` conserve le lanceur `unittest` et nettoie la copie à la sortie du contexte, y compris sur exception. Un arrêt brutal peut laisser une copie dans le répertoire temporaire.
+
+### Audits et génération volontaire
+
+Les commandes de QA fonctionnelle et de rendu lancées directement peuvent régénérer des fichiers dans le dépôt. Les exécuter dans une copie de travail dédiée pour conserver les sorties existantes.
+
+```bash
 python scripts/audit_skill.py .
 python scripts/audit_workflow.py --latest --project examples/sri_lanka_pre_1948
 python scripts/audit_workflow.py --latest-structural
