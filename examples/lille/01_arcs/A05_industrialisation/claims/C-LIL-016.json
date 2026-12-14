@@ -8,8 +8,9 @@
   "arc": "A05_industrialisation",
   "hil": "HIL-03_economy-infrastructure",
   "source_ids": [
-    "TOURCOING-1846"
+    "TOURCOING-1846",
+    "AUDIT-2026-016"
   ],
   "bounded_by": "Tourcoing, Ostende, Gand et Anvers, années 1840 ; ne suffit pas à démontrer l’effet causal net ou une série de flux.",
-  "notes": "Proposition candidate, vérifier passages et conditions de comparabilité."
+  "notes": "Étude bornée : Page 78 contrôlée pour les années 1840 ; Tourcoing, laine et modes de transport, ne pas extrapoler à Lille au XVIIe."
 }

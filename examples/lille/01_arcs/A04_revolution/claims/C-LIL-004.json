@@ -8,8 +8,9 @@
   "arc": "A04_revolution",
   "hil": "HIL-06_security-coercion",
   "source_ids": [
-    "SIEGE1792"
+    "SIEGE1792",
+    "AUDIT-2026-004"
   ],
   "bounded_by": "Le siège de Lille et la bataille de Valmy sont deux épisodes différents.",
-  "notes": "Proposition candidate établie sur synthèse institutionnelle ; compléter les mécanismes et points de vue."
+  "notes": "Étude bornée : Ultimatum du 29 septembre corroboré par transcription universitaire des archives municipales."
 }

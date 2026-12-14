@@ -8,8 +8,9 @@
   "arc": "A03_lille_espagnole",
   "hil": "HIL-01_institutions-chronology",
   "source_ids": [
-    "VILLE-BOURSE"
+    "VILLE-BOURSE",
+    "AUDIT-2026-002"
   ],
   "bounded_by": "La date de construction ne suffit pas à caractériser tous les échanges lillois.",
-  "notes": "Proposition initiale candidate ; analyse causale à compléter."
+  "notes": "Étude bornée : Date de construction étayée par la Ville ; ne mesure ni circulation ni profit des marchands."
 }

@@ -469,5 +469,140 @@
     ],
     "limitations": "Fait borné ; ne démontre pas à lui seul un mécanisme causal général ni un bilan financier.",
     "provenance": "direct"
+  },
+  {
+    "id": "AUDIT-2026-002",
+    "title": "Contrôle ciblé C-LIL-002",
+    "url": "https://www.lille.fr/Que-faire-a-Lille/Decouvrir-Lille/Le-patrimoine-lillois/Les-monuments-remarquables/Demande-de-mise-a-disposition-de-la-Vieille-Bourse",
+    "tier": "T2",
+    "anchor_role": "corroboration ciblée",
+    "date": "variable",
+    "author_or_institution": "institution ou auteur identifié par la notice",
+    "scope": "Périmètre et période du claim",
+    "claims_supported": [
+      "C-LIL-002"
+    ],
+    "limitations": "Date de construction étayée par la Ville ; ne mesure ni circulation ni profit des marchands.",
+    "provenance": "direct"
+  },
+  {
+    "id": "AUDIT-2026-003",
+    "title": "Contrôle ciblé C-LIL-003",
+    "url": "https://www.rijksmuseum.nl/en/collection/object/The-Ratification-of-the-Treaty-of-Munster--e60c0795fb382742305dce66375a935d",
+    "tier": "T2",
+    "anchor_role": "corroboration ciblée",
+    "date": "variable",
+    "author_or_institution": "institution ou auteur identifié par la notice",
+    "scope": "Périmètre et période du claim",
+    "claims_supported": [
+      "C-LIL-003"
+    ],
+    "limitations": "Paix hispano-néerlandaise de 1648 étayée ; ne clôt pas toutes les guerres européennes.",
+    "provenance": "direct"
+  },
+  {
+    "id": "AUDIT-2026-004",
+    "title": "Contrôle ciblé C-LIL-004",
+    "url": "https://omekas-histoire.univ-lille.fr/omeka-s/s/le-siege-de-lille-de-1792/item/477",
+    "tier": "T2",
+    "anchor_role": "corroboration ciblée",
+    "date": "variable",
+    "author_or_institution": "institution ou auteur identifié par la notice",
+    "scope": "Périmètre et période du claim",
+    "claims_supported": [
+      "C-LIL-004"
+    ],
+    "limitations": "Ultimatum du 29 septembre corroboré par transcription universitaire des archives municipales.",
+    "provenance": "direct"
+  },
+  {
+    "id": "AUDIT-2026-011",
+    "title": "Contrôle ciblé C-LIL-011",
+    "url": "https://www.persee.fr/doc/rnord_0035-2624_1990_num_72_284_4508?pageId=T1_13",
+    "tier": "T2",
+    "anchor_role": "corroboration ciblée",
+    "date": "variable",
+    "author_or_institution": "institution ou auteur identifié par la notice",
+    "scope": "Périmètre et période du claim",
+    "claims_supported": [
+      "C-LIL-011"
+    ],
+    "limitations": "Passage contrôlé p. 13 ; limite : demande d’entretien de 1418, coûts et volumes non établis.",
+    "provenance": "direct"
+  },
+  {
+    "id": "AUDIT-2026-012",
+    "title": "Contrôle ciblé C-LIL-012",
+    "url": "https://www.persee.fr/doc/rnord_0035-2624_1979_num_61_240_3567?pageId=T1_150",
+    "tier": "T2",
+    "anchor_role": "corroboration ciblée",
+    "date": "variable",
+    "author_or_institution": "institution ou auteur identifié par la notice",
+    "scope": "Périmètre et période du claim",
+    "claims_supported": [
+      "C-LIL-012"
+    ],
+    "limitations": "Passage contrôlé p. 150 ; objectifs militaires attestés, effets commerciaux globaux non mesurés.",
+    "provenance": "direct"
+  },
+  {
+    "id": "AUDIT-2026-013",
+    "title": "Contrôle ciblé C-LIL-013",
+    "url": "https://www.persee.fr/doc/rnord_0035-2624_1977_num_59_232_3412?pageId=T1_46",
+    "tier": "T2",
+    "anchor_role": "corroboration ciblée",
+    "date": "variable",
+    "author_or_institution": "institution ou auteur identifié par la notice",
+    "scope": "Périmètre et période du claim",
+    "claims_supported": [
+      "C-LIL-013"
+    ],
+    "limitations": "Passage contrôlé p. 46, privilèges 1424 et 1486 ; pas de contrôle total des flux.",
+    "provenance": "direct"
+  },
+  {
+    "id": "AUDIT-2026-014",
+    "title": "Contrôle ciblé C-LIL-014",
+    "url": "https://www.persee.fr/doc/rnord_0035-2624_1947_num_29_116_1921",
+    "tier": "T2",
+    "anchor_role": "corroboration ciblée",
+    "date": "variable",
+    "author_or_institution": "institution ou auteur identifié par la notice",
+    "scope": "Périmètre et période du claim",
+    "claims_supported": [
+      "C-LIL-014"
+    ],
+    "limitations": "Étude identifiée sur échanges au XVIe siècle ; aucune preuve de lien avec la traite.",
+    "provenance": "direct"
+  },
+  {
+    "id": "AUDIT-2026-016",
+    "title": "Contrôle ciblé C-LIL-016",
+    "url": "https://www.persee.fr/doc/rnord_0035-2624_1956_num_38_149_2198?pageId=T1_78",
+    "tier": "T2",
+    "anchor_role": "corroboration ciblée",
+    "date": "variable",
+    "author_or_institution": "institution ou auteur identifié par la notice",
+    "scope": "Périmètre et période du claim",
+    "claims_supported": [
+      "C-LIL-016"
+    ],
+    "limitations": "Page 78 contrôlée pour les années 1840 ; Tourcoing, laine et modes de transport, ne pas extrapoler à Lille au XVIIe.",
+    "provenance": "direct"
+  },
+  {
+    "id": "AUDIT-2026-018",
+    "title": "Contrôle ciblé C-LIL-018",
+    "url": "https://www.persee.fr/doc/bcrh_0001-415x_2009_num_175_1_1618",
+    "tier": "T2",
+    "anchor_role": "corroboration ciblée",
+    "date": "variable",
+    "author_or_institution": "institution ou auteur identifié par la notice",
+    "scope": "Périmètre et période du claim",
+    "claims_supported": [
+      "C-LIL-018"
+    ],
+    "limitations": "Titre et présentation de l’étude repérés : deux tarifs, non continuité du prélèvement.",
+    "provenance": "direct"
   }
 ]
