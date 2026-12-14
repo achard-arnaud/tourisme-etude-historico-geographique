@@ -71,3 +71,6 @@ Le code 2 signale un contrat ou un accès invalide. Le code 0 atteste
 l’exécution du diagnostic. `candidate` signifie que le dossier ouvre une
 revue, `contested` conserve une objection même incomplète et `gap` demande
 des éléments complémentaires. Aucune opération ne valide l’appui historique.
+
+Pour confronter les résultats aux relations et aux questions HIL, suivre le
+[diagnostic du graphe](operations/diagnostic-graphe.md).
