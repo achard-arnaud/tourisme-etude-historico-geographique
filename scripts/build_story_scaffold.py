@@ -57,12 +57,17 @@ def _components(edges:list[dict])->list[list[str]]:
         components.append(sorted(component))
     return sorted(components,key=lambda x:(-len(x),x))
 
+def _graph_edges(project:Path):
+    for path in sorted((project/"04_graph").glob("edges*.jsonl")):
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                yield json.loads(line)
+
+
 def build_scaffold(project:Path)->dict:
     claims=_records(project,"01_arcs/*/claims/*.json");claim_by_id={x["id"]:x for x in claims}
-    bridges=_records(project,"06_bridges/*.json");edges=_records(project,"04_graph/edges*.jsonl")
-    if not edges:
-        for path in sorted((project/"04_graph").glob("edges*.jsonl")):
-            edges.extend(json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip())
+    bridges=_records(project,"06_bridges/*.json")
+    edges = list(_graph_edges(project))
     stories=[x for _,x in load_side_stories(project)];recaps=[x for _,x in load_arc_recaps(project)]
     maps=[x for _,x in load_map_assets(project)];illustrations=[x for _,x in load_illustrations(project)]
     questions=_records(project,"08_questions/question_register.json")
@@ -83,14 +88,14 @@ def build_scaffold(project:Path)->dict:
         spine=sorted((c for c in arc_claims if c.get("type") not in {"question","discarded_lead"}),key=lambda c:(ROLE_ORDER.get(c.get("causal_role"),9),CONFIDENCE_ORDER.get(c.get("confidence"),9),c["id"]))
         arcs.append({"arc":arc,"title":title,"subsections":subsections,"evidence_status":_arc_status(arc_md),"spine_claim_ids":[c["id"] for c in spine],"claim_count":len(arc_claims),"causal_roles":dict(sorted(Counter(c.get("causal_role","none") for c in arc_claims).items())),"bridge_ids":sorted(set(bridge_by_arc[arc])),"side_story_ids":[s["id"] for s in by_arc_stories[arc] if s.get("status") in {"validated","promoted"}],"candidate_side_story_ids":[s["id"] for s in by_arc_stories[arc] if s.get("status")=="candidate"],"arc_recap_ids":[r["id"] for r in by_arc_recaps[arc] if r.get("status") in {"validated","promoted"}],"illustration_ids":[x["id"] for x in by_arc_illustrations[arc] if x.get("status")=="reader_eligible"],"illustration_review_queue_ids":[x["id"] for x in by_arc_illustrations[arc] if x.get("status") in {"candidate","vision_validated"}],"open_question_ids":[q["id"] for q in by_arc_questions[arc] if q.get("status") in {"open","bounded","pending_external"}]})
     all_linked=set()
-    for edge in edges:all_linked|={str(edge.get("from")),str(edge.get("to"))}
+    for edge in edges:
+        all_linked.update((edge.get("from"), edge.get("to")))
+        all_linked.update(edge.get("claim_ids", []))
     unresolved_illustrations=[x["id"] for x in illustrations if (x.get("placement") or {}).get("target_status")!="resolved"]
     return {"schema_version":SCHEMA_VERSION,"class":"story_scaffold","project":project.name,"strategy":"global topology -> arc-local retrieval packs -> cross-arc stitch -> illustration pass -> coverage reconciliation","token_policy":{"global_pass":"IDs, counts, headings and topology only","draft_pass":"hydrate only one arc plus adjacent bridges","final_pass":"hydrate unresolved coverage items, not the full corpus"},"coverage":{"claims":len(claims),"bridges":len(bridges),"graph_edges":len(edges),"side_stories":len(stories),"arc_recaps":len(recaps),"maps":len(maps),"illustrations":len(illustrations),"open_questions":sum(1 for q in questions if q.get("status") in {"open","bounded","pending_external"})},"diagnostics":{"graph_components":_components(edges),"graph_orphan_claim_ids":sorted(c["id"] for c in claims if c["id"] not in all_linked),"illustration_missing_target_ids":sorted(unresolved_illustrations)},"arcs":arcs}
 
 def render_mermaid(data:dict,project:Path)->str:
-    edges=[]
-    for path in sorted((project/"04_graph").glob("edges*.jsonl")):
-        edges.extend(json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip())
+    edges = list(_graph_edges(project))
     endpoints=sorted({str(e.get(key)) for e in edges for key in ("from","to") if e.get(key)})
     aliases={value:f"n{index}" for index,value in enumerate(endpoints)}
     lines=["flowchart TD",f"%% {data['coverage']['claims']} claims; {len(data['diagnostics']['graph_orphan_claim_ids'])} graph-orphan claims; {data['coverage']['illustrations']} illustrations"]

@@ -181,6 +181,14 @@ Les tests de composition et de rendu utilisent chacun une copie temporaire des s
 
 ### Audits et génération volontaire
 
+Pour contrôler la composition en mémoire sans réécrire les sorties du voyage,
+utiliser `python scripts/qa_composition_pipeline.py examples/lille --check-only`.
+Le contrôle conserve les mêmes validations structurelles. Il n’atteste pas que
+les anciens fichiers générés sont à jour. Un claim est relié lorsqu’il apparaît
+comme extrémité ou dans `claim_ids` sur une relation. Cette présence ne prouve
+pas son contenu. Sans l’option, la commande régénère le plan du lecteur et
+les deux fichiers `story_scaffold` du voyage.
+
 Les commandes de QA fonctionnelle et de rendu lancées directement peuvent régénérer des fichiers dans le dépôt. Les exécuter dans une copie de travail dédiée pour conserver les sorties existantes.
 
 ```bash
