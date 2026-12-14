@@ -136,6 +136,9 @@ dates de séjour indépendamment de la période historique.
   demeure disponible sans inventaire ni attribution d’ID. Aucun ancien voyage
   n’est migré. L’unicité n’est vérifiée que dans le dossier choisi.
 
+Pour isoler les résultats et vérifier une tentative sans réécriture, consulter
+[Rejouer l’inventaire des liens d’un lecteur](docs/operations/audit-par-voyage.md).
+
 ## Arborescence
 
 ```text
