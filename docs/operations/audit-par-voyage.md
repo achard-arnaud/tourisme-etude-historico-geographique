@@ -73,3 +73,6 @@ Ce test mesure la reproductibilité binaire d’un calcul déterministe. Une
 génération IA demanderait un autre contrat avec modèle et version, paramètres,
 entrées et graine disponibles, puis une évaluation sémantique explicite.
 Aucun test de génération IA, de restauration d’archive ou de purge n’est inclus.
+
+Pour contrôler les copies et leur restauration, voir
+[la répétition d’archivage](archiver-un-voyage.md).

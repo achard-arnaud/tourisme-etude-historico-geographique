@@ -26,7 +26,8 @@ class LineageRunTests(unittest.TestCase):
         self.engine = self.root / "engine"
         scripts = self.engine / "scripts"
         scripts.mkdir(parents=True)
-        for name in ("voyage_identity.py", "audit_reader_lineage.py", "lineage_run.py"):
+        for name in ("voyage_identity.py", "audit_reader_lineage.py", "lineage_run.py",
+                     "voyage_archive.py"):
             shutil.copyfile(SCRIPTS / name, scripts / name)
         self.git("init", "-q")
         self.git("add", "scripts")
@@ -106,6 +107,31 @@ class LineageRunTests(unittest.TestCase):
         self.cases = original
         self.invoke(self.a, mode="verify")
         self.assertEqual(snapshot(original), saved)
+
+    def test_isolated_archive_replays_with_pinned_engine(self):
+        self.invoke(self.a)
+        self.invoke(self.a, run="run2")
+        neighbour = self.invoke(self.b)
+        before = snapshot(self.cases), snapshot(self.store)
+        restored = self.root / "restored"
+
+        def archive(mode, *extra):
+            output = subprocess.check_output([
+                sys.executable, self.engine / "scripts/voyage_archive.py", mode,
+                "--case-id", self.a, "--inventory", self.cases, "--store", self.store,
+                "--archive", self.root / "archive", *extra])
+            return json.loads(output)
+
+        pin = archive("pack")["sha256"]
+        arguments = ("--restored", restored, "--sha256", pin)
+        archive("restore", *arguments)
+        self.assertEqual(archive("plan", *arguments)["purge"], "BLOCKED")
+        self.assertEqual((snapshot(self.cases), snapshot(self.store)), before)
+        self.assertTrue(neighbour.is_dir())
+        self.cases, self.store = restored / "data/cases", restored / "data/store"
+        self.assertFalse((self.store / "runs" / self.b).exists())
+        self.invoke(self.a, mode="verify")
+        self.invoke(self.a, run="run2", mode="verify")
 
     def test_modified_input_output_or_receipt_is_not_resumable(self):
         dest = self.invoke(self.a)
