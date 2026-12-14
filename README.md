@@ -102,6 +102,40 @@ symboliques : relancer la commande sur un voyage existant échoue sans réécrir
 ses données. Pour reprendre un voyage, utilisez son dossier existant avec les
 outils de recherche et de composition, sans réinitialisation.
 
+### Identifier un voyage avant de le créer ou de le reprendre
+
+Le pilote local #112 utilise un dossier dédié dont chaque enfant est un projet
+v3. Un seul opérateur doit y écrire à la fois. Préparer un dossier vide hors du
+dépôt pour ses données personnelles. Exemple avec un séjour fictif :
+
+```bash
+mkdir -p "$HOME/voyages"
+python scripts/voyage_identity.py --inventory "$HOME/voyages" --list
+python scripts/voyage_identity.py --inventory "$HOME/voyages" --new lille-mai --destination Lille --stay 2026-05-01 2026-05-05
+python scripts/new_project.py --name "Lille" --output "$HOME/voyages/lille-mai" --destination Lille --stay 2026-05-01 2026-05-05
+python scripts/voyage_identity.py --inventory "$HOME/voyages" --destination Lille
+python scripts/voyage_identity.py --inventory "$HOME/voyages" --case-id "$CASE_ID"
+```
+
+Renseigner `CASE_ID` avec l’UUID du dossier vérifié avant la dernière commande.
+`voyage_identity.py` lit uniquement les métadonnées et renvoie du JSON. `--folder`
+filtre sur un nom de dossier. `--stay` filtre sur le chevauchement inclusif des
+dates de séjour indépendamment de la période historique.
+
+- `inventory`, `new` et `resume` renvoient le code 0. Seul un ID unique et
+  cohérent avec les filtres permet de reprendre le dossier `project` avec les
+  outils existants. La vérification ne sélectionne aucun run.
+- `ambiguous`, `needs_identity` et `blocked` renvoient 2. Examiner les candidats
+  ou corriger l’inventaire. Un identifiant copié reste ambigu même avec
+  `--folder`. Les liens, entrées inconnues et métadonnées illisibles bloquent
+  la résolution.
+- Seul `new_project.py` écrit. Avec destination et dates, il revérifie le
+  dossier parent, exige une cible absente et crée un UUID v4 dans `project.json`.
+  Un séjour potentiellement identique ou un ancien dossier sans identité dans
+  ce périmètre bloque cette création. Sans les deux options, le mode historique
+  demeure disponible sans inventaire ni attribution d’ID. Aucun ancien voyage
+  n’est migré. L’unicité n’est vérifiée que dans le dossier choisi.
+
 ## Arborescence
 
 ```text
