@@ -21,6 +21,7 @@ jobs:
         run: python scripts/check_test_isolation.py
       - run: python scripts/audit_skill.py .
       - run: python scripts/audit_workflow.py --latest
+      - run: python scripts/audit_workflow.py --latest-structural
       - run: python scripts/audit_context_budget.py --latest
       - run: python scripts/audit_intake_lineage.py
       - run: python scripts/audit_run13_contracts.py
