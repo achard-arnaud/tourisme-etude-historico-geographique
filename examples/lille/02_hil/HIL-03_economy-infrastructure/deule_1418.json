@@ -1,0 +1,87 @@
+{
+  "hil": "HIL-03_economy-infrastructure",
+  "question": "En 1418, l’envasement de la Basse-Deûle a-t-il perturbé l’approvisionnement de Lille en blé ?",
+  "target_arc": "A02_bourgogne",
+  "zoom": ["Z1", "Z2"],
+  "status": "incomplete",
+  "approved": false,
+  "contemporary_account": null,
+  "consulted_on": "2026-12-14",
+  "scope": "Premières pages sur Persée. Identifiants locaux à cette fiche hors du graphe et du registre des preuves.",
+  "readings": [
+    {
+      "source": "RIVIERES-1990",
+      "tier": "T2",
+      "author": "Alain Derville",
+      "edition": "Revue du Nord, 72, 284, 1990, p. 5–22",
+      "doi": "10.3406/rnord.1990.4508",
+      "url": "https://www.persee.fr/doc/rnord_0035-2624_1990_num_72_284_4508",
+      "html_sha256": "345367adfb474ececf85922c14578216de8d9789548e72014c4175324b87bf79",
+      "claim": "C-LIL-011",
+      "arc": "A01_flandre_medievale",
+      "edge": ["LILLE", "LOCATED_ON", "DEULE"],
+      "supports_1418": false,
+      "passages": [
+        {
+          "id": "R5",
+          "locator": "p. 5, alinéa 2, desserte des villes et navigation",
+          "p_index": 8,
+          "sha256": "00ce641cc7d31f903cd921cbcf81b1d58edf4fa3fadd77d524de4b7d82646057"
+        }
+      ]
+    },
+    {
+      "source": "BLE-BOURGOGNE",
+      "tier": "T2",
+      "author": "Alain Derville",
+      "edition": "Revue du Nord, 59, 232, 1977, p. 45–62",
+      "doi": "10.3406/rnord.1977.3412",
+      "url": "https://www.persee.fr/doc/rnord_0035-2624_1977_num_59_232_3412",
+      "html_sha256": "be02598254d50faac6b5dbde9f1aecb63f29310ea91205a02dd5a812636ab674",
+      "claim": "C-LIL-013",
+      "arc": "A02_bourgogne",
+      "edge": ["GAND", "REGULATED_GRAIN_TRADE", "LYS"],
+      "supports_1418": false,
+      "passages": [
+        {
+          "id": "B45a",
+          "locator": "p. 45, alinéa 1, Haut Pays et débouché flamand",
+          "p_index": 5,
+          "sha256": "01471c390db45599f2d6b2f30d7a7dc3534d2be5f6b4521b6a4ca18311e9f81f"
+        },
+        {
+          "id": "B45b",
+          "locator": "p. 45, alinéa 2, Gand et desserte des marchés",
+          "p_index": 6,
+          "sha256": "84281980f2ad8eb14a5b938a032f7fa12a3619bc813e43ecd25f77be638ed9c0"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "passage": "R5",
+      "status": "context_only",
+      "type": "interpretation",
+      "statement": "Derville explique certains aménagements fluviaux du Nord par la croissance du trafic céréalier et les dépenses des villes.",
+      "limit": "Aucune mesure locale des dépenses ni de la capacité en 1418."
+    },
+    {
+      "passage": "B45a",
+      "status": "context_only",
+      "type": "attribution",
+      "statement": "Derville situe dans le Haut Pays une aire d’approvisionnement de la Flandre en blé.",
+      "limit": "Le sens régional des flux ne donne pas les entrées à Lille."
+    },
+    {
+      "passage": "B45b",
+      "status": "context_only",
+      "type": "attribution",
+      "statement": "Derville associe la position de Gand sur les voies d’eau à la desserte de marchés dont Lille par la Lys.",
+      "limit": "Ni barème lillois daté ni mesure d’obstruction en Basse-Deûle."
+    }
+  ],
+  "hypothesis": "Une profondeur réduite imposerait des chargements plus petits ou un transbordement supplémentaire, augmentant le coût unitaire des arrivées.",
+  "alternatives": ["récolte déficitaire", "variation des droits", "dépenses d’entretien induites par la demande"],
+  "falsifier": "À obstruction attestée, des volumes et coûts stables au même point, en saison et unités comparables, affaibliraient le mécanisme proposé."
+}
