@@ -604,5 +604,243 @@
     ],
     "limitations": "Titre et présentation de l’étude repérés : deux tarifs, non continuité du prélèvement.",
     "provenance": "direct"
+  },
+  {
+    "id": "INSEE-OIGNIES-1990",
+    "title": "Dernière gaillette de charbon à Oignies",
+    "url": "https://www.insee.fr/fr/statistiques/2045840",
+    "tier": "T2",
+    "anchor_role": "institutional specific anchor",
+    "date": "2012-12-09",
+    "author_or_institution": "Insee Nord-Pas-de-Calais",
+    "scope": "Bassin minier du Nord-Pas-de-Calais, 21 décembre 1990",
+    "claims_supported": [
+      "C-LIL-010"
+    ],
+    "limitations": "Dernière gaillette et reconversion ; ne mesure pas à elle seule les pertes d’emploi.",
+    "provenance": "direct"
+  },
+  {
+    "id": "MEL-EUROMETROPOLE-2008",
+    "title": "Eurométropole : le transfrontalier à l’œuvre",
+    "url": "https://www.lillemetropole.fr/eurometropole-le-transfrontalier-loeuvre",
+    "tier": "T2",
+    "anchor_role": "institutional specific anchor",
+    "date": "non précisée",
+    "author_or_institution": "Métropole européenne de Lille",
+    "scope": "Groupement transfrontalier, depuis 2008",
+    "claims_supported": [
+      "C-LIL-008"
+    ],
+    "limitations": "Source institutionnelle ; ne mesure pas les effets concrets de la coopération.",
+    "provenance": "direct"
+  },
+  {
+    "id": "ASSOC-VAUBAN-ATH",
+    "title": "Ath : fortification et siège de 1697",
+    "url": "https://www.association-vauban.org/category/non-classe/page/2/",
+    "tier": "T2",
+    "anchor_role": "side-story evidence",
+    "date": "variable",
+    "author_or_institution": "institution ou auteur identifié par la notice",
+    "scope": "Ath 1678–1697 ou Ceylan XVIIe selon la notice",
+    "claims_supported": [
+      "C-LIL-035"
+    ],
+    "limitations": "Lignes 773–785 : fortification 1668–1674, tranchée 22 mai et reddition 5 juin ; décompte et effets du siège non établis ici.",
+    "provenance": "direct"
+  },
+  {
+    "id": "ATH-JOURNAL-1697",
+    "title": "Journal du siège d’Ath en 1697",
+    "url": "https://sites-vauban.org/ressources/references-bibliographiques/journal-du-siege-de-la-ville-dath-investie-le-15-mai-1697",
+    "tier": "T2",
+    "anchor_role": "side-story evidence",
+    "date": "variable",
+    "author_or_institution": "institution ou auteur identifié par la notice",
+    "scope": "Ath 1678–1697 ou Ceylan XVIIe selon la notice",
+    "claims_supported": [],
+    "limitations": "Notice d’édition du manuscrit ; le texte complet n’est pas reproduit par cette notice.",
+    "provenance": "direct"
+  },
+  {
+    "id": "CEYLAN-COMPAGNIE-TRAVAIL",
+    "title": "Travail et Compagnie néerlandaise des Indes orientales",
+    "url": "https://www.cambridge.org/core/journals/international-review-of-social-history/article/labouring-transformations-of-amphibious-monsters-exploring-early-modern-globalization-diversity-and-shifting-clusters-of-labour-relations-in-the-context-of-the-dutch-east-india-company-16001800/6D2A9DF44C70C44B1AA6BFB773AFF7E2",
+    "tier": "T2",
+    "anchor_role": "side-story evidence",
+    "date": "variable",
+    "author_or_institution": "institution ou auteur identifié par la notice",
+    "scope": "Ath 1678–1697 ou Ceylan XVIIe selon la notice",
+    "claims_supported": [],
+    "limitations": "Diversité des rapports de travail VOC ; Ceylan et cannelle ; ne démontre aucun lien commercial avec Lille.",
+    "provenance": "direct"
+  },
+  {
+    "id": "CEYLAN-POUVOIR-COTIER",
+    "title": "Dutch Power in Ceylon, 1658–1687",
+    "url": "https://soas-repository.worktribe.com/output/388087/dutch-power-in-ceylon-1658-1687",
+    "tier": "T2",
+    "anchor_role": "side-story evidence",
+    "date": "variable",
+    "author_or_institution": "institution ou auteur identifié par la notice",
+    "scope": "Ath 1678–1697 ou Ceylan XVIIe selon la notice",
+    "claims_supported": [],
+    "limitations": "Analyse de l’implantation néerlandaise à Ceylan ; rapports avec Kandy et limites du contrôle.",
+    "provenance": "direct"
+  },
+  {
+    "id": "ENCYCLO-RYSWICK-ATH",
+    "title": "Ryswick, Encyclopédie de Diderot et d’Alembert",
+    "url": "https://fr.wikisource.org/wiki/Page:Diderot_-_Encyclopedie_1ere_edition_tome_14.djvu/450",
+    "tier": "T2",
+    "anchor_role": "period reference on restitution",
+    "date": "XVIIIe siècle",
+    "author_or_institution": "Encyclopédie de Diderot et d’Alembert",
+    "scope": "Paix de Ryswick 1697",
+    "claims_supported": [
+      "C-LIL-042"
+    ],
+    "limitations": "Article encyclopédique postérieur aux traités ; documente l’interprétation et la liste des places restituées, non l’exécution effective par date.",
+    "provenance": "direct"
+  },
+  {
+    "id": "DHS-CHARLES-1477",
+    "title": "Charles le Téméraire et succession",
+    "url": "https://hls-dhs-dss.ch/fr/articles/029226/2008-08-26/",
+    "tier": "T2",
+    "anchor_role": "ancrage local ou comparateur borné",
+    "date": "voir notice",
+    "author_or_institution": "Dictionnaire historique de la Suisse",
+    "scope": "Période et échelle explicitées par le claim",
+    "claims_supported": [
+      "C-LIL-030",
+      "C-LIL-031",
+      "C-LIL-043"
+    ],
+    "limitations": "Synthèse académique ; mariage ne prouve pas transfert simultané de chaque territoire.",
+    "provenance": "direct"
+  },
+  {
+    "id": "MUSEE-LILLE-HISTOIRE",
+    "title": "Histoire de Lille",
+    "url": "https://mhc.lille.fr/lhistoire-de-lille",
+    "tier": "T2",
+    "anchor_role": "ancrage local ou comparateur borné",
+    "date": "voir notice",
+    "author_or_institution": "Musée de l’Hospice Comtesse",
+    "scope": "Période et échelle explicitées par le claim",
+    "claims_supported": [
+      "C-LIL-032",
+      "C-LIL-034"
+    ],
+    "limitations": "Synthèse municipale ; distingue conquête militaire, restitution et ratification.",
+    "provenance": "direct"
+  },
+  {
+    "id": "MUSEE-LILLE-CITADELLE-P4",
+    "title": "Les origines de la citadelle, page 4",
+    "url": "https://mhc.lille.fr/download/file/2326?key=VheANTK%2B53mTQambD6qWHw%3D%3D",
+    "tier": "T2",
+    "anchor_role": "ancrage local ou comparateur borné",
+    "date": "voir notice",
+    "author_or_institution": "Musée de l’Hospice Comtesse",
+    "scope": "Période et échelle explicitées par le claim",
+    "claims_supported": [
+      "C-LIL-033"
+    ],
+    "limitations": "Document de médiation, page 4 ; ne démontre pas adhésion générale des habitants.",
+    "provenance": "direct"
+  },
+  {
+    "id": "BNF-VAUBAN-JOURNAL-ATH",
+    "title": "Catalogue du journal du siège d’Ath",
+    "url": "https://catalogue.bnf.fr/rechercher.do?index=AUT3&numNotice=12016080",
+    "tier": "T2",
+    "anchor_role": "ancrage local ou comparateur borné",
+    "date": "voir notice",
+    "author_or_institution": "Bibliothèque nationale de France",
+    "scope": "Période et échelle explicitées par le claim",
+    "claims_supported": [
+      "C-LIL-036",
+      "C-LIL-037"
+    ],
+    "limitations": "Dates extraites du titre du manuscrit édité ; le corps du journal n’a pas été consulté.",
+    "provenance": "direct"
+  },
+  {
+    "id": "DEYON-LOTTIN-CHAVATTE",
+    "title": "Compte rendu de Vie et mentalité d’un Lillois",
+    "url": "https://www.persee.fr/doc/ahess_0395-2649_1970_num_25_2_422232_t1_0519_0000_3",
+    "tier": "T2",
+    "anchor_role": "ancrage local ou comparateur borné",
+    "date": "voir notice",
+    "author_or_institution": "Pierre Deyon, Annales, 1970, pp. 519–520",
+    "scope": "Période et échelle explicitées par le claim",
+    "claims_supported": [
+      "C-LIL-038"
+    ],
+    "limitations": "Compte rendu de travaux sur le livre de raison ; pas une transcription primaire consultée.",
+    "provenance": "direct"
+  },
+  {
+    "id": "OXFORD-DUTCH-SLAVE-TRADE",
+    "title": "Dutch Slave Trade in the Atlantic, 1600–1800",
+    "url": "https://academic.oup.com/edited-volume/61663/chapter-abstract/553417907",
+    "tier": "T2",
+    "anchor_role": "ancrage local ou comparateur borné",
+    "date": "voir notice",
+    "author_or_institution": "Pieter Emmer et Henk den Heijer, Oxford Research Encyclopedia",
+    "scope": "Période et échelle explicitées par le claim",
+    "claims_supported": [
+      "C-LIL-039"
+    ],
+    "limitations": "Résumé bibliographique indexé consulté ; texte intégral non obtenu ; aucun lien direct avec Lille.",
+    "provenance": "direct"
+  },
+  {
+    "id": "OXFORD-AMBON-COMPANIES",
+    "title": "From Competition to Conspiracy",
+    "url": "https://academic.oup.com/book/40553/chapter-abstract/347898196",
+    "tier": "T2",
+    "anchor_role": "ancrage local ou comparateur borné",
+    "date": "voir notice",
+    "author_or_institution": "Alison Games, Oxford University Press",
+    "scope": "Période et échelle explicitées par le claim",
+    "claims_supported": [
+      "C-LIL-040"
+    ],
+    "limitations": "Résumé indexé consulté ; texte intégral non obtenu ; acteurs des compagnies distingués des États.",
+    "provenance": "direct"
+  },
+  {
+    "id": "WHI-MALPLAQUET-1709",
+    "title": "Bataille de Malplaquet",
+    "url": "https://belgiumbattlefield.be/fr/batailles/bataille-malplaquet-1709",
+    "tier": "T2",
+    "anchor_role": "ancrage local ou comparateur borné",
+    "date": "voir notice",
+    "author_or_institution": "Alain Tripnaux, War Heritage Institute",
+    "scope": "Période et échelle explicitées par le claim",
+    "claims_supported": [
+      "C-LIL-041"
+    ],
+    "limitations": "Synthèse historique ; pertes décrites qualitativement, estimations variables selon études.",
+    "provenance": "direct"
+  },
+  {
+    "id": "PREFECTURE-DEULE-LYS-ESCAUT",
+    "title": "Présentation du réseau hydrographique Deûle–Marque",
+    "url": "https://www.nord.gouv.fr/content/download/41470/285674/file/Deule_Marque_PRINT.pdf",
+    "tier": "T2",
+    "anchor_role": "hydrographie : confluences documentées",
+    "date": "2016",
+    "author_or_institution": "Préfecture du Nord",
+    "scope": "Deûlémont et Gand ; hydrographie actuelle",
+    "claims_supported": [
+      "C-LIL-029"
+    ],
+    "limitations": "Confluences physiques : ne démontre ni navigabilité historique continue ni intensité des trafics.",
+    "provenance": "direct"
   }
 ]

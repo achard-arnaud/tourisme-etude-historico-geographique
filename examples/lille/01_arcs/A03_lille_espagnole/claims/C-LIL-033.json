@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-033",
+  "type": "source_fact",
+  "claim": "Le traité d’Aix-la-Chapelle de 1668 rattache officiellement Lille à la France.",
+  "confidence": "B",
+  "zoom": "Z3",
+  "causal_role": "context",
+  "arc": "A03_lille_espagnole",
+  "hil": "HIL-01_institutions-chronology",
+  "source_ids": [
+    "MUSEE-LILLE-CITADELLE-P4"
+  ],
+  "bounded_by": "1668 ; ne prouve pas l’opinion de tous les habitants.",
+  "notes": "Assertion bornée ; source et réserves indiquées, mécanismes causaux examinés séparément."
+}

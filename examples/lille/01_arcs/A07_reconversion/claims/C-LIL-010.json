@@ -8,8 +8,9 @@
   "arc": "A07_reconversion",
   "hil": "HIL-04_society-demography",
   "source_ids": [
-    "INSEE-SOCIAL"
+    "INSEE-SOCIAL",
+    "INSEE-OIGNIES-1990"
   ],
   "bounded_by": "Le périmètre est régional ; ce constat ne suffit pas à attribuer un effet à Euralille.",
-  "notes": "Proposition candidate établie sur synthèse institutionnelle ; compléter les mécanismes et points de vue."
+  "notes": "Proposition candidate établie sur synthèse institutionnelle ; compléter les mécanismes et points de vue. Source complémentaire ajoutée pour la dernière remontée à Oignies en 1990 ; la perte d’emplois dépend de l’autre source."
 }

@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-034",
+  "type": "source_fact",
+  "claim": "À la suite du traité d’Utrecht en 1713, Lille redevient française.",
+  "confidence": "B",
+  "zoom": "Z3",
+  "causal_role": "context",
+  "arc": "A03_lille_espagnole",
+  "hil": "HIL-01_institutions-chronology",
+  "source_ids": [
+    "MUSEE-LILLE-HISTOIRE"
+  ],
+  "bounded_by": "1713 ; ne généralise pas aux autres places.",
+  "notes": "Assertion bornée ; source et réserves indiquées, mécanismes causaux examinés séparément."
+}

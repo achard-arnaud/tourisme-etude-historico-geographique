@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-032",
+  "type": "source_fact",
+  "claim": "Lille capitule le 27 août 1667 au terme du siège français.",
+  "confidence": "B",
+  "zoom": "Z3",
+  "causal_role": "context",
+  "arc": "A03_lille_espagnole",
+  "hil": "HIL-06_security-coercion",
+  "source_ids": [
+    "MUSEE-LILLE-HISTOIRE"
+  ],
+  "bounded_by": "Conquête militaire 1667 ; statut territorial de 1668 distinct.",
+  "notes": "Assertion bornée ; source et réserves indiquées, mécanismes causaux examinés séparément."
+}

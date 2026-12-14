@@ -1,25 +1,41 @@
 {
   "schema_version": 1,
-  "run_id": "run-id",
+  "run_id": "2026-12-14-lille-tensions-integrated",
   "status": "draft",
-  "mode": "research",
+  "mode": "research-and-composition",
   "project_roots": [
     "examples/lille"
   ],
-  "runtime_context_files": [],
+  "runtime_context_files": [
+    "SKILL.md",
+    "skills/storytelling-historical-travel/PROBLEM_FIRST_CAUSAL_DEZOOM_CONTRACT.md",
+    "examples/lille/00_method/output_state.json"
+  ],
   "state_before": {
-    "research": "",
-    "canonical_markdown": "",
-    "reader_export": ""
+    "research": "28 claims; 41 sources; 45 nodes; 31 edges; 6 graph-orphan claims",
+    "canonical_markdown": "09_output/report.md — short candidate research note",
+    "reader_export": "09_output/Lille_canonical_reader.html — previous report"
   },
   "dispatched_skills": [],
   "skipped_skills": [],
-  "validations": [],
+  "validations": [
+    "qa_project.py examples/lille: OK",
+    "qa_composition_pipeline.py examples/lille --check-only: OK, zero orphan claims",
+    "unittest discover -s tests -q: 323 OK",
+    "audit_retention_lecture_integrale.md: source URL and editorial retention",
+    "HTML static anchor check: 16 internal anchors resolved",
+    "visual browser check unavailable: Chromium binary missing"
+  ],
   "state_after": {
-    "research": "",
-    "canonical_markdown": "",
-    "reader_export": ""
+    "research": "43 claims; 57 sources; 71 nodes; 55 edges; 13 components",
+    "canonical_markdown": "09_output/report.md — integrated candidate narrative, not historiographically validated",
+    "reader_export": "09_output/Lille_canonical_reader.html — generated and hash recorded; 3 promoted side stories, 11 candidates"
   },
-  "promotion_decision": "pending",
-  "next": []
+  "promotion_decision": "Three side stories promoted as existing sourced fragments; complete manuscript remains candidate; no branch merge performed.",
+  "next": [
+    "Review the original long reader’s unverified statements and source passages",
+    "Resolve analytical bridges and open comparisons without inventing causal connections",
+    "Review HTML visually on desktop and mobile when a browser is available"
+  ],
+  "routing_note": "Work followed the local SKILL.md process via direct repository inspection, research and scripts; no individual repository skill is claimed as dispatched."
 }

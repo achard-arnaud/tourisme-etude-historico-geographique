@@ -9,10 +9,10 @@
     "final_pass": "hydrate unresolved coverage items, not the full corpus"
   },
   "coverage": {
-    "claims": 10,
+    "claims": 43,
     "bridges": 0,
-    "graph_edges": 13,
-    "side_stories": 0,
+    "graph_edges": 55,
+    "side_stories": 14,
     "arc_recaps": 0,
     "maps": 0,
     "illustrations": 0,
@@ -21,43 +21,101 @@
   "diagnostics": {
     "graph_components": [
       [
+        "ACHAT-DUNKERQUE-1662",
+        "ANVERS",
         "BOURSE",
+        "CAPITULATION-LILLE-1667",
+        "CHAVATTE",
+        "CITADELLE-LILLE",
         "CONSTR-BOURSE",
+        "CONVOI-LILLE-1708",
+        "CREDIT-ANGLO-HOLLANDAIS",
+        "DEULE",
+        "DOUAI",
+        "DUNKERQUE",
+        "ENC-LILLE-1617",
+        "ESCAUT",
+        "EUROMETROPOLE",
+        "GAND",
         "HOSPICE",
+        "INSEEINDUSTRIE",
         "JEANNE",
         "LILLE",
         "LILLE1667",
+        "LIVRE-CHAVATTE",
         "LOUIS14",
+        "LYS",
+        "MINES",
         "OCC1914",
+        "OIGNIES-FOSSE-9",
         "PAYS-BAS",
         "PROVINCES",
-        "SIEGE1792"
+        "RESEAUX-LILLE-XIII",
+        "SIEGE-LILLE-1708",
+        "SIEGE1792",
+        "TOURCOING",
+        "TRAITE-AIX-1668",
+        "TRAITE-UTRECHT-1713",
+        "WIJNENDALE-1708"
+      ],
+      [
+        "ATH",
+        "CHAMADE-ATH-1697",
+        "PAIX-RYSWICK-1697",
+        "SIEGE-ATH-1697",
+        "TRAITE-NIMEGUE-1678",
+        "TRANCHEE-ATH-1697",
+        "VAUBAN"
+      ],
+      [
+        "BOURGOGNE-VALOIS",
+        "HERITAGE-FLANDRE-1384",
+        "MARIE-BOURGOGNE",
+        "MAXIMILIEN-HABSBOURG",
+        "PHILIPPE-HARDI"
+      ],
+      [
+        "ARTOIS-1579",
+        "UNION-ARRAS-1579"
+      ],
+      [
+        "BATAILLE-MALPLAQUET",
+        "COALITION-ALLIEE"
+      ],
+      [
+        "BOULET-FER-XVE",
+        "FORTIFICATION-ARTILLERIE"
+      ],
+      [
+        "CHAMPAGNE-VALMY",
+        "VALMY1792"
+      ],
+      [
+        "CHARLES-TEMERAIRE",
+        "NANCY-1477"
+      ],
+      [
+        "COMINES",
+        "TONLIEU-COMINES"
+      ],
+      [
+        "COMMERCE-EPICES",
+        "COMPAGNIES-ORIENT"
       ],
       [
         "GUERRE80",
         "PAIX-MUNSTER"
       ],
       [
-        "INSEEINDUSTRIE",
-        "MINES"
-      ],
-      [
         "NORD",
         "OCC1940"
+      ],
+      [
+        "TRAITE-ATLANTIQUE",
+        "WIC-ATLANTIQUE"
       ]
     ],
-    "graph_orphan_claim_ids": [
-      "C-LIL-001",
-      "C-LIL-002",
-      "C-LIL-003",
-      "C-LIL-004",
-      "C-LIL-005",
-      "C-LIL-006",
-      "C-LIL-007",
-      "C-LIL-008",
-      "C-LIL-009",
-      "C-LIL-010"
-    ],
+    "graph_orphan_claim_ids": [],
     "illustration_missing_target_ids": []
   },
   "arcs": [
@@ -84,15 +142,20 @@
       ],
       "evidence_status": "researched",
       "spine_claim_ids": [
-        "C-LIL-001"
+        "C-LIL-001",
+        "C-LIL-011",
+        "C-LIL-017",
+        "C-LIL-029"
       ],
-      "claim_count": 1,
+      "claim_count": 4,
       "causal_roles": {
-        "context": 1
+        "context": 4
       },
       "bridge_ids": [],
       "side_story_ids": [],
-      "candidate_side_story_ids": [],
+      "candidate_side_story_ids": [
+        "SS-LIL-010"
+      ],
       "arc_recap_ids": [],
       "illustration_ids": [],
       "illustration_review_queue_ids": [],
@@ -120,12 +183,23 @@
         }
       ],
       "evidence_status": "researched",
-      "spine_claim_ids": [],
-      "claim_count": 0,
-      "causal_roles": {},
+      "spine_claim_ids": [
+        "C-LIL-013",
+        "C-LIL-018",
+        "C-LIL-026",
+        "C-LIL-030",
+        "C-LIL-031",
+        "C-LIL-043"
+      ],
+      "claim_count": 6,
+      "causal_roles": {
+        "context": 6
+      },
       "bridge_ids": [],
       "side_story_ids": [],
-      "candidate_side_story_ids": [],
+      "candidate_side_story_ids": [
+        "SS-LIL-007"
+      ],
       "arc_recap_ids": [],
       "illustration_ids": [],
       "illustration_review_queue_ids": [],
@@ -133,7 +207,7 @@
     },
     {
       "arc": "A03_lille_espagnole",
-      "title": "Pays-Bas espagnols et ville marchande",
+      "title": "Pays-Bas espagnols, conquête française et ville frontière",
       "subsections": [
         {
           "level": 2,
@@ -150,20 +224,55 @@
         {
           "level": 2,
           "title": "Changement d’échelle"
+        },
+        {
+          "level": 2,
+          "title": "Frontière française et guerres européennes, 1667–1715"
         }
       ],
       "evidence_status": "researched",
       "spine_claim_ids": [
         "C-LIL-002",
-        "C-LIL-003"
+        "C-LIL-003",
+        "C-LIL-012",
+        "C-LIL-014",
+        "C-LIL-019",
+        "C-LIL-020",
+        "C-LIL-021",
+        "C-LIL-022",
+        "C-LIL-023",
+        "C-LIL-024",
+        "C-LIL-025",
+        "C-LIL-027",
+        "C-LIL-028",
+        "C-LIL-032",
+        "C-LIL-033",
+        "C-LIL-034",
+        "C-LIL-035",
+        "C-LIL-036",
+        "C-LIL-037",
+        "C-LIL-038",
+        "C-LIL-039",
+        "C-LIL-040",
+        "C-LIL-041",
+        "C-LIL-042"
       ],
-      "claim_count": 2,
+      "claim_count": 24,
       "causal_roles": {
-        "context": 2
+        "context": 24
       },
       "bridge_ids": [],
-      "side_story_ids": [],
-      "candidate_side_story_ids": [],
+      "side_story_ids": [
+        "SS-LIL-012",
+        "SS-LIL-013",
+        "SS-LIL-014"
+      ],
+      "candidate_side_story_ids": [
+        "SS-LIL-001",
+        "SS-LIL-002",
+        "SS-LIL-008",
+        "SS-LIL-011"
+      ],
       "arc_recap_ids": [],
       "illustration_ids": [],
       "illustration_review_queue_ids": [],
@@ -230,15 +339,20 @@
       ],
       "evidence_status": "researched",
       "spine_claim_ids": [
-        "C-LIL-009"
+        "C-LIL-009",
+        "C-LIL-015",
+        "C-LIL-016"
       ],
-      "claim_count": 1,
+      "claim_count": 3,
       "causal_roles": {
-        "context": 1
+        "context": 3
       },
       "bridge_ids": [],
       "side_story_ids": [],
-      "candidate_side_story_ids": [],
+      "candidate_side_story_ids": [
+        "SS-LIL-004",
+        "SS-LIL-005"
+      ],
       "arc_recap_ids": [],
       "illustration_ids": [],
       "illustration_review_queue_ids": [],
@@ -276,7 +390,9 @@
       },
       "bridge_ids": [],
       "side_story_ids": [],
-      "candidate_side_story_ids": [],
+      "candidate_side_story_ids": [
+        "SS-LIL-009"
+      ],
       "arc_recap_ids": [],
       "illustration_ids": [],
       "illustration_review_queue_ids": [],
@@ -314,7 +430,10 @@
       },
       "bridge_ids": [],
       "side_story_ids": [],
-      "candidate_side_story_ids": [],
+      "candidate_side_story_ids": [
+        "SS-LIL-003",
+        "SS-LIL-006"
+      ],
       "arc_recap_ids": [],
       "illustration_ids": [],
       "illustration_review_queue_ids": [],

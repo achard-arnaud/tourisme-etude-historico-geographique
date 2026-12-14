@@ -7,7 +7,7 @@
       "unregistered_urls": []
     },
     {
-      "title": "1. Une ville née de l’eau et du passage",
+      "title": "Une ville née de l’eau et du passage",
       "level": 2,
       "registered_sources": [
         {
@@ -71,7 +71,7 @@
       ]
     },
     {
-      "title": "2. La laine anglaise, les draps flamands et les marchands italiens",
+      "title": "La laine anglaise, les draps flamands et les marchands italiens",
       "level": 2,
       "registered_sources": [],
       "unregistered_urls": [
@@ -80,7 +80,13 @@
       ]
     },
     {
-      "title": "3. La guerre de Cent Ans et les ducs de Bourgogne",
+      "title": "Une ville au bout d'un siège",
+      "level": 2,
+      "registered_sources": [],
+      "unregistered_urls": []
+    },
+    {
+      "title": "La puissance bourguignonne : relier des terres séparées",
       "level": 2,
       "registered_sources": [],
       "unregistered_urls": []
@@ -95,8 +101,14 @@
       ]
     },
     {
-      "title": "4. Réformes, révoltes et frontière confessionnelle",
+      "title": "Des Pays-Bas prospères aux Pays-Bas divisés",
       "level": 2,
+      "registered_sources": [],
+      "unregistered_urls": []
+    },
+    {
+      "title": "Lille et les conflits religieux : une échelle locale",
+      "level": 3,
       "registered_sources": [],
       "unregistered_urls": [
         "https://www.persee.fr/doc/rnord_0035-2624_1984_num_66_261_4023",
@@ -104,11 +116,23 @@
       ]
     },
     {
-      "title": "5. Entre Anvers, Dunkerque et les Provinces-Unies",
+      "title": "La France : sortir de l'encerclement en prenant des risques",
       "level": 2,
+      "registered_sources": [],
+      "unregistered_urls": []
+    },
+    {
+      "title": "Encadré — Une invention ou une course entre attaque et défense ?",
+      "level": 3,
+      "registered_sources": [],
+      "unregistered_urls": []
+    },
+    {
+      "title": "Entre Lille et Anvers : les réseaux du négoce",
+      "level": 3,
       "registered_sources": [
         {
-          "id": "LILLE-ANVERS-XVI",
+          "id": "AUDIT-2026-014",
           "tier": "T2",
           "candidate_claims": [
             "C-LIL-014"
@@ -125,7 +149,68 @@
       ]
     },
     {
-      "title": "6. Renaissance, baroque et identité visuelle flamande",
+      "title": "Lille française : un gain militaire à consolider",
+      "level": 2,
+      "registered_sources": [],
+      "unregistered_urls": []
+    },
+    {
+      "title": "Mise en regard — Ath, 1697 : Vauban attaque ce qu'il avait fortifié",
+      "level": 3,
+      "registered_sources": [
+        {
+          "id": "ENCYCLO-RYSWICK-ATH",
+          "tier": "T2",
+          "candidate_claims": [
+            "C-LIL-042"
+          ]
+        }
+      ],
+      "unregistered_urls": []
+    },
+    {
+      "title": "Mise en regard — Lille, 1708 : une forteresse peut ralentir sans être imprenable",
+      "level": 3,
+      "registered_sources": [],
+      "unregistered_urls": []
+    },
+    {
+      "title": "La mer : concurrence, complémentarité et violence",
+      "level": 2,
+      "registered_sources": [],
+      "unregistered_urls": []
+    },
+    {
+      "title": "Mise en regard — Sri Lanka : un comparateur à vérifier, pas une preuve sur Lille",
+      "level": 3,
+      "registered_sources": [
+        {
+          "id": "CEYLAN-COMPAGNIE-TRAVAIL",
+          "tier": "T2",
+          "candidate_claims": []
+        },
+        {
+          "id": "CEYLAN-POUVOIR-COTIER",
+          "tier": "T2",
+          "candidate_claims": []
+        }
+      ],
+      "unregistered_urls": []
+    },
+    {
+      "title": "D'où vient la richesse, et qui paie la guerre ?",
+      "level": 2,
+      "registered_sources": [],
+      "unregistered_urls": []
+    },
+    {
+      "title": "Ce que la frontière conserve — et ce qu'elle ne dit pas",
+      "level": 2,
+      "registered_sources": [],
+      "unregistered_urls": []
+    },
+    {
+      "title": "Renaissance, baroque et identité visuelle flamande",
       "level": 2,
       "registered_sources": [
         {
@@ -142,7 +227,7 @@
     },
     {
       "title": "1792 : une ville frontière assiégée, après Valmy",
-      "level": 3,
+      "level": 2,
       "registered_sources": [],
       "unregistered_urls": [
         "https://histoire-image.org/etudes/siege-lille-septembre-octobre-1792",
@@ -151,7 +236,7 @@
       ]
     },
     {
-      "title": "7. De l’artisanat à la ville industrielle",
+      "title": "De l’artisanat à la ville industrielle",
       "level": 2,
       "registered_sources": [
         {
@@ -168,7 +253,7 @@
       "unregistered_urls": []
     },
     {
-      "title": "8. Les deux guerres mondiales : vivre derrière le front",
+      "title": "Les deux guerres mondiales : vivre derrière le front",
       "level": 2,
       "registered_sources": [],
       "unregistered_urls": []
@@ -200,7 +285,7 @@
       ]
     },
     {
-      "title": "9. Désindustrialisation et reconversion : une métropole inégale",
+      "title": "Désindustrialisation et reconversion : une métropole inégale",
       "level": 2,
       "registered_sources": [],
       "unregistered_urls": [
@@ -218,7 +303,7 @@
       ]
     },
     {
-      "title": "10. Quand situer l’apogée de Lille ?",
+      "title": "Quand situer l’apogée de Lille ?",
       "level": 2,
       "registered_sources": [
         {
@@ -234,7 +319,7 @@
       ]
     },
     {
-      "title": "11. Arbre des hypothèses et terrains de collecte",
+      "title": "Arbre des hypothèses et terrains de collecte",
       "level": 2,
       "registered_sources": [],
       "unregistered_urls": []
@@ -293,7 +378,7 @@
           ]
         },
         {
-          "id": "LILLE-ANVERS-XVI",
+          "id": "AUDIT-2026-014",
           "tier": "T2",
           "candidate_claims": [
             "C-LIL-014"
@@ -430,9 +515,15 @@
       "level": 3,
       "registered_sources": [],
       "unregistered_urls": []
+    },
+    {
+      "title": "Sources complémentaires — Bourgogne, guerres et échanges",
+      "level": 2,
+      "registered_sources": [],
+      "unregistered_urls": []
     }
   ],
   "limitations": "URL matches identify possible sources, not verified support for any paragraph or claim; absence of a link is not evidence of inaccuracy.",
-  "reader_sha256": "ba8c40fa70479dec1e73367fe0f5b5e1b6fb9ceb8afec01a45ae9e27af27b69d",
-  "source_register_sha256": "8b536a0bc46ec1a75755ccdd656c7fe28c07f0a8b2198c68d7003fe0d21cf00b"
+  "reader_sha256": "43cc54286d7f64b0d324b8bf5c47e453d8858ec60362c2e36473281c47171a77",
+  "source_register_sha256": "be4ffef68ffff3a1bb29c0d74f3fa6f47727411d61d4cab1400f247b7effff3a"
 }

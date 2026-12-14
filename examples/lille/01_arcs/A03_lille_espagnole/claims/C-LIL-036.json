@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-036",
+  "type": "source_fact",
+  "claim": "La tranchée du siège français d’Ath est ouverte le 22 mai 1697.",
+  "confidence": "B",
+  "zoom": "Z3",
+  "causal_role": "context",
+  "arc": "A03_lille_espagnole",
+  "hil": "HIL-06_security-coercion",
+  "source_ids": [
+    "BNF-VAUBAN-JOURNAL-ATH"
+  ],
+  "bounded_by": "Date donnée par le titre de l’édition du journal de Vauban ; manuscrit complet non consulté.",
+  "notes": "Assertion bornée ; source et réserves indiquées, mécanismes causaux examinés séparément."
+}

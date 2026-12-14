@@ -43,3 +43,29 @@
 {"id": "WIJNENDALE-1708", "type": "event", "label": "Action de Wijnendale, 1708", "last_reviewed": "2026-12-14"}
 {"id": "CONVOI-LILLE-1708", "type": "event", "label": "Convoi allié de munitions pour Lille, 1708", "last_reviewed": "2026-12-14"}
 {"id": "TONLIEU-COMINES", "type": "institution", "label": "Tonlieu de Comines, 1354 et 1542", "last_reviewed": "2026-12-14"}
+{"id": "CHAMPAGNE-VALMY", "type": "place", "label": "Champagne — Valmy", "last_reviewed": "2026-12-14"}
+{"id": "OIGNIES-FOSSE-9", "type": "place", "label": "Fosse 9–9 bis, Oignies", "last_reviewed": "2026-12-14"}
+{"id": "ARTOIS-1579", "type": "place", "label": "Artois, 1579", "last_reviewed": "2026-12-14"}
+{"id": "RESEAUX-LILLE-XIII", "type": "concept", "label": "Réseaux fluviaux et terrestres de Lille au XIIIe siècle", "last_reviewed": "2026-12-14"}
+{"id": "BOULET-FER-XVE", "type": "concept", "label": "Boulet de fer en artillerie au XVe siècle", "last_reviewed": "2026-12-14"}
+{"id": "FORTIFICATION-ARTILLERIE", "type": "concept", "label": "Adaptation des fortifications à l’artillerie", "last_reviewed": "2026-12-14"}
+{"id": "CHARLES-TEMERAIRE", "type": "person", "label": "Charles le Téméraire", "last_reviewed": "2026-12-14"}
+{"id": "NANCY-1477", "type": "event", "label": "Mort de Charles à Nancy, 1477", "last_reviewed": "2026-12-14"}
+{"id": "MARIE-BOURGOGNE", "type": "person", "label": "Marie de Bourgogne", "last_reviewed": "2026-12-14"}
+{"id": "MAXIMILIEN-HABSBOURG", "type": "person", "label": "Maximilien de Habsbourg", "last_reviewed": "2026-12-14"}
+{"id": "CAPITULATION-LILLE-1667", "type": "event", "label": "Capitulation de Lille, août 1667", "last_reviewed": "2026-12-14"}
+{"id": "TRAITE-AIX-1668", "type": "event", "label": "Traité d’Aix-la-Chapelle, 1668", "last_reviewed": "2026-12-14"}
+{"id": "TRAITE-UTRECHT-1713", "type": "event", "label": "Traité d’Utrecht, 1713", "last_reviewed": "2026-12-14"}
+{"id": "VAUBAN", "type": "person", "label": "Sébastien Le Prestre de Vauban", "last_reviewed": "2026-12-14"}
+{"id": "SIEGE-ATH-1697", "type": "event", "label": "Siège d’Ath, 1697", "last_reviewed": "2026-12-14"}
+{"id": "TRANCHEE-ATH-1697", "type": "event", "label": "Ouverture de la tranchée à Ath", "last_reviewed": "2026-12-14"}
+{"id": "CHAMADE-ATH-1697", "type": "event", "label": "Chamade des assiégés d’Ath", "last_reviewed": "2026-12-14"}
+{"id": "CHAVATTE", "type": "person", "label": "Pierre-Ignace Chavatte", "last_reviewed": "2026-12-14"}
+{"id": "LIVRE-CHAVATTE", "type": "artifact", "label": "Livre de raison de Chavatte", "last_reviewed": "2026-12-14"}
+{"id": "WIC-ATLANTIQUE", "type": "institution", "label": "Compagnie néerlandaise des Indes occidentales", "last_reviewed": "2026-12-14"}
+{"id": "TRAITE-ATLANTIQUE", "type": "concept", "label": "Traite atlantique de personnes réduites en esclavage", "last_reviewed": "2026-12-14"}
+{"id": "COMPAGNIES-ORIENT", "type": "institution", "label": "Compagnies anglaise et néerlandaise des Indes orientales", "last_reviewed": "2026-12-14"}
+{"id": "COMMERCE-EPICES", "type": "concept", "label": "Commerce asiatique des épices", "last_reviewed": "2026-12-14"}
+{"id": "BATAILLE-MALPLAQUET", "type": "event", "label": "Bataille de Malplaquet, 1709", "last_reviewed": "2026-12-14"}
+{"id": "COALITION-ALLIEE", "type": "institution", "label": "Coalition alliée, Succession d’Espagne", "last_reviewed": "2026-12-14"}
+{"id": "PAIX-RYSWICK-1697", "type": "event", "label": "Paix de Ryswick, 1697", "last_reviewed": "2026-12-14"}
