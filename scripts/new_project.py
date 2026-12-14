@@ -4,7 +4,12 @@ from pathlib import Path
 HILS=["HIL-01_institutions-chronology","HIL-02_geography-environment","HIL-03_economy-infrastructure","HIL-04_society-demography","HIL-05_religion-culture-legitimacy","HIL-06_security-coercion","HIL-07_regional-global-system","HIL-08_historiography-bias"]
 DIRS=["00_method","01_arcs","02_hil","03_wiki/people","03_wiki/places","03_wiki/institutions","03_wiki/concepts","03_wiki/commodities","03_wiki/artifacts","04_graph","05_sources","06_bridges","07_drifts","08_questions","09_output/side_stories","09_output/arc_recaps","09_output/map_assets"]
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--name',required=True);p.add_argument('--output',required=True);a=p.parse_args();root=Path(a.output);root.mkdir(parents=True,exist_ok=True)
+    p=argparse.ArgumentParser();p.add_argument('--name',required=True);p.add_argument('--output',required=True);a=p.parse_args();root=Path(a.output)
+    if root.is_symlink():
+        p.error('output must not be a symlink')
+    if root.exists() and (not root.is_dir() or any(root.iterdir())):
+        p.error('output must be a new or empty directory; existing files were not changed')
+    root.mkdir(parents=True,exist_ok=True)
     for rel in DIRS:
         d=root/rel;d.mkdir(parents=True,exist_ok=True);(d/'.gitkeep').touch()
     for hil in HILS:

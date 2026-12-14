@@ -1,0 +1,337 @@
+[
+  {
+    "id": "MUSEE-HOSPICE",
+    "title": "Hospice Comtesse, histoire du musée",
+    "url": "https://mhc.lille.fr/le-musee-dart-et-dhistoire-de-la-ville",
+    "tier": "T2",
+    "anchor_role": "institutional contextual anchor",
+    "date": "non précisée",
+    "author_or_institution": "Musée Hospice Comtesse",
+    "scope": "Lille et contexte régional",
+    "claims_supported": [
+      "C-LIL-001"
+    ],
+    "limitations": "Synthèse institutionnelle ; ne prouve pas seule les mécanismes causaux ou les quantifications.",
+    "provenance": "direct"
+  },
+  {
+    "id": "VILLE-BOURSE",
+    "title": "Vieille Bourse",
+    "url": "https://www.lille.fr/Nos-equipements/La-Vieille-Bourse",
+    "tier": "T2",
+    "anchor_role": "institutional contextual anchor",
+    "date": "non précisée",
+    "author_or_institution": "Ville de Lille",
+    "scope": "Lille et contexte régional",
+    "claims_supported": [
+      "C-LIL-002"
+    ],
+    "limitations": "Synthèse institutionnelle ; ne prouve pas seule les mécanismes causaux ou les quantifications.",
+    "provenance": "direct"
+  },
+  {
+    "id": "LILLE-HISTOIRE",
+    "title": "Histoire de Lille",
+    "url": "https://www.lilletourism.com/explorer/hello-architecture-patrimoine/histoire-de-lille/",
+    "tier": "T2",
+    "anchor_role": "institutional contextual anchor",
+    "date": "non précisée",
+    "author_or_institution": "Office de tourisme de Lille",
+    "scope": "Lille et contexte régional",
+    "claims_supported": [],
+    "limitations": "Synthèse institutionnelle ; ne prouve pas seule les mécanismes causaux ou les quantifications.",
+    "provenance": "direct"
+  },
+  {
+    "id": "RIJKS-80",
+    "title": "Guerre de Quatre-Vingts Ans",
+    "url": "https://www.rijksmuseum.nl/en/collection/node/Tachtigjarige-Oorlog--48df629bd498ec1a62faa562776a82fe",
+    "tier": "T2",
+    "anchor_role": "institutional contextual anchor",
+    "date": "non précisée",
+    "author_or_institution": "Rijksmuseum",
+    "scope": "Lille et contexte régional",
+    "claims_supported": [
+      "C-LIL-003"
+    ],
+    "limitations": "Synthèse institutionnelle ; ne prouve pas seule les mécanismes causaux ou les quantifications.",
+    "provenance": "direct"
+  },
+  {
+    "id": "VERSAILLES-ESPAGNE",
+    "title": "Versailles et Espagne",
+    "url": "https://www.chateauversailles.fr/decouvrir/histoire/les-grandes-dates/versailles-espagne",
+    "tier": "T2",
+    "anchor_role": "institutional contextual anchor",
+    "date": "non précisée",
+    "author_or_institution": "Château de Versailles",
+    "scope": "Lille et contexte régional",
+    "claims_supported": [],
+    "limitations": "Synthèse institutionnelle ; ne prouve pas seule les mécanismes causaux ou les quantifications.",
+    "provenance": "direct"
+  },
+  {
+    "id": "UNESCO-MINES",
+    "title": "Bassin minier du Nord-Pas de Calais",
+    "url": "https://whc.unesco.org/fr/list/1360/",
+    "tier": "T2",
+    "anchor_role": "institutional contextual anchor",
+    "date": "non précisée",
+    "author_or_institution": "UNESCO",
+    "scope": "Lille et contexte régional",
+    "claims_supported": [],
+    "limitations": "Synthèse institutionnelle ; ne prouve pas seule les mécanismes causaux ou les quantifications.",
+    "provenance": "direct"
+  },
+  {
+    "id": "GUIDE-HOSPICE",
+    "title": "Guide numérique du Musée Hospice Comtesse, version française",
+    "url": "https://www.wivisites.com/download_eguide?params=%7B%22language%22%3A%22fr%22%7D&project_id=crvbo3r7",
+    "tier": "T4",
+    "anchor_role": "field interpretation and research leads",
+    "date": "version consultée 2026-12-13",
+    "author_or_institution": "Guide numérique de visite",
+    "scope": "27 séquences de visite : espaces, collections, histoire urbaine",
+    "claims_supported": [],
+    "limitations": "Médiation muséale à corroborer par documentation indépendante ; contenu intégral non reproduit ; numérotation propre au guide.",
+    "provenance": "direct"
+  },
+  {
+    "id": "VALMY",
+    "title": "La Marseillaise d’hier à aujourd’hui",
+    "url": "https://www.cheminsdememoire.gouv.fr/fr/revue/la-marseillaise-dhier-aujourdhui",
+    "tier": "T2",
+    "anchor_role": "institutional anchor",
+    "date": "consulté le 13 décembre 2026",
+    "author_or_institution": "Ministère des Armées",
+    "scope": "Lille et territoire régional",
+    "claims_supported": [
+      "C-LIL-005"
+    ],
+    "limitations": "Synthèse institutionnelle ; contextes spatiaux et temporels distincts ; causalité à corroborer.",
+    "provenance": "direct"
+  },
+  {
+    "id": "SIEGE1792",
+    "title": "Porte de Roubaix et siège",
+    "url": "https://www.lilletourism.com/explorer/hello-culture/musees-lieux-culturels/tous-les-sites-culturels/porte-de-roubaix-lille-fr-4431938/",
+    "tier": "T2",
+    "anchor_role": "institutional anchor",
+    "date": "consulté le 13 décembre 2026",
+    "author_or_institution": "Office de tourisme de Lille",
+    "scope": "Lille et territoire régional",
+    "claims_supported": [
+      "C-LIL-004"
+    ],
+    "limitations": "Synthèse institutionnelle ; contextes spatiaux et temporels distincts ; causalité à corroborer.",
+    "provenance": "direct"
+  },
+  {
+    "id": "LILLE1914",
+    "title": "Guide des sources de l’occupation de Lille",
+    "url": "https://archives.lille.fr/media/35efa4b8-1510-4468-987c-a0be4c5ea3e0.pdf",
+    "tier": "T2",
+    "anchor_role": "institutional anchor",
+    "date": "consulté le 13 décembre 2026",
+    "author_or_institution": "Archives municipales de Lille",
+    "scope": "Lille et territoire régional",
+    "claims_supported": [
+      "C-LIL-006"
+    ],
+    "limitations": "Synthèse institutionnelle ; contextes spatiaux et temporels distincts ; causalité à corroborer.",
+    "provenance": "direct"
+  },
+  {
+    "id": "LILLE3945",
+    "title": "Tourisme de mémoire",
+    "url": "https://www.lilletourism.com/explorer/hello-architecture-patrimoine/tourisme-memoire-lille-metropole/",
+    "tier": "T2",
+    "anchor_role": "institutional anchor",
+    "date": "consulté le 13 décembre 2026",
+    "author_or_institution": "Office de tourisme de Lille",
+    "scope": "Lille et territoire régional",
+    "claims_supported": [
+      "C-LIL-007"
+    ],
+    "limitations": "Synthèse institutionnelle ; contextes spatiaux et temporels distincts ; causalité à corroborer.",
+    "provenance": "direct"
+  },
+  {
+    "id": "EUROMETROPOLE",
+    "title": "Eurométropole et GECT en 2008",
+    "url": "https://www.eurometropolis.eu/en/news/leurometropole-presente-pour-la-creation-du-gect-east-gate",
+    "tier": "T2",
+    "anchor_role": "institutional anchor",
+    "date": "consulté le 13 décembre 2026",
+    "author_or_institution": "Eurométropole Lille-Kortrijk-Tournai",
+    "scope": "Lille et territoire régional",
+    "claims_supported": [
+      "C-LIL-008"
+    ],
+    "limitations": "Synthèse institutionnelle ; contextes spatiaux et temporels distincts ; causalité à corroborer.",
+    "provenance": "direct"
+  },
+  {
+    "id": "INSEE-INDUSTRIE",
+    "title": "Histoire industrielle",
+    "url": "https://www.insee.fr/fr/statistiques/1894366?sommaire=1894387",
+    "tier": "T2",
+    "anchor_role": "institutional anchor",
+    "date": "consulté le 13 décembre 2026",
+    "author_or_institution": "Insee",
+    "scope": "Lille et territoire régional",
+    "claims_supported": [
+      "C-LIL-009"
+    ],
+    "limitations": "Synthèse institutionnelle ; contextes spatiaux et temporels distincts ; causalité à corroborer.",
+    "provenance": "direct"
+  },
+  {
+    "id": "INSEE-SOCIAL",
+    "title": "Mutations de l’emploi",
+    "url": "https://www.insee.fr/fr/statistiques/3197102",
+    "tier": "T2",
+    "anchor_role": "institutional anchor",
+    "date": "consulté le 13 décembre 2026",
+    "author_or_institution": "Insee",
+    "scope": "Lille et territoire régional",
+    "claims_supported": [
+      "C-LIL-010"
+    ],
+    "limitations": "Synthèse institutionnelle ; contextes spatiaux et temporels distincts ; causalité à corroborer.",
+    "provenance": "direct"
+  },
+  {
+    "id": "UNIV-SIEGE",
+    "title": "Le siège de Lille de 1792",
+    "url": "https://omekas-histoire.univ-lille.fr/omeka-s/s/le-siege-de-lille-de-1792/item-set/81",
+    "tier": "T2",
+    "anchor_role": "institutional anchor",
+    "date": "consulté 2026-12-13",
+    "author_or_institution": "Université de Lille",
+    "scope": "Siège du 29 septembre au 8 octobre 1792",
+    "claims_supported": [],
+    "limitations": "Collections et dates à confronter aux archives militaires et correspondances.",
+    "provenance": "direct"
+  },
+  {
+    "id": "RIVIERES-1990",
+    "title": "Rivières et canaux du Nord/Pas-de-Calais aux époques médiévale et moderne",
+    "url": "https://www.persee.fr/doc/rnord_0035-2624_1990_num_72_284_4508",
+    "tier": "T2",
+    "anchor_role": "étude historique ou synthèse scientifique",
+    "date": "consulté le 13 décembre 2026",
+    "author_or_institution": "Revue du Nord",
+    "scope": "Bassins de la Deûle, de la Lys et de l’Escaut",
+    "claims_supported": [
+      "C-LIL-011"
+    ],
+    "limitations": "Étude spécifique : ne prouve ni flux constants ni causalité générale hors du périmètre et de la période.",
+    "provenance": "direct"
+  },
+  {
+    "id": "VOIES-INDUS-1979",
+    "title": "Les voies navigables et l’industrialisation du Nord de la France",
+    "url": "https://www.persee.fr/doc/rnord_0035-2624_1979_num_61_240_3567",
+    "tier": "T2",
+    "anchor_role": "étude historique ou synthèse scientifique",
+    "date": "consulté le 13 décembre 2026",
+    "author_or_institution": "Revue du Nord",
+    "scope": "Nord de la France, XVIIe–XIXe siècles",
+    "claims_supported": [
+      "C-LIL-012"
+    ],
+    "limitations": "Étude spécifique : ne prouve ni flux constants ni causalité générale hors du périmètre et de la période.",
+    "provenance": "direct"
+  },
+  {
+    "id": "BLE-BOURGOGNE",
+    "title": "Le marché lillois du blé à l’époque bourguignonne",
+    "url": "https://www.persee.fr/doc/rnord_0035-2624_1977_num_59_232_3412",
+    "tier": "T2",
+    "anchor_role": "étude historique ou synthèse scientifique",
+    "date": "consulté le 13 décembre 2026",
+    "author_or_institution": "Revue du Nord",
+    "scope": "Lille, Lys et Gand à l’époque bourguignonne",
+    "claims_supported": [
+      "C-LIL-013"
+    ],
+    "limitations": "Étude spécifique : ne prouve ni flux constants ni causalité générale hors du périmètre et de la période.",
+    "provenance": "direct"
+  },
+  {
+    "id": "LILLE-ANVERS-XVI",
+    "title": "Le commerce de Lille par Anvers au XVIe siècle",
+    "url": "https://www.persee.fr/doc/rnord_0035-2624_1947_num_29_116_1921",
+    "tier": "T2",
+    "anchor_role": "étude historique ou synthèse scientifique",
+    "date": "consulté le 13 décembre 2026",
+    "author_or_institution": "Revue du Nord",
+    "scope": "Lille et Anvers, XVIe siècle",
+    "claims_supported": [
+      "C-LIL-014"
+    ],
+    "limitations": "Étude spécifique : ne prouve ni flux constants ni causalité générale hors du périmètre et de la période.",
+    "provenance": "direct"
+  },
+  {
+    "id": "BNF-TEXTILES",
+    "title": "Textile métropole lilloise : mécanisation et essor urbain",
+    "url": "https://gallica.bnf.fr/accueil/fr/html/lindustrie-textile-dans-la-metropole-lilloise-aux-19e-et-20e-siecles-mecanisation-et-essor-urbain",
+    "tier": "T2",
+    "anchor_role": "étude historique ou synthèse scientifique",
+    "date": "consulté le 13 décembre 2026",
+    "author_or_institution": "BnF / Université de Lille",
+    "scope": "Métropole lilloise et bassin minier, XIXe–XXe",
+    "claims_supported": [
+      "C-LIL-015"
+    ],
+    "limitations": "Étude spécifique : ne prouve ni flux constants ni causalité générale hors du périmètre et de la période.",
+    "provenance": "direct"
+  },
+  {
+    "id": "TOURCOING-1846",
+    "title": "La crise économique à Tourcoing, 1846–1850",
+    "url": "https://www.persee.fr/doc/rnord_0035-2624_1956_num_38_149_2198",
+    "tier": "T2",
+    "anchor_role": "étude historique ou synthèse scientifique",
+    "date": "consulté le 13 décembre 2026",
+    "author_or_institution": "Revue du Nord",
+    "scope": "Tourcoing et ports belges, années 1840",
+    "claims_supported": [
+      "C-LIL-016"
+    ],
+    "limitations": "Étude spécifique : ne prouve ni flux constants ni causalité générale hors du périmètre et de la période.",
+    "provenance": "direct"
+  },
+  {
+    "id": "SCALDIEN-XIII",
+    "title": "Le bassin scaldien et la géographie de la circulation au XIIIe siècle",
+    "url": "https://www.persee.fr/doc/rbph_0035-0818_1980_num_58_4_3300",
+    "tier": "T2",
+    "anchor_role": "étude historique ou synthèse scientifique",
+    "date": "consulté le 13 décembre 2026",
+    "author_or_institution": "Revue belge de philologie et d’histoire",
+    "scope": "Lille et bassin scaldien, XIIIe siècle",
+    "claims_supported": [
+      "C-LIL-017"
+    ],
+    "limitations": "Étude spécifique : ne prouve ni flux constants ni causalité générale hors du périmètre et de la période.",
+    "provenance": "direct"
+  },
+  {
+    "id": "COMINES-TONLIEU",
+    "title": "Le tarif du tonlieu et du winage de Comines de 1354 et son renouvellement en 1542",
+    "url": "https://www.persee.fr/doc/bcrh_0001-415x_2009_num_175_1_1618",
+    "tier": "T2",
+    "anchor_role": "étude historique ou synthèse scientifique",
+    "date": "consulté le 13 décembre 2026",
+    "author_or_institution": "Commission royale d’histoire",
+    "scope": "Comines, Lys et Deûle, 1354–1542",
+    "claims_supported": [
+      "C-LIL-018"
+    ],
+    "limitations": "Étude spécifique : ne prouve ni flux constants ni causalité générale hors du périmètre et de la période.",
+    "provenance": "direct"
+  }
+]

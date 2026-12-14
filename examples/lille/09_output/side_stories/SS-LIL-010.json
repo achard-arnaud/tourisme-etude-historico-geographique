@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.2",
+  "class": "side_story",
+  "id": "SS-LIL-010",
+  "kind": "method",
+  "status": "candidate",
+  "lineage_quality": "full",
+  "title": "Une œuvre, un indice, une preuve",
+  "arc": "A01_flandre_medievale",
+  "related_arcs": [],
+  "purpose": "Éclairer une question causale sans l’ériger en fait établi",
+  "reason_off_trunk": "Hypothèse ciblée dont la preuve empirique reste à établir.",
+  "payoff": "Ramener la comparaison et ses limites au mécanisme local.",
+  "map_eligible": false,
+  "reader_policy": {
+    "min_age": 10
+  },
+  "lineage": {
+    "claim_ids": [],
+    "source_ids": [
+      "GUIDE-HOSPICE",
+      "MUSEE-HOSPICE"
+    ],
+    "bridge_ids": [],
+    "hil_ids": [
+      "HIL-08_historiography-bias"
+    ],
+    "drift_paths": [],
+    "origin_paths": []
+  },
+  "placement": {
+    "section_anchor": "Un hôpital dans la Flandre médiévale",
+    "return_to": null
+  },
+  "zoom_excursion": null,
+  "analysis": null,
+  "visual": null,
+  "content": {
+    "takeaway": "Un objet exposé peut documenter une représentation ou une technique sans prouver seul l’usage précis des sœurs ou une causalité commerciale.",
+    "body_markdown": "Un objet exposé peut documenter une représentation ou une technique sans prouver seul l’usage précis des sœurs ou une causalité commerciale. Croiser provenance, date, inventaires et archives ; distinguer la documentation directe de la médiation muséale.",
+    "legacy_titles": []
+  },
+  "render": {
+    "label": "Point de méthode",
+    "marker": "[SIDE-STORY:SS-LIL-010]",
+    "required_in_reader": false
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-014",
+  "type": "source_fact",
+  "claim": "Des échanges commerciaux lillois passent par Anvers au XVIe siècle.",
+  "confidence": "B",
+  "zoom": "Z3",
+  "causal_role": "context",
+  "arc": "A03_lille_espagnole",
+  "hil": "HIL-03_economy-infrastructure",
+  "source_ids": [
+    "LILLE-ANVERS-XVI"
+  ],
+  "bounded_by": "Lille et Anvers, XVIe siècle ; ne suffit pas à démontrer l’effet causal net ou une série de flux.",
+  "notes": "Proposition candidate, vérifier passages et conditions de comparabilité."
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.2",
+  "class": "side_story",
+  "id": "SS-LIL-011",
+  "kind": "object_focus",
+  "status": "candidate",
+  "lineage_quality": "full",
+  "title": "La vanne qui arrête les bateaux",
+  "arc": "A03_lille_espagnole",
+  "related_arcs": [],
+  "purpose": "Montrer la rivalité entre navigation, moulin et droits",
+  "reason_off_trunk": "Étude localisée pour illustrer un mécanisme sans généraliser.",
+  "payoff": "Révéler la négociation des coûts et usages de la rivière.",
+  "map_eligible": false,
+  "reader_policy": {
+    "min_age": 10
+  },
+  "lineage": {
+    "claim_ids": [],
+    "source_ids": [
+      "RIVIERES-1990"
+    ],
+    "bridge_ids": [],
+    "hil_ids": [
+      "HIL-02_geography-environment"
+    ],
+    "drift_paths": [],
+    "origin_paths": []
+  },
+  "placement": {
+    "section_anchor": "La ville marchande des Pays-Bas",
+    "return_to": "anchor:La ville marchande des Pays-Bas"
+  },
+  "zoom_excursion": null,
+  "analysis": null,
+  "visual": null,
+  "content": {
+    "takeaway": "La navigation dépend aussi de ceux qui contrôlent les vannes.",
+    "body_markdown": "À Pont-à-Vendin, en 1679, une vanne de moulin trop basse gêne la navigation ; les intérêts du moulin et ceux des usagers de la voie d’eau ne coïncident pas automatiquement. Ce conflit local donne à voir un mécanisme : contrôler un ouvrage peut modifier la circulation et déplacer des coûts. Pour savoir si ce cas reflète une contrainte régionale, il faudrait recenser les incidents, frais et accords sur d’autres tronçons.",
+    "legacy_titles": []
+  },
+  "render": {
+    "label": "Objet / terrain",
+    "marker": "[SIDE-STORY:SS-LIL-011]",
+    "required_in_reader": false
+  }
+}

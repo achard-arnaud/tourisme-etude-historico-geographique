@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.2",
+  "class": "side_story",
+  "id": "SS-LIL-009",
+  "kind": "portrait",
+  "status": "candidate",
+  "lineage_quality": "full",
+  "title": "Vies sous occupation : engagements et survie",
+  "arc": "A06_guerres_mondiales",
+  "related_arcs": [],
+  "purpose": "Éclairer une question causale sans l’ériger en fait établi",
+  "reason_off_trunk": "Hypothèse ciblée dont la preuve empirique reste à établir.",
+  "payoff": "Ramener la comparaison et ses limites au mécanisme local.",
+  "map_eligible": false,
+  "reader_policy": {
+    "min_age": 10
+  },
+  "lineage": {
+    "claim_ids": [],
+    "source_ids": [
+      "LILLE1914",
+      "LILLE3945"
+    ],
+    "bridge_ids": [],
+    "hil_ids": [
+      "HIL-06_security-coercion"
+    ],
+    "drift_paths": [],
+    "origin_paths": []
+  },
+  "placement": {
+    "section_anchor": "Industriels, habitants et occupations",
+    "return_to": "anchor:Industriels, habitants et occupations"
+  },
+  "zoom_excursion": null,
+  "analysis": null,
+  "visual": null,
+  "content": {
+    "takeaway": "Les vies sous occupation combinent privations, contraintes et choix individuels très variables.",
+    "body_markdown": "Les vies sous occupation combinent privations, contraintes et choix individuels très variables. Deux guerres exigent deux chronologies et des documents spécifiques : journaux, archives municipales, sources de répression et témoignages contextualisés.",
+    "legacy_titles": []
+  },
+  "render": {
+    "label": "Personnage",
+    "marker": "[SIDE-STORY:SS-LIL-009]",
+    "required_in_reader": false
+  }
+}

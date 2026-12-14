@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.2",
+  "class": "side_story",
+  "id": "SS-LIL-007",
+  "kind": "method",
+  "status": "candidate",
+  "lineage_quality": "full",
+  "title": "Chartes et privilèges : lire les pouvoirs locaux",
+  "arc": "A02_bourgogne",
+  "related_arcs": [],
+  "purpose": "Éclairer une question causale sans l’ériger en fait établi",
+  "reason_off_trunk": "Hypothèse ciblée dont la preuve empirique reste à établir.",
+  "payoff": "Ramener la comparaison et ses limites au mécanisme local.",
+  "map_eligible": false,
+  "reader_policy": {
+    "min_age": 10
+  },
+  "lineage": {
+    "claim_ids": [],
+    "source_ids": [
+      "MUSEE-HOSPICE"
+    ],
+    "bridge_ids": [],
+    "hil_ids": [
+      "HIL-01_institutions-chronology"
+    ],
+    "drift_paths": [],
+    "origin_paths": []
+  },
+  "placement": {
+    "section_anchor": "Un hôpital dans la Flandre médiévale",
+    "return_to": null
+  },
+  "zoom_excursion": null,
+  "analysis": null,
+  "visual": null,
+  "content": {
+    "takeaway": "Une charte, un compte et une délibération urbaine ne renseignent pas la même chose : droit proclamé, ressources mobilisées et négociation effective.",
+    "body_markdown": "Une charte, un compte et une délibération urbaine ne renseignent pas la même chose : droit proclamé, ressources mobilisées et négociation effective. Comparer documents et pratiques à chaque changement de souveraineté.",
+    "legacy_titles": []
+  },
+  "render": {
+    "label": "Point de méthode",
+    "marker": "[SIDE-STORY:SS-LIL-007]",
+    "required_in_reader": false
+  }
+}
