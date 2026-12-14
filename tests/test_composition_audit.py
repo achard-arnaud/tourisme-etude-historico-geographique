@@ -10,6 +10,7 @@ from tests.test_voyage_identity import snapshot
 
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "scripts/qa_composition_pipeline.py"
+LILLE_SNAPSHOT = ROOT / "tests/fixtures/lille_snapshot"
 
 
 class CompositionAuditTests(unittest.TestCase):
@@ -17,7 +18,7 @@ class CompositionAuditTests(unittest.TestCase):
         temp = tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)
         self.project = Path(temp.name) / "lille"
-        shutil.copytree(ROOT / "examples/lille", self.project)
+        shutil.copytree(LILLE_SNAPSHOT, self.project)
         self.output = self.project / "09_output"
 
     def run_check(self, *args):

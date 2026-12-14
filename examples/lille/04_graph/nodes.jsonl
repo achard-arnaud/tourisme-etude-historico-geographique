@@ -29,3 +29,17 @@
 {"id": "ROUBAIX", "type": "place", "label": "Roubaix", "last_reviewed": "2026-12-13"}
 {"id": "DOUAI", "type": "place", "label": "Douai", "last_reviewed": "2026-12-13"}
 {"id": "COMINES", "type": "place", "label": "Comines", "last_reviewed": "2026-12-13"}
+{"id": "CITADELLE-LILLE", "type": "place", "label": "Citadelle de Lille", "last_reviewed": "2026-12-14"}
+{"id": "SIEGE-LILLE-1708", "type": "event", "label": "Siège de Lille, 1708", "last_reviewed": "2026-12-14"}
+{"id": "ACHAT-DUNKERQUE-1662", "type": "event", "label": "Rachat de Dunkerque, 1662", "last_reviewed": "2026-12-14"}
+{"id": "ATH", "type": "place", "label": "Ath", "last_reviewed": "2026-12-14"}
+{"id": "TRAITE-NIMEGUE-1678", "type": "event", "label": "Paix de Nimègue, 1678", "last_reviewed": "2026-12-14"}
+{"id": "UNION-ARRAS-1579", "type": "event", "label": "Union d’Arras, 1579", "last_reviewed": "2026-12-14"}
+{"id": "ENC-LILLE-1617", "type": "event", "label": "Enceinte bastionnée de Lille, 1617", "last_reviewed": "2026-12-14"}
+{"id": "PHILIPPE-HARDI", "type": "person", "label": "Philippe le Hardi", "last_reviewed": "2026-12-14"}
+{"id": "HERITAGE-FLANDRE-1384", "type": "event", "label": "Succession flamande en 1384", "last_reviewed": "2026-12-14"}
+{"id": "BOURGOGNE-VALOIS", "type": "institution", "label": "Possessions bourguignonnes", "last_reviewed": "2026-12-14"}
+{"id": "CREDIT-ANGLO-HOLLANDAIS", "type": "concept", "label": "Crédit militaire anglo-néerlandais, 1688–1713", "last_reviewed": "2026-12-14"}
+{"id": "WIJNENDALE-1708", "type": "event", "label": "Action de Wijnendale, 1708", "last_reviewed": "2026-12-14"}
+{"id": "CONVOI-LILLE-1708", "type": "event", "label": "Convoi allié de munitions pour Lille, 1708", "last_reviewed": "2026-12-14"}
+{"id": "TONLIEU-COMINES", "type": "institution", "label": "Tonlieu de Comines, 1354 et 1542", "last_reviewed": "2026-12-14"}

@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-021",
+  "type": "source_fact",
+  "claim": "La citadelle de Lille construite après la conquête sert à défendre la place, loger la garnison et contrôler une éventuelle révolte urbaine.",
+  "confidence": "B",
+  "zoom": "Z1",
+  "causal_role": "context",
+  "arc": "A03_lille_espagnole",
+  "hil": "HIL-06_security-coercion",
+  "source_ids": [
+    "LIL-CITADELLE-MUSEE"
+  ],
+  "bounded_by": "Lille, projet de citadelle après 1667 ; fonctions affichées ne prouvent pas l’opinion de chaque habitant.",
+  "notes": "Fait précisément borné, source consultée ; ne valide pas à lui seul un mécanisme causal ou un récit global."
+}

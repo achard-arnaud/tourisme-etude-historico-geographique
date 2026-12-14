@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-027",
+  "type": "source_fact",
+  "claim": "En 1688–1713, les intermédiaires anglais et néerlandais utilisent crédit de court terme et lettres de change pour les paiements militaires.",
+  "confidence": "B",
+  "zoom": "Z3",
+  "causal_role": "context",
+  "arc": "A03_lille_espagnole",
+  "hil": "HIL-03_economy-infrastructure",
+  "source_ids": [
+    "BRANDON-CREDIT-2018"
+  ],
+  "bounded_by": "Pays-Bas méridionaux, 1688–1713 ; ne prouve aucun contrat lillois particulier.",
+  "notes": "Fait borné, source consultée ; analyse causale distincte et ouverte."
+}

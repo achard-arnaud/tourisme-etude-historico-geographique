@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-026",
+  "type": "source_fact",
+  "claim": "Philippe le Hardi devient duc de Bourgogne en 1363 ; en 1384, le couple qu’il forme avec Marguerite hérite notamment de la Flandre et de l’Artois.",
+  "confidence": "B",
+  "zoom": "Z3",
+  "causal_role": "context",
+  "arc": "A02_bourgogne",
+  "hil": "HIL-01_institutions-chronology",
+  "source_ids": [
+    "BOURGOGNE-EXPANSION"
+  ],
+  "bounded_by": "Bourgogne et Flandre, 1363–1384 ; le comté de Bourgogne relève de l’Empire.",
+  "notes": "Fait borné, source consultée ; analyse causale distincte et ouverte."
+}

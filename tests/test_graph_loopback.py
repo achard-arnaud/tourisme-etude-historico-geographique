@@ -9,6 +9,7 @@ from tests.test_voyage_identity import snapshot
 
 SCRIPT = ROOT / "scripts/graph_loopback.py"
 LILLE_PLAN = ROOT / "tests/fixtures/lille_loopback.json"
+LILLE_SNAPSHOT = ROOT / "tests/fixtures/lille_snapshot"
 
 
 class LoopbackTests(SourceFixture):
@@ -34,7 +35,7 @@ class LoopbackTests(SourceFixture):
         put(self.graph / "edges.jsonl", self.edge)
 
     def invoke(self, *, evidence=False, previous=None, expect=0, lille=False, run="run1"):
-        project = ROOT / "examples/lille" if lille else self.project
+        project = LILLE_SNAPSHOT if lille else self.project
         plan = self.root / "plan.json"
         put(plan, self.plan)
         args = [sys.executable, SCRIPT, "--project", project, "--plan", LILLE_PLAN if lille else plan,

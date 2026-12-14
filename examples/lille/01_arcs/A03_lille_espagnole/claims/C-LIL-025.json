@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-025",
+  "type": "source_fact",
+  "claim": "Le développement du boulet de fer au XVe siècle transforme la guerre d’artillerie et impose l’adaptation des fortifications.",
+  "confidence": "B",
+  "zoom": "Z4",
+  "causal_role": "context",
+  "arc": "A03_lille_espagnole",
+  "hil": "HIL-06_security-coercion",
+  "source_ids": [
+    "POTTER-ARTILLERIE"
+  ],
+  "bounded_by": "France et Europe XVe–XVIe ; évolution longue et non cause unique de la conquête de Lille en 1667.",
+  "notes": "Fait précisément borné, source consultée ; ne valide pas à lui seul un mécanisme causal ou un récit global."
+}

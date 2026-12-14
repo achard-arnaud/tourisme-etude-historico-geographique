@@ -333,5 +333,141 @@
     ],
     "limitations": "Étude spécifique : ne prouve ni flux constants ni causalité générale hors du périmètre et de la période.",
     "provenance": "direct"
+  },
+  {
+    "id": "LIL-CITADELLE-MUSEE",
+    "title": "La citadelle de Lille : origines et siège de 1708",
+    "url": "https://mhc.lille.fr/download/file/2326?key=VheANTK%2B53mTQambD6qWHw%3D%3D",
+    "tier": "T2",
+    "anchor_role": "specialist institutional anchor",
+    "date": "consulté 2026-12-14",
+    "author_or_institution": "Ville de Lille / musée Hospice Comtesse",
+    "scope": "Lille, 1667–1713",
+    "claims_supported": [
+      "C-LIL-021",
+      "C-LIL-022"
+    ],
+    "limitations": "Brochure institutionnelle : interprétation du site, ne mesure pas les opinions individuelles.",
+    "provenance": "direct"
+  },
+  {
+    "id": "VAUBAN-LILLE-RESEAU",
+    "title": "Lille et la citadelle",
+    "url": "https://sites-vauban.org/ressources/site-vauban/lille",
+    "tier": "T2",
+    "anchor_role": "specialist institutional anchor",
+    "date": "consulté 2026-12-14",
+    "author_or_institution": "Réseau des sites majeurs Vauban",
+    "scope": "Lille, fortifications, XVIIe–XVIIIe",
+    "claims_supported": [
+      "C-LIL-024"
+    ],
+    "limitations": "Synthèse patrimoniale, ne démontre ni rentabilité économique ni consensus des habitants.",
+    "provenance": "direct"
+  },
+  {
+    "id": "ARCHIVES-DUNKERQUE-1662",
+    "title": "Traité de rachat de Dunkerque aux Anglais",
+    "url": "https://archives-dunkerque.fr/decouvrir/tresors-darchives/17e/traite-de-rachat-de-dunkerque-aux-anglais",
+    "tier": "T2",
+    "anchor_role": "specialist institutional anchor",
+    "date": "consulté 2026-12-14",
+    "author_or_institution": "Archives de Dunkerque",
+    "scope": "Dunkerque, 1662",
+    "claims_supported": [
+      "C-LIL-019"
+    ],
+    "limitations": "Présentation d’un acte d’archives ; ne prouve pas les flux commerciaux de Lille.",
+    "provenance": "direct"
+  },
+  {
+    "id": "WALLONIE-NIMEGUE",
+    "title": "Dispositions du traité de Nimègue (1678)",
+    "url": "https://connaitrelawallonie.wallonie.be/histoire-et-symboles/histoire/atlas-historique/dispositions-du-traite-de-nimegue-1678-relatives",
+    "tier": "T2",
+    "anchor_role": "specialist institutional anchor",
+    "date": "consulté 2026-12-14",
+    "author_or_institution": "Institut Destrée / Connaître la Wallonie",
+    "scope": "Pays-Bas méridionaux, 1678",
+    "claims_supported": [
+      "C-LIL-020"
+    ],
+    "limitations": "Synthèse cartographique ; ne quantifie ni pertes ni gains nets.",
+    "provenance": "direct"
+  },
+  {
+    "id": "WALLONIE-UNIONS",
+    "title": "Union d’Arras contre Union d’Utrecht (1579)",
+    "url": "https://connaitrelawallonie.wallonie.be/histoire-et-symboles/histoire/atlas-historique/les-pays-bas-emportes-dans-les-guerres-civiles-et",
+    "tier": "T2",
+    "anchor_role": "specialist institutional anchor",
+    "date": "consulté 2026-12-14",
+    "author_or_institution": "Institut Destrée / Connaître la Wallonie",
+    "scope": "Pays-Bas, 1579",
+    "claims_supported": [
+      "C-LIL-023"
+    ],
+    "limitations": "Synthèse régionale : ne suppose pas des identités nationales actuelles.",
+    "provenance": "direct"
+  },
+  {
+    "id": "POTTER-ARTILLERIE",
+    "title": "The Artillery Revolution, Fortifications and Siege Warfare",
+    "url": "https://www.cambridge.org/core/books/abs/renaissance-france-at-war/artillery-revolution-fortifications-and-siege-warfare/52DB4CCAC1450E93344E82713F256276",
+    "tier": "T1",
+    "anchor_role": "academic mechanism anchor",
+    "date": "consulté 2026-12-14",
+    "author_or_institution": "David Potter, Renaissance France at War, 2008, chapitre 6",
+    "scope": "France, artillerie et fortifications, XVe–XVIe",
+    "claims_supported": [
+      "C-LIL-025"
+    ],
+    "limitations": "Résumé et extrait consultés ; cadre général, ne démontre pas directement le siège de Lille.",
+    "provenance": "direct"
+  },
+  {
+    "id": "BOURGOGNE-EXPANSION",
+    "title": "Expansion bourguignonne",
+    "url": "https://connaitrelawallonie.wallonie.be/histoire-et-symboles/histoire/atlas-historique/expansion-bourguignonne-de-philippe-le-hardi",
+    "tier": "T2",
+    "anchor_role": "research anchor",
+    "date": "consulté 2026-12-14",
+    "author_or_institution": "Institut Destrée",
+    "scope": "Bourgogne et Pays-Bas, 1363–1467",
+    "claims_supported": [
+      "C-LIL-026"
+    ],
+    "limitations": "Fait borné ; ne démontre pas à lui seul un mécanisme causal général ni un bilan financier.",
+    "provenance": "direct"
+  },
+  {
+    "id": "BRANDON-CREDIT-2018",
+    "title": "Anglo-Dutch military finance, 1688–1713",
+    "url": "https://www.cambridge.org/core/journals/financial-history-review/article/whole-art-of-war-is-reduced-to-money-remittances-shortterm-credit-and-financial-intermediation-in-anglodutch-military-finance-16881713/D23D42B8CA57146515016584D67539FA",
+    "tier": "T1",
+    "anchor_role": "research anchor",
+    "date": "consulté 2026-12-14",
+    "author_or_institution": "Pepijn Brandon, 2018",
+    "scope": "Paiements militaires anglo-néerlandais, 1688–1713",
+    "claims_supported": [
+      "C-LIL-027"
+    ],
+    "limitations": "Fait borné ; ne démontre pas à lui seul un mécanisme causal général ni un bilan financier.",
+    "provenance": "direct"
+  },
+  {
+    "id": "RCT-WIJNENDALE-1708",
+    "title": "Map of Wijnendale, 1708",
+    "url": "https://www.rct.uk/collection/726010/map-of-wijnendale-1708-wijnendale-flanders-belgium-51-05-32-n-03-03-57-e",
+    "tier": "T2",
+    "anchor_role": "research anchor",
+    "date": "consulté 2026-12-14",
+    "author_or_institution": "Royal Collection Trust",
+    "scope": "Wijnendale, 1708",
+    "claims_supported": [
+      "C-LIL-028"
+    ],
+    "limitations": "Fait borné ; ne démontre pas à lui seul un mécanisme causal général ni un bilan financier.",
+    "provenance": "direct"
   }
 ]
