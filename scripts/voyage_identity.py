@@ -67,12 +67,17 @@ def _unique_pairs(pairs):
     return record
 
 
+def read_json(data):
+    """Reject duplicate keys instead of silently choosing a value."""
+    return json.loads(data, object_pairs_hook=_unique_pairs)
+
+
 def read_case(project):
     project = checked_path(project)
     path = project / "project.json"
     if not stat.S_ISREG(path.lstat().st_mode):
         raise ValueError(f"expected regular file: {path}")
-    data = json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=_unique_pairs)
+    data = read_json(path.read_text(encoding="utf-8"))
     if (not isinstance(data, dict) or data.get("method") != "tourisme-etude-historico-geographique"
             or data.get("version") != 3):
         raise ValueError(f"unknown project format: {path}")
