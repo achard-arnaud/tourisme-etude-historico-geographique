@@ -20,3 +20,5 @@ Chaque HIL traverse les périodes. Les arcs regroupent les observations selon le
 [PT-R06 • Lille, Anvers et Amsterdam](05_sources/flandres.md) — six photos, sept assertions et limites de la comparaison.
 
 [PT-R07 • Castillon, Lisbonne et le Douro](05_sources/castillon.md)
+
+[PT-R08 • Du poivre au sucre](05_sources/epices.md)

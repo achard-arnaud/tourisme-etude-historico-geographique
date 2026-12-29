@@ -16,7 +16,7 @@
   "skipped_skills": [],
   "validations": [],
   "state_after": {
-    "research": "45 assertions, PT-R07 distingue Bristol et marché britannique.",
+    "research": "55 assertions, PT-R08 distingue commerce, profits et puissance.",
     "canonical_markdown": "",
     "reader_export": ""
   },
@@ -31,6 +31,7 @@
     "PT-R04",
     "PT-R05",
     "PT-R06",
-    "PT-R07"
+    "PT-R07",
+    "PT-R08"
   ]
 }

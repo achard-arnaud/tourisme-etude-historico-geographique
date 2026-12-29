@@ -1,0 +1,15 @@
+{
+  "id": "PT-C46",
+  "arc": "ARC-02",
+  "hil": "HIL-03",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S44"
+  ],
+  "statement": "Le roi privilégie Anvers pour la revente des épices. Affaitadi, Fugger et Welser comptent parmi les acheteurs.",
+  "bounded_by": "Acheteurs identifiés, consommation finale et part de marché inconnues.",
+  "run": "PT-R08"
+}

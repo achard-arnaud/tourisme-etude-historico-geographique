@@ -1,0 +1,15 @@
+{
+  "id": "PT-C51",
+  "arc": "ARC-04",
+  "hil": "HIL-03",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S49"
+  ],
+  "statement": "Le décret rappelle l’autorisation donnée en janvier aux navires des puissances amies.",
+  "bounded_by": "Ouverture commerciale distincte de la souveraineté politique.",
+  "run": "PT-R08"
+}

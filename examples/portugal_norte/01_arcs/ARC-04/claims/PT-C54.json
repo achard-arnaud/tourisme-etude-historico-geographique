@@ -1,0 +1,15 @@
+{
+  "id": "PT-C54",
+  "arc": "ARC-04",
+  "hil": "HIL-08",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S52"
+  ],
+  "statement": "Supprimer les liens économiques impériaux réduirait selon les auteurs le revenu par tête d’environ un cinquième à leur apogée.",
+  "bounded_by": "Ni effet observé en 1822 ni mesure du seul Brésil.",
+  "run": "PT-R08"
+}

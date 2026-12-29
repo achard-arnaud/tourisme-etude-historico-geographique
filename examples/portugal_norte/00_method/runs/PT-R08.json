@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "run_id": "PT-R08",
+  "status": "draft",
+  "mode": "research",
+  "project_roots": [
+    "examples/portugal_norte"
+  ],
+  "runtime_context_files": [],
+  "state_before": {
+    "research": "45 assertions PT-R01 à PT-R07",
+    "canonical_markdown": "",
+    "reader_export": ""
+  },
+  "dispatched_skills": [],
+  "skipped_skills": [],
+  "validations": [],
+  "state_after": {
+    "research": "55 assertions, PT-R08 distingue commerce, profits et puissance.",
+    "canonical_markdown": "",
+    "reader_export": ""
+  },
+  "promotion_decision": "hold",
+  "next": [
+    "Comptes de la feitoria",
+    "Créanciers des engenhos"
+  ],
+  "claim_ids": [
+    "PT-C46",
+    "PT-C47",
+    "PT-C48",
+    "PT-C49",
+    "PT-C50",
+    "PT-C51",
+    "PT-C52",
+    "PT-C53",
+    "PT-C54",
+    "PT-C55"
+  ],
+  "scope": "Anvers, Inde, Brésil"
+}
