@@ -1,0 +1,16 @@
+{
+  "id": "PT-C241",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Salazar préside le Conseil de 1932 à 1968.",
+  "claim": "Salazar préside le Conseil de 1932 à 1968.",
+  "bounded_by": "Chronologie nationale.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S202"
+  ]
+}

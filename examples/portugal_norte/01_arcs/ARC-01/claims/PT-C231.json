@@ -1,0 +1,16 @@
+{
+  "id": "PT-C231",
+  "arc": "ARC-01",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La Junte de Galice ordonne le retrait des troupes espagnoles de Porto.",
+  "claim": "La Junte de Galice ordonne le retrait des troupes espagnoles de Porto.",
+  "bounded_by": "Décision régionale.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S198"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C245",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La Constitution de 1933 est soumise à plébiscite.",
+  "claim": "La Constitution de 1933 est soumise à plébiscite.",
+  "bounded_by": "Ne mesure pas le consentement libre.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S205"
+  ]
+}

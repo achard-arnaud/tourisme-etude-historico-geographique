@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "run_id": "PT-R18",
+  "status": "draft",
+  "mode": "research",
+  "project_roots": [
+    "examples/portugal_norte"
+  ],
+  "runtime_context_files": [],
+  "state_before": {
+    "research": "213 fiches, 486 arêtes. 63 candidates dans le lot R17. Aucune promotion.",
+    "canonical_markdown": "",
+    "reader_export": ""
+  },
+  "dispatched_skills": [
+    "dc-atomize-evidence",
+    "dc-review-knowledge-graph"
+  ],
+  "skipped_skills": [],
+  "validations": [],
+  "state_after": {
+    "research": "250 fiches, 557 arêtes. 100 candidates dans le lot cumulé. Aucune promotion.",
+    "canonical_markdown": "",
+    "reader_export": ""
+  },
+  "promotion_decision": "hold",
+  "next": [
+    "04_graph/revue_r18.md"
+  ],
+  "claim_ids": [
+    "PT-C214",
+    "PT-C215",
+    "PT-C216",
+    "PT-C217",
+    "PT-C218",
+    "PT-C219",
+    "PT-C220",
+    "PT-C221",
+    "PT-C222",
+    "PT-C223",
+    "PT-C224",
+    "PT-C225",
+    "PT-C226",
+    "PT-C227",
+    "PT-C228",
+    "PT-C229",
+    "PT-C230",
+    "PT-C231",
+    "PT-C232",
+    "PT-C233",
+    "PT-C234",
+    "PT-C235",
+    "PT-C236",
+    "PT-C237",
+    "PT-C238",
+    "PT-C239",
+    "PT-C240",
+    "PT-C241",
+    "PT-C242",
+    "PT-C243",
+    "PT-C244",
+    "PT-C245",
+    "PT-C246",
+    "PT-C247",
+    "PT-C248",
+    "PT-C249",
+    "PT-C250"
+  ],
+  "scope": "Porto, institutions et chocs, revue cumulée"
+}

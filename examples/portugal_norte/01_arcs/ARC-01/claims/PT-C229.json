@@ -1,0 +1,16 @@
+{
+  "id": "PT-C229",
+  "arc": "ARC-01",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La marine britannique protège le départ de la famille royale vers le Brésil.",
+  "claim": "La marine britannique protège le départ de la famille royale vers le Brésil.",
+  "bounded_by": "Pas de flux commerciaux chiffrés.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S195"
+  ]
+}

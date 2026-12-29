@@ -1,0 +1,16 @@
+{
+  "id": "PT-C230",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La charte autorise l’exportation directe sous droits vers les nations amies, avec exception du bois-brésil.",
+  "claim": "La charte autorise l’exportation directe sous droits vers les nations amies, avec exception du bois-brésil.",
+  "bounded_by": "Notice et non transcription.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S197"
+  ]
+}

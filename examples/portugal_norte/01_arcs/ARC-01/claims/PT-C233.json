@@ -1,0 +1,16 @@
+{
+  "id": "PT-C233",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La Junte de Porto proclame le gouvernement français aboli le 19 juin.",
+  "claim": "La Junte de Porto proclame le gouvernement français aboli le 19 juin.",
+  "bounded_by": "Proclamation sans preuve de contrôle national.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S199"
+  ]
+}

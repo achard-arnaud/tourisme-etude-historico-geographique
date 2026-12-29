@@ -1,0 +1,16 @@
+{
+  "id": "PT-C223",
+  "arc": "ARC-02",
+  "hil": "HIL-05",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "L’étude relève des continuités linguistiques des deux côtés de la frontière.",
+  "claim": "L’étude relève des continuités linguistiques des deux côtés de la frontière.",
+  "bounded_by": "Aucune identité complète des normes.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S191"
+  ]
+}

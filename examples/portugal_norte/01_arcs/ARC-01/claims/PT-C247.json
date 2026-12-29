@@ -1,0 +1,16 @@
+{
+  "id": "PT-C247",
+  "arc": "ARC-01",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Les Alliés obtiennent l’usage de Lajes en cours de guerre.",
+  "claim": "Les Alliés obtiennent l’usage de Lajes en cours de guerre.",
+  "bounded_by": "Conditions à examiner dans les accords.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S207"
+  ]
+}

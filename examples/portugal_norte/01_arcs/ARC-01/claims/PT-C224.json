@@ -1,0 +1,16 @@
+{
+  "id": "PT-C224",
+  "arc": "ARC-01",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La Castille prend directement en charge la seconde phase de conquête des Canaries.",
+  "claim": "La Castille prend directement en charge la seconde phase de conquête des Canaries.",
+  "bounded_by": "Ne pas rétroprojeter sur les seigneuries.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S192"
+  ]
+}

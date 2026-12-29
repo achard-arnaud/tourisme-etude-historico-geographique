@@ -1,0 +1,16 @@
+{
+  "id": "PT-C238",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le Parlement souligne les pertes des intermédiaires surtout lisboètes.",
+  "claim": "Le Parlement souligne les pertes des intermédiaires surtout lisboètes.",
+  "bounded_by": "Ne mesure pas Porto.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S57"
+  ]
+}

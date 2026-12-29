@@ -1,0 +1,16 @@
+{
+  "id": "PT-C242",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Caetano succède à Salazar jusqu’en 1974.",
+  "claim": "Caetano succède à Salazar jusqu’en 1974.",
+  "bounded_by": "Distinguer dirigeant et régime.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S202"
+  ]
+}

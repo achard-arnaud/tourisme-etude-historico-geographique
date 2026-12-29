@@ -1,0 +1,16 @@
+{
+  "id": "PT-C221",
+  "arc": "ARC-02",
+  "hil": "HIL-05",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le centre de prestige culturel portugais se déplace vers Coimbra et Lisbonne.",
+  "claim": "Le centre de prestige culturel portugais se déplace vers Coimbra et Lisbonne.",
+  "bounded_by": "Processus de longue durée.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S189"
+  ]
+}

@@ -41,7 +41,9 @@
     "scope": "Le départ de la cour accompagne la première invasion française en 1807. Le mouvement libéral débute à Porto le 24 août 1820.",
     "limitations": "Séquence, sans déterminisme.",
     "claims_supported": [
-      "PT-C58"
+      "PT-C58",
+      "PT-C237",
+      "PT-C239"
     ]
   },
   {
@@ -56,7 +58,8 @@
     "scope": "La suppression de l’exclusivité et le traité britannique pénalisent les négociants portugais, notamment lisboètes.",
     "limitations": "Ne pas attribuer toute la baisse aux tarifs ni la transposer à Porto.",
     "claims_supported": [
-      "PT-C59"
+      "PT-C59",
+      "PT-C238"
     ]
   },
   {

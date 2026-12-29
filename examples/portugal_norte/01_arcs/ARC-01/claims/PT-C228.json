@@ -1,0 +1,16 @@
+{
+  "id": "PT-C228",
+  "arc": "ARC-01",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Des forces françaises et espagnoles envahissent le Portugal en 1807.",
+  "claim": "Des forces françaises et espagnoles envahissent le Portugal en 1807.",
+  "bounded_by": "Avant le retournement.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S196"
+  ]
+}

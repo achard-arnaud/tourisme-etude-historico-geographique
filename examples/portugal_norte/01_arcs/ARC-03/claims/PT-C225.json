@@ -1,0 +1,16 @@
+{
+  "id": "PT-C225",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Les marchés du pastel açorien incluent Angleterre et Flandres.",
+  "claim": "Les marchés du pastel açorien incluent Angleterre et Flandres.",
+  "bounded_by": "Volumes inconnus.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S193"
+  ]
+}

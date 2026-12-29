@@ -1,0 +1,16 @@
+{
+  "id": "PT-C220",
+  "arc": "ARC-02",
+  "hil": "HIL-05",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Les cantigas témoignent d’une tradition littéraire galaïco-portugaise partagée.",
+  "claim": "Les cantigas témoignent d’une tradition littéraire galaïco-portugaise partagée.",
+  "bounded_by": "Registre littéraire.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S188"
+  ]
+}

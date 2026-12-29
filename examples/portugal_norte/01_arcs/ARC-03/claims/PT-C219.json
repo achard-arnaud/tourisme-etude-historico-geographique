@@ -1,0 +1,16 @@
+{
+  "id": "PT-C219",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "L’IVDP date la création de la Compagnie du Haut-Douro de 1756.",
+  "claim": "L’IVDP date la création de la Compagnie du Haut-Douro de 1756.",
+  "bounded_by": "Ne pas confondre avec la délimitation.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S187"
+  ]
+}

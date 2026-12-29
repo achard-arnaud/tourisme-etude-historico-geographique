@@ -1,0 +1,16 @@
+{
+  "id": "PT-C216",
+  "arc": "ARC-02",
+  "hil": "HIL-05",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le chantier de l’église des Clérigos commence en 1732 sous Nasoni.",
+  "claim": "Le chantier de l’église des Clérigos commence en 1732 sous Nasoni.",
+  "bounded_by": "Église distincte de la tour.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S184"
+  ]
+}
