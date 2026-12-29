@@ -1,0 +1,20 @@
+{
+  "id": "PT-B1",
+  "from_claim": "PT-C03",
+  "to_claim": "PT-C04",
+  "source_ids": [
+    "PT-S03",
+    "PT-S04"
+  ],
+  "result": "U",
+  "comparative": false,
+  "home_claim": "PT-C03",
+  "comparator_claim": "PT-C04",
+  "bounded_by": "Guerres, fiscalité et choix des élites",
+  "transmission_channel": "Réemploi des institutions du royaume pour légitimer une nouvelle dynastie",
+  "time_lag": "1581–1641",
+  "scale": "Z1–Z3",
+  "confounders": "Guerres, fiscalité et choix des élites",
+  "transportability": "à tester",
+  "integration_action": "Garder en question ouverte avant corroboration"
+}

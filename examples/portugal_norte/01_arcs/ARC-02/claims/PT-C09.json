@@ -1,0 +1,15 @@
+{
+  "id": "PT-C09",
+  "arc": "ARC-02",
+  "hil": "HIL-07",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S09"
+  ],
+  "statement": "Le manuscrit présenté est une copie du journal du premier voyage de Gama aux Indes.",
+  "bounded_by": "Attribution incertaine. Ne documente pas à lui seul la cannelle de Ceylan.",
+  "run": "PT-R03"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "PT-C24",
+  "arc": "ARC-02",
+  "hil": "HIL-06",
+  "zoom": "Z0",
+  "type": "source_fact",
+  "confidence": "B",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S24"
+  ],
+  "statement": "La frise distingue édit en 1496, baptêmes en 1497, massacre en 1506, législation en 1507 et Inquisition en 1536.",
+  "bounded_by": "Comparer les actes et leur application. Recouvrement avec photo 7.",
+  "run": "PT-R02"
+}

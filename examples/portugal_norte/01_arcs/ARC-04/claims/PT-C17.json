@@ -1,0 +1,15 @@
+{
+  "id": "PT-C17",
+  "arc": "ARC-04",
+  "hil": "HIL-08",
+  "zoom": "Z0",
+  "type": "source_fact",
+  "confidence": "B",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S17"
+  ],
+  "statement": "Le centre crédite les chercheurs de plusieurs disciplines.",
+  "bounded_by": "Historiographie muséale",
+  "run": "PT-R02"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "PT-C08",
+  "arc": "ARC-04",
+  "hil": "HIL-03",
+  "zoom": "Z2",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S08"
+  ],
+  "statement": "Le livre signalé recense des sorties de navires à Viana.",
+  "bounded_by": "Port témoin distinct de Porto. Relever destination et cargaison si disponibles.",
+  "run": "PT-R02"
+}

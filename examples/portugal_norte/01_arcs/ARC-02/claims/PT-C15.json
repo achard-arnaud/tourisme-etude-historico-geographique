@@ -1,0 +1,15 @@
+{
+  "id": "PT-C15",
+  "arc": "ARC-02",
+  "hil": "HIL-05",
+  "zoom": "Z0",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S15"
+  ],
+  "statement": "La synagogue de Tolède est cédée à Calatrava après l’expulsion.",
+  "bounded_by": "Ne pas identifier avec la maison hébraïque visitée.",
+  "run": "PT-R02"
+}

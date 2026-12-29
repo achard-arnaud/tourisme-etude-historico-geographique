@@ -1,0 +1,20 @@
+{
+  "id": "PT-B3",
+  "from_claim": "PT-C06",
+  "to_claim": "PT-C07",
+  "source_ids": [
+    "PT-S06",
+    "PT-S07"
+  ],
+  "result": "U",
+  "comparative": true,
+  "home_claim": "PT-C06",
+  "comparator_claim": "PT-C07",
+  "bounded_by": "Écart de date et nature juridique",
+  "transmission_channel": "Comparer les droits de passage pastoraux",
+  "time_lag": "inventaire contemporain face à 1525",
+  "scale": "Z1–Z3",
+  "confounders": "Écart de date et nature juridique",
+  "transportability": "à tester",
+  "integration_action": "Garder en question ouverte avant corroboration"
+}

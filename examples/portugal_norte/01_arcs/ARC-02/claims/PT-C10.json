@@ -1,0 +1,15 @@
+{
+  "id": "PT-C10",
+  "arc": "ARC-02",
+  "hil": "HIL-05",
+  "zoom": "Z1",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S10"
+  ],
+  "statement": "À Lisbonne, les violences de Pâques frappent surtout les nouveaux-chrétiens.",
+  "bounded_by": "Distinguer massacre et création ultérieure du tribunal.",
+  "run": "PT-R03"
+}

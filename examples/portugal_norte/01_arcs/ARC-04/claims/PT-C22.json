@@ -1,0 +1,15 @@
+{
+  "id": "PT-C22",
+  "arc": "ARC-04",
+  "hil": "HIL-05",
+  "zoom": "Z0",
+  "type": "source_fact",
+  "confidence": "B",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S22"
+  ],
+  "statement": "L’exposition associe résistance clandestine et diaspora marchande.",
+  "bounded_by": "Hypothèse à tester famille par famille.",
+  "run": "PT-R02"
+}

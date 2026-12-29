@@ -1,0 +1,15 @@
+{
+  "id": "PT-C03",
+  "arc": "ARC-03",
+  "hil": "HIL-01",
+  "zoom": "Z3",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S03"
+  ],
+  "statement": "Les engagements de Tomar réservent des charges aux Portugais et prévoient un conseil du Portugal.",
+  "bounded_by": "Confronter au texte juré et aux nominations effectives.",
+  "run": "PT-R01"
+}

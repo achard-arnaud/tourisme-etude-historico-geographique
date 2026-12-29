@@ -1,0 +1,15 @@
+{
+  "id": "PT-C02",
+  "arc": "ARC-01",
+  "hil": "HIL-06",
+  "zoom": "Z3",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S02"
+  ],
+  "statement": "Le traité de Windsor est scellé le 9 mai.",
+  "bounded_by": "Distinguer alliance diplomatique et clauses commerciales de Methuen en 1703.",
+  "run": "PT-R01"
+}

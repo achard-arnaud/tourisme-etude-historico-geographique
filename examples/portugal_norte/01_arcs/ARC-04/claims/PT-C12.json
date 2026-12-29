@@ -1,0 +1,15 @@
+{
+  "id": "PT-C12",
+  "arc": "ARC-04",
+  "hil": "HIL-01",
+  "zoom": "Z3",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S12"
+  ],
+  "statement": "La notice du décret du 5 juin signale la création de la commission de régulation du commerce de la morue.",
+  "bounded_by": "Notice juridique. Confronter au décret et aux tonnages débarqués et importés.",
+  "run": "PT-R04"
+}

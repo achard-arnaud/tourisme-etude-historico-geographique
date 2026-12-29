@@ -1,0 +1,15 @@
+{
+  "id": "PT-C13",
+  "arc": "ARC-04",
+  "hil": "HIL-04",
+  "zoom": "Z3",
+  "type": "source_fact",
+  "confidence": "B",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S13"
+  ],
+  "statement": "Les immigrés nés au Portugal en France métropolitaine passent de 282 000 à 655 000.",
+  "bounded_by": "Stocks en milliers, ni flux ni motifs individuels.",
+  "run": "PT-R04"
+}

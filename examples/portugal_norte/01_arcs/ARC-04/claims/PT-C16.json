@@ -1,0 +1,15 @@
+{
+  "id": "PT-C16",
+  "arc": "ARC-04",
+  "hil": "HIL-02",
+  "zoom": "Z1",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S16"
+  ],
+  "statement": "Le guide décrit le partage des fours et moulins et le parler rionorês.",
+  "bounded_by": "Vérifier pratiques actuelles et distinguer frontière et pont.",
+  "run": "PT-R02"
+}

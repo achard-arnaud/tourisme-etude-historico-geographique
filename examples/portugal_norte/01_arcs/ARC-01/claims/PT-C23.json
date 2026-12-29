@@ -1,0 +1,15 @@
+{
+  "id": "PT-C23",
+  "arc": "ARC-01",
+  "hil": "HIL-05",
+  "zoom": "Z0",
+  "type": "source_fact",
+  "confidence": "B",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S23"
+  ],
+  "statement": "La frise attribue au foral de Bragança de 1187 une mention des Juifs.",
+  "bounded_by": "Contrôler clause et copie. Une mention juridique ne dénombre pas les résidents.",
+  "run": "PT-R02"
+}

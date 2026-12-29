@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "run_id": "PT-R02",
+  "status": "draft",
+  "mode": "research",
+  "project_roots": [
+    "examples/portugal_norte"
+  ],
+  "runtime_context_files": [],
+  "state_before": {
+    "research": "",
+    "canonical_markdown": "",
+    "reader_export": ""
+  },
+  "dispatched_skills": [],
+  "skipped_skills": [],
+  "validations": [],
+  "state_after": {
+    "research": "Première collecte achevée, corroboration ouverte",
+    "canonical_markdown": "",
+    "reader_export": ""
+  },
+  "promotion_decision": "hold",
+  "next": [
+    "Lire le foral et les folios de Coimbra."
+  ],
+  "scope": "Nord et comparateurs ibériques",
+  "claim_ids": [
+    "PT-C05",
+    "PT-C06",
+    "PT-C07",
+    "PT-C08",
+    "PT-C14",
+    "PT-C15",
+    "PT-C16",
+    "PT-C17",
+    "PT-C18",
+    "PT-C19",
+    "PT-C20",
+    "PT-C21",
+    "PT-C22",
+    "PT-C23",
+    "PT-C24"
+  ]
+}

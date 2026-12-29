@@ -1,0 +1,15 @@
+{
+  "id": "PT-C07",
+  "arc": "ARC-02",
+  "hil": "HIL-03",
+  "zoom": "Z3",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S07"
+  ],
+  "statement": "Charles Ier confirme le 9 novembre un privilège de protection des bergers et troupeaux de la Mesta.",
+  "bounded_by": "Le privilège ne décrit ni la route des ballots ni les volumes exportés.",
+  "run": "PT-R02"
+}

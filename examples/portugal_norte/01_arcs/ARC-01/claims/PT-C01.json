@@ -1,0 +1,15 @@
+{
+  "id": "PT-C01",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "zoom": "Z3",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S01"
+  ],
+  "statement": "La prise de contrôle du comté ouvre une politique d’autonomie.",
+  "bounded_by": "Recouper avec la bulle Manifestis probatum de 1179.",
+  "run": "PT-R01"
+}

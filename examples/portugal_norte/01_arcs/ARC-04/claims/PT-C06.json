@@ -1,0 +1,15 @@
+{
+  "id": "PT-C06",
+  "arc": "ARC-04",
+  "hil": "HIL-02",
+  "zoom": "Z2",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S06"
+  ],
+  "statement": "L’inventaire inclut les territoires de Manteigas et Seia.",
+  "bounded_by": "Comparateur du Centre portugais, ne prouve aucune institution commune avec la Mesta.",
+  "run": "PT-R02"
+}

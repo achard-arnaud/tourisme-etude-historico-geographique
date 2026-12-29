@@ -1,0 +1,15 @@
+{
+  "id": "PT-C05",
+  "arc": "ARC-03",
+  "hil": "HIL-06",
+  "zoom": "Z1",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S05"
+  ],
+  "statement": "La notice identifie un boutiquier de Bragance, fils de marchand, condamné le 18 novembre avec bannissement de trois ans hors du royaume.",
+  "bounded_by": "Accusation de judaïsme, croyance et destination réelle non établies. Vérifier les folios des dossiers 1586 et 1586-1.",
+  "run": "PT-R02"
+}
