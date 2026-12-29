@@ -1,0 +1,16 @@
+{
+  "id": "PT-C201",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le musée décrit le transfert de la pêche du doris au voilier.",
+  "claim": "Le musée décrit le transfert de la pêche du doris au voilier.",
+  "bounded_by": "Description technique, pas de rendement.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S11"
+  ]
+}

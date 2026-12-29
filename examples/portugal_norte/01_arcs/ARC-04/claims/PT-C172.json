@@ -1,0 +1,16 @@
+{
+  "id": "PT-C172",
+  "arc": "ARC-04",
+  "hil": "HIL-07",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "PARES date la confirmation du privilège de la Mesta du 9 novembre 1525.",
+  "claim": "PARES date la confirmation du privilège de la Mesta du 9 novembre 1525.",
+  "bounded_by": "Description archivistique sans trajet.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S07"
+  ]
+}

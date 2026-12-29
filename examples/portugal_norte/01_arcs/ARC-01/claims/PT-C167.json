@@ -1,0 +1,16 @@
+{
+  "id": "PT-C167",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le témoin décrit la perte du pâturage collectif en cas de refus de payer.",
+  "claim": "Le témoin décrit la perte du pâturage collectif en cas de refus de payer.",
+  "bounded_by": "Témoignage daté, pratique médiévale inconnue.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S77"
+  ]
+}

@@ -70,7 +70,8 @@
     "tier": "T2",
     "anchor_role": "corroborating bridge",
     "claims_supported": [
-      "PT-C05"
+      "PT-C05",
+      "PT-C170"
     ],
     "url": "https://digitarq.arquivos.pt/documentDetails/ec10ce7532a244fdb573eade61a83abf"
   },
@@ -100,7 +101,8 @@
     "tier": "T2",
     "anchor_role": "corroborating bridge",
     "claims_supported": [
-      "PT-C07"
+      "PT-C07",
+      "PT-C172"
     ],
     "url": "https://pares.mcu.es/ParesBusquedas20/catalogo/description/6050858/imprimir"
   },
@@ -160,7 +162,9 @@
     "tier": "T2",
     "anchor_role": "corroborating bridge",
     "claims_supported": [
-      "PT-C11"
+      "PT-C11",
+      "PT-C200",
+      "PT-C201"
     ],
     "url": "https://www.musee-fecamp.fr/app/uploads/sites/2/2022/07/Clin-doeil-n%C2%B05-Saint-Pierre-des-Marins.pdf#page=25"
   },

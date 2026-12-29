@@ -1,0 +1,16 @@
+{
+  "id": "PT-C200",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le musée recense 73 départs morutiers en mars 1903.",
+  "claim": "Le musée recense 73 départs morutiers en mars 1903.",
+  "bounded_by": "Navires, pas tonnage ni équipages.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S11"
+  ]
+}

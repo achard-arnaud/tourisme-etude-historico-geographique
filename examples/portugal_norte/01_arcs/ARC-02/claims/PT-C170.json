@@ -1,0 +1,16 @@
+{
+  "id": "PT-C170",
+  "arc": "ARC-02",
+  "hil": "HIL-05",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La notice Carrança signale trois années de bannissement hors du royaume.",
+  "claim": "La notice Carrança signale trois années de bannissement hors du royaume.",
+  "bounded_by": "Notice, pas exécution ni usage du pilori.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S05"
+  ]
+}

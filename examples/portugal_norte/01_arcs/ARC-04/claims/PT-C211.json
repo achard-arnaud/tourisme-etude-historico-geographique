@@ -1,0 +1,16 @@
+{
+  "id": "PT-C211",
+  "arc": "ARC-04",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La cure traditionnelle portugaise prescrit le salage avant séchage.",
+  "claim": "La cure traditionnelle portugaise prescrit le salage avant séchage.",
+  "bounded_by": "Spécialité définie, pas toute la consommation.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S179"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C192",
+  "arc": "ARC-04",
+  "hil": "HIL-07",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La chronologie proposée s’achève en 1279 pour la puissance chola.",
+  "claim": "La chronologie proposée s’achève en 1279 pour la puissance chola.",
+  "bounded_by": "Pas de disparition de toute tradition politique tamoule.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S160"
+  ]
+}

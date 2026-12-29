@@ -1,0 +1,16 @@
+{
+  "id": "PT-C171",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le texte prévoit la réadmission des lainages britanniques au Portugal.",
+  "claim": "Le texte prévoit la réadmission des lainages britanniques au Portugal.",
+  "bounded_by": "Édition anglaise. Ne donne pas les quantités.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S138"
+  ]
+}

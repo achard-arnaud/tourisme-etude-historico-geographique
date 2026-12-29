@@ -16,13 +16,13 @@
   "skipped_skills": [],
   "validations": [],
   "state_after": {
-    "research": "165 fiches dont 43 questions, 399 arêtes. Aucune promotion.",
+    "research": "213 fiches, 486 arêtes. 63 candidates dans le lot R17. Aucune promotion.",
     "canonical_markdown": "",
     "reader_export": ""
   },
   "promotion_decision": "hold",
   "next": [
-    "04_graph/revue_r16.md"
+    "04_graph/revue_r17.md"
   ],
   "runs": [
     "PT-R01",
@@ -34,6 +34,7 @@
     "PT-R07",
     "PT-R08",
     "PT-R09",
-    "PT-R16"
+    "PT-R16",
+    "PT-R17"
   ]
 }

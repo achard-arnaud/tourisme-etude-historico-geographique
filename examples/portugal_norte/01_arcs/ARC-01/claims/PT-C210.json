@@ -1,0 +1,16 @@
+{
+  "id": "PT-C210",
+  "arc": "ARC-01",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La Marine rattache le Creoula et le Santa Maria Manuela à la flotte blanche de Terre-Neuve.",
+  "claim": "La Marine rattache le Creoula et le Santa Maria Manuela à la flotte blanche de Terre-Neuve.",
+  "bounded_by": "Deux navires, aucune estimation de tonnage.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S178"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C188",
+  "arc": "ARC-04",
+  "hil": "HIL-07",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Pyrard décrit les caraques comme bâtiments du service régulier.",
+  "claim": "Pyrard décrit les caraques comme bâtiments du service régulier.",
+  "bounded_by": "Témoignage situé, pas une statistique exhaustive.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S157"
+  ]
+}

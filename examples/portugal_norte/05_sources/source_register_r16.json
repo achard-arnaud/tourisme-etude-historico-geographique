@@ -103,19 +103,21 @@
   },
   {
     "id": "PT-S77",
-    "title": "www.cp.pt • Rio de Onor • Justice communautaire",
+    "title": "Boletim CP 257 • justice de Rio de Onor",
     "url": "https://www.cp.pt/info/documents/d/cp/boletim-257-1950?download=true#page=16",
     "date": "2026-12-29 (inventaire)",
-    "tier": "T3",
-    "anchor_role": "lead",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
     "provenance": "index_cache",
     "author_or_institution": "www.cp.pt",
     "scope": "Piste ou extrait repris de PT-R11-justice-pluralisme.md",
-    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "limitations": "Témoignage daté, pratique médiévale inconnue.",
     "claims_supported": [
-      "PT-C83"
+      "PT-C83",
+      "PT-C167"
     ],
-    "questions": []
+    "questions": [],
+    "review_r17": "Extrait localisé dans le paquet. Seul cet extrait est qualifié."
   },
   {
     "id": "PT-S78",
@@ -449,35 +451,37 @@
   },
   {
     "id": "PT-S98",
-    "title": "turismo.azores.gov.pt • Açores • Navigation",
+    "title": "Gouvernement des Açores • São Miguel",
     "url": "https://turismo.azores.gov.pt/sao-miguel/",
     "date": "2026-12-29 (inventaire)",
-    "tier": "T3",
-    "anchor_role": "lead",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
     "provenance": "index_cache",
     "author_or_institution": "turismo.azores.gov.pt",
     "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
-    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "limitations": "Notice de la charte, pas effectif.",
     "claims_supported": [
       "PT-C109"
     ],
-    "questions": []
+    "questions": [],
+    "review_r17": "Extrait localisé dans le paquet. Seul cet extrait est qualifié."
   },
   {
     "id": "PT-S99",
-    "title": "www.cambridge.org • Canaries • Frontière ibérique",
+    "title": "Disney • Atlantic Islands and Fisheries",
     "url": "https://www.cambridge.org/core/books/abs/history-of-portugal-and-the-portuguese-empire/atlantic-islands-and-fisheries/14C4DA41C697DD1EF23A4090D8F27F33",
     "date": "2026-12-29 (inventaire)",
-    "tier": "T3",
-    "anchor_role": "lead",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
     "provenance": "index_cache",
     "author_or_institution": "www.cambridge.org",
     "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
-    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "limitations": "Ne pas confondre résistance locale et partage diplomatique.",
     "claims_supported": [
       "PT-C110"
     ],
-    "questions": []
+    "questions": [],
+    "review_r17": "Extrait localisé dans le paquet. Seul cet extrait est qualifié."
   },
   {
     "id": "PT-S100",
@@ -561,19 +565,20 @@
   },
   {
     "id": "PT-S105",
-    "title": "avalon.law.yale.edu • Canaries • Guinée",
+    "title": "Alcáçovas • édition Avalon",
     "url": "https://avalon.law.yale.edu/15th_century/sppo01.asp",
     "date": "2026-12-29 (inventaire)",
-    "tier": "T3",
-    "anchor_role": "lead",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
     "provenance": "index_cache",
     "author_or_institution": "avalon.law.yale.edu",
     "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
-    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "limitations": "Ne prouve pas la conquête effective des îles.",
     "claims_supported": [
       "PT-C113"
     ],
-    "questions": []
+    "questions": [],
+    "review_r17": "Extrait localisé dans le paquet. Seul cet extrait est qualifié."
   },
   {
     "id": "PT-S106",

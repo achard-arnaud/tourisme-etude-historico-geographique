@@ -7,7 +7,8 @@
   "confidence": "B",
   "causal_role": "context",
   "source_ids": [
-    "PT-S25"
+    "PT-S25",
+    "PT-S141"
   ],
   "statement": "À Freixo en 1517, la clause prévoit 300 reais par drap sur huit draps même sans entrée effective.",
   "bounded_by": "Dízima et sisa citées ensemble. 2 400 reais théoriques sans ventilation ni preuve de paiement.",

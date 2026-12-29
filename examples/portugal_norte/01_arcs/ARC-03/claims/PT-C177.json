@@ -1,0 +1,16 @@
+{
+  "id": "PT-C177",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La déception minière de Cambambe en 1605 concerne l’argent.",
+  "claim": "La déception minière de Cambambe en 1605 concerne l’argent.",
+  "bounded_by": "Ne démontre aucune absence générale d’or en Angola.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S146"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C190",
+  "arc": "ARC-01",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La Marine date le départ de l’Armada de Lisbonne du 27 mai 1588.",
+  "claim": "La Marine date le départ de l’Armada de Lisbonne du 27 mai 1588.",
+  "bounded_by": "Départ distinct de la campagne en Manche.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S158"
+  ]
+}

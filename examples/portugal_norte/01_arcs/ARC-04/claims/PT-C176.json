@@ -1,0 +1,16 @@
+{
+  "id": "PT-C176",
+  "arc": "ARC-04",
+  "hil": "HIL-07",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Wilks attribue aux Wangara une position dominante avant l’entrée portugaise dans le commerce akan.",
+  "claim": "Wilks attribue aux Wangara une position dominante avant l’entrée portugaise dans le commerce akan.",
+  "bounded_by": "Modèle historiographique, ne pas confondre Bouré et régions akan.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S145"
+  ]
+}

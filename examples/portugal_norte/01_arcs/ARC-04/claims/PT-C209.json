@@ -1,0 +1,16 @@
+{
+  "id": "PT-C209",
+  "arc": "ARC-04",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "JPN visite deux commerces de morue à Porto avant Noël 2024.",
+  "claim": "JPN visite deux commerces de morue à Porto avant Noël 2024.",
+  "bounded_by": "Observation locale, aucun volume national.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S176"
+  ]
+}

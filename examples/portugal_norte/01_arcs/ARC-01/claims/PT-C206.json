@@ -1,0 +1,16 @@
+{
+  "id": "PT-C206",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le plafond passe à 38 000 tonnes pour 2025–2026.",
+  "claim": "Le plafond passe à 38 000 tonnes pour 2025–2026.",
+  "bounded_by": "Vérifier le périmètre des allocations étrangères séparément.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S173"
+  ]
+}

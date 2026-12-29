@@ -1,0 +1,16 @@
+{
+  "id": "PT-C193",
+  "arc": "ARC-01",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La notice attribue la conquête aux Portugais aidés par Timayya contre Bijapur.",
+  "claim": "La notice attribue la conquête aux Portugais aidés par Timayya contre Bijapur.",
+  "bounded_by": "Ne prouve aucun ordre de Vijayanagara.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S161"
+  ]
+}
