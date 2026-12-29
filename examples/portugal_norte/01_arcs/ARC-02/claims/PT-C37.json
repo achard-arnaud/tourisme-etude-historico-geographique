@@ -1,0 +1,15 @@
+{
+  "id": "PT-C37",
+  "arc": "ARC-02",
+  "hil": "HIL-05",
+  "zoom": "Z1",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S35"
+  ],
+  "statement": "Des arrivées directes du Portugal sont signalées dès les années 1520 malgré la prohibition du judaïsme.",
+  "bounded_by": "Ne pas généraliser à 1657.",
+  "run": "PT-R06"
+}

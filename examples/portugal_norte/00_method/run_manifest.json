@@ -16,7 +16,7 @@
   "skipped_skills": [],
   "validations": [],
   "state_after": {
-    "research": "34 assertions documentaires. PT-R05 distingue engagement, droits et ferme.",
+    "research": "41 assertions documentaires. PT-R06 compare accueil, commerce et culte.",
     "canonical_markdown": "",
     "reader_export": ""
   },
@@ -29,6 +29,7 @@
     "PT-R02",
     "PT-R03",
     "PT-R04",
-    "PT-R05"
+    "PT-R05",
+    "PT-R06"
   ]
 }
