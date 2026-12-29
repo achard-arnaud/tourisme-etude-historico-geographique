@@ -1,0 +1,15 @@
+{
+  "id": "PT-C42",
+  "arc": "ARC-02",
+  "hil": "HIL-03",
+  "zoom": "Z1",
+  "type": "source_fact",
+  "confidence": "B",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S40"
+  ],
+  "statement": "Les auteurs décrivent un report de Bordeaux vers Lisbonne. Dans les comptes étudiés, le Portugal représente 18 % du vin et 71 % du sucre importés à Bristol.",
+  "bounded_by": "Échantillon portuaire discontinu après Castillon, sans estimation du gain imputable à la bataille.",
+  "run": "PT-R07"
+}

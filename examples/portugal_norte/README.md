@@ -18,3 +18,5 @@ Chaque HIL traverse les périodes. Les arcs regroupent les observations selon le
 [Les dix contrôles et les conversations](08_questions/croisements_r05.md) · [Dix assertions vérifiées sur études et catalogues](05_sources/fiscalite.md). Les relations de ce lot sont descriptives. Elles ne constituent pas une chaîne causale.
 
 [PT-R06 • Lille, Anvers et Amsterdam](05_sources/flandres.md) — six photos, sept assertions et limites de la comparaison.
+
+[PT-R07 • Castillon, Lisbonne et le Douro](05_sources/castillon.md)

@@ -1,0 +1,15 @@
+{
+  "id": "PT-C43",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "zoom": "Z3",
+  "type": "source_fact",
+  "confidence": "B",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S41"
+  ],
+  "statement": "Parts en volume des importations, dans cet ordre : 61 %, 33 %, 1 % en 1677 et 16 %, 26 %, 37 % en 1713.",
+  "bounded_by": "Autres origines omises. Deux coupes ne suffisent pas à isoler l’effet du traité.",
+  "run": "PT-R07"
+}
