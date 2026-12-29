@@ -1,0 +1,16 @@
+{
+  "id": "PT-C38",
+  "arc": "ARC-02",
+  "hil": "HIL-06",
+  "zoom": "Z1",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S36"
+  ],
+  "statement": "Après la capitulation, le délai de conversion ou départ atteint quatre ans à Anvers.",
+  "bounded_by": "Les motifs de départ peuvent aussi être économiques.",
+  "run": "PT-R06",
+  "claim": "Après la capitulation, le délai de conversion ou départ atteint quatre ans à Anvers."
+}

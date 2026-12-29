@@ -1,0 +1,16 @@
+{
+  "id": "PT-C32",
+  "arc": "ARC-02",
+  "hil": "HIL-03",
+  "zoom": "Z3",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S30"
+  ],
+  "statement": "Une étude mathématique date de 1519 son manuel en portugais.",
+  "bounded_by": "Diffusion parmi les marchands de Bragance inconnue.",
+  "run": "PT-R05",
+  "claim": "Une étude mathématique date de 1519 son manuel en portugais."
+}

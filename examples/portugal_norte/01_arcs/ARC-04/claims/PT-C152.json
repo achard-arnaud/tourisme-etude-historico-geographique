@@ -1,0 +1,15 @@
+{
+  "id": "PT-C152",
+  "arc": "ARC-04",
+  "hil": "HIL-07",
+  "zoom": "Z4",
+  "type": "question",
+  "confidence": "U",
+  "causal_role": "none",
+  "source_ids": [],
+  "statement": "La rupture de Castillon en 1453 a-t-elle déplacé durablement la demande anglaise vers Porto ?",
+  "claim": "La rupture de Castillon en 1453 a-t-elle déplacé durablement la demande anglaise vers Porto ?",
+  "bounded_by": "Comparer Bristol et Londres avant les guerres commerciales et Methuen.",
+  "run": "PT-R16",
+  "input_note": "04_graph/revue_r16.md"
+}

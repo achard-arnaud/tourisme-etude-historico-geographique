@@ -1,0 +1,15 @@
+{
+  "id": "PT-C157",
+  "arc": "ARC-04",
+  "hil": "HIL-04",
+  "zoom": "Z4",
+  "type": "question",
+  "confidence": "U",
+  "causal_role": "none",
+  "source_ids": [],
+  "statement": "Raba, Costa Vila Real, Lopes Medina et Lopes Pereira transfèrent-ils des capitaux vers Bordeaux, Londres ou Vienne ?",
+  "claim": "Raba, Costa Vila Real, Lopes Medina et Lopes Pereira transfèrent-ils des capitaux vers Bordeaux, Londres ou Vienne ?",
+  "bounded_by": "Distinguer branches, testaments, contrats de tabac et légendes familiales.",
+  "run": "PT-R16",
+  "input_note": "04_graph/revue_r16.md"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C20",
+  "arc": "ARC-04",
+  "hil": "HIL-08",
+  "zoom": "Z0",
+  "type": "source_fact",
+  "confidence": "B",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S20"
+  ],
+  "statement": "Hommage de Moniz à Baçal attribué aux Memórias da Academia das Ciências de Lisboa, 1947.",
+  "bounded_by": "Éloge et non validation indépendante.",
+  "run": "PT-R02",
+  "claim": "Hommage de Moniz à Baçal attribué aux Memórias da Academia das Ciências de Lisboa, 1947."
+}

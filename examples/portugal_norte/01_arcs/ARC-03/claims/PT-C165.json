@@ -1,0 +1,15 @@
+{
+  "id": "PT-C165",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "zoom": "Z4",
+  "type": "question",
+  "confidence": "U",
+  "causal_role": "none",
+  "source_ids": [],
+  "statement": "Quel rattrapage attribuer à la CEE en 1986 puis aux politiques après 2015 ?",
+  "claim": "Quel rattrapage attribuer à la CEE en 1986 puis aux politiques après 2015 ?",
+  "bounded_by": "Comparer la tendance depuis 1960, fonds européens, dette et choc de 2008.",
+  "run": "PT-R16",
+  "input_note": "04_graph/revue_r16.md"
+}

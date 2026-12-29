@@ -1,0 +1,18 @@
+{
+  "id": "PT-C142",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "zoom": "Z4",
+  "type": "question",
+  "confidence": "U",
+  "causal_role": "none",
+  "source_ids": [],
+  "statement": "Quel indicateur sous-tend les 8 % de chômage cités pour 2020 ?",
+  "bounded_by": "Distinguer prévision, mois et année et vérifier le panier de coût de vie",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R15-arte.md",
+  "claim": "Quel indicateur sous-tend les 8 % de chômage cités pour 2020 ?",
+  "lead_source_ids": [
+    "PT-S128"
+  ]
+}

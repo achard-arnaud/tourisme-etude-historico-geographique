@@ -1,0 +1,19 @@
+{
+  "id": "PT-C77",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "zoom": "Z1",
+  "type": "question",
+  "confidence": "U",
+  "causal_role": "none",
+  "source_ids": [],
+  "statement": "Comment la charte attribuée à 1284 et la réforme de 1836 ont-elles modifié le pouvoir local ?",
+  "bounded_by": "Vérifier texte et périmètre",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R10-portail-braganca.md",
+  "claim": "Comment la charte attribuée à 1284 et la réforme de 1836 ont-elles modifié le pouvoir local ?",
+  "lead_source_ids": [
+    "PT-S73",
+    "PT-S74"
+  ]
+}

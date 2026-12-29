@@ -1,0 +1,16 @@
+{
+  "id": "PT-C50",
+  "arc": "ARC-04",
+  "hil": "HIL-04",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S48"
+  ],
+  "statement": "La traite alimentant le Brésil suit largement un circuit bilatéral du Sud atlantique.",
+  "bounded_by": "Le port de départ ne détermine pas le contrôle du crédit.",
+  "run": "PT-R08",
+  "claim": "La traite alimentant le Brésil suit largement un circuit bilatéral du Sud atlantique."
+}

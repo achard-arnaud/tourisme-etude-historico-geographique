@@ -1,0 +1,16 @@
+{
+  "id": "PT-C11",
+  "arc": "ARC-04",
+  "hil": "HIL-03",
+  "zoom": "Z1",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S11"
+  ],
+  "statement": "Le musée reproduit un trois-mâts terre-neuvier de Fécamp.",
+  "bounded_by": "Identifier rôle d’équipage et année avant comparaison des rendements.",
+  "run": "PT-R04",
+  "claim": "Le musée reproduit un trois-mâts terre-neuvier de Fécamp."
+}

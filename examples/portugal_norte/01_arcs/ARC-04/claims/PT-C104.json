@@ -1,0 +1,17 @@
+{
+  "id": "PT-C104",
+  "arc": "ARC-04",
+  "hil": "HIL-07",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S93"
+  ],
+  "statement": "Une expédition royale vise les Canaries en 1341.",
+  "bounded_by": "Projet antérieur à 1369",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R14-atlantique.md",
+  "claim": "Une expédition royale vise les Canaries en 1341."
+}

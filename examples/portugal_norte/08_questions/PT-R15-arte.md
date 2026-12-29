@@ -1,0 +1,18 @@
+# PT-R15 • Quand le commerce enrichit et que la rente fragilise
+29 décembre 2026 • Comparaison hors graphe validé. [Fiche ARTE Campus](https://campus.arte.tv/program/le-dessous-des-cartes-portugal-petit-pays-devenu-grand-) et [vidéo signalée](https://www.youtube.com/watch?v=Uf-VXc26ZO0). Minutages et propositions issus du résumé fourni, sans vérification audiovisuelle. L’émission documente une interprétation en 2020. Les contrôles postérieurs sont datés séparément.
+
+## 01:22–04:12 • Frontière et mer
+[PT-R14](PT-R14-atlantique.md) distingue fin de la conquête de l’Algarve, traités de frontière et choix commerciaux. La mutualisation maritime de 1293 précède Alcañices en 1297. L’étroitesse territoriale ne suffit à expliquer ni la date ni le financement de l’expansion.
+
+## 05:21–05:59 • Trois expériences différentes
+- [Costa, Palma et Reis, The Great Escape?, résumé](https://files.core.ac.uk/download/pdf/29404862.pdf#page=2). Au sommet du cycle colonial, retirer les liens économiques impériaux ferait perdre environ un cinquième du revenu par tête selon cette modélisation. Ce résultat porte sur la métropole et ignore le bilan humain pour les populations asservies et colonisées.
+- [The Cross of Gold, Journal of Economic History, 2025](https://www.cambridge.org/core/journals/journal-of-economic-history/article/cross-of-gold-brazilian-treasure-and-the-decline-of-portugal/B98AA5BDD404B56014FAAAD1861DC427). Par contrôle synthétique, estimation d’un PIB par habitant en 1800 inférieur de 40 % au scénario sans or brésilien. Le chiffre ne mesure pas une chute observée du PIB. Retirer l’or laisse subsister d’autres échanges. Aucune soustraction des deux résultats n’est valide.
+- [PT-R09](../01_arcs/periodisation.md). L’ouverture brésilienne de 1808 affecte la fonction de redistribution avant l’indépendance. La divergence estimée pour 1800 précède les invasions. Distinguer affaiblissement productif et perte d’intermédiation. [Parlement portugais](https://www.parlamento.pt/Parlamento/Paginas/Ultimato-britanico.aspx) pour le projet territorial africain et l’ultimatum de 1890.
+
+## 08:34–10:25 • Échelles à contrôler
+- [Bragança](https://retratos.pordata.pt/populacao/braganca) et [Vinhais](https://retratos.pordata.pt/populacao/vinhais), communes, 2021–2025. Bragança gagne 3 029 habitants en solde (+4 090 migratoire et −1 061 naturel). Vinhais recule de 5,3 %. Ces séries postérieures au film motivent une comparaison centre régional et arrière-pays. Elles ne mesurent ni les départs de Vinhais vers Bragança ni la trajectoire sur cinquante ans.
+- [Stratégie nationale de la mer](https://portugal.gov.pt/pt/gc22/comunicacao/documentos/estrategia-nacional-para-o-mar-2021-2030) pour la ZEE de 1,7 million de km². [Mission portugaise](https://en.emepc.pt/_files/ugd/f3d47f_0ba83f19fb614c15888235bddb84ed0e.pdf#page=4) pour la projection de près de 4 millions avec extension du plateau. [Convention des Nations unies, art. 77–78](https://www.un.org/depts/los/convention_agreements/texts/unclos/part6.htm) pour les droits sur le fond et le sous-sol sans changement du statut des eaux au-dessus.
+- En attente. Délimiter l’intérieur à périmètre communal constant avant vérification du −40 %. Identifier mois, trimestre ou prévision derrière le chômage indiqué en novembre 2020. Le différentiel de coût de la vie exige un panier daté.
+
+## Porto • Test discriminant
+Croiser registres de douane et comptes marchands avec prix, salaires et emplois textiles du Nord. Suivre séparément importations de tissus, exportations de vin et valeur ajoutée des ateliers. Rechercher une inflexion au XVIIIe siècle puis une seconde après 1808. Contrôler tarifs, guerre et réexportations. Les deux études nationales ne démontrent aucun effet propre à Porto.

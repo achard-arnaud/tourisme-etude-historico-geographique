@@ -1,0 +1,5 @@
+# Lisbonne • enquête autonome PT-R03
+1. Localiser les témoignages sur le massacre de 1506 (S10, S24). Rechercher les dispositions de 1507 et la bulle de 1536. Identifier auteur, juridiction et public de chaque acte.
+2. Sur le Tage, suivre l’armement d’une flotte et les comptes de la Casa da Índia. Le Roteiro de 1497–1499 (S09) décrit une expédition. Distinguer lieu de conservation du manuscrit, départ maritime et bénéficiaires du commerce.
+3. [Sri Lanka, section 2](../../sri_lanka_pre_1948/09_output/report.md) traite de la cannelle et de l’administration néerlandaise. Remonter aux accords avec Kotte et aux comptes portugais de Colombo pour tester le passage du tribut à la livraison. Conserver séparément poivre indien et cannelle de Ceylan. Comparer quantités promises, prélevées et débarquées, après contrôle des unités et de la contrainte sur le travail. La VOC ne prouve rien rétroactivement sur les pratiques portugaises.
+4. Retour à Porto seulement si un contrat établit une fourniture, un financement ou un réacheminement depuis le Nord.

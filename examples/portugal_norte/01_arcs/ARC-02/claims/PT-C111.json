@@ -1,0 +1,19 @@
+{
+  "id": "PT-C111",
+  "arc": "ARC-02",
+  "hil": "HIL-05",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S100",
+    "PT-S101",
+    "PT-S102"
+  ],
+  "statement": "Romanus Pontifex en 1455 légitime des privilèges portugais et l’asservissement.",
+  "bounded_by": "Éditions d’un même acte, portée normative",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R14-atlantique.md",
+  "claim": "Romanus Pontifex en 1455 légitime des privilèges portugais et l’asservissement."
+}

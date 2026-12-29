@@ -1,0 +1,18 @@
+{
+  "id": "PT-C81",
+  "arc": "ARC-02",
+  "hil": "HIL-08",
+  "zoom": "Z1",
+  "type": "question",
+  "confidence": "U",
+  "causal_role": "none",
+  "source_ids": [],
+  "statement": "La divergence XIIIe ou XVIe concerne-t-elle la même partie du pilori ?",
+  "bounded_by": "Inventaire et comptes de restauration",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R11-justice-pluralisme.md",
+  "claim": "La divergence XIIIe ou XVIe concerne-t-elle la même partie du pilori ?",
+  "lead_source_ids": [
+    "PT-S76"
+  ]
+}

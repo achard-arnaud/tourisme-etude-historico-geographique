@@ -1,0 +1,62 @@
+[
+  {
+    "id": "PT-S40",
+    "title": "Miranda et Casado Alonso • Bristol, introduction et tableau 7",
+    "url": "https://revistas.rcaap.pt/aham/article/download/35196/25191/162348",
+    "date": "1461–1504",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Miranda et Casado Alonso",
+    "scope": "Les auteurs décrivent un report de Bordeaux vers Lisbonne. Dans les comptes étudiés, le Portugal représente 18 % du vin et 71 % du sucre importés à Bristol.",
+    "limitations": "Échantillon portuaire discontinu après Castillon, sans estimation du gain imputable à la bataille.",
+    "claims_supported": [
+      "PT-C42"
+    ]
+  },
+  {
+    "id": "PT-S41",
+    "title": "Trade and Terroir • tableau 1, p. 48",
+    "url": "https://respect.eui.eu/wp-content/uploads/sites/6/2020/02/TradeandTerroir__August-2018.pdf",
+    "date": "1677 et 1713",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Trade and Terroir",
+    "scope": "Parts en volume des importations, dans cet ordre : 61 %, 33 %, 1 % en 1677 et 16 %, 26 %, 37 % en 1713.",
+    "limitations": "Autres origines omises. Deux coupes ne suffisent pas à isoler l’effet du traité.",
+    "claims_supported": [
+      "PT-C43"
+    ]
+  },
+  {
+    "id": "PT-S42",
+    "title": "Adam Smith • Wealth of Nations IV.vi, reproduction du traité, art. II",
+    "url": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/119/0206-02_Bk_Sm.pdf",
+    "date": "1703",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Adam Smith",
+    "scope": "Le droit sur le vin portugais ne doit pas dépasser les deux tiers du droit sur la même quantité de vin français.",
+    "limitations": "Il s’agit du droit de douane, pas du prix final.",
+    "claims_supported": [
+      "PT-C44"
+    ]
+  },
+  {
+    "id": "PT-S43",
+    "title": "David Ricardo • Principles, chapitre VII",
+    "url": "https://www.marxists.org/reference/subject/economics/ricardo/tax/ch07.htm",
+    "date": "1817",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "David Ricardo",
+    "scope": "Le modèle suppose le Portugal plus productif dans les deux biens, avec un avantage relatif supérieur dans le vin.",
+    "limitations": "Les besoins de travail illustrent un raisonnement, sans reconstituer les tarifs ni les rendements de 1453.",
+    "claims_supported": [
+      "PT-C45"
+    ]
+  }
+]

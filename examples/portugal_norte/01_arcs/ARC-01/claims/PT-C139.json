@@ -1,0 +1,18 @@
+{
+  "id": "PT-C139",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S132",
+    "PT-S133"
+  ],
+  "statement": "La projection proche de quatre millions de km² concerne le plateau étendu.",
+  "bounded_by": "Le statut des eaux au-dessus reste distinct",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R15-arte.md",
+  "claim": "La projection proche de quatre millions de km² concerne le plateau étendu."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "PT-C80",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "zoom": "Z1",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S75"
+  ],
+  "statement": "Le panneau situe le pilori devant la Domus avant son déplacement en 1860.",
+  "bounded_by": "Datation de la colonne à distinguer du socle",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R11-justice-pluralisme.md",
+  "claim": "Le panneau situe le pilori devant la Domus avant son déplacement en 1860."
+}

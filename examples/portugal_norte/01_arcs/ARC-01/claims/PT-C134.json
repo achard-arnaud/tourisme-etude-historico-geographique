@@ -1,0 +1,18 @@
+{
+  "id": "PT-C134",
+  "arc": "ARC-01",
+  "hil": "HIL-06",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S126",
+    "PT-S127"
+  ],
+  "statement": "La Marine documente les galions de guerre au XVIe siècle.",
+  "bounded_by": "Filiation méditerranéenne hypothétique",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R14-atlantique.md",
+  "claim": "La Marine documente les galions de guerre au XVIe siècle."
+}

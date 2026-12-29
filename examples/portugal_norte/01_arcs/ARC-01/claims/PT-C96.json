@@ -1,0 +1,17 @@
+{
+  "id": "PT-C96",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S86"
+  ],
+  "statement": "En 1267 les souverains confirment la frontière du Guadiana.",
+  "bounded_by": "Segment méridional uniquement",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R13-compostelle.md",
+  "claim": "En 1267 les souverains confirment la frontière du Guadiana."
+}

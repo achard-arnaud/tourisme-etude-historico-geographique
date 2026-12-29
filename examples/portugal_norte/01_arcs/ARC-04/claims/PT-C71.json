@@ -1,0 +1,16 @@
+{
+  "id": "PT-C71",
+  "arc": "ARC-04",
+  "hil": "HIL-01",
+  "zoom": "Z3",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S69"
+  ],
+  "statement": "Le 25 avril 1974 ouvre la transition démocratique et la sortie des guerres coloniales.",
+  "bounded_by": "Distinguer rupture politique et cycle du PIB.",
+  "run": "PT-R09",
+  "claim": "Le 25 avril 1974 ouvre la transition démocratique et la sortie des guerres coloniales."
+}

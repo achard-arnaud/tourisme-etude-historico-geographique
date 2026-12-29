@@ -1,0 +1,17 @@
+{
+  "id": "PT-C121",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S113"
+  ],
+  "statement": "Madère mobilise des savoirs sucriers de Sicile.",
+  "bounded_by": "Madère uniquement",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R14-atlantique.md",
+  "claim": "Madère mobilise des savoirs sucriers de Sicile."
+}

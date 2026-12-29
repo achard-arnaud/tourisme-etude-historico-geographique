@@ -1,0 +1,20 @@
+{
+  "id": "PT-B2",
+  "from_claim": "PT-C14",
+  "to_claim": "PT-C15",
+  "source_ids": [
+    "PT-S14",
+    "PT-S15"
+  ],
+  "result": "U",
+  "comparative": true,
+  "home_claim": "PT-C14",
+  "comparator_claim": "PT-C15",
+  "bounded_by": "Enceinte urbaine et bâtiment cultuel différents",
+  "transmission_channel": "Comparer la transformation des espaces de culte et des accès",
+  "time_lag": "avant et après 1492",
+  "scale": "Z1–Z3",
+  "confounders": "Enceinte urbaine et bâtiment cultuel différents",
+  "transportability": "à tester",
+  "integration_action": "Garder en question ouverte avant corroboration"
+}

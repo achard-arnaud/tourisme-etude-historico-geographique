@@ -1,0 +1,152 @@
+[
+  {
+    "id": "PT-S44",
+    "title": "Université de Gand • The role of Antwerp, p. 8",
+    "url": "https://backoffice.biblio.ugent.be/download/8701419/8701422",
+    "date": "XVIe",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Université de Gand",
+    "scope": "Le roi privilégie Anvers pour la revente des épices. Affaitadi, Fugger et Welser comptent parmi les acheteurs.",
+    "limitations": "Acheteurs identifiés, consommation finale et part de marché inconnues.",
+    "claims_supported": [
+      "PT-C46"
+    ]
+  },
+  {
+    "id": "PT-S45",
+    "title": "RiMe • note 41, Goris 1925 p. 241",
+    "url": "https://novaresearch.unl.pt/files/36374308/document.pdf",
+    "date": "1495–1521",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "RiMe",
+    "scope": "L’étude rapporte 2 947 armes à feu, principalement via des marchands de Cologne. Les achats incluent céréales et métaux.",
+    "limitations": "Nombre sans prix ni dénominateur, à confronter à Goris. Ne démontre ni compensation intégrale ni destination africaine.",
+    "claims_supported": [
+      "PT-C47"
+    ]
+  },
+  {
+    "id": "PT-S46",
+    "title": "The Portuguese in India and Other Studies • table 3 et commentaire",
+    "url": "https://api.pageplace.de/preview/DT0400.9781000941586_A46912797/preview-9781000941586_A46912797.pdf",
+    "date": "1629–1632",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "The Portuguese in India and Other Studies",
+    "scope": "Les cargaisons de poivre intactes dégagent environ 150 % de profit brut, mais deux caraques seulement de la compagnie reviennent avec un chargement largement intact parmi les départs de Goa antérieurs à 1633.",
+    "limitations": "Épisode particulier. Ne pas étendre le rendement aux flottes royales du XVIe siècle.",
+    "claims_supported": [
+      "PT-C48"
+    ]
+  },
+  {
+    "id": "PT-S47",
+    "title": "Early Brazil • The World of the Engenhos",
+    "url": "https://www.cambridge.org/core/books/abs/early-brazil/world-of-the-engenhos/7A1487A7F6EA56E43A0BBABA99D894B0",
+    "date": "années 1540",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Early Brazil",
+    "scope": "La canne introduite depuis les îles prospère notamment à Bahia et au Pernambouc.",
+    "limitations": "Transfert agricole. L’origine des capitaux reste ouverte.",
+    "claims_supported": [
+      "PT-C49"
+    ]
+  },
+  {
+    "id": "PT-S48",
+    "title": "Lopes • Brazil Colonial Economy and Atlantic Slave Trade",
+    "url": "https://moodle.novasbe.pt/pluginfile.php/663871/mod_folder/content/0/Lopes2015_BrazilColonialEconomyAndAtlanticSlaveTrade.pdf?forcedownload=1",
+    "date": "XVIIIe–XIXe",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Lopes",
+    "scope": "La traite alimentant le Brésil suit largement un circuit bilatéral du Sud atlantique.",
+    "limitations": "Le port de départ ne détermine pas le contrôle du crédit.",
+    "claims_supported": [
+      "PT-C50"
+    ]
+  },
+  {
+    "id": "PT-S49",
+    "title": "Brésil • décret du 12 juin rappelant la charte du 28 janvier",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto/historicos/dim/dim-12-6-1808.htm",
+    "date": "1808",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Brésil",
+    "scope": "Le décret rappelle l’autorisation donnée en janvier aux navires des puissances amies.",
+    "limitations": "Ouverture commerciale distincte de la souveraineté politique.",
+    "claims_supported": [
+      "PT-C51"
+    ]
+  },
+  {
+    "id": "PT-S50",
+    "title": "Free trade, political economy and the birth of a new economic nation • p. 9, Pedreira",
+    "url": "https://e-archivo.uc3m.es/bitstreams/cc5e6446-6d91-4629-98b5-03137f969e78/download",
+    "date": "1796–1806 et 1808–1813",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Free trade, political economy and the birth of a new economic nation",
+    "scope": "La moyenne annuelle à prix constants tombe à 11,6 % de son niveau antérieur.",
+    "limitations": "Ratio de niveaux, pas taux de baisse. Guerre, blocages et accès britannique se superposent.",
+    "claims_supported": [
+      "PT-C52"
+    ]
+  },
+  {
+    "id": "PT-S51",
+    "title": "Kedrosky et Palma • The Cross of Gold, 2025",
+    "url": "https://www.cambridge.org/core/journals/journal-of-economic-history/article/cross-of-gold-brazilian-treasure-and-the-decline-of-portugal/B98AA5BDD404B56014FAAAD1861DC427",
+    "date": "XVIIIe",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Kedrosky et Palma",
+    "scope": "Les auteurs estiment une trajectoire de revenu par habitant plus haute sans choc aurifère.",
+    "limitations": "Contrefactuel modélisé, distinct du retrait de tout commerce impérial.",
+    "claims_supported": [
+      "PT-C53"
+    ]
+  },
+  {
+    "id": "PT-S52",
+    "title": "Costa, Palma et Reis • commerce impérial et croissance",
+    "url": "https://e-archivo.uc3m.es/bitstreams/75219de2-8f11-4dc4-97d5-b73138d6a719/download",
+    "date": "1500–1800",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Costa, Palma et Reis",
+    "scope": "Supprimer les liens économiques impériaux réduirait selon les auteurs le revenu par tête d’environ un cinquième à leur apogée.",
+    "limitations": "Ni effet observé en 1822 ni mesure du seul Brésil.",
+    "claims_supported": [
+      "PT-C54"
+    ]
+  },
+  {
+    "id": "PT-S53",
+    "title": "TSEG • Credit, Claims, and Sugar Mills in Dutch Brazil",
+    "url": "https://tseg.nl/article/download/8144/14422",
+    "date": "XVIIe",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "TSEG",
+    "scope": "Une occupation de près d’un quart de siècle implique du crédit privé dans le secteur sucrier.",
+    "limitations": "Le partage ibérique de 1494 ne garantit pas de protection militaire.",
+    "claims_supported": [
+      "PT-C55"
+    ]
+  }
+]

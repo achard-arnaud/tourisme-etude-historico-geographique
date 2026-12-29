@@ -1,0 +1,18 @@
+{
+  "id": "PT-C112",
+  "arc": "ARC-01",
+  "hil": "HIL-06",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S103",
+    "PT-S104"
+  ],
+  "statement": "Le conflit de succession s’étend en mer dans les années 1470.",
+  "bounded_by": "Aucune entente constante",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R14-atlantique.md",
+  "claim": "Le conflit de succession s’étend en mer dans les années 1470."
+}

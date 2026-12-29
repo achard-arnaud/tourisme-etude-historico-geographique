@@ -1,0 +1,18 @@
+{
+  "id": "PT-C141",
+  "arc": "ARC-04",
+  "hil": "HIL-04",
+  "zoom": "Z4",
+  "type": "question",
+  "confidence": "U",
+  "causal_role": "none",
+  "source_ids": [],
+  "statement": "L’intérieur a-t-il perdu 40 % sur cinquante ans ?",
+  "bounded_by": "Définir communes constantes et période",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R15-arte.md",
+  "claim": "L’intérieur a-t-il perdu 40 % sur cinquante ans ?",
+  "lead_source_ids": [
+    "PT-S128"
+  ]
+}

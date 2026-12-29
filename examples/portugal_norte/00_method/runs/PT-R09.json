@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "run_id": "PT-R09",
+  "status": "draft",
+  "mode": "research",
+  "project_roots": [
+    "examples/portugal_norte"
+  ],
+  "runtime_context_files": [],
+  "state_before": {
+    "research": "55 assertions PT-R01 à PT-R08",
+    "canonical_markdown": "",
+    "reader_export": ""
+  },
+  "dispatched_skills": [],
+  "skipped_skills": [],
+  "validations": [],
+  "state_after": {
+    "research": "72 assertions. PT-R09 propose six périodes et isole 1807–1825.",
+    "canonical_markdown": "",
+    "reader_export": ""
+  },
+  "promotion_decision": "hold",
+  "next": [
+    "Pétitions du négoce de Porto",
+    "Séries comparées flottes et coût du charbon",
+    "PIB relatif et ruptures 1960–1986"
+  ],
+  "claim_ids": [
+    "PT-C56",
+    "PT-C57",
+    "PT-C58",
+    "PT-C59",
+    "PT-C60",
+    "PT-C61",
+    "PT-C62",
+    "PT-C63",
+    "PT-C64",
+    "PT-C65",
+    "PT-C66",
+    "PT-C67",
+    "PT-C68",
+    "PT-C69",
+    "PT-C70",
+    "PT-C71",
+    "PT-C72"
+  ],
+  "scope": "Portugal national, pivot napoléonien"
+}

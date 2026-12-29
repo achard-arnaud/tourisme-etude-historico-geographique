@@ -1,0 +1,17 @@
+{
+  "id": "PT-C82",
+  "arc": "ARC-04",
+  "hil": "HIL-04",
+  "zoom": "Z1",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S16"
+  ],
+  "statement": "Le guide associe marques sur la vara et amendes en vin.",
+  "bounded_by": "Ne date pas la coutume au Moyen Âge",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R11-justice-pluralisme.md",
+  "claim": "Le guide associe marques sur la vara et amendes en vin."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C56",
+  "arc": "ARC-01",
+  "hil": "HIL-06",
+  "zoom": "Z3",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S54"
+  ],
+  "statement": "La conquête de Ceuta précède l’union des couronnes.",
+  "bounded_by": "Repère militaire, pas une explication unique de l’expansion.",
+  "run": "PT-R09",
+  "claim": "La conquête de Ceuta précède l’union des couronnes."
+}

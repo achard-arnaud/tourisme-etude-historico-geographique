@@ -1,0 +1,18 @@
+{
+  "id": "PT-C115",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S107",
+    "PT-S108"
+  ],
+  "statement": "Tordesillas fixe en 1494 une ligne à 370 lieues à l’ouest du Cap-Vert.",
+  "bounded_by": "Le traité et sa notice ne sont pas indépendants",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R14-atlantique.md",
+  "claim": "Tordesillas fixe en 1494 une ligne à 370 lieues à l’ouest du Cap-Vert."
+}

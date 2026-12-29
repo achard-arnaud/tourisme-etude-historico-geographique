@@ -1,0 +1,17 @@
+{
+  "id": "PT-C92",
+  "arc": "ARC-04",
+  "hil": "HIL-02",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S83"
+  ],
+  "statement": "Le diocèse décrit la variante de la Via de la Plata par Quintanilha et Vinhais.",
+  "bounded_by": "Balisage contemporain",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R13-compostelle.md",
+  "claim": "Le diocèse décrit la variante de la Via de la Plata par Quintanilha et Vinhais."
+}

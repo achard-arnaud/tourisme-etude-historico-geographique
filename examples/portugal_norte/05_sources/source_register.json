@@ -1,0 +1,363 @@
+[
+  {
+    "id": "PT-S01",
+    "title": "RTP • Afonso Henriques",
+    "date": "1128",
+    "author_or_institution": "RTP",
+    "scope": "La prise de contrôle du comté ouvre une politique d’autonomie.",
+    "limitations": "Recouper avec la bulle Manifestis probatum de 1179.",
+    "provenance": "index_cache",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "claims_supported": [
+      "PT-C01"
+    ],
+    "url": "https://ensina.rtp.pt/explicador/a-ascensao-de-d-afonso-henriques-e-a-transformacao-do-condado-em-reino-h26/"
+  },
+  {
+    "id": "PT-S02",
+    "title": "National Archives • E 30/310",
+    "date": "1386",
+    "author_or_institution": "National Archives",
+    "scope": "Le traité de Windsor est scellé le 9 mai.",
+    "limitations": "Distinguer alliance diplomatique et clauses commerciales de Methuen en 1703.",
+    "provenance": "index_cache",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "claims_supported": [
+      "PT-C02"
+    ],
+    "url": "https://history.blog.gov.uk/2016/05/09/historys-unparalleled-alliance-the-anglo-portuguese-treaty-of-windsor-9th-may-1386/"
+  },
+  {
+    "id": "PT-S03",
+    "title": "Disney • History of Portugal, Tomar",
+    "date": "1581",
+    "author_or_institution": "Disney",
+    "scope": "Les engagements de Tomar réservent des charges aux Portugais et prévoient un conseil du Portugal.",
+    "limitations": "Confronter au texte juré et aux nominations effectives.",
+    "provenance": "index_cache",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "claims_supported": [
+      "PT-C03"
+    ],
+    "url": "https://fenix.iseg.ulisboa.pt/downloadFile/1126033050836544/A.%20R.%20Disney%20-%20A%20History%20of%20Portugal%20and%20the%20Portuguese%20Empire_%20From%20Beginnings%20to%201807%20%28Volume%201%29%20%282009%29.pdf#page=229"
+  },
+  {
+    "id": "PT-S04",
+    "title": "Disney • Restoration and Reconstruction",
+    "date": "1640–1641",
+    "author_or_institution": "Disney",
+    "scope": "João IV convoque les Cortes après son acclamation et les représentants se réunissent en janvier 1641.",
+    "limitations": "Cette mobilisation ne mesure pas un consensus populaire.",
+    "provenance": "index_cache",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "claims_supported": [
+      "PT-C04"
+    ],
+    "url": "https://www.cambridge.org/core/books/abs/history-of-portugal-and-the-portuguese-empire/restoration-and-reconstruction/164720A5917C192EFEFB3007AC66EF48"
+  },
+  {
+    "id": "PT-S05",
+    "title": "ANTT • Inquisition de Coimbra, Francisco de Sá Carrança",
+    "date": "1708",
+    "author_or_institution": "ANTT",
+    "scope": "La notice identifie un boutiquier de Bragance, fils de marchand, condamné le 18 novembre avec bannissement de trois ans hors du royaume.",
+    "limitations": "Accusation de judaïsme, croyance et destination réelle non établies. Vérifier les folios des dossiers 1586 et 1586-1.",
+    "provenance": "index_cache",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "claims_supported": [
+      "PT-C05"
+    ],
+    "url": "https://digitarq.arquivos.pt/documentDetails/ec10ce7532a244fdb573eade61a83abf"
+  },
+  {
+    "id": "PT-S06",
+    "title": "Património Cultural • Transumância da Serra da Estrela, annexe I",
+    "date": "inventaire contemporain",
+    "author_or_institution": "Património Cultural",
+    "scope": "L’inventaire inclut les territoires de Manteigas et Seia.",
+    "limitations": "Comparateur du Centre portugais, ne prouve aucune institution commune avec la Mesta.",
+    "provenance": "index_cache",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "claims_supported": [
+      "PT-C06"
+    ],
+    "url": "https://www.patrimoniocultural.gov.pt/wp-content/uploads/2025/03/Transumancia-da-Serra-da-Estrela-Anexo-I.pdf#page=3"
+  },
+  {
+    "id": "PT-S07",
+    "title": "AHN • DIVERSOS-MESTA,Car.5,N.1",
+    "date": "1525",
+    "author_or_institution": "AHN",
+    "scope": "Charles Ier confirme le 9 novembre un privilège de protection des bergers et troupeaux de la Mesta.",
+    "limitations": "Le privilège ne décrit ni la route des ballots ni les volumes exportés.",
+    "provenance": "index_cache",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "claims_supported": [
+      "PT-C07"
+    ],
+    "url": "https://pares.mcu.es/ParesBusquedas20/catalogo/description/6050858/imprimir"
+  },
+  {
+    "id": "PT-S08",
+    "title": "Arquivo Distrital de Viana do Castelo • Alfândega",
+    "date": "fonds à dater",
+    "author_or_institution": "Arquivo Distrital de Viana do Castelo",
+    "scope": "Le livre signalé recense des sorties de navires à Viana.",
+    "limitations": "Port témoin distinct de Porto. Relever destination et cargaison si disponibles.",
+    "provenance": "index_cache",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "claims_supported": [
+      "PT-C08"
+    ],
+    "url": "https://digitarq.arquivos.pt/en/documentMigrated/3fc80af85d9b439881e414e1faff277a"
+  },
+  {
+    "id": "PT-S09",
+    "title": "Library of Congress • Roteiro, 2021667835",
+    "date": "1497–1499",
+    "author_or_institution": "Library of Congress",
+    "scope": "Le manuscrit présenté est une copie du journal du premier voyage de Gama aux Indes.",
+    "limitations": "Attribution incertaine. Ne documente pas à lui seul la cannelle de Ceylan.",
+    "provenance": "index_cache",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "claims_supported": [
+      "PT-C09"
+    ],
+    "url": "https://www.loc.gov/item/2021667835"
+  },
+  {
+    "id": "PT-S10",
+    "title": "RTP • A matança da Páscoa",
+    "date": "1506",
+    "author_or_institution": "RTP",
+    "scope": "À Lisbonne, les violences de Pâques frappent surtout les nouveaux-chrétiens.",
+    "limitations": "Distinguer massacre et création ultérieure du tribunal.",
+    "provenance": "index_cache",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "claims_supported": [
+      "PT-C10"
+    ],
+    "url": "https://ensina.rtp.pt/artigo/a-matanca-da-pascoa/"
+  },
+  {
+    "id": "PT-S11",
+    "title": "Musée de Fécamp • Saint-Pierre des Marins",
+    "date": "catalogue",
+    "author_or_institution": "Musée de Fécamp",
+    "scope": "Le musée reproduit un trois-mâts terre-neuvier de Fécamp.",
+    "limitations": "Identifier rôle d’équipage et année avant comparaison des rendements.",
+    "provenance": "index_cache",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "claims_supported": [
+      "PT-C11"
+    ],
+    "url": "https://www.musee-fecamp.fr/app/uploads/sites/2/2022/07/Clin-doeil-n%C2%B05-Saint-Pierre-des-Marins.pdf#page=25"
+  },
+  {
+    "id": "PT-S12",
+    "title": "Diário do Governo • DL 23968",
+    "date": "1934",
+    "author_or_institution": "Diário do Governo",
+    "scope": "La notice du décret du 5 juin signale la création de la commission de régulation du commerce de la morue.",
+    "limitations": "Notice juridique. Confronter au décret et aux tonnages débarqués et importés.",
+    "provenance": "index_cache",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "claims_supported": [
+      "PT-C12"
+    ],
+    "url": "https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/decreto-lei/23968-1934-464654"
+  },
+  {
+    "id": "PT-S13",
+    "title": "Insee Première 2011 • figure 2",
+    "date": "1968–1975",
+    "author_or_institution": "Insee Première 2011",
+    "scope": "Les immigrés nés au Portugal en France métropolitaine passent de 282 000 à 655 000.",
+    "limitations": "Stocks en milliers, ni flux ni motifs individuels.",
+    "provenance": "direct",
+    "tier": "T0",
+    "anchor_role": "canonical anchor",
+    "claims_supported": [
+      "PT-C13"
+    ],
+    "url": "https://www.insee.fr/fr/statistiques/8236359"
+  },
+  {
+    "id": "PT-S14",
+    "title": "Ville de Porto • Porto e os Judeus",
+    "date": "XIVe siècle",
+    "author_or_institution": "Ville de Porto",
+    "scope": "La judiaria de l’Olival était délimitée par deux portes, dont une aux actuels Escadas da Vitória.",
+    "limitations": "Reconstitution municipale à confronter à la documentation foncière.",
+    "provenance": "index_cache",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "claims_supported": [
+      "PT-C14"
+    ],
+    "url": "https://visitporto.travel/storage/01HRFBTHS4XV9ZDA5TABHYP7R4.pdf"
+  },
+  {
+    "id": "PT-S15",
+    "title": "Castilla-La Mancha • El Tránsito",
+    "date": "1492",
+    "author_or_institution": "Castilla-La Mancha",
+    "scope": "La synagogue de Tolède est cédée à Calatrava après l’expulsion.",
+    "limitations": "Ne pas identifier avec la maison hébraïque visitée.",
+    "provenance": "index_cache",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "claims_supported": [
+      "PT-C15"
+    ],
+    "url": "https://cultura.castillalamancha.es/node/5719"
+  },
+  {
+    "id": "PT-S16",
+    "title": "Bragança • PR11",
+    "date": "terrain 2026",
+    "author_or_institution": "Bragança",
+    "scope": "Le guide décrit le partage des fours et moulins et le parler rionorês.",
+    "limitations": "Vérifier pratiques actuelles et distinguer frontière et pont.",
+    "provenance": "index_cache",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "claims_supported": [
+      "PT-C16",
+      "PT-C82"
+    ],
+    "url": "https://turismo.cm-braganca.pt/visitbraganca/uploads/geo_article/brochure/55/folheto_pr11.pdf"
+  },
+  {
+    "id": "PT-S17",
+    "title": "Centre séfarade de Bragança • photo 1",
+    "date": "2026-12-29",
+    "author_or_institution": "Centre séfarade de Bragança",
+    "scope": "Le centre crédite les chercheurs de plusieurs disciplines.",
+    "limitations": "Historiographie muséale",
+    "provenance": "direct",
+    "tier": "T0",
+    "anchor_role": "canonical anchor",
+    "claims_supported": [
+      "PT-C17"
+    ],
+    "field_file": "image-1798554845603.jpg"
+  },
+  {
+    "id": "PT-S18",
+    "title": "Centre séfarade de Bragança • photo 2",
+    "date": "2026-12-29",
+    "author_or_institution": "Centre séfarade de Bragança",
+    "scope": "Le panneau renvoie au volume IV de l’Etnografia Portuguesa de José Leite de Vasconcelos.",
+    "limitations": "Retrouver édition et pages.",
+    "provenance": "direct",
+    "tier": "T0",
+    "anchor_role": "canonical anchor",
+    "claims_supported": [
+      "PT-C18"
+    ],
+    "field_file": "image-1798554855155.jpg"
+  },
+  {
+    "id": "PT-S19",
+    "title": "Centre séfarade de Bragança • photo 3",
+    "date": "2026-12-29",
+    "author_or_institution": "Centre séfarade de Bragança",
+    "scope": "Le panneau désigne les Memórias Arqueológico-Históricas do Distrito de Bragança de Francisco Manuel Alves.",
+    "limitations": "Remonter aux actes cités par l’Abade de Baçal.",
+    "provenance": "direct",
+    "tier": "T0",
+    "anchor_role": "canonical anchor",
+    "claims_supported": [
+      "PT-C19"
+    ],
+    "field_file": "image-1798554883619.jpg"
+  },
+  {
+    "id": "PT-S20",
+    "title": "Centre séfarade de Bragança • photo 4",
+    "date": "2026-12-29",
+    "author_or_institution": "Centre séfarade de Bragança",
+    "scope": "Hommage de Moniz à Baçal attribué aux Memórias da Academia das Ciências de Lisboa, 1947.",
+    "limitations": "Éloge et non validation indépendante.",
+    "provenance": "direct",
+    "tier": "T0",
+    "anchor_role": "canonical anchor",
+    "claims_supported": [
+      "PT-C20"
+    ],
+    "field_file": "image-1798554890459.jpg"
+  },
+  {
+    "id": "PT-S21",
+    "title": "Centre séfarade de Bragança • photo 5",
+    "date": "2026-12-29",
+    "author_or_institution": "Centre séfarade de Bragança",
+    "scope": "Vergílio Taborda est présenté comme auteur de O Alto Trás-os-Montes.",
+    "limitations": "Contrôler titre bibliographique et cartes.",
+    "provenance": "direct",
+    "tier": "T0",
+    "anchor_role": "canonical anchor",
+    "claims_supported": [
+      "PT-C21"
+    ],
+    "field_file": "image-1798554907941.jpg"
+  },
+  {
+    "id": "PT-S22",
+    "title": "Centre séfarade de Bragança • photo 6",
+    "date": "2026-12-29",
+    "author_or_institution": "Centre séfarade de Bragança",
+    "scope": "L’exposition associe résistance clandestine et diaspora marchande.",
+    "limitations": "Hypothèse à tester famille par famille.",
+    "provenance": "direct",
+    "tier": "T0",
+    "anchor_role": "canonical anchor",
+    "claims_supported": [
+      "PT-C22"
+    ],
+    "field_file": "image-1798555293865.jpg"
+  },
+  {
+    "id": "PT-S23",
+    "title": "Centre séfarade de Bragança • photo 7",
+    "date": "2026-12-29",
+    "author_or_institution": "Centre séfarade de Bragança",
+    "scope": "La frise attribue au foral de Bragança de 1187 une mention des Juifs.",
+    "limitations": "Contrôler clause et copie. Une mention juridique ne dénombre pas les résidents.",
+    "provenance": "direct",
+    "tier": "T0",
+    "anchor_role": "canonical anchor",
+    "claims_supported": [
+      "PT-C23"
+    ],
+    "field_file": "image-1798555596634.jpg"
+  },
+  {
+    "id": "PT-S24",
+    "title": "Centre séfarade de Bragança • photo 8",
+    "date": "2026-12-29",
+    "author_or_institution": "Centre séfarade de Bragança",
+    "scope": "La frise distingue édit en 1496, baptêmes en 1497, massacre en 1506, législation en 1507 et Inquisition en 1536.",
+    "limitations": "Comparer les actes et leur application. Recouvrement avec photo 7.",
+    "provenance": "direct",
+    "tier": "T0",
+    "anchor_role": "canonical anchor",
+    "claims_supported": [
+      "PT-C24"
+    ],
+    "field_file": "image-1798555611775.jpg"
+  }
+]

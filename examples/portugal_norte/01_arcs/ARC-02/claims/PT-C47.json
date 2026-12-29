@@ -1,0 +1,16 @@
+{
+  "id": "PT-C47",
+  "arc": "ARC-02",
+  "hil": "HIL-03",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "B",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S45"
+  ],
+  "statement": "L’étude rapporte 2 947 armes à feu, principalement via des marchands de Cologne. Les achats incluent céréales et métaux.",
+  "bounded_by": "Nombre sans prix ni dénominateur, à confronter à Goris. Ne démontre ni compensation intégrale ni destination africaine.",
+  "run": "PT-R08",
+  "claim": "L’étude rapporte 2 947 armes à feu, principalement via des marchands de Cologne. Les achats incluent céréales et métaux."
+}

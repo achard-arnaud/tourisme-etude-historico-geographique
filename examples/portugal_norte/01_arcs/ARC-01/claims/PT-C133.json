@@ -1,0 +1,17 @@
+{
+  "id": "PT-C133",
+  "arc": "ARC-01",
+  "hil": "HIL-06",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S125"
+  ],
+  "statement": "La flotte de 1497 compte deux naus, une caravelle et un ravitailleur.",
+  "bounded_by": "Aucun galion dans cette liste",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R14-atlantique.md",
+  "claim": "La flotte de 1497 compte deux naus, une caravelle et un ravitailleur."
+}

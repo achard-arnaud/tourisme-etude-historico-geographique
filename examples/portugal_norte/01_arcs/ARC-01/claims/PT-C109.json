@@ -1,0 +1,17 @@
+{
+  "id": "PT-C109",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S98"
+  ],
+  "statement": "Une lettre de 1439 autorise le peuplement de sept îles.",
+  "bounded_by": "Notice, pas un décompte de colons",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R14-atlantique.md",
+  "claim": "Une lettre de 1439 autorise le peuplement de sept îles."
+}

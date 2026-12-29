@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "run_id": "PT-R01",
+  "status": "draft",
+  "mode": "research",
+  "project_roots": [
+    "examples/portugal_norte"
+  ],
+  "runtime_context_files": [],
+  "state_before": {
+    "research": "",
+    "canonical_markdown": "",
+    "reader_export": ""
+  },
+  "dispatched_skills": [],
+  "skipped_skills": [],
+  "validations": [],
+  "state_after": {
+    "research": "Première collecte achevée, corroboration ouverte",
+    "canonical_markdown": "",
+    "reader_export": ""
+  },
+  "promotion_decision": "hold",
+  "next": [
+    "Éditer Tomar et confronter 1668."
+  ],
+  "scope": "Portugal et couronnes",
+  "claim_ids": [
+    "PT-C01",
+    "PT-C02",
+    "PT-C03",
+    "PT-C04"
+  ]
+}

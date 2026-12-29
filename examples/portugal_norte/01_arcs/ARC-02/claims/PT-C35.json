@@ -1,0 +1,16 @@
+{
+  "id": "PT-C35",
+  "arc": "ARC-02",
+  "hil": "HIL-06",
+  "zoom": "Z1",
+  "type": "source_fact",
+  "confidence": "B",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S33"
+  ],
+  "statement": "Les bannissements suivent la paix d’Arras puis le complot de mai 1581.",
+  "bounded_by": "Aucune destination individuelle déduite.",
+  "run": "PT-R06",
+  "claim": "Les bannissements suivent la paix d’Arras puis le complot de mai 1581."
+}

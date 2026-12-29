@@ -1,0 +1,17 @@
+{
+  "id": "PT-C117",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S110"
+  ],
+  "statement": "Tomar en 1581 confirme des garanties institutionnelles sous Philippe II.",
+  "bounded_by": "Ne pas confondre union et fusion",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R14-atlantique.md",
+  "claim": "Tomar en 1581 confirme des garanties institutionnelles sous Philippe II."
+}

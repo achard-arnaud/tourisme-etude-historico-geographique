@@ -1,0 +1,16 @@
+{
+  "id": "PT-C30",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "zoom": "Z3",
+  "type": "source_fact",
+  "confidence": "B",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S26"
+  ],
+  "statement": "Dans les achats de laine de 1648–1650, Bergara, résident de Ségovie, représente Francisco Rodríguez Segura de la Mesta.",
+  "bounded_by": "AHPM protocole 8999, f. 81r cité en note 53. Ni trajet du troupeau ni destination des ballots établis.",
+  "run": "PT-R05",
+  "claim": "Dans les achats de laine de 1648–1650, Bergara, résident de Ségovie, représente Francisco Rodríguez Segura de la Mesta."
+}

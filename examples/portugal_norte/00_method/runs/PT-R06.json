@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "run_id": "PT-R06",
+  "status": "draft",
+  "mode": "research",
+  "project_roots": [
+    "examples/portugal_norte"
+  ],
+  "runtime_context_files": [],
+  "state_before": {
+    "research": "34 assertions PT-R01 à PT-R05",
+    "canonical_markdown": "",
+    "reader_export": ""
+  },
+  "dispatched_skills": [],
+  "skipped_skills": [],
+  "validations": [],
+  "state_after": {
+    "research": "41 assertions documentaires. PT-R06 compare accueil, commerce et culte.",
+    "canonical_markdown": "",
+    "reader_export": ""
+  },
+  "promotion_decision": "hold",
+  "next": [
+    "Minutes anversoises de 1657",
+    "Bannis de Lille et registres des villes de refuge"
+  ],
+  "claim_ids": [
+    "PT-C35",
+    "PT-C36",
+    "PT-C37",
+    "PT-C38",
+    "PT-C39",
+    "PT-C40",
+    "PT-C41"
+  ],
+  "scope": "Lille, Anvers et Amsterdam"
+}
