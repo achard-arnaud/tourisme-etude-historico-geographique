@@ -1,0 +1,9 @@
+# PT-R10 — Portail touristique municipal
+Statut : collecte partielle, hors graphe validé. 2026-12-29.
+Page demandée inaccessible : https://turismo.cm-braganca.pt/patrimonio-com-historia/cidadela/geo_artigo/porta-da-vila
+
+Sources consultées : [guide des musées portugais](https://turismo.cm-braganca.pt/visitbraganca/uploads/document/file/78/roteiro_dos_museus_2020_pt.pdf), [carte touristique](https://turismo.cm-braganca.pt/visitbraganca/uploads/document/file/60/mapa_pt_2023.pdf), [PR7](https://turismo.cm-braganca.pt/visitbraganca/uploads/geo_article/brochure/51/folheto_pr7.pdf), [PR10](https://turismo.cm-braganca.pt/visitbraganca/uploads/geo_article/brochure/54/folheto_pr10.pdf).
+
+Pistes à corroborer : HIL01/06 fort São João de Deus après 1640 (plans, comptes militaires) ; HIL03 ligne du Tua fermée à Bragança en 1992 (trafic, dates, archives ferroviaires) ; HIL02/03 centrale Lucien Guerche en 1914 et Casa da Seda (concessions, puissance, emplois) ; HIL04/05 coopération Zamora-Bragança autour des masques (archives municipales) ; HIL01 foral de Sanceriz 1284 et suppression du concelho en 1836 (texte original, réforme libérale). HIL08 musée Abade de Baçal : inscriptions romaines, bornes milliaires et numismatique, retrouver inventaires. HIL07 comparer axes terrestres Zamora et Porto sans inférer des flux historiques à partir de la carte routière actuelle.
+
+Suite : inventorier sitemap et liens internes, dédupliquer pages et PDF, enregistrer URL/date/empreinte et extrait probant, distinguer discours municipal et sources primaires, vérifier les pistes avant création des claims et edges. Aucun crawl exhaustif réalisé, aucun nouveau claim validé.
