@@ -22,3 +22,5 @@ Chaque HIL traverse les périodes. Les arcs regroupent les observations selon le
 [PT-R07 • Castillon, Lisbonne et le Douro](05_sources/castillon.md)
 
 [PT-R08 • Du poivre au sucre](05_sources/epices.md)
+
+[PT-R09 • Six périodes et bascule napoléonienne](01_arcs/periodisation.md)

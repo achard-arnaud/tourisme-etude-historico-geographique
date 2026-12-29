@@ -16,7 +16,7 @@
   "skipped_skills": [],
   "validations": [],
   "state_after": {
-    "research": "55 assertions, PT-R08 distingue commerce, profits et puissance.",
+    "research": "72 assertions. PT-R09 propose six périodes et isole 1807–1825.",
     "canonical_markdown": "",
     "reader_export": ""
   },
@@ -32,6 +32,7 @@
     "PT-R05",
     "PT-R06",
     "PT-R07",
-    "PT-R08"
+    "PT-R08",
+    "PT-R09"
   ]
 }

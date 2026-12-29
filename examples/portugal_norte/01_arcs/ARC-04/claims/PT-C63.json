@@ -1,0 +1,15 @@
+{
+  "id": "PT-C63",
+  "arc": "ARC-04",
+  "hil": "HIL-03",
+  "zoom": "Z3",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S61"
+  ],
+  "statement": "En 1869 le tonnage des vapeurs britanniques en commerce international sortant des ports anglais dépasse celui des voiliers britanniques. Des dépôts espacés imposent davantage de combustible embarqué au détriment du fret.",
+  "bounded_by": "Flux de sorties, pas nombre de bâtiments ni comparaison avec la marine portugaise.",
+  "run": "PT-R09"
+}

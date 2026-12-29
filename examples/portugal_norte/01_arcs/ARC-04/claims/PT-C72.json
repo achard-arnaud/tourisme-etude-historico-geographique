@@ -1,0 +1,15 @@
+{
+  "id": "PT-C72",
+  "arc": "ARC-04",
+  "hil": "HIL-07",
+  "zoom": "Z3",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S70"
+  ],
+  "statement": "Demande en 1977, signature en 1985 et adhésion le 1er janvier 1986.",
+  "bounded_by": "Ne date pas le début de l’ouverture économique.",
+  "run": "PT-R09"
+}

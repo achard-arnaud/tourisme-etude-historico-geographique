@@ -1,0 +1,15 @@
+{
+  "id": "PT-C67",
+  "arc": "ARC-04",
+  "hil": "HIL-06",
+  "zoom": "Z3",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S65"
+  ],
+  "statement": "Sous couvert de l’alliance, Lisbonne accorde à la RAF l’usage de Lajes aux Açores.",
+  "bounded_by": "Facilités militaires compatibles en pratique avec la neutralité déclarée.",
+  "run": "PT-R09"
+}

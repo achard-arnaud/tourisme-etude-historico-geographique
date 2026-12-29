@@ -1,0 +1,15 @@
+{
+  "id": "PT-C65",
+  "arc": "ARC-04",
+  "hil": "HIL-06",
+  "zoom": "Z3",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S63"
+  ],
+  "statement": "L’ultimatum ruine le projet de continuité territoriale et nourrit la contestation de la monarchie.",
+  "bounded_by": "Ne pas réduire la révolution républicaine à cet épisode.",
+  "run": "PT-R09"
+}

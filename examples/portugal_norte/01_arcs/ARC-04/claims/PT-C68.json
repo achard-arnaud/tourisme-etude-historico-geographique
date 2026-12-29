@@ -1,0 +1,15 @@
+{
+  "id": "PT-C68",
+  "arc": "ARC-04",
+  "hil": "HIL-01",
+  "zoom": "Z3",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S66"
+  ],
+  "statement": "Le Parlement est fermé en 1926. L’Estado Novo est institutionnalisé en 1933.",
+  "bounded_by": "Distinguer régimes et conjoncture économique.",
+  "run": "PT-R09"
+}
