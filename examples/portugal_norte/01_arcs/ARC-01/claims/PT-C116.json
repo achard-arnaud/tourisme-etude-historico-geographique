@@ -1,0 +1,17 @@
+{
+  "id": "PT-C116",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S109"
+  ],
+  "statement": "Charles est proclamé roi de Castille et d’Aragon en 1516.",
+  "bounded_by": "Le Portugal reste distinct",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R14-atlantique.md",
+  "claim": "Charles est proclamé roi de Castille et d’Aragon en 1516."
+}

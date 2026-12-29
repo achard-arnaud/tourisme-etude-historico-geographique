@@ -11,5 +11,6 @@
   ],
   "statement": "Les bannissements suivent la paix d’Arras puis le complot de mai 1581.",
   "bounded_by": "Aucune destination individuelle déduite.",
-  "run": "PT-R06"
+  "run": "PT-R06",
+  "claim": "Les bannissements suivent la paix d’Arras puis le complot de mai 1581."
 }

@@ -11,5 +11,6 @@
   ],
   "statement": "Le droit sur le vin portugais ne doit pas dépasser les deux tiers du droit sur la même quantité de vin français.",
   "bounded_by": "Il s’agit du droit de douane, pas du prix final.",
-  "run": "PT-R07"
+  "run": "PT-R07",
+  "claim": "Le droit sur le vin portugais ne doit pas dépasser les deux tiers du droit sur la même quantité de vin français."
 }

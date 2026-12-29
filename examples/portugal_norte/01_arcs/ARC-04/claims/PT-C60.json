@@ -11,5 +11,6 @@
   ],
   "statement": "La médiation britannique accompagne l’accord de reconnaissance.",
   "bounded_by": "Distinguer proclamation de 1822 et reconnaissance.",
-  "run": "PT-R09"
+  "run": "PT-R09",
+  "claim": "La médiation britannique accompagne l’accord de reconnaissance."
 }

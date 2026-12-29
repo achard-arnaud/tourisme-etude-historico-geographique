@@ -1,0 +1,17 @@
+{
+  "id": "PT-C98",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S89"
+  ],
+  "statement": "La Corogne frappe monnaie pour Ferdinand de Portugal.",
+  "bounded_by": "Autorité temporaire, objectif fiscal inconnu",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R13-compostelle.md",
+  "claim": "La Corogne frappe monnaie pour Ferdinand de Portugal."
+}

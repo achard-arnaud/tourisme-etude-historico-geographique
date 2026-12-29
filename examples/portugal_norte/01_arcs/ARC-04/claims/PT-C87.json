@@ -1,0 +1,17 @@
+{
+  "id": "PT-C87",
+  "arc": "ARC-04",
+  "hil": "HIL-04",
+  "zoom": "Z1",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S80"
+  ],
+  "statement": "Le panneau présente le musée comme une coopération avec Zamora inaugurée en 2007.",
+  "bounded_by": "Discours municipal",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R12-masques.md",
+  "claim": "Le panneau présente le musée comme une coopération avec Zamora inaugurée en 2007."
+}

@@ -11,5 +11,6 @@
   ],
   "statement": "Après la capitulation, le délai de conversion ou départ atteint quatre ans à Anvers.",
   "bounded_by": "Les motifs de départ peuvent aussi être économiques.",
-  "run": "PT-R06"
+  "run": "PT-R06",
+  "claim": "Après la capitulation, le délai de conversion ou départ atteint quatre ans à Anvers."
 }

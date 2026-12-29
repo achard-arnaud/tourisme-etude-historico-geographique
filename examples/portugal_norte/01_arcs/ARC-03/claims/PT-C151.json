@@ -1,0 +1,15 @@
+{
+  "id": "PT-C151",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "zoom": "Z4",
+  "type": "question",
+  "confidence": "U",
+  "causal_role": "none",
+  "source_ids": [],
+  "statement": "Les profits asiatiques ont-ils directement financé les plantations brésiliennes ?",
+  "claim": "Les profits asiatiques ont-ils directement financé les plantations brésiliennes ?",
+  "bounded_by": "Identifier un transfert daté, isoler crédit local et travail forcé.",
+  "run": "PT-R16",
+  "input_note": "04_graph/revue_r16.md"
+}

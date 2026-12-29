@@ -1,0 +1,17 @@
+{
+  "id": "PT-C114",
+  "arc": "ARC-02",
+  "hil": "HIL-05",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S106"
+  ],
+  "statement": "Inter caetera propose en 1493 une ligne à cent lieues.",
+  "bounded_by": "Repères distincts de 1494",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R14-atlantique.md",
+  "claim": "Inter caetera propose en 1493 une ligne à cent lieues."
+}

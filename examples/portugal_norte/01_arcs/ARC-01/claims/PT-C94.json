@@ -1,0 +1,17 @@
+{
+  "id": "PT-C94",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S85"
+  ],
+  "statement": "Après Lisbonne et Santarém en 1147, Afonso Henriques revient en Galice en 1158.",
+  "bounded_by": "Ne prouve pas une visée asturienne",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R13-compostelle.md",
+  "claim": "Après Lisbonne et Santarém en 1147, Afonso Henriques revient en Galice en 1158."
+}

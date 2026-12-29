@@ -11,5 +11,6 @@
   ],
   "statement": "Le Parlement est fermé en 1926. L’Estado Novo est institutionnalisé en 1933.",
   "bounded_by": "Distinguer régimes et conjoncture économique.",
-  "run": "PT-R09"
+  "run": "PT-R09",
+  "claim": "Le Parlement est fermé en 1926. L’Estado Novo est institutionnalisé en 1933."
 }

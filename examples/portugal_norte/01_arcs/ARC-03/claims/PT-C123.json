@@ -1,0 +1,17 @@
+{
+  "id": "PT-C123",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S115"
+  ],
+  "statement": "La notice attribue à Gomes en 1469 une rente de 200 000 réis et une obligation de cent lieues annuelles.",
+  "bounded_by": "Contrat original à confronter",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R14-atlantique.md",
+  "claim": "La notice attribue à Gomes en 1469 une rente de 200 000 réis et une obligation de cent lieues annuelles."
+}

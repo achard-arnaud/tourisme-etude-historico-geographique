@@ -11,5 +11,6 @@
   ],
   "statement": "Le dossier du musée conserve une incertitude sur l’attribution et indique une œuvre non datée.",
   "bounded_by": "La date approximative du cartel de Bragance reste hypothétique.",
-  "run": "PT-R05"
+  "run": "PT-R05",
+  "claim": "Le dossier du musée conserve une incertitude sur l’attribution et indique une œuvre non datée."
 }

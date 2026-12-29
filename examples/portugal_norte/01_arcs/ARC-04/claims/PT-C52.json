@@ -11,5 +11,6 @@
   ],
   "statement": "La moyenne annuelle à prix constants tombe à 11,6 % de son niveau antérieur.",
   "bounded_by": "Ratio de niveaux, pas taux de baisse. Guerre, blocages et accès britannique se superposent.",
-  "run": "PT-R08"
+  "run": "PT-R08",
+  "claim": "La moyenne annuelle à prix constants tombe à 11,6 % de son niveau antérieur."
 }

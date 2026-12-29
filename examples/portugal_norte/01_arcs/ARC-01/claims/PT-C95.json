@@ -1,0 +1,17 @@
+{
+  "id": "PT-C95",
+  "arc": "ARC-01",
+  "hil": "HIL-06",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S85"
+  ],
+  "statement": "À Badajoz en 1169 Afonso affronte Ferdinand II de León.",
+  "bounded_by": "Restitutions à vérifier",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R13-compostelle.md",
+  "claim": "À Badajoz en 1169 Afonso affronte Ferdinand II de León."
+}

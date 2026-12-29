@@ -1,0 +1,18 @@
+{
+  "id": "PT-C78",
+  "arc": "ARC-02",
+  "hil": "HIL-08",
+  "zoom": "Z1",
+  "type": "question",
+  "confidence": "U",
+  "causal_role": "none",
+  "source_ids": [],
+  "statement": "Les milliaires et monnaies documentent-ils les circulations régionales ?",
+  "bounded_by": "Inventaire et provenance des objets",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R10-portail-braganca.md",
+  "claim": "Les milliaires et monnaies documentent-ils les circulations régionales ?",
+  "lead_source_ids": [
+    "PT-S72"
+  ]
+}

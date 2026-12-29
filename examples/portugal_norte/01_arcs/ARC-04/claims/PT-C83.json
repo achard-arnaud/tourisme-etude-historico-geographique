@@ -1,0 +1,17 @@
+{
+  "id": "PT-C83",
+  "arc": "ARC-04",
+  "hil": "HIL-04",
+  "zoom": "Z1",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S77"
+  ],
+  "statement": "Le témoignage publié en 1950 mentionne aussi une sanction monétaire.",
+  "bounded_by": "Cas ponctuel",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R11-justice-pluralisme.md",
+  "claim": "Le témoignage publié en 1950 mentionne aussi une sanction monétaire."
+}

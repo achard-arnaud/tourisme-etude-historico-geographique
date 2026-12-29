@@ -1,0 +1,18 @@
+{
+  "id": "PT-C106",
+  "arc": "ARC-01",
+  "hil": "HIL-06",
+  "zoom": "Z4",
+  "type": "question",
+  "confidence": "U",
+  "causal_role": "none",
+  "source_ids": [],
+  "statement": "La paix de 1411 a-t-elle libéré des moyens militaires pour 1415 ?",
+  "bounded_by": "Comparer levées et dépenses, prestige et croisade concurrents",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R14-atlantique.md",
+  "claim": "La paix de 1411 a-t-elle libéré des moyens militaires pour 1415 ?",
+  "lead_source_ids": [
+    "PT-S95"
+  ]
+}

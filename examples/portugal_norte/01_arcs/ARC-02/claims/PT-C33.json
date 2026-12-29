@@ -11,5 +11,6 @@
   ],
   "statement": "Le Louvre donne 1514 pour cette œuvre.",
   "bounded_by": "Aucune identification des personnages avec des contribuables ibériques.",
-  "run": "PT-R05"
+  "run": "PT-R05",
+  "claim": "Le Louvre donne 1514 pour cette œuvre."
 }

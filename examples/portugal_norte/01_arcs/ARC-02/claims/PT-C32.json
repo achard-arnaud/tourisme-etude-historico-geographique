@@ -11,5 +11,6 @@
   ],
   "statement": "Une étude mathématique date de 1519 son manuel en portugais.",
   "bounded_by": "Diffusion parmi les marchands de Bragance inconnue.",
-  "run": "PT-R05"
+  "run": "PT-R05",
+  "claim": "Une étude mathématique date de 1519 son manuel en portugais."
 }

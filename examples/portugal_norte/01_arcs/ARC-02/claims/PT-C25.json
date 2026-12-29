@@ -11,5 +11,6 @@
   ],
   "statement": "Le codex de 1517 réunit trois douanes distinctes.",
   "bounded_by": "Le dépouillement consulté vise Freixo.",
-  "run": "PT-R05"
+  "run": "PT-R05",
+  "claim": "Le codex de 1517 réunit trois douanes distinctes."
 }

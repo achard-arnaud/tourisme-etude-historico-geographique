@@ -1,0 +1,17 @@
+{
+  "id": "PT-C102",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S92"
+  ],
+  "statement": "Alcañices en 1297 vise le règlement de litiges territoriaux.",
+  "bounded_by": "Pas de paix permanente",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R14-atlantique.md",
+  "claim": "Alcañices en 1297 vise le règlement de litiges territoriaux."
+}

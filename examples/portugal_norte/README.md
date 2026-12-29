@@ -24,3 +24,15 @@ Chaque HIL traverse les périodes. Les arcs regroupent les observations selon le
 [PT-R08 • Du poivre au sucre](05_sources/epices.md)
 
 [PT-R09 • Six périodes et bascule napoléonienne](01_arcs/periodisation.md)
+
+## PT-R16 • Revue et index des 165 fiches
+
+[Diagnostic, limites et index](04_graph/revue_r16.md) · [Plan](04_graph/plan_r16.json) · [Résultat brut](04_graph/result_r16.json)
+
+- [PT-R10-portail-braganca](08_questions/PT-R10-portail-braganca.md)
+- [PT-R11-justice-pluralisme](08_questions/PT-R11-justice-pluralisme.md)
+- [PT-R11-pluralisme-juridique](08_questions/PT-R11-pluralisme-juridique.md)
+- [PT-R12-masques](08_questions/PT-R12-masques.md)
+- [PT-R13-compostelle](08_questions/PT-R13-compostelle.md)
+- [PT-R14-atlantique](08_questions/PT-R14-atlantique.md)
+- [PT-R15-arte](08_questions/PT-R15-arte.md)

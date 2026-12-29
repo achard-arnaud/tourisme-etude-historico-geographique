@@ -1,0 +1,15 @@
+{
+  "id": "PT-C146",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "zoom": "Z4",
+  "type": "question",
+  "confidence": "U",
+  "causal_role": "none",
+  "source_ids": [],
+  "statement": "Le privilège de la Mesta permet-il de suivre la laine de Ségovie de Burgos à Séville ?",
+  "claim": "Le privilège de la Mesta permet-il de suivre la laine de Ségovie de Burgos à Séville ?",
+  "bounded_by": "Comparer AHPM 8999 f. 81r aux registres de passage et à la Serra da Estrela.",
+  "run": "PT-R16",
+  "input_note": "04_graph/revue_r16.md"
+}

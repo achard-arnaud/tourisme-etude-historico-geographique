@@ -1,0 +1,17 @@
+{
+  "id": "PT-C118",
+  "arc": "ARC-02",
+  "hil": "HIL-08",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S87"
+  ],
+  "statement": "L’atlas IGN reconstitue la géographie des conquêtes.",
+  "bounded_by": "Carte moderne",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R14-atlantique.md",
+  "claim": "L’atlas IGN reconstitue la géographie des conquêtes."
+}

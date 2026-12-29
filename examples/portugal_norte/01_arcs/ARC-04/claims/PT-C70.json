@@ -11,5 +11,6 @@
   ],
   "statement": "Trois théâtres de guerre marquent la période 1961–1974.",
   "bounded_by": "Les trois conflits ne débutent pas simultanément.",
-  "run": "PT-R09"
+  "run": "PT-R09",
+  "claim": "Trois théâtres de guerre marquent la période 1961–1974."
 }

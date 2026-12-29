@@ -1,0 +1,17 @@
+{
+  "id": "PT-C135",
+  "arc": "ARC-02",
+  "hil": "HIL-08",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S128"
+  ],
+  "statement": "Le résumé fourni privilégie une lecture par cycles impériaux et européens.",
+  "bounded_by": "Notice ARTE contrôlée, minutages non revus",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R15-arte.md",
+  "claim": "Le résumé fourni privilégie une lecture par cycles impériaux et européens."
+}

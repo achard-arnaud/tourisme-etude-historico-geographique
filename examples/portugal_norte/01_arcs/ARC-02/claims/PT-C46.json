@@ -11,5 +11,6 @@
   ],
   "statement": "Le roi privilégie Anvers pour la revente des épices. Affaitadi, Fugger et Welser comptent parmi les acheteurs.",
   "bounded_by": "Acheteurs identifiés, consommation finale et part de marché inconnues.",
-  "run": "PT-R08"
+  "run": "PT-R08",
+  "claim": "Le roi privilégie Anvers pour la revente des épices. Affaitadi, Fugger et Welser comptent parmi les acheteurs."
 }

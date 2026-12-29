@@ -11,5 +11,6 @@
   ],
   "statement": "La synagogue de Tolède est cédée à Calatrava après l’expulsion.",
   "bounded_by": "Ne pas identifier avec la maison hébraïque visitée.",
-  "run": "PT-R02"
+  "run": "PT-R02",
+  "claim": "La synagogue de Tolède est cédée à Calatrava après l’expulsion."
 }

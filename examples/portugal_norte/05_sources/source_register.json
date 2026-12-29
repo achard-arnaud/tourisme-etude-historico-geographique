@@ -235,7 +235,8 @@
     "tier": "T2",
     "anchor_role": "corroborating bridge",
     "claims_supported": [
-      "PT-C16"
+      "PT-C16",
+      "PT-C82"
     ],
     "url": "https://turismo.cm-braganca.pt/visitbraganca/uploads/geo_article/brochure/55/folheto_pr11.pdf"
   },

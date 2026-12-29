@@ -11,5 +11,6 @@
   ],
   "statement": "Le 28 décembre 1517, deux charges évaluées à 9 000 reais entraînent 900 reais de dízima, soit 10 % sur cette écriture.",
   "bounded_by": "Dette, sans preuve de versement ni taux général.",
-  "run": "PT-R05"
+  "run": "PT-R05",
+  "claim": "Le 28 décembre 1517, deux charges évaluées à 9 000 reais entraînent 900 reais de dízima, soit 10 % sur cette écriture."
 }

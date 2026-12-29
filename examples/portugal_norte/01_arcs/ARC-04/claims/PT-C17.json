@@ -11,5 +11,6 @@
   ],
   "statement": "Le centre crédite les chercheurs de plusieurs disciplines.",
   "bounded_by": "Historiographie muséale",
-  "run": "PT-R02"
+  "run": "PT-R02",
+  "claim": "Le centre crédite les chercheurs de plusieurs disciplines."
 }

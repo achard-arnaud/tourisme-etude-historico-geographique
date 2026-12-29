@@ -11,5 +11,6 @@
   ],
   "statement": "Le livre signalé recense des sorties de navires à Viana.",
   "bounded_by": "Port témoin distinct de Porto. Relever destination et cargaison si disponibles.",
-  "run": "PT-R02"
+  "run": "PT-R02",
+  "claim": "Le livre signalé recense des sorties de navires à Viana."
 }

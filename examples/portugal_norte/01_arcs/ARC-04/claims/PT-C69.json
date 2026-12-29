@@ -11,5 +11,6 @@
   ],
   "statement": "L’entrée de 1960 accompagne une forte croissance du PIB par habitant jusqu’en 1973.",
   "bounded_by": "Pas de causalité exclusive ni mesure du bien-être ou des libertés.",
-  "run": "PT-R09"
+  "run": "PT-R09",
+  "claim": "L’entrée de 1960 accompagne une forte croissance du PIB par habitant jusqu’en 1973."
 }

@@ -11,5 +11,6 @@
   ],
   "statement": "Le panneau renvoie au volume IV de l’Etnografia Portuguesa de José Leite de Vasconcelos.",
   "bounded_by": "Retrouver édition et pages.",
-  "run": "PT-R02"
+  "run": "PT-R02",
+  "claim": "Le panneau renvoie au volume IV de l’Etnografia Portuguesa de José Leite de Vasconcelos."
 }

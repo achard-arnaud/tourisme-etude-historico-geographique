@@ -11,5 +11,6 @@
   ],
   "statement": "Les auteurs décrivent un report de Bordeaux vers Lisbonne. Dans les comptes étudiés, le Portugal représente 18 % du vin et 71 % du sucre importés à Bristol.",
   "bounded_by": "Échantillon portuaire discontinu après Castillon, sans estimation du gain imputable à la bataille.",
-  "run": "PT-R07"
+  "run": "PT-R07",
+  "claim": "Les auteurs décrivent un report de Bordeaux vers Lisbonne. Dans les comptes étudiés, le Portugal représente 18 % du vin et 71 % du sucre importés à Bristol."
 }

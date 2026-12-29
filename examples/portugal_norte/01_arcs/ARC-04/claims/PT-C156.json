@@ -1,0 +1,15 @@
+{
+  "id": "PT-C156",
+  "arc": "ARC-04",
+  "hil": "HIL-06",
+  "zoom": "Z4",
+  "type": "question",
+  "confidence": "U",
+  "causal_role": "none",
+  "source_ids": [],
+  "statement": "Quels contrats relient Mogadouro à la Restauration et Montesinos à Madrid ?",
+  "claim": "Quels contrats relient Mogadouro à la Restauration et Montesinos à Madrid ?",
+  "bounded_by": "Lisbonne 5412, Cuenca et comptes des deux couronnes.",
+  "run": "PT-R16",
+  "input_note": "04_graph/revue_r16.md"
+}

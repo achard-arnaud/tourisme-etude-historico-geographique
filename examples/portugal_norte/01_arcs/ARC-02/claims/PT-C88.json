@@ -1,0 +1,17 @@
+{
+  "id": "PT-C88",
+  "arc": "ARC-02",
+  "hil": "HIL-05",
+  "zoom": "Z1",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S81"
+  ],
+  "statement": "L’UNESCO inscrit les festivités carnavalesques en 2019.",
+  "bounded_by": "Ne démontre aucune origine préchrétienne",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R12-masques.md",
+  "claim": "L’UNESCO inscrit les festivités carnavalesques en 2019."
+}

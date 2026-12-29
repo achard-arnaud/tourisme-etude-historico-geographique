@@ -11,5 +11,6 @@
   ],
   "statement": "Le musée reproduit un trois-mâts terre-neuvier de Fécamp.",
   "bounded_by": "Identifier rôle d’équipage et année avant comparaison des rendements.",
-  "run": "PT-R04"
+  "run": "PT-R04",
+  "claim": "Le musée reproduit un trois-mâts terre-neuvier de Fécamp."
 }

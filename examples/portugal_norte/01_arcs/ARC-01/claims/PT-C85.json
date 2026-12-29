@@ -1,0 +1,18 @@
+{
+  "id": "PT-C85",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "zoom": "Z1",
+  "type": "question",
+  "confidence": "U",
+  "causal_role": "none",
+  "source_ids": [],
+  "statement": "Les délits de sang relevaient-ils systématiquement de Bragança ?",
+  "bounded_by": "Retrouver Costa et les dossiers judiciaires, lien secondaire tronqué exclu",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R11-pluralisme-juridique.md",
+  "claim": "Les délits de sang relevaient-ils systématiquement de Bragança ?",
+  "lead_source_ids": [
+    "PT-S78"
+  ]
+}

@@ -11,5 +11,6 @@
   ],
   "statement": "Le modèle suppose le Portugal plus productif dans les deux biens, avec un avantage relatif supérieur dans le vin.",
   "bounded_by": "Les besoins de travail illustrent un raisonnement, sans reconstituer les tarifs ni les rendements de 1453.",
-  "run": "PT-R07"
+  "run": "PT-R07",
+  "claim": "Le modèle suppose le Portugal plus productif dans les deux biens, avec un avantage relatif supérieur dans le vin."
 }

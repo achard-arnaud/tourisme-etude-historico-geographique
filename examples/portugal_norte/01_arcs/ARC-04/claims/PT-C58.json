@@ -11,5 +11,6 @@
   ],
   "statement": "Le départ de la cour accompagne la première invasion française en 1807. Le mouvement libéral débute à Porto le 24 août 1820.",
   "bounded_by": "Séquence, sans déterminisme.",
-  "run": "PT-R09"
+  "run": "PT-R09",
+  "claim": "Le départ de la cour accompagne la première invasion française en 1807. Le mouvement libéral débute à Porto le 24 août 1820."
 }
