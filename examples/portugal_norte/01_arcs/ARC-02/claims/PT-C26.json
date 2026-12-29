@@ -1,0 +1,15 @@
+{
+  "id": "PT-C26",
+  "arc": "ARC-02",
+  "hil": "HIL-03",
+  "zoom": "Z1",
+  "type": "source_fact",
+  "confidence": "B",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S25"
+  ],
+  "statement": "Le 28 décembre 1517, deux charges évaluées à 9 000 reais entraînent 900 reais de dízima, soit 10 % sur cette écriture.",
+  "bounded_by": "Dette, sans preuve de versement ni taux général.",
+  "run": "PT-R05"
+}

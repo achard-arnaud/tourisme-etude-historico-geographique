@@ -12,3 +12,7 @@
 - [PT-R04](00_method/runs/PT-R04.json) • Morue et migrations vers la France.
 
 Chaque HIL traverse les périodes. Les arcs regroupent les observations selon le sujet historique étudié. Pour l’historiographie du XXe siècle et le terrain contemporain, consulter aussi HIL-08. Les liens DOCUMENTS rattachent une pièce à un énoncé. Aucun lien causal validé. Les références index_cache reposent sur notices ou extraits. Les huit photographies attestent ce que dit le musée. Une même frise photographiée deux fois ne fournit pas deux confirmations.
+
+## PT-R05 • Ségovie et les douanes
+
+[Les dix contrôles et les conversations](08_questions/croisements_r05.md) · [Dix assertions vérifiées sur études et catalogues](05_sources/fiscalite.md). Les relations de ce lot sont descriptives. Elles ne constituent pas une chaîne causale.

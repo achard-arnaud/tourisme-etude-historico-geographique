@@ -1,0 +1,15 @@
+{
+  "id": "PT-C25",
+  "arc": "ARC-02",
+  "hil": "HIL-03",
+  "zoom": "Z1",
+  "type": "source_fact",
+  "confidence": "B",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S25"
+  ],
+  "statement": "Le codex de 1517 réunit trois douanes distinctes.",
+  "bounded_by": "Le dépouillement consulté vise Freixo.",
+  "run": "PT-R05"
+}

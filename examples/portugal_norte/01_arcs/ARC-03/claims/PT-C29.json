@@ -1,0 +1,16 @@
+{
+  "id": "PT-C29",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "zoom": "Z3",
+  "type": "source_fact",
+  "confidence": "B",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S26",
+    "PT-S27"
+  ],
+  "statement": "Sanz Ayán signale Manuel comme administrateur en 1634. Sánchez Durán distingue deux rubriques lainières à son nom.",
+  "bounded_by": "La seconde étude confirme la personne et la matière fiscale, pas la date exacte.",
+  "run": "PT-R05"
+}
