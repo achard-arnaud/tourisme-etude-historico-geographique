@@ -1,0 +1,427 @@
+[
+  {
+    "id": "PT-S182",
+    "title": "Maria da Conceição Silva • BI 220, p.16",
+    "url": "https://assp.pt/assets/Bilhetes_Informativos/2021/bi220/bi220.pdf#page=16",
+    "date": "1123",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Maria da Conceição Silva",
+    "scope": "Maria da Conceição Silva • BI 220, p.16",
+    "limitations": "Effet démographique à mesurer.",
+    "claims_supported": [
+      "PT-C214"
+    ]
+  },
+  {
+    "id": "PT-S183",
+    "title": "Marco Alexandre Ribeiro • Cavaleiros e Escudeiros",
+    "url": "https://ojs.letras.up.pt/index.php/historia/article/download/10610/9699/35837#page=5",
+    "date": "1406",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Marco Alexandre Ribeiro",
+    "scope": "Marco Alexandre Ribeiro • Cavaleiros e Escudeiros",
+    "limitations": "Les conflits municipaux persistent.",
+    "claims_supported": [
+      "PT-C215"
+    ]
+  },
+  {
+    "id": "PT-S184",
+    "title": "Igreja e Torre dos Clérigos | e-cultura",
+    "url": "https://www.e-cultura.pt/patrimonio_item/2456",
+    "date": "1732",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Igreja e Torre dos Clérigos | e-cultura",
+    "scope": "Igreja e Torre dos Clérigos | e-cultura",
+    "limitations": "Église distincte de la tour.",
+    "claims_supported": [
+      "PT-C216"
+    ]
+  },
+  {
+    "id": "PT-S185",
+    "title": "Urbanismo do Porto • Junta das Obras Públicas",
+    "url": "https://sigarra.up.pt/reitoria/pt/pub_geral.show_file?pi_doc_id=403236#page=13",
+    "date": "1763",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Urbanismo do Porto",
+    "scope": "Urbanismo do Porto • Junta das Obras Públicas",
+    "limitations": "Motif sismique à prouver.",
+    "claims_supported": [
+      "PT-C217"
+    ]
+  },
+  {
+    "id": "PT-S186",
+    "title": "# Do Douro ao Porto — 111",
+    "url": "https://ojs.letras.up.pt/index.php/dou/article/download/12377/11259/43388#page=112",
+    "date": "1753",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "# Do Douro ao Porto — 111",
+    "scope": "# Do Douro ao Porto — 111",
+    "limitations": "Discours médical, sans mesure du prix.",
+    "claims_supported": [
+      "PT-C218"
+    ]
+  },
+  {
+    "id": "PT-S187",
+    "title": "Douro: um vinhedo histrico, um vinho universal",
+    "url": "https://www.ivdp.pt/pt/docs/douro_pt.pdf#page=1",
+    "date": "1756",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Douro: um vinhedo histrico, um vinho universal",
+    "scope": "Douro: um vinhedo histrico, um vinho universal",
+    "limitations": "Ne pas confondre avec la délimitation.",
+    "claims_supported": [
+      "PT-C219"
+    ]
+  },
+  {
+    "id": "PT-S188",
+    "title": "Historia social do galego ata 1916",
+    "url": "https://centros.edu.xunta.gal/iesfontexeria/aulavirtual/pluginfile.php/37065/mod_resource/content/1/Historia%20social%20do%20galego%20ata%201916.pdf#page=1",
+    "date": "1200-1399",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Historia social do galego ata 1916",
+    "scope": "Historia social do galego ata 1916",
+    "limitations": "Registre littéraire.",
+    "claims_supported": [
+      "PT-C220"
+    ]
+  },
+  {
+    "id": "PT-S189",
+    "title": "História da Língua",
+    "url": "https://uab.ufsc.br/ead/letras-portugues/wp-content/uploads/2024/02/Historia-da-Lingua.pdf#page=98",
+    "date": "1200-1599",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "História da Língua",
+    "scope": "História da Língua",
+    "limitations": "Processus de longue durée.",
+    "claims_supported": [
+      "PT-C221"
+    ]
+  },
+  {
+    "id": "PT-S190",
+    "title": "A LINGUA GALEGA, HISTORIA E ACTUALIDADE. ACTAS DO I CONGRESO INTERNACIONAL: CONSELLO DA CULTURA",
+    "url": "https://gmh.consellodacultura.gal/fileadmin/arquivos/publicos/Libro_Rianxo/emerxenciaedecadencia.pdf#page=1",
+    "date": "1470-1500",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "A LINGUA GALEGA, HISTORIA E ACTUALIDADE. ACTAS DO I CONGRESO INTERNACIONAL: CONSELLO DA CULTURA",
+    "scope": "A LINGUA GALEGA, HISTORIA E ACTUALIDADE. ACTAS DO I CONGRESO INTERNACIONAL: CONSELLO DA CULTURA",
+    "limitations": "Les écrits ne mesurent pas la langue parlée.",
+    "claims_supported": [
+      "PT-C222"
+    ]
+  },
+  {
+    "id": "PT-S191",
+    "title": "Comunidades linguístico-culturais e fronteiras estatais: o caso da raia galego-portuguesa",
+    "url": "https://revistas.uminho.pt/diacritica/pt/article/view/6215",
+    "date": "1900-2026",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Comunidades linguístico-culturais e fronteiras estatais: o caso da raia galego-portuguesa",
+    "scope": "Comunidades linguístico-culturais e fronteiras estatais: o caso da raia galego-portuguesa",
+    "limitations": "Aucune identité complète des normes.",
+    "claims_supported": [
+      "PT-C223"
+    ]
+  },
+  {
+    "id": "PT-S192",
+    "title": "La conquista - Museos de Tenerife - Museo de Historia y Antropología de Tenerife",
+    "url": "https://www.museosdetenerife.org/mha-museo-de-historia-y-antropologia/portfolio-item/la-conquista/",
+    "date": "1478-1496",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "La conquista - Museos de Tenerife - Museo de Historia y Antropología de Tenerife",
+    "scope": "La conquista - Museos de Tenerife - Museo de Historia y Antropología de Tenerife",
+    "limitations": "Ne pas rétroprojeter sur les seigneuries.",
+    "claims_supported": [
+      "PT-C224"
+    ]
+  },
+  {
+    "id": "PT-S193",
+    "title": "Catálogo Coletivo Museus : Ciência e Tecnologia : Sementes de pastel [MAH.R.2021.1371]",
+    "url": "https://ccmuseus.azores.gov.pt/index.php/Detail/objects/129290",
+    "date": "1400-1699",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Catálogo Coletivo Museus : Ciência e Tecnologia : Sementes de pastel [MAH.R.2021.1371]",
+    "scope": "Catálogo Coletivo Museus : Ciência e Tecnologia : Sementes de pastel [MAH.R.2021.1371]",
+    "limitations": "Volumes inconnus.",
+    "claims_supported": [
+      "PT-C225"
+    ]
+  },
+  {
+    "id": "PT-S194",
+    "title": "Cidade Velha, Historic Centre of Ribeira Grande - UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1310",
+    "date": "1460-1800",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Cidade Velha, Historic Centre of Ribeira Grande - UNESCO World Heritage Centre",
+    "scope": "Cidade Velha, Historic Centre of Ribeira Grande - UNESCO World Heritage Centre",
+    "limitations": "Ville et non tout l’archipel.",
+    "claims_supported": [
+      "PT-C226"
+    ]
+  },
+  {
+    "id": "PT-S195",
+    "title": "Guerra Peninsular - Infopédia",
+    "url": "https://www.infopedia.pt/artigos/%24guerra-peninsular?uri=lingua-portuguesa%2Fcaminhada",
+    "date": "1806",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Guerra Peninsular - Infopédia",
+    "scope": "Guerra Peninsular - Infopédia",
+    "limitations": "Injonction distincte de son exécution.",
+    "claims_supported": [
+      "PT-C227",
+      "PT-C229"
+    ]
+  },
+  {
+    "id": "PT-S196",
+    "title": "Battle of Salamanca | National Army Museum",
+    "url": "https://www.nam.ac.uk/explore/battle-salamanca?source=post_page---------------------------",
+    "date": "1807",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Battle of Salamanca | National Army Museum",
+    "scope": "Battle of Salamanca | National Army Museum",
+    "limitations": "Avant le retournement.",
+    "claims_supported": [
+      "PT-C228",
+      "PT-C236"
+    ]
+  },
+  {
+    "id": "PT-S197",
+    "title": "Carta régia conhecida como *Carta de Abertura dos Portos*, dirigida ao conde da Ponte, governad",
+    "url": "https://www.gov.br/arquivonacional/pt-br/sites_eventos/mow/pdf/Catalogo_exposicao_Arquivos_do_Brasil_Memoria_do_Mundo_compressed.pdf/%40%40download/file#page=27",
+    "date": "1808",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Carta régia conhecida como *Carta de Abertura dos Portos*, dirigida ao conde da Ponte, governad",
+    "scope": "Carta régia conhecida como *Carta de Abertura dos Portos*, dirigida ao conde da Ponte, governad",
+    "limitations": "Notice et non transcription.",
+    "claims_supported": [
+      "PT-C230"
+    ]
+  },
+  {
+    "id": "PT-S198",
+    "title": "O GOVERNO DE PORTUGAL NA CORRESPONDÊNCIA DIPLOMÁTICA",
+    "url": "https://ler.letras.up.pt/uploads/ficheiros/5414.pdf#page=1",
+    "date": "1808",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "O GOVERNO DE PORTUGAL NA CORRESPONDÊNCIA DIPLOMÁTICA",
+    "scope": "O GOVERNO DE PORTUGAL NA CORRESPONDÊNCIA DIPLOMÁTICA",
+    "limitations": "Décision régionale.",
+    "claims_supported": [
+      "PT-C231",
+      "PT-C232"
+    ]
+  },
+  {
+    "id": "PT-S199",
+    "title": "Edital da Junta Provisional do Governo Supremo de 19 de Junho de 1808 - Wikisource",
+    "url": "https://pt.wikisource.org/wiki/Edital_da_Junta_Provisional_do_Governo_Supremo_de_19_de_Junho_de_1808",
+    "date": "1808",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Edital da Junta Provisional do Governo Supremo de 19 de Junho de 1808 - Wikisource",
+    "scope": "Edital da Junta Provisional do Governo Supremo de 19 de Junho de 1808 - Wikisource",
+    "limitations": "Proclamation sans preuve de contrôle national.",
+    "claims_supported": [
+      "PT-C233"
+    ]
+  },
+  {
+    "id": "PT-S200",
+    "title": "Crossing of the Douro 12th May 1809 - Mercian Regiment Museum (Worcestershire)",
+    "url": "https://www.worcestershireandmercianregimentmuseum.org/crossing-of-the-douro-12th-may-1809/",
+    "date": "1809",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Crossing of the Douro 12th May 1809 - Mercian Regiment Museum (Worcestershire)",
+    "scope": "Crossing of the Douro 12th May 1809 - Mercian Regiment Museum (Worcestershire)",
+    "limitations": "Récit régimentaire.",
+    "claims_supported": [
+      "PT-C234"
+    ]
+  },
+  {
+    "id": "PT-S201",
+    "title": "General Sir John Alexander Wallace | National Army Museum",
+    "url": "https://www.nam.ac.uk/explore/general-sir-john-alexander-wallace",
+    "date": "1809",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "General Sir John Alexander Wallace | National Army Museum",
+    "scope": "General Sir John Alexander Wallace | National Army Museum",
+    "limitations": "Commandement non nécessairement unifié.",
+    "claims_supported": [
+      "PT-C235"
+    ]
+  },
+  {
+    "id": "PT-S202",
+    "title": "Debates Parlamentares - Estado Novo",
+    "url": "https://debates.parlamento.pt/catalogo/r2",
+    "date": "1932-1968",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Debates Parlamentares - Estado Novo",
+    "scope": "Debates Parlamentares - Estado Novo",
+    "limitations": "Chronologie nationale.",
+    "claims_supported": [
+      "PT-C241",
+      "PT-C242",
+      "PT-C250"
+    ]
+  },
+  {
+    "id": "PT-S203",
+    "title": "UM OBJETO E SEUS DISCURSOS — ANTIGA SEDE E PRISÃO PIDE NO PORTO - Museu do Porto",
+    "url": "https://museudoporto.pt/recurso/um-objeto-e-seus-discursos-antiga-sede-e-prisao-pide-no-porto/",
+    "date": "1945-1969",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "UM OBJETO E SEUS DISCURSOS — ANTIGA SEDE E PRISÃO PIDE NO PORTO - Museu do Porto",
+    "scope": "UM OBJETO E SEUS DISCURSOS — ANTIGA SEDE E PRISÃO PIDE NO PORTO - Museu do Porto",
+    "limitations": "Période indicative de l’institution.",
+    "claims_supported": [
+      "PT-C243"
+    ]
+  },
+  {
+    "id": "PT-S204",
+    "title": "Plano de Melhoramentos 1956-1966 | Câmara Municipal do Porto",
+    "url": "https://www.cm-porto.pt/os_planos_do_porto/plano-melhoramentos-1956-1966",
+    "date": "1956-1966",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Plano de Melhoramentos 1956-1966 | Câmara Municipal do Porto",
+    "scope": "Plano de Melhoramentos 1956-1966 | Câmara Municipal do Porto",
+    "limitations": "Objectif et non livraisons.",
+    "claims_supported": [
+      "PT-C244"
+    ]
+  },
+  {
+    "id": "PT-S205",
+    "title": "Estado Novo",
+    "url": "https://www.parlamento.pt/Parlamento/Paginas/EstadoNovo.aspx",
+    "date": "1933",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Estado Novo",
+    "scope": "Estado Novo",
+    "limitations": "Ne mesure pas le consentement libre.",
+    "claims_supported": [
+      "PT-C245"
+    ]
+  },
+  {
+    "id": "PT-S206",
+    "title": "Salazar e a neutralidade portuguesa na II Guerra Mundial - RTP Ensina",
+    "url": "https://ensina.rtp.pt/artigo/salazar-e-a-neutralidade-portuguesa-na-ii-guerra-mundial/",
+    "date": "1939",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Salazar e a neutralidade portuguesa na II Guerra Mundial - RTP Ensina",
+    "scope": "Salazar e a neutralidade portuguesa na II Guerra Mundial - RTP Ensina",
+    "limitations": "Déclaration initiale.",
+    "claims_supported": [
+      "PT-C246"
+    ]
+  },
+  {
+    "id": "PT-S207",
+    "title": "A Guerra Fria e a perpetuação do Estado Novo - RTP Ensina",
+    "url": "https://ensina.rtp.pt/explicador/a-guerra-fria-e-a-perpetuacao-do-estado-novo/",
+    "date": "1943-1945",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "A Guerra Fria e a perpetuação do Estado Novo - RTP Ensina",
+    "scope": "A Guerra Fria e a perpetuação do Estado Novo - RTP Ensina",
+    "limitations": "Conditions à examiner dans les accords.",
+    "claims_supported": [
+      "PT-C247"
+    ]
+  },
+  {
+    "id": "PT-S208",
+    "title": "O fim do Império - RTP Ensina",
+    "url": "https://ensina.rtp.pt/artigo/o-fim-do-imperio/",
+    "date": "1961-1974",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "O fim do Império - RTP Ensina",
+    "scope": "O fim do Império - RTP Ensina",
+    "limitations": "Débuts décalés selon les théâtres.",
+    "claims_supported": [
+      "PT-C248"
+    ]
+  },
+  {
+    "id": "PT-S209",
+    "title": "Administração dos Portos do",
+    "url": "https://leixoes.apdl.pt/media/2x0lnrmh/rs_eia_acessibilidades_vol_i_02201852814506-1.pdf#page=47",
+    "date": "1895",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Administração dos Portos do",
+    "scope": "Administração dos Portos do",
+    "limitations": "Ne date pas le transfert du trafic.",
+    "claims_supported": [
+      "PT-C249"
+    ]
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C234",
+  "arc": "ARC-01",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le 12 mai les forces anglo-portugaises reprennent Porto à Soult.",
+  "claim": "Le 12 mai les forces anglo-portugaises reprennent Porto à Soult.",
+  "bounded_by": "Récit régimentaire.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S200"
+  ]
+}

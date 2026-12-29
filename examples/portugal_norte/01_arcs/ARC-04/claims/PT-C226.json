@@ -1,0 +1,16 @@
+{
+  "id": "PT-C226",
+  "arc": "ARC-04",
+  "hil": "HIL-07",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Ribeira Grande concentre des captifs dans la traite atlantique.",
+  "claim": "Ribeira Grande concentre des captifs dans la traite atlantique.",
+  "bounded_by": "Ville et non tout l’archipel.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S194"
+  ]
+}

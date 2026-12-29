@@ -1,0 +1,16 @@
+{
+  "id": "PT-C218",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "L’étude relève une atteinte à la réputation du vin du Douro dès 1753.",
+  "claim": "L’étude relève une atteinte à la réputation du vin du Douro dès 1753.",
+  "bounded_by": "Discours médical, sans mesure du prix.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S186"
+  ]
+}

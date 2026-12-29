@@ -1,0 +1,16 @@
+{
+  "id": "PT-C239",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le soulèvement libéral du 24 août part de Porto.",
+  "claim": "Le soulèvement libéral du 24 août part de Porto.",
+  "bounded_by": "Motivations plurielles.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S56"
+  ]
+}

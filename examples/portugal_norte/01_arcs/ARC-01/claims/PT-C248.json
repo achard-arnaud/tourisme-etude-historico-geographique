@@ -1,0 +1,16 @@
+{
+  "id": "PT-C248",
+  "arc": "ARC-01",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Les guerres coloniales mobilisent le Portugal sur trois fronts africains.",
+  "claim": "Les guerres coloniales mobilisent le Portugal sur trois fronts africains.",
+  "bounded_by": "Débuts décalés selon les théâtres.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S208"
+  ]
+}

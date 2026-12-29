@@ -1,0 +1,16 @@
+{
+  "id": "PT-C243",
+  "arc": "ARC-01",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La rue du Heroísmo abritait siège et prison de la police politique à Porto.",
+  "claim": "La rue du Heroísmo abritait siège et prison de la police politique à Porto.",
+  "bounded_by": "Période indicative de l’institution.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S203"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C236",
+  "arc": "ARC-01",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Les lignes de Torres Vedras protègent la base de Lisbonne.",
+  "claim": "Les lignes de Torres Vedras protègent la base de Lisbonne.",
+  "bounded_by": "Ne quantifie pas le ravitaillement.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S196"
+  ]
+}

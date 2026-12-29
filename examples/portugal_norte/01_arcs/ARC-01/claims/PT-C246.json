@@ -1,0 +1,16 @@
+{
+  "id": "PT-C246",
+  "arc": "ARC-01",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Salazar proclame la neutralité portugaise en 1939.",
+  "claim": "Salazar proclame la neutralité portugaise en 1939.",
+  "bounded_by": "Déclaration initiale.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S206"
+  ]
+}
