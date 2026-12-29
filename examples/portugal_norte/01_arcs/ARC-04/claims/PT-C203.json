@@ -1,0 +1,16 @@
+{
+  "id": "PT-C203",
+  "arc": "ARC-04",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Une exposition d’Ílhavo met en lumière le travail des femmes au séchage.",
+  "claim": "Une exposition d’Ílhavo met en lumière le travail des femmes au séchage.",
+  "bounded_by": "Ne quantifie pas le travail féminin.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S169"
+  ]
+}

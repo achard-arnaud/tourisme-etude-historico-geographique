@@ -1,0 +1,16 @@
+{
+  "id": "PT-C187",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La description citée dénombre 227 charpentiers et 100 calfats à la Ribeira das Naus.",
+  "claim": "La description citée dénombre 227 charpentiers et 100 calfats à la Ribeira das Naus.",
+  "bounded_by": "Instantané, aucune comparaison quantitative avec Porto.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S155"
+  ]
+}

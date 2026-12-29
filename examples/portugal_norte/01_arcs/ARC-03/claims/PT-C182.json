@@ -1,0 +1,16 @@
+{
+  "id": "PT-C182",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le bâtiment de la douane est détruit sur le front du Tage.",
+  "claim": "Le bâtiment de la douane est détruit sur le front du Tage.",
+  "bounded_by": "Aucun report de trafic mesuré.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S150"
+  ]
+}

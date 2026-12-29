@@ -1,0 +1,16 @@
+{
+  "id": "PT-C207",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La décision 2026–2027 établit un plafond de 59 000 tonnes.",
+  "claim": "La décision 2026–2027 établit un plafond de 59 000 tonnes.",
+  "bounded_by": "Quota fixé, saison non soldée.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S174"
+  ]
+}

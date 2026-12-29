@@ -1,0 +1,16 @@
+{
+  "id": "PT-C208",
+  "arc": "ARC-04",
+  "hil": "HIL-07",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le Portugal reçoit 94 % des exportations norvégiennes de morue salée en 2025.",
+  "claim": "Le Portugal reçoit 94 % des exportations norvégiennes de morue salée en 2025.",
+  "bounded_by": "Dénominateur norvégien, catégorie distincte du clipfish.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S175"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C202",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le récit d’Ílhavo associe la pêche à la ligne au dóri.",
+  "claim": "Le récit d’Ílhavo associe la pêche à la ligne au dóri.",
+  "bounded_by": "Date du récit municipal, pas de toutes les campagnes.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S168"
+  ]
+}

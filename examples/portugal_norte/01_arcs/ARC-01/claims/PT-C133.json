@@ -7,7 +7,8 @@
   "confidence": "C",
   "causal_role": "context",
   "source_ids": [
-    "PT-S125"
+    "PT-S125",
+    "PT-S156"
   ],
   "statement": "La flotte de 1497 compte deux naus, une caravelle et un ravitailleur.",
   "bounded_by": "Aucun galion dans cette liste",

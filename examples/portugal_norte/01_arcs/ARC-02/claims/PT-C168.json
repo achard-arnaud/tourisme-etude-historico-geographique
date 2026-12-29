@@ -1,0 +1,16 @@
+{
+  "id": "PT-C168",
+  "arc": "ARC-02",
+  "hil": "HIL-08",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "L’inventaire propose avec réserve le XIIIe siècle pour le pilori.",
+  "claim": "L’inventaire propose avec réserve le XIIIe siècle pour le pilori.",
+  "bounded_by": "Le socle et les restaurations relèvent de datations distinctes.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S137"
+  ]
+}

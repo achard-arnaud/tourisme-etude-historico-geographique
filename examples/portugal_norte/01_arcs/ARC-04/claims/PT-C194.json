@@ -1,0 +1,16 @@
+{
+  "id": "PT-C194",
+  "arc": "ARC-04",
+  "hil": "HIL-07",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le récit attribue au souverain de Narsinga une demande d’exclusivité sur les chevaux.",
+  "claim": "Le récit attribue au souverain de Narsinga une demande d’exclusivité sur les chevaux.",
+  "bounded_by": "Épisode postérieur à la prise, pas une preuve d’instruction en 1510.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S162"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C197",
+  "arc": "ARC-04",
+  "hil": "HIL-07",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Des campagnes saisonnières françaises, espagnoles et portugaises existent dès le début du XVIe siècle.",
+  "claim": "Des campagnes saisonnières françaises, espagnoles et portugaises existent dès le début du XVIe siècle.",
+  "bounded_by": "Aucun volume par port.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S165"
+  ]
+}

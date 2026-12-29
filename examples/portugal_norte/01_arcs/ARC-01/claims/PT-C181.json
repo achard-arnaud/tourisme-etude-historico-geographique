@@ -1,0 +1,16 @@
+{
+  "id": "PT-C181",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le document catalogué concerne le séisme du 1er novembre 1755.",
+  "claim": "Le document catalogué concerne le séisme du 1er novembre 1755.",
+  "bounded_by": "La date ne quantifie pas les pertes.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S149"
+  ]
+}

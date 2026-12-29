@@ -1,0 +1,16 @@
+{
+  "id": "PT-C191",
+  "arc": "ARC-01",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Greenwich décrit huit brûlots anglais à Calais.",
+  "claim": "Greenwich décrit huit brûlots anglais à Calais.",
+  "bounded_by": "Un épisode ne prouve pas une supériorité technique permanente.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S159"
+  ]
+}

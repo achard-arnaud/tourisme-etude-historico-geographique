@@ -1,0 +1,16 @@
+{
+  "id": "PT-C174",
+  "arc": "ARC-04",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Madère combine travail libre et travail servile dans le sucre.",
+  "claim": "Madère combine travail libre et travail servile dans le sucre.",
+  "bounded_by": "Aucune proportion déduite.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S143"
+  ]
+}

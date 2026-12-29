@@ -1,0 +1,16 @@
+{
+  "id": "PT-C198",
+  "arc": "ARC-02",
+  "hil": "HIL-05",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "L’étude cite l’abstinence de viande parmi les facteurs de demande.",
+  "claim": "L’étude cite l’abstinence de viande parmi les facteurs de demande.",
+  "bounded_by": "N’impose aucune espèce particulière.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S166"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C180",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La présentation décrit le prélèvement du quinto à la fonte.",
+  "claim": "La présentation décrit le prélèvement du quinto à la fonte.",
+  "bounded_by": "Ne pas appliquer 20 % à toute la production ni à toutes les périodes.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S148"
+  ]
+}

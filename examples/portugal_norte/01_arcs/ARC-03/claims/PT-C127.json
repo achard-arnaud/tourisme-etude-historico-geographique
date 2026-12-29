@@ -7,7 +7,8 @@
   "confidence": "C",
   "causal_role": "context",
   "source_ids": [
-    "PT-S121"
+    "PT-S121",
+    "PT-S135"
   ],
   "statement": "Pohle rapporte 65 400 cruzados pour trois navires de 1505.",
   "bounded_by": "Pas toute la flotte ni le voyage de Gama",

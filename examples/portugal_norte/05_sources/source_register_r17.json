@@ -1,0 +1,726 @@
+[
+  {
+    "id": "PT-S134",
+    "title": "Pohle • Tagebuch de Lucas Rem",
+    "url": "https://cadernosarquivo.cm-lisboa.pt/index.php/am/article/download/247/206/261#page=8",
+    "date": "1505",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Pohle",
+    "scope": "Pohle • Tagebuch de Lucas Rem",
+    "limitations": "Traduction citée. Le journal ne donne pas ici la répartition des pertes.",
+    "claims_supported": [
+      "PT-C166"
+    ]
+  },
+  {
+    "id": "PT-S135",
+    "title": "Pohle • calcul du capital",
+    "url": "https://cadernosarquivo.cm-lisboa.pt/index.php/am/article/download/247/206/261#page=8",
+    "date": "1505",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Pohle",
+    "scope": "Pohle • calcul du capital",
+    "limitations": "Même publication que Rem, deux rôles et non deux confirmations.",
+    "claims_supported": [
+      "PT-C127"
+    ]
+  },
+  {
+    "id": "PT-S136",
+    "title": "Roteiro de Gama • transcription citée",
+    "url": "https://rutter-project.org/wp-content/uploads/2021/09/giurgevich_tn7.pdf#page=18",
+    "date": "1497",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Roteiro de Gama",
+    "scope": "Roteiro de Gama • transcription citée",
+    "limitations": "La commande ne prouve pas une part de financement.",
+    "claims_supported": [
+      "PT-C124"
+    ]
+  },
+  {
+    "id": "PT-S137",
+    "title": "Património Cultural • Pelourinho de Bragança",
+    "url": "https://imovel.patrimoniocultural.gov.pt/detalhes.php?code=71126",
+    "date": "1200-1299",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Património Cultural",
+    "scope": "Património Cultural • Pelourinho de Bragança",
+    "limitations": "Le socle et les restaurations relèvent de datations distinctes.",
+    "claims_supported": [
+      "PT-C168",
+      "PT-C169"
+    ]
+  },
+  {
+    "id": "PT-S138",
+    "title": "Methuen • traité reproduit par Smith",
+    "url": "https://pages.uoregon.edu/rbear/wealth/wealth4.html",
+    "date": "1703",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Methuen",
+    "scope": "Methuen • traité reproduit par Smith",
+    "limitations": "Édition anglaise. Ne donne pas les quantités.",
+    "claims_supported": [
+      "PT-C171",
+      "PT-C44"
+    ]
+  },
+  {
+    "id": "PT-S139",
+    "title": "The Cross of Gold • JEH 2025",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/B98AA5BDD404B56014FAAAD1861DC427/S0022050725100764a.pdf/cross_of_gold_brazilian_treasure_and_the_decline_of_portugal.pdf#page=1",
+    "date": "1800",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "The Cross of Gold",
+    "scope": "The Cross of Gold • JEH 2025",
+    "limitations": "Scénario national sans or.",
+    "claims_supported": [
+      "PT-C53"
+    ]
+  },
+  {
+    "id": "PT-S140",
+    "title": "Costa, Palma et Reis • Great Escape",
+    "url": "https://files.core.ac.uk/download/pdf/29404862.pdf#page=1",
+    "date": "1500-1800",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Costa, Palma et Reis",
+    "scope": "Costa, Palma et Reis • Great Escape",
+    "limitations": "Retrait du commerce, pas du métal seul.",
+    "claims_supported": [
+      "PT-C54"
+    ]
+  },
+  {
+    "id": "PT-S141",
+    "title": "ANTT Núcleo Antigo 825 • transcription Costa et Castro",
+    "url": "https://ler.letras.up.pt/uploads/ficheiros/9388.pdf#page=4",
+    "date": "1517",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "ANTT Núcleo Antigo 825",
+    "scope": "ANTT Núcleo Antigo 825 • transcription Costa et Castro",
+    "limitations": "Dette de 900 sur 9000, aucun paiement établi.",
+    "claims_supported": [
+      "PT-C26",
+      "PT-C27"
+    ]
+  },
+  {
+    "id": "PT-S142",
+    "title": "Kerr • Collection of Voyages, Galle",
+    "url": "https://www.gutenberg.org/cache/epub/13225/pg13225-images.html",
+    "date": "1500-1510",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Kerr",
+    "scope": "Kerr • Collection of Voyages, Galle",
+    "limitations": "Ni livraison ni recette nette. Conversion du bahar non établie.",
+    "claims_supported": [
+      "PT-C173"
+    ]
+  },
+  {
+    "id": "PT-S143",
+    "title": "DGADR • Mel-de-cana da Madeira",
+    "url": "https://www.dgadr.gov.pt/images/docs/val/dop_igp_etg/Valor/2_CE-DO-MelCanaMadeira-22-04-2022.pdf#page=27",
+    "date": "1400-1599",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "DGADR",
+    "scope": "DGADR • Mel-de-cana da Madeira",
+    "limitations": "Aucune proportion déduite.",
+    "claims_supported": [
+      "PT-C174"
+    ]
+  },
+  {
+    "id": "PT-S144",
+    "title": "UNESCO • General History of Africa IV",
+    "url": "https://unesdoc.unesco.org/in/rest/annotationSVC/DownloadWatermarkedAttachment/attach_import_393a67e4-60c1-4324-9a70-b2682fe54680?_=184287engo.pdf#page=198",
+    "date": "1300-1499",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "UNESCO",
+    "scope": "UNESCO • General History of Africa IV",
+    "limitations": "Aucune prise portugaise démontrée.",
+    "claims_supported": [
+      "PT-C175"
+    ]
+  },
+  {
+    "id": "PT-S145",
+    "title": "Ivor Wilks • Wangara, Akan and Portuguese II",
+    "url": "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/wangara-akan-and-portuguese-in-the-fifteenth-and-sixteenth-centuries-ii-the-struggle-for-trade/5B8BF887F7EC2CE4CFB4D4EB3DD3A686",
+    "date": "1400-1499",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Ivor Wilks",
+    "scope": "Ivor Wilks • Wangara, Akan and Portuguese II",
+    "limitations": "Modèle historiographique, ne pas confondre Bouré et régions akan.",
+    "claims_supported": [
+      "PT-C176"
+    ]
+  },
+  {
+    "id": "PT-S146",
+    "title": "Journal of African History • Cambambe",
+    "url": "https://www.cambridge.org/core/journals/journal-of-african-history/article/shrewd-businesswoman-and-a-wellseasoned-man-the-viloria-family-configuration-and-the-early-colonial-elites-of-luanda/D60F28F3E7AFF0171E361C0A7CF02842",
+    "date": "1605",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Journal of African History",
+    "scope": "Journal of African History • Cambambe",
+    "limitations": "Ne démontre aucune absence générale d’or en Angola.",
+    "claims_supported": [
+      "PT-C177"
+    ]
+  },
+  {
+    "id": "PT-S147",
+    "title": "Revista Portuguesa de História Militar • Angola",
+    "url": "https://www.defesa.gov.pt/pt/defesa/organizacao/comissoes/cphm/rphm/edicoes/ano5/n82025/12",
+    "date": "1600-1699",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Revista Portuguesa de História Militar",
+    "scope": "Revista Portuguesa de História Militar • Angola",
+    "limitations": "Ne quantifie pas le trafic.",
+    "claims_supported": [
+      "PT-C178"
+    ]
+  },
+  {
+    "id": "PT-S148",
+    "title": "Banco Central do Brasil • Cartilha dinheiro",
+    "url": "https://www.bcb.gov.br/content/cidadaniafinanceira/documentos_cidadania/O_seu_dinheiro_conhecendo_mais_sobre_as_notas_e_as_cedulas/publicacoes_DinheironoBrasil.pdf#page=9",
+    "date": "1700-1799",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Banco Central do Brasil",
+    "scope": "Banco Central do Brasil • Cartilha dinheiro",
+    "limitations": "Ne pas appliquer 20 % à toute la production ni à toutes les périodes.",
+    "claims_supported": [
+      "PT-C180"
+    ]
+  },
+  {
+    "id": "PT-S149",
+    "title": "Portal Português de Arquivos • prieur de São Nicolau",
+    "url": "https://portal.arquivos.pt/record?id=oai%3Apapir.cehr.ft.ucp.pt%3A_109767&s=gSMRL",
+    "date": "1755",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Portal Português de Arquivos",
+    "scope": "Portal Português de Arquivos • prieur de São Nicolau",
+    "limitations": "La date ne quantifie pas les pertes.",
+    "claims_supported": [
+      "PT-C181"
+    ]
+  },
+  {
+    "id": "PT-S150",
+    "title": "Secrétariat général des Finances • História",
+    "url": "https://sgmf.gov.pt/organiza%C3%A7%C3%A3o/hist%C3%B3ria/",
+    "date": "1755",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Secrétariat général des Finances",
+    "scope": "Secrétariat général des Finances • História",
+    "limitations": "Aucun report de trafic mesuré.",
+    "claims_supported": [
+      "PT-C182"
+    ]
+  },
+  {
+    "id": "PT-S151",
+    "title": "IVDP • chronologie du Douro",
+    "url": "https://www.ivdp.pt/pt/docs/SUVIDUR/MBP_%28vs_integral%29.pdf#page=6",
+    "date": "1757",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "IVDP",
+    "scope": "IVDP • chronologie du Douro",
+    "limitations": "Distinguer la compagnie créée en 1756. Aucun effet sismique établi.",
+    "claims_supported": [
+      "PT-C183"
+    ]
+  },
+  {
+    "id": "PT-S152",
+    "title": "Município do Porto • guide d’intégration",
+    "url": "https://acaosocial.cm-porto.pt/files/uploads/cms/03_PT_caderno_Protecao%20Social%20e%20Cidadania_VF.pdf#page=40",
+    "date": "900-1299",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Município do Porto",
+    "scope": "Município do Porto • guide d’intégration",
+    "limitations": "Étymologie présentée au conditionnel, pas une date de fondation.",
+    "claims_supported": [
+      "PT-C184"
+    ]
+  },
+  {
+    "id": "PT-S153",
+    "title": "Douanes portugaises • historique",
+    "url": "https://info.portaldasfinancas.gov.pt/pt/Cidadania/Roteiro_digital_aduaneiro/Alfandega/Origem_e_evolucao/Documents/alfandega_150_Anos_da_Pauta.pdf#page=3",
+    "date": "1123",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Douanes portugaises",
+    "scope": "Douanes portugaises • historique",
+    "limitations": "Pas de montant de recette.",
+    "claims_supported": [
+      "PT-C185"
+    ]
+  },
+  {
+    "id": "PT-S154",
+    "title": "Câmara Municipal do Porto • História da cidade",
+    "url": "https://www.cm-porto.pt/historia-da-cidade",
+    "date": "1415",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Câmara Municipal do Porto",
+    "scope": "Câmara Municipal do Porto • História da cidade",
+    "limitations": "Ni totalité de la flotte ni invention du galion.",
+    "claims_supported": [
+      "PT-C186"
+    ]
+  },
+  {
+    "id": "PT-S155",
+    "title": "Museu Nacional de Arqueologia • Lisboa quinhentista",
+    "url": "https://www.museunacionalarqueologia.gov.pt/wp-content/uploads/Cat-Lisboa-Subterranea-COMP.pdf#page=104",
+    "date": "1500-1599",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Museu Nacional de Arqueologia",
+    "scope": "Museu Nacional de Arqueologia • Lisboa quinhentista",
+    "limitations": "Instantané, aucune comparaison quantitative avec Porto.",
+    "claims_supported": [
+      "PT-C187"
+    ]
+  },
+  {
+    "id": "PT-S156",
+    "title": "Marinha • départ de Gama",
+    "url": "https://cultura.marinha.pt/pt/museumarinha_web/multimedia_web/Paginas/Efemeride-vasco-da-gama-primeira-viagem-india-2020.aspx",
+    "date": "1497",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Marinha",
+    "scope": "Marinha • départ de Gama",
+    "limitations": "Liste seule retenue, les notices de la Marine divergent sur le mois.",
+    "claims_supported": [
+      "PT-C133"
+    ]
+  },
+  {
+    "id": "PT-S157",
+    "title": "François Pyrard • voyage, trad. Gray",
+    "url": "https://www.cambridge.org/core/books/abs/voyage-of-francois-pyrard-of-laval-to-the-east-indies-the-maldives-the-moluccas-and-brazil/of-the-form-and-fashion-of-the-portuguese-ships-going-to-the-indies-and-of-their-shipments-order-and-police-as-well-going-as-returning/7D4C7BDA52CFBBF5207F8CB3174C7190",
+    "date": "1600-1610",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "François Pyrard",
+    "scope": "François Pyrard • voyage, trad. Gray",
+    "limitations": "Témoignage situé, pas une statistique exhaustive.",
+    "claims_supported": [
+      "PT-C188",
+      "PT-C189"
+    ]
+  },
+  {
+    "id": "PT-S158",
+    "title": "Marinha • Combates Navais",
+    "url": "https://www.marinha.pt/pt/a-marinha/historia/combatesnavais",
+    "date": "1588",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Marinha",
+    "scope": "Marinha • Combates Navais",
+    "limitations": "Départ distinct de la campagne en Manche.",
+    "claims_supported": [
+      "PT-C190"
+    ]
+  },
+  {
+    "id": "PT-S159",
+    "title": "Royal Museums Greenwich • objet 11755",
+    "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-11755",
+    "date": "1588",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Royal Museums Greenwich",
+    "scope": "Royal Museums Greenwich • objet 11755",
+    "limitations": "Un épisode ne prouve pas une supériorité technique permanente.",
+    "claims_supported": [
+      "PT-C191"
+    ]
+  },
+  {
+    "id": "PT-S160",
+    "title": "P. Bhaskar Reddy • The Cholas",
+    "url": "https://ebooks.inflibnet.ac.in/icp01/chapter/the-cholas/",
+    "date": "850-1279",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "P. Bhaskar Reddy",
+    "scope": "P. Bhaskar Reddy • The Cholas",
+    "limitations": "Pas de disparition de toute tradition politique tamoule.",
+    "claims_supported": [
+      "PT-C192"
+    ]
+  },
+  {
+    "id": "PT-S161",
+    "title": "Government of Goa • History of Goa",
+    "url": "https://dip.goa.gov.in/history-of-goa/",
+    "date": "1510",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Government of Goa",
+    "scope": "Government of Goa • History of Goa",
+    "limitations": "Ne prouve aucun ordre de Vijayanagara.",
+    "claims_supported": [
+      "PT-C193"
+    ]
+  },
+  {
+    "id": "PT-S162",
+    "title": "Chronique traduite dans Sewell • A Forgotten Empire",
+    "url": "https://www.gutenberg.org/cache/epub/3310/pg3310-images.html",
+    "date": "1500-1535",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Chronique traduite dans Sewell",
+    "scope": "Chronique traduite dans Sewell • A Forgotten Empire",
+    "limitations": "Épisode postérieur à la prise, pas une preuve d’instruction en 1510.",
+    "claims_supported": [
+      "PT-C194"
+    ]
+  },
+  {
+    "id": "PT-S163",
+    "title": "Sewell • récit historique introductif",
+    "url": "https://www.gutenberg.org/cache/epub/3310/pg3310-images.html",
+    "date": "1510-1515",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Sewell",
+    "scope": "Sewell • récit historique introductif",
+    "limitations": "Offre conditionnelle, distincte d’un traité exécuté.",
+    "claims_supported": [
+      "PT-C195"
+    ]
+  },
+  {
+    "id": "PT-S164",
+    "title": "Goa Tourism • Goapuri",
+    "url": "https://goatourism.gov.in/wp-content/uploads/2019/09/Goapuri-Goa-Velha.pdf#page=13",
+    "date": "1530",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Goa Tourism",
+    "scope": "Goa Tourism • Goapuri",
+    "limitations": "Compétence politique, pas monopole des flux.",
+    "claims_supported": [
+      "PT-C196"
+    ]
+  },
+  {
+    "id": "PT-S165",
+    "title": "Memorial University • European Migratory Fishery",
+    "url": "https://www.heritage.nf.ca/articles/exploration/european-migratory-fishery.php",
+    "date": "1500-1599",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Memorial University",
+    "scope": "Memorial University • European Migratory Fishery",
+    "limitations": "Aucun volume par port.",
+    "claims_supported": [
+      "PT-C197"
+    ]
+  },
+  {
+    "id": "PT-S166",
+    "title": "GPP • Cadernos de análise e prospetiva",
+    "url": "https://www.gpp.gov.pt/images/Cultivar_3_digital.pdf#page=76",
+    "date": "1500-1899",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "GPP",
+    "scope": "GPP • Cadernos de análise e prospetiva",
+    "limitations": "N’impose aucune espèce particulière.",
+    "claims_supported": [
+      "PT-C198"
+    ]
+  },
+  {
+    "id": "PT-S167",
+    "title": "Newfoundland and Labrador Studies • 2.5",
+    "url": "https://www.heritage.nf.ca/nl-studies-2205/chapter-2-topic-5.pdf#page=1",
+    "date": "1500-1799",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Newfoundland and Labrador Studies",
+    "scope": "Newfoundland and Labrador Studies • 2.5",
+    "limitations": "Ne généraliser ni à toute pêche française ni à tous les siècles.",
+    "claims_supported": [
+      "PT-C199"
+    ]
+  },
+  {
+    "id": "PT-S168",
+    "title": "Município de Ílhavo • agenda 229",
+    "url": "https://www.cm-ilhavo.pt/cmilhavo2020/uploads/document/file/6851/agendamaio_2018.pdf#page=29",
+    "date": "2018",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Município de Ílhavo",
+    "scope": "Município de Ílhavo • agenda 229",
+    "limitations": "Date du récit municipal, pas de toutes les campagnes.",
+    "claims_supported": [
+      "PT-C202"
+    ]
+  },
+  {
+    "id": "PT-S169",
+    "title": "Município de Ílhavo • agenda 316",
+    "url": "https://www.cm-ilhavo.pt/cmilhavo2020/uploads/document/file/9815/agenda_ago2025.pdf#page=13",
+    "date": "2025",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Município de Ílhavo",
+    "scope": "Município de Ílhavo • agenda 316",
+    "limitations": "Ne quantifie pas le travail féminin.",
+    "claims_supported": [
+      "PT-C203"
+    ]
+  },
+  {
+    "id": "PT-S170",
+    "title": "Diário do Governo • DL 23968",
+    "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/23968-1934-464654",
+    "date": "1934",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Diário do Governo",
+    "scope": "Diário do Governo • DL 23968",
+    "limitations": "Seul le sommaire officiel est utilisé.",
+    "claims_supported": [
+      "PT-C12"
+    ]
+  },
+  {
+    "id": "PT-S171",
+    "title": "Memorial University • Economic impacts",
+    "url": "https://www.heritage.nf.ca/articles/economy/moratorium-impacts.php",
+    "date": "1992",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Memorial University",
+    "scope": "Memorial University • Economic impacts",
+    "limitations": "Ne concerne pas tout l’Atlantique.",
+    "claims_supported": [
+      "PT-C204"
+    ]
+  },
+  {
+    "id": "PT-S172",
+    "title": "Pêches et Océans Canada • décision 2024",
+    "url": "https://www.canada.ca/en/fisheries-oceans/news/2024/06/the-government-of-canada-announces-the-historic-return-of-the-commercial-northern-cod-fishery-in-newfoundland-and-labrador.html",
+    "date": "2024",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Pêches et Océans Canada",
+    "scope": "Pêches et Océans Canada • décision 2024",
+    "limitations": "Ni débarquements ni retour au stock historique.",
+    "claims_supported": [
+      "PT-C205"
+    ]
+  },
+  {
+    "id": "PT-S173",
+    "title": "Pêches et Océans Canada • annonce 2025",
+    "url": "https://www.canada.ca/en/fisheries-oceans/news/2025/06/contributing-to-a-stronger-economy-for-newfoundland-and-labrador-canada-announces-a-sustainable-increase-in-northern-cod-tac.html",
+    "date": "2025-2026",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Pêches et Océans Canada",
+    "scope": "Pêches et Océans Canada • annonce 2025",
+    "limitations": "Vérifier le périmètre des allocations étrangères séparément.",
+    "claims_supported": [
+      "PT-C206"
+    ]
+  },
+  {
+    "id": "PT-S174",
+    "title": "Pêches et Océans Canada • décision 2026–27",
+    "url": "https://www.dfo-mpo.gc.ca/fisheries-peches/decisions/fm-2026-gp/atl-32-eng.html",
+    "date": "2026-2027",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Pêches et Océans Canada",
+    "scope": "Pêches et Océans Canada • décision 2026–27",
+    "limitations": "Quota fixé, saison non soldée.",
+    "claims_supported": [
+      "PT-C207"
+    ]
+  },
+  {
+    "id": "PT-S175",
+    "title": "Norwegian Seafood Council • bilan 2025",
+    "url": "https://en.seafood.no/news-and-media/news-archive/price-growth-for-wild-fish-and-increased-salmon-volume-resulted-in-record-value-for-norwegian-seafood-exports-in-2025-/",
+    "date": "2025",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Norwegian Seafood Council",
+    "scope": "Norwegian Seafood Council • bilan 2025",
+    "limitations": "Dénominateur norvégien, catégorie distincte du clipfish.",
+    "claims_supported": [
+      "PT-C208"
+    ]
+  },
+  {
+    "id": "PT-S176",
+    "title": "JPN Universidade do Porto • reportage",
+    "url": "https://www.jpn.up.pt/2024/12/12/o-segredo-de-um-bom-bacalhau-tem-de-ser-amarelinho/",
+    "date": "2024",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "JPN Universidade do Porto",
+    "scope": "JPN Universidade do Porto • reportage",
+    "limitations": "Observation locale, aucun volume national.",
+    "claims_supported": [
+      "PT-C209"
+    ]
+  },
+  {
+    "id": "PT-S177",
+    "title": "UNESCO • Winter festivities, Carnival of Podence",
+    "url": "https://ich.unesco.org/en/RL/winter-festivities-carnival-of-podence-01463",
+    "date": "2019",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "UNESCO",
+    "scope": "UNESCO • Winter festivities, Carnival of Podence",
+    "limitations": "Ne date pas l’origine du rite.",
+    "claims_supported": [
+      "PT-C88"
+    ]
+  },
+  {
+    "id": "PT-S178",
+    "title": "Marinha • Creoula et Santa Maria Manuela",
+    "url": "https://www.marinha.pt/pt/media-center/Noticias/Paginas/Os-navios-hist%C3%B3ricos-Creoula-e-Santa-Maria-Manuela-fazem-80-anos-.aspx",
+    "date": "1937",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Marinha",
+    "scope": "Marinha • Creoula et Santa Maria Manuela",
+    "limitations": "Deux navires, aucune estimation de tonnage.",
+    "claims_supported": [
+      "PT-C210"
+    ]
+  },
+  {
+    "id": "PT-S179",
+    "title": "DGADR • Cura tradicional portuguesa",
+    "url": "https://tradicional.dgadr.gov.pt/pt/cat/peixe-e-produtos-do-mar-rio/423-bacalhau-de-cura-tradicional-portuguesa-etg",
+    "date": "2026",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "DGADR",
+    "scope": "DGADR • Cura tradicional portuguesa",
+    "limitations": "Spécialité définie, pas toute la consommation.",
+    "claims_supported": [
+      "PT-C211"
+    ]
+  },
+  {
+    "id": "PT-S180",
+    "title": "Academia de Marinha • Tesouro do Bom Jesus",
+    "url": "https://academia.marinha.pt/pt/edicoes/EdicoesDiversas/Livro%20Tesouro%20do%20Bom%20Jesus.pdf#page=32",
+    "date": "1500-1530",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Academia de Marinha",
+    "scope": "Academia de Marinha • Tesouro do Bom Jesus",
+    "limitations": "Liste partielle incluant aussi la traite, sans proportions.",
+    "claims_supported": [
+      "PT-C212"
+    ]
+  },
+  {
+    "id": "PT-S181",
+    "title": "Musée de Fécamp • Saint-Pierre des Marins",
+    "url": "https://www.musee-fecamp.fr/app/uploads/sites/2/2022/07/Clin-doeil-n%C2%B05-Saint-Pierre-des-Marins.pdf#page=25",
+    "date": "1903",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Musée de Fécamp",
+    "scope": "Musée de Fécamp • Saint-Pierre des Marins",
+    "limitations": "Configuration décrite pour les voiliers.",
+    "claims_supported": [
+      "PT-C213"
+    ]
+  }
+]

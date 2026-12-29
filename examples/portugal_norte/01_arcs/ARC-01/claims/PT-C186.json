@@ -1,0 +1,16 @@
+{
+  "id": "PT-C186",
+  "arc": "ARC-01",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Henri commande le contingent naval parti des chantiers du Douro pour Ceuta.",
+  "claim": "Henri commande le contingent naval parti des chantiers du Douro pour Ceuta.",
+  "bounded_by": "Ni totalité de la flotte ni invention du galion.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S154"
+  ]
+}

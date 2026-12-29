@@ -1,0 +1,16 @@
+{
+  "id": "PT-C205",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La réouverture commerciale de 2024 fixe un plafond canadien de 18 000 tonnes.",
+  "claim": "La réouverture commerciale de 2024 fixe un plafond canadien de 18 000 tonnes.",
+  "bounded_by": "Ni débarquements ni retour au stock historique.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S172"
+  ]
+}

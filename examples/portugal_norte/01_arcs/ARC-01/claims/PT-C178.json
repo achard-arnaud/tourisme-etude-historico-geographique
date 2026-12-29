@@ -1,0 +1,16 @@
+{
+  "id": "PT-C178",
+  "arc": "ARC-01",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La synthèse associe Massangano à la mise en esclavage au profit de l’économie luso-brésilienne.",
+  "claim": "La synthèse associe Massangano à la mise en esclavage au profit de l’économie luso-brésilienne.",
+  "bounded_by": "Ne quantifie pas le trafic.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S147"
+  ]
+}
