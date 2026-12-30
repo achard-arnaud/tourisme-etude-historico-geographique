@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.2",
+  "class": "side_story",
+  "id": "PT-SS05",
+  "kind": "callback",
+  "status": "candidate",
+  "lineage_quality": "full",
+  "title": "Deux évêques devant le pouvoir",
+  "arc": "ARC-01",
+  "related_arcs": [],
+  "purpose": "Éviter de confondre institution religieuse et soutien constant au régime.",
+  "reason_off_trunk": "Changement de focale vers un cas circonscrit. Éviter de confondre institution religieuse et soutien constant au régime.",
+  "payoff": "Éviter de confondre institution religieuse et soutien constant au régime.",
+  "map_eligible": false,
+  "reader_policy": {
+    "min_age": 14
+  },
+  "lineage": {
+    "claim_ids": [
+      "PT-C232",
+      "PT-C268"
+    ],
+    "source_ids": [
+      "PT-S198",
+      "PT-S225"
+    ],
+    "bridge_ids": [],
+    "hil_ids": [
+      "HIL-01",
+      "HIL-05"
+    ],
+    "drift_paths": [],
+    "origin_paths": []
+  },
+  "placement": {
+    "section_anchor": "6. Deux rails, un port et des familles déplacées",
+    "return_to": "anchor:Les guerres coloniales ouvrent"
+  },
+  "zoom_excursion": null,
+  "analysis": null,
+  "visual": null,
+  "content": {
+    "takeaway": "Éviter de confondre institution religieuse et soutien constant au régime.",
+    "body_markdown": "En 1808, l’évêque de Porto préside un gouvernement de crise. En 1959, après avoir écrit à Salazar, un autre évêque de Porto, António Ferreira Gomes, part pour dix ans d’exil forcé. La même charge donne accès à la parole publique. Ce qu’il en coûte de s’en servir a changé.",
+    "legacy_titles": []
+  },
+  "render": {
+    "label": "Fil rouge",
+    "marker": "[SIDE-STORY:PT-SS05]",
+    "required_in_reader": false
+  }
+}

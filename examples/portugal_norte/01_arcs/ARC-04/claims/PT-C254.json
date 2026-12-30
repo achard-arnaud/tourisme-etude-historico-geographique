@@ -1,0 +1,16 @@
+{
+  "id": "PT-C254",
+  "arc": "ARC-04",
+  "hil": "HIL-02",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La synthèse onusienne décrit le Cap-Vert inhabité à l’arrivée portugaise.",
+  "claim": "La synthèse onusienne décrit le Cap-Vert inhabité à l’arrivée portugaise.",
+  "bounded_by": "Ne tranche pas les contacts antérieurs.",
+  "run": "PT-R19",
+  "source_ids": [
+    "PT-S213"
+  ]
+}

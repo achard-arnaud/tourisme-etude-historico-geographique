@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.2",
+  "class": "side_story",
+  "id": "PT-SS06",
+  "kind": "callback",
+  "status": "candidate",
+  "lineage_quality": "full",
+  "title": "Le prix de l’herbe",
+  "arc": "ARC-01",
+  "related_arcs": [],
+  "purpose": "Refermer le trajet du littoral à la frontière en retrouvant le coût d’un accès perdu.",
+  "reason_off_trunk": "Changement de focale vers un cas circonscrit. Refermer le trajet du littoral à la frontière en retrouvant le coût d’un accès perdu.",
+  "payoff": "Refermer le trajet du littoral à la frontière en retrouvant le coût d’un accès perdu.",
+  "map_eligible": false,
+  "reader_policy": {
+    "min_age": 14
+  },
+  "lineage": {
+    "claim_ids": [
+      "PT-C167",
+      "PT-C83"
+    ],
+    "source_ids": [
+      "PT-S77"
+    ],
+    "bridge_ids": [],
+    "hil_ids": [
+      "HIL-01",
+      "HIL-04"
+    ],
+    "drift_paths": [],
+    "origin_paths": []
+  },
+  "placement": {
+    "section_anchor": "6. Deux rails, un port et des familles déplacées",
+    "return_to": "anchor:En 2025, le Portugal reçoit"
+  },
+  "zoom_excursion": null,
+  "analysis": null,
+  "visual": null,
+  "content": {
+    "takeaway": "Refermer le trajet du littoral à la frontière en retrouvant le coût d’un accès perdu.",
+    "body_markdown": "À Rio de Onor, un témoin de 1950 mentionne une sanction de dix escudos. Si le propriétaire refuse de payer, il risque de ne plus pouvoir faire paître son bétail avec celui du village. Le plus coûteux est peut-être ce que le registre monétaire ne chiffre pas, l’accès perdu au pâturage commun.",
+    "legacy_titles": []
+  },
+  "render": {
+    "label": "Fil rouge",
+    "marker": "[SIDE-STORY:PT-SS06]",
+    "required_in_reader": false
+  }
+}

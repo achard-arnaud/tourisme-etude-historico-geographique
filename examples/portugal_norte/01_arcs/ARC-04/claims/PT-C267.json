@@ -1,0 +1,16 @@
+{
+  "id": "PT-C267",
+  "arc": "ARC-04",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "L’étude situe à fin 1966 l’atteinte de la cible de six mille logements.",
+  "claim": "L’étude situe à fin 1966 l’atteinte de la cible de six mille logements.",
+  "bounded_by": "Ni satisfaction ni temps de trajet.",
+  "run": "PT-R19",
+  "source_ids": [
+    "PT-S224"
+  ]
+}

@@ -1,0 +1,690 @@
+{
+  "file": "report.md",
+  "sha256": "b260da9e2bdac8eca969c8e5bbf9253259053e0441d1a59a5bf766e94c019ad9",
+  "paragraphs": [
+    {
+      "id": "P02",
+      "section": "1. Un poisson dans la montagne",
+      "side_story": null,
+      "claim_ids": [
+        "PT-C264"
+      ],
+      "source_ids": [
+        "PT-S221"
+      ],
+      "fragment_ids": [
+        "PT-F114"
+      ],
+      "sha256": "52ac1476433c8f5e13f7bbfe76317267c8559588718e12cd0bfb59b0e3c46b6b",
+      "text": "À Vila Real, en septembre 1773, une femme écrit à son mari, gouverneur à São Paulo. Elle se plaint des goûts d’une jeune fille de la maison. Du poulet, des douceurs, d’accord. Du bœuf et de la morue, elle ne veut plus. Pour qui cherche à comprendre Porto, le détail le plus précieux est ce poisson dont on se lasse, si loin de la mer.",
+      "status": "candidate",
+      "human_review": "pending"
+    },
+    {
+      "id": "P03",
+      "section": "1. Un poisson dans la montagne",
+      "side_story": null,
+      "claim_ids": [
+        "PT-C264",
+        "PT-C265",
+        "PT-C266"
+      ],
+      "source_ids": [
+        "PT-S221",
+        "PT-S222",
+        "PT-S223"
+      ],
+      "fragment_ids": [
+        "PT-F114",
+        "PT-F115",
+        "PT-F116"
+      ],
+      "sha256": "27c1b7978833f7a49ae7a73fe1c8fe63a6310f4adbd3670b4b2300e37017c671",
+      "text": "La morue est attestée ici en 1773. Le chemin de fer du Douro ne rejoint le réseau espagnol qu’en 1887. Entre les deux, une certitude et une énigme. On savait approvisionner la montagne avant le rail. Mais la lettre ne nomme ni le port, ni le voiturier. Si l’on trace sans hésiter une ligne depuis Porto, c’est peut-être parce que le Douro conduit notre regard vers la mer.",
+      "status": "candidate",
+      "human_review": "pending"
+    },
+    {
+      "id": "P04",
+      "section": "1. Un poisson dans la montagne",
+      "side_story": null,
+      "claim_ids": [
+        "PT-C214",
+        "PT-C230",
+        "PT-C238"
+      ],
+      "source_ids": [
+        "PT-S182",
+        "PT-S197",
+        "PT-S57"
+      ],
+      "fragment_ids": [
+        "PT-F064",
+        "PT-F080",
+        "PT-F088"
+      ],
+      "sha256": "34d7535c74cc3c66727bc086c6d256eaaedfddf579ab86e3525ff82af37ba58e",
+      "text": "Pour mesurer la puissance d’une ville, suivons ceux qui ont besoin d’y passer. Qui attire le voyageur, qui tient le registre, qui peut autoriser le navire à prendre une autre route ? À Porto, la réponse change quand on descend de la cathédrale vers les quais. Elle change encore lorsque le roi traverse lui-même l’Atlantique.",
+      "status": "candidate",
+      "human_review": "pending"
+    },
+    {
+      "id": "P06",
+      "section": "2. La ville de l’évêque",
+      "side_story": null,
+      "claim_ids": [
+        "PT-C214",
+        "PT-C185",
+        "PT-C215"
+      ],
+      "source_ids": [
+        "PT-S182",
+        "PT-S153",
+        "PT-S183"
+      ],
+      "fragment_ids": [
+        "PT-F064",
+        "PT-F031",
+        "PT-F065"
+      ],
+      "sha256": "d8f49201bb2c4bd6e4dfadc2aa2d79cc97ba28500c25a852c69e389b4a498b2c",
+      "text": "En 1123, l’évêque Hugo offre des privilèges à ceux qui s’installent dans le bourg. Pourquoi dispenser un nouvel habitant de payer ce que l’on pourrait lui réclamer ? Le pari possible est qu’une maison occupée fasse venir des voisins, puis des ateliers. La charte nous renseigne sur l’offre. Il faudrait des listes de foyers pour compter ceux qui l’ont acceptée. À mesure que les habitants s’organisent, une autre question s’impose. De qui relèvent-ils ? En 1406, un accord fait pencher le rapport de force en faveur du roi. Les conflits municipaux survivent au changement de seigneur.",
+      "status": "candidate",
+      "human_review": "pending"
+    },
+    {
+      "id": "P07",
+      "section": "2. La ville de l’évêque",
+      "side_story": null,
+      "claim_ids": [
+        "PT-C220",
+        "PT-C221",
+        "PT-C222",
+        "PT-C223",
+        "PT-C251"
+      ],
+      "source_ids": [
+        "PT-S188",
+        "PT-S189",
+        "PT-S190",
+        "PT-S191",
+        "PT-S210"
+      ],
+      "fragment_ids": [
+        "PT-F070",
+        "PT-F071",
+        "PT-F072",
+        "PT-F073",
+        "PT-F101"
+      ],
+      "sha256": "a684c6f664007f084b8abbbf46a32929987351d41738d327be7977914c2a9b7b",
+      "text": "Dans le Nord, une frontière politique peut être beaucoup plus nette qu’une frontière de langue. Les cantigas circulent dans un espace littéraire partagé avec la Galice. Plus au sud, Coimbra et Lisbonne gagnent en prestige. Dans le deuxième registre de la chancellerie de Dinis, ouvert en 1291, le latin est déjà rare. En Galice, le castillan progresse dans les actes à la fin du XVe siècle. Pour qui veut rédiger un contrat, les modèles à apprendre divergent. De part et d’autre du Minho, les voisins continuent pourtant de partager une partie de leur vocabulaire.",
+      "status": "candidate",
+      "human_review": "pending"
+    },
+    {
+      "id": "P08",
+      "section": "2. La ville de l’évêque",
+      "side_story": null,
+      "claim_ids": [
+        "PT-C168",
+        "PT-C169",
+        "PT-C170"
+      ],
+      "source_ids": [
+        "PT-S137",
+        "PT-S05"
+      ],
+      "fragment_ids": [
+        "PT-F007",
+        "PT-F008",
+        "PT-F009"
+      ],
+      "sha256": "366015092226e6049a370b34e180dcf596cfbeabcff14da7fc80d099a324d8bd",
+      "text": "Dans la citadelle de Bragança, la pierre semble offrir un raccourci vers ces pouvoirs anciens. Le pilori se trouvait près de la Domus avant son déplacement en 1860. Les archives de l’Inquisition de Coimbra signalent en 1708 une condamnation de Carrança à trois années de bannissement. Rien dans cette notice ne conduit le condamné au pilori. Le monument communal et le dossier religieux racontent deux pouvoirs dont il faudrait établir la rencontre.",
+      "status": "candidate",
+      "human_review": "pending"
+    },
+    {
+      "id": "P09",
+      "section": "2. La ville de l’évêque",
+      "side_story": "PT-SS01",
+      "claim_ids": [
+        "PT-C26",
+        "PT-C27"
+      ],
+      "source_ids": [
+        "PT-S141"
+      ],
+      "fragment_ids": [
+        "PT-F015",
+        "PT-F016"
+      ],
+      "sha256": "b02261b8bc3bbe916a5485bb934c5462db6618d83668eb39b8d6388f40bf3212",
+      "text": "À Freixo, en 1517, un compte exige 900 reais pour deux charges évaluées à 9 000. Dans une autre clause, huit draps engagent le marchand à 300 reais chacun, même s’il ne les fait pas entrer. Voilà 2 400 reais promis et peut-être aucun drap sur la route. Dessiner une carte des échanges à partir des seules rentrées fiscales ferait circuler des marchandises imaginaires.",
+      "status": "candidate",
+      "human_review": "pending"
+    },
+    {
+      "id": "P10",
+      "section": "2. La ville de l’évêque",
+      "side_story": null,
+      "claim_ids": [
+        "PT-C252",
+        "PT-C253"
+      ],
+      "source_ids": [
+        "PT-S211",
+        "PT-S212"
+      ],
+      "fragment_ids": [
+        "PT-F102",
+        "PT-F103"
+      ],
+      "sha256": "c15a95bb86958e6d8b99360262e2faef2762e482c76155c5c7c1671d6be4962b",
+      "text": "Le pouvoir de choisir la langue du document prend tout son relief en 1581. À Tomar, l’une des dispositions de la nouvelle monarchie commune réserve le portugais aux dépêches du conseil concerné. Le roi peut se trouver ailleurs et continuer à gouverner à travers des formes propres au royaume. Le 8 décembre 1640, Porto acclame João IV et intervient pour faire reconnaître le changement dans le Nord. La ville participe à la restauration d’un souverain distinct. Le texte de 1581 aide à comprendre ce qui avait pu subsister entre-temps. Il ne rendait pas cette issue inévitable.",
+      "status": "candidate",
+      "human_review": "pending"
+    },
+    {
+      "id": "P12",
+      "section": "3. Des îles qui ne se ressemblent pas",
+      "side_story": null,
+      "claim_ids": [
+        "PT-C186",
+        "PT-C109",
+        "PT-C113",
+        "PT-C224",
+        "PT-C256"
+      ],
+      "source_ids": [
+        "PT-S154",
+        "PT-S98",
+        "PT-S105",
+        "PT-S192",
+        "PT-S215"
+      ],
+      "fragment_ids": [
+        "PT-F032",
+        "PT-F018",
+        "PT-F020",
+        "PT-F074",
+        "PT-F106"
+      ],
+      "sha256": "0df7f8de2b167534cf670897059db8faabfa0d0a8dfb8a438d49ae7240e243b2",
+      "text": "Revenons au Douro en 1415. On y rassemble des navires pour Ceuta. En 1439, une lettre autorise le peuplement de sept îles des Açores. Le Portugal a donc engagé des moyens dans l’Atlantique quarante ans avant que le traité d’Alcáçovas réserve les Canaries à la Castille. Et la décision des souverains n’arrête pas la résistance des insulaires. La conquête castillane se prolonge jusqu’en 1496.",
+      "status": "candidate",
+      "human_review": "pending"
+    },
+    {
+      "id": "P13",
+      "section": "3. Des îles qui ne se ressemblent pas",
+      "side_story": null,
+      "claim_ids": [
+        "PT-C174",
+        "PT-C225",
+        "PT-C254",
+        "PT-C255",
+        "PT-C226"
+      ],
+      "source_ids": [
+        "PT-S143",
+        "PT-S193",
+        "PT-S213",
+        "PT-S214",
+        "PT-S194"
+      ],
+      "fragment_ids": [
+        "PT-F019",
+        "PT-F075",
+        "PT-F104",
+        "PT-F105",
+        "PT-F076"
+      ],
+      "sha256": "420cffd39cc3c66979df28eaa95dfce56ab7e1a86d984c456bfa38c9e25a99ab",
+      "text": "À Madère, le sucre mobilise des travailleurs libres et des esclaves. Aux Açores, une plante tinctoriale, le pastel, fournit les ateliers européens jusque dans les Flandres. À Santiago, au Cap-Vert, l’installation portugaise dans un archipel décrit comme inhabité change rapidement de portée. En 1466, la Couronne autorise les habitants à aller chercher des captifs sur la côte africaine. Ribeira Grande devient un lieu de rassemblement forcé et de déportation. La violence qui nourrit ce port s’exerce aussi loin de ses quais.",
+      "status": "candidate",
+      "human_review": "pending"
+    },
+    {
+      "id": "P14",
+      "section": "3. Des îles qui ne se ressemblent pas",
+      "side_story": "PT-SS02",
+      "claim_ids": [
+        "PT-C133",
+        "PT-C188",
+        "PT-C189"
+      ],
+      "source_ids": [
+        "PT-S156",
+        "PT-S157"
+      ],
+      "fragment_ids": [
+        "PT-F034",
+        "PT-F035",
+        "PT-F036"
+      ],
+      "sha256": "f61ebfd322f14ffa3cb664d78ddcff17fd86dff600158cc5f6761fa9c04e5658",
+      "text": "Pour le voyage de 1497, faites l’inventaire. Deux naus, une caravelle et un ravitailleur. Un siècle plus tard, le voyageur Pyrard distingue les grandes caraques du service courant et certains départs exceptionnels en galions de Biscaye. La bonne question pour un chantier du Douro est alors précise. Quel navire a-t-il livré, pour quelle mission et à quelle date ?",
+      "status": "candidate",
+      "human_review": "pending"
+    },
+    {
+      "id": "P15",
+      "section": "3. Des îles qui ne se ressemblent pas",
+      "side_story": null,
+      "claim_ids": [
+        "PT-C193",
+        "PT-C194",
+        "PT-C195",
+        "PT-C196"
+      ],
+      "source_ids": [
+        "PT-S161",
+        "PT-S162",
+        "PT-S163",
+        "PT-S164"
+      ],
+      "fragment_ids": [
+        "PT-F040",
+        "PT-F041",
+        "PT-F042",
+        "PT-F043"
+      ],
+      "sha256": "a5396839df9f172f5a970bfc379d301e3bf26624a008b715d5fc66e621081366",
+      "text": "À Goa, qui pourra acheter les chevaux débarqués pour les cavaleries de l’Inde ? Les chevaux importés intéressent le souverain de Vijayanagara, qui en demande l’exclusivité. Les Portugais, aidés par Timayya pour enlever le port à Bijapur en 1510, envisagent aussi une préférence pour cet ancien adversaire. Une offre peut servir à faire monter les enchères. On ignore si Timayya avait reçu un ordre de Vijayanagara. Devenu capitale orientale en 1530, Goa permet de négocier l’accès à une ressource dont plusieurs cours ont besoin.",
+      "status": "candidate",
+      "human_review": "pending"
+    },
+    {
+      "id": "P17",
+      "section": "4. Quand le vin perd sa réputation",
+      "side_story": null,
+      "claim_ids": [
+        "PT-C171",
+        "PT-C44",
+        "PT-C257"
+      ],
+      "source_ids": [
+        "PT-S138",
+        "PT-S216"
+      ],
+      "fragment_ids": [
+        "PT-F010",
+        "PT-F011",
+        "PT-F107"
+      ],
+      "sha256": "a79ffbda054cc4cfd263ad1a73e8074db58147fd76a0cba61deb81df160f3b37",
+      "text": "Sur le Douro, les producteurs apprennent combien la maîtrise du débouché peut compter. Le traité de Methuen accorde au vin portugais un tarif favorable face au concurrent français et rouvre le Portugal aux lainages britanniques. Mais le client conserve le pouvoir de refuser un tonneau. En septembre 1754, des commissionnaires anglais de Porto écrivent à leurs correspondants du Douro. Ils déplorent l’état du commerce et donnent des instructions sur la manière de fabriquer le vin. Le marché anglais intervient jusque dans le travail de la vendange.",
+      "status": "candidate",
+      "human_review": "pending"
+    },
+    {
+      "id": "P18",
+      "section": "4. Quand le vin perd sa réputation",
+      "side_story": null,
+      "claim_ids": [
+        "PT-C181",
+        "PT-C182",
+        "PT-C183",
+        "PT-C219",
+        "PT-C217"
+      ],
+      "source_ids": [
+        "PT-S149",
+        "PT-S150",
+        "PT-S151",
+        "PT-S187",
+        "PT-S185"
+      ],
+      "fragment_ids": [
+        "PT-F027",
+        "PT-F028",
+        "PT-F029",
+        "PT-F069",
+        "PT-F067"
+      ],
+      "sha256": "5d02ceab1bedb051b2e34df3692d49c020161ee0c513d6cecd01cd359b961bca",
+      "text": "Quatorze mois plus tard, le 1er novembre 1755, le séisme détruit notamment la douane de Lisbonne. En 1756 vient la Compagnie du Haut-Douro, en 1757 la première délimitation. Porto se dote en 1763 d’une administration des travaux publics. Il est tentant de ranger ces mesures sous une même cause. La lettre de 1754 oblige à changer le début de l’histoire. Pour établir que la catastrophe a permis d’imposer une solution jusque-là refusée, il faudrait encore retrouver le projet bloqué et ceux qui y faisaient obstacle.",
+      "status": "candidate",
+      "human_review": "pending"
+    },
+    {
+      "id": "P19",
+      "section": "4. Quand le vin perd sa réputation",
+      "side_story": null,
+      "claim_ids": [
+        "PT-C216",
+        "PT-C258"
+      ],
+      "source_ids": [
+        "PT-S184",
+        "PT-S217"
+      ],
+      "fragment_ids": [
+        "PT-F066",
+        "PT-F108"
+      ],
+      "sha256": "883e65014999f10ee7425e5cf16449bb827b752eb03b7d59e676dd938c802793",
+      "text": "Deux chantiers encadrent la catastrophe. Celui de l’église des Clérigos commence en 1732. La première pierre de l’hôpital Santo António est posée en 1770 à l’initiative de la Misericórdia. Entre l’évêque qui distribuait des privilèges et ces institutions capables de commander un édifice, la continuité religieuse cache un changement de décideurs. Pour retrouver celui qui paie, il faut passer de la façade aux livres de comptes.",
+      "status": "candidate",
+      "human_review": "pending"
+    },
+    {
+      "id": "P21",
+      "section": "5. Quand le roi prend la mer",
+      "side_story": null,
+      "claim_ids": [
+        "PT-C227",
+        "PT-C228",
+        "PT-C229",
+        "PT-C230"
+      ],
+      "source_ids": [
+        "PT-S195",
+        "PT-S196",
+        "PT-S197"
+      ],
+      "fragment_ids": [
+        "PT-F077",
+        "PT-F078",
+        "PT-F079",
+        "PT-F080"
+      ],
+      "sha256": "006933c06f86a459634299445d1470613245a8fe2ecd4abc153001d201faf51d",
+      "text": "En 1806, Napoléon veut fermer les ports portugais aux navires britanniques. En 1807, les troupes françaises et espagnoles entrent au Portugal. La flotte britannique protège la traversée de la cour vers le Brésil. De l’autre côté de l’océan, le prince régent ouvre dès janvier 1808 les ports brésiliens aux nations amies. Des marchandises peuvent désormais partir directement du Brésil vers leur acheteur étranger. Des droits restent dus. C’est l’obligation du détour qui disparaît pour ces cargaisons.",
+      "status": "candidate",
+      "human_review": "pending"
+    },
+    {
+      "id": "P22",
+      "section": "5. Quand le roi prend la mer",
+      "side_story": null,
+      "claim_ids": [
+        "PT-C231",
+        "PT-C232",
+        "PT-C233",
+        "PT-C234",
+        "PT-C235",
+        "PT-C236"
+      ],
+      "source_ids": [
+        "PT-S198",
+        "PT-S199",
+        "PT-S200",
+        "PT-S201",
+        "PT-S196"
+      ],
+      "fragment_ids": [
+        "PT-F081",
+        "PT-F082",
+        "PT-F083",
+        "PT-F084",
+        "PT-F085",
+        "PT-F086"
+      ],
+      "sha256": "aa6bf9d4a0cc6f1fd367be38af711612dbf2d42d9a33274ca0441c2cca82677d",
+      "text": "À Porto aussi, les positions changent. La Junte de Galice ordonne aux Espagnols d’évacuer la ville. Après le soulèvement du 18 juin 1808, l’évêque préside la junte locale. Le lendemain, celle-ci proclame le gouvernement français aboli. La guerre dure pourtant. Le 12 mai 1809, les forces anglo-portugaises de Wellesley reprennent Porto à Soult. Des Espagnols combattent désormais aux côtés des alliés. Plus au sud, les lignes de Torres Vedras couvrent Lisbonne. L’Atlantique offre aux Britanniques une base à partir de laquelle agir sur le continent.",
+      "status": "candidate",
+      "human_review": "pending"
+    },
+    {
+      "id": "P23",
+      "section": "5. Quand le roi prend la mer",
+      "side_story": "PT-SS03",
+      "claim_ids": [
+        "PT-C259",
+        "PT-C260",
+        "PT-C261"
+      ],
+      "source_ids": [
+        "PT-S218",
+        "PT-S219"
+      ],
+      "fragment_ids": [
+        "PT-F109",
+        "PT-F110",
+        "PT-F111"
+      ],
+      "sha256": "7daad073493aaac27a73fbd4b60e5c5ec5850c81418e9df177ef57ba045b3211",
+      "text": "Une pipe est ici une mesure de vin. Porto en exporte 37 306 en 1808, soit 11 552 de moins qu’en 1807. Le total de départ reconstitué est donc de 48 858. Le recul atteint 23,6 %. Quelle part attribuer au blocus, aux combats, aux risques de navigation ou à la demande ? Ces deux millésimes ne permettent pas de la calculer. Sur une autre route, en 1811, aucune maison britannique ne figure parmi les destinataires enregistrés des marchandises envoyées de Porto vers le Brésil. Les deux relevés posent des questions différentes. Le premier mesure un recul. Le second laisse dans l’ombre ceux qui ont prêté, assuré ou affrété.",
+      "status": "candidate",
+      "human_review": "pending"
+    },
+    {
+      "id": "P24",
+      "section": "5. Quand le roi prend la mer",
+      "side_story": null,
+      "claim_ids": [
+        "PT-C237",
+        "PT-C238",
+        "PT-C239",
+        "PT-C262",
+        "PT-C263"
+      ],
+      "source_ids": [
+        "PT-S56",
+        "PT-S57",
+        "PT-S220"
+      ],
+      "fragment_ids": [
+        "PT-F087",
+        "PT-F088",
+        "PT-F089",
+        "PT-F112",
+        "PT-F113"
+      ],
+      "sha256": "284b055caa8a9996cf914d7c9ef1d755877a7969e742b93cea36c1dce56a57d8",
+      "text": "En 1810, les Britanniques obtiennent un accès facilité au marché brésilien. Le négociant portugais risque de perdre la commission du trajet que le navire peut éviter. Les pertes documentées concernent surtout Lisbonne. Pourquoi la révolution libérale part-elle alors de Porto le 24 août 1820 ? On y trouve une organisation, le Sinédrio, avec notamment le commerçant João Ferreira Viana. Au printemps, la réussite du mouvement constitutionnel espagnol a rendu l’action plus crédible. La présence d’un commerçant ne livre pas ses mobiles. Ce qui distingue Porto dans ces pièces, c’est la capacité de réunir des hommes et de saisir une occasion politique. Pour défendre la thèse d’une révolution des négociants lésés, il faudrait encore retrouver leurs pertes dans leurs propres comptes.",
+      "status": "candidate",
+      "human_review": "pending"
+    },
+    {
+      "id": "P26",
+      "section": "6. Deux rails, un port et des familles déplacées",
+      "side_story": null,
+      "claim_ids": [
+        "PT-C240",
+        "PT-C265",
+        "PT-C249",
+        "PT-C266",
+        "PT-C264"
+      ],
+      "source_ids": [
+        "PT-S154",
+        "PT-S222",
+        "PT-S209",
+        "PT-S223",
+        "PT-S221"
+      ],
+      "fragment_ids": [
+        "PT-F090",
+        "PT-F115",
+        "PT-F099",
+        "PT-F116",
+        "PT-F114"
+      ],
+      "sha256": "5f3e3d3232a65231a69829e5b9f5f3b2e4dc6a39cd693b6be2967dcfd5f61f8f",
+      "text": "Après le siège de 1832–1833, la carte des accès à Porto va encore changer. En 1887, le chemin de fer du Douro relie le réseau à Salamanque. En 1895, le port d’abri artificiel de Leixões est terminé. En 1906, la ligne du Tua est complète jusqu’à Bragança. Ces trois dates répondent à trois problèmes distincts. Franchir la frontière, abriter les navires, desservir l’intérieur. La lettre de Vila Real nous empêche d’attribuer au train la découverte de la morue. Ce qu’il a pu changer, c’est le prix du poisson et la fréquence de ses arrivages.",
+      "status": "candidate",
+      "human_review": "pending"
+    },
+    {
+      "id": "P27",
+      "section": "6. Deux rails, un port et des familles déplacées",
+      "side_story": "PT-SS04",
+      "claim_ids": [
+        "PT-C200",
+        "PT-C201",
+        "PT-C202",
+        "PT-C203",
+        "PT-C213"
+      ],
+      "source_ids": [
+        "PT-S11",
+        "PT-S168",
+        "PT-S169",
+        "PT-S181"
+      ],
+      "fragment_ids": [
+        "PT-F047",
+        "PT-F048",
+        "PT-F049",
+        "PT-F050",
+        "PT-F063"
+      ],
+      "sha256": "568b5714b40f8772a9f91b2ab16403c9745d1867c9e2a06bffe50d013df30ddb",
+      "text": "À Fécamp, les doris s’empilent sous le mât de misaine avant que les pêcheurs se dispersent et rapportent leurs prises au voilier. À Ílhavo, on retrouve la ligne et le dóri. À terre, les femmes participent au séchage. Comparer les flottes en comptant les hommes embarqués laisse une partie de la production sur le quai, hors du calcul.",
+      "status": "candidate",
+      "human_review": "pending"
+    },
+    {
+      "id": "P28",
+      "section": "6. Deux rails, un port et des familles déplacées",
+      "side_story": null,
+      "claim_ids": [
+        "PT-C241",
+        "PT-C245",
+        "PT-C246",
+        "PT-C247",
+        "PT-C250",
+        "PT-C243"
+      ],
+      "source_ids": [
+        "PT-S202",
+        "PT-S205",
+        "PT-S206",
+        "PT-S207",
+        "PT-S203"
+      ],
+      "fragment_ids": [
+        "PT-F091",
+        "PT-F095",
+        "PT-F096",
+        "PT-F097",
+        "PT-F100",
+        "PT-F093"
+      ],
+      "sha256": "5c73c128874a676196aba0052d345aab6517226198a27400dd50603feb782616",
+      "text": "Salazar prend la présidence du Conseil en 1932. La Constitution de 1933 installe le cadre de l’Estado Novo. Aux Açores, la base de Lajes donne au régime déclaré neutre en 1939 une ressource qu’il met ensuite à la disposition des Alliés. À Porto, l’exercice du pouvoir se lit à une adresse, rue du Heroísmo. La police politique y a son siège et sa prison. La censure rend d’autant plus difficile de mesurer ce que les habitants pensent du régime.",
+      "status": "candidate",
+      "human_review": "pending"
+    },
+    {
+      "id": "P29",
+      "section": "6. Deux rails, un port et des familles déplacées",
+      "side_story": null,
+      "claim_ids": [
+        "PT-C244",
+        "PT-C267"
+      ],
+      "source_ids": [
+        "PT-S204",
+        "PT-S224"
+      ],
+      "fragment_ids": [
+        "PT-F094",
+        "PT-F117"
+      ],
+      "sha256": "7902bc9078187b148838d74e2c9aceeb3efc449799905841eaac2f54ff019fb6",
+      "text": "Dans les années 1950, le mot ilha, île, désigne aussi à Porto des ensembles de logements populaires. Les autorités promettent en 1956 au moins six mille logements en dix ans. Une étude situe l’atteinte du seuil à la fin de 1966. Compter les logements ne dit rien du loyer ou de la distance à l’usine. Il manque à ce bilan une unité beaucoup plus familière à la famille relogée. Combien de minutes faut-il désormais pour aller travailler ?",
+      "status": "candidate",
+      "human_review": "pending"
+    },
+    {
+      "id": "P30",
+      "section": "6. Deux rails, un port et des familles déplacées",
+      "side_story": "PT-SS05",
+      "claim_ids": [
+        "PT-C232",
+        "PT-C268"
+      ],
+      "source_ids": [
+        "PT-S198",
+        "PT-S225"
+      ],
+      "fragment_ids": [
+        "PT-F082",
+        "PT-F118"
+      ],
+      "sha256": "7cfbcd0a69f610d589416538f87b088a96e7c0e6d199db52fd40d75257b765c0",
+      "text": "En 1808, l’évêque de Porto préside un gouvernement de crise. En 1959, après avoir écrit à Salazar, un autre évêque de Porto, António Ferreira Gomes, part pour dix ans d’exil forcé. La même charge donne accès à la parole publique. Ce qu’il en coûte de s’en servir a changé.",
+      "status": "candidate",
+      "human_review": "pending"
+    },
+    {
+      "id": "P31",
+      "section": "6. Deux rails, un port et des familles déplacées",
+      "side_story": null,
+      "claim_ids": [
+        "PT-C248",
+        "PT-C269",
+        "PT-C242",
+        "PT-C270"
+      ],
+      "source_ids": [
+        "PT-S208",
+        "PT-S226",
+        "PT-S202",
+        "PT-S227"
+      ],
+      "fragment_ids": [
+        "PT-F098",
+        "PT-F119",
+        "PT-F092",
+        "PT-F120"
+      ],
+      "sha256": "559178cb1a5db0f8bd7101066add7d022f3e88fe01e15e8686ffb60929390e3a",
+      "text": "Les guerres coloniales ouvrent un autre chemin vers l’étranger. Luís Rego raconte avoir gagné la France pour échapper à la mobilisation. Son témoignage restitue un choix que les statistiques du travail classent mal. Caetano succède à Salazar en 1968. Le régime tombe en avril 1974. Douze ans plus tard, l’adhésion aux Communautés européennes ouvre de nouveaux instruments de financement. Pour juger de leur effet dans le Nord, il faudrait revenir à la famille relogée et mesurer son accès au travail.",
+      "status": "candidate",
+      "human_review": "pending"
+    },
+    {
+      "id": "P32",
+      "section": "6. Deux rails, un port et des familles déplacées",
+      "side_story": "PT-SS06",
+      "claim_ids": [
+        "PT-C167",
+        "PT-C83"
+      ],
+      "source_ids": [
+        "PT-S77"
+      ],
+      "fragment_ids": [
+        "PT-F005",
+        "PT-F006"
+      ],
+      "sha256": "dcc871751089ddb17479f81817e2cee8591b71ddc2f9031ee01eaa921943c61f",
+      "text": "À Rio de Onor, un témoin de 1950 mentionne une sanction de dix escudos. Si le propriétaire refuse de payer, il risque de ne plus pouvoir faire paître son bétail avec celui du village. Le plus coûteux est peut-être ce que le registre monétaire ne chiffre pas, l’accès perdu au pâturage commun.",
+      "status": "candidate",
+      "human_review": "pending"
+    },
+    {
+      "id": "P33",
+      "section": "6. Deux rails, un port et des familles déplacées",
+      "side_story": null,
+      "claim_ids": [
+        "PT-C208",
+        "PT-C264",
+        "PT-C230",
+        "PT-C238"
+      ],
+      "source_ids": [
+        "PT-S175",
+        "PT-S221",
+        "PT-S197",
+        "PT-S57"
+      ],
+      "fragment_ids": [
+        "PT-F056",
+        "PT-F114",
+        "PT-F080",
+        "PT-F088"
+      ],
+      "sha256": "ccdfdc8ea76e4c4322ab8189ced82100adbe41ecee5154dc3f54b4548c3ad06f",
+      "text": "En 2025, le Portugal reçoit 94 % de la morue salée exportée par la Norvège. Ce chiffre nous apprend où les Norvégiens trouvent leur clientèle. Il ne dit pas quelle fraction du poisson mangé au Portugal vient de Norvège. Deux siècles et demi après la lettre de Vila Real, une même question demeure. Qui a acheminé ce poisson jusqu’à la table, et quelle part de son prix lui est revenue ? Porto a pu tirer sa force de la capacité à rendre un détour nécessaire. Le jour où le navire peut éviter ce détour, les entrepôts restent debout. Ce qui disparaît d’abord, c’est la commission.",
+      "status": "candidate",
+      "human_review": "pending"
+    }
+  ]
+}

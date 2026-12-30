@@ -1,0 +1,16 @@
+{
+  "id": "PT-C255",
+  "arc": "ARC-04",
+  "hil": "HIL-07",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La charte de 1466 permet aux habitants de commercer sur la côte africaine pour y acquérir des captifs.",
+  "claim": "La charte de 1466 permet aux habitants de commercer sur la côte africaine pour y acquérir des captifs.",
+  "bounded_by": "Conditions ultérieures à distinguer.",
+  "run": "PT-R19",
+  "source_ids": [
+    "PT-S214"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C252",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La disposition citée prévoit le portugais pour les dépêches du conseil concerné.",
+  "claim": "La disposition citée prévoit le portugais pour les dépêches du conseil concerné.",
+  "bounded_by": "Texte transmis par une thèse, application à contrôler.",
+  "run": "PT-R19",
+  "source_ids": [
+    "PT-S211"
+  ]
+}
