@@ -44,3 +44,7 @@ Chaque HIL traverse les périodes. Les arcs regroupent les observations selon le
 [PT-R19 • Lire le récit](09_output/report.md) · [V1](09_output/premiere_mouture.md) · [Revue des neuf questions](04_graph/revue_r19.md)
 
 [PT-R21 • Récit V4 et neuf pistes](04_graph/revue_r21.md)
+
+## Porto • Collecte de terrain du 30 décembre 2026 (post-PT-R21)
+
+[Du cloître à la Bourse — détour candidat intégré au récit](09_output/detour-cloitre-bourse.md) · [Dossier terrain, photographies indexées, sources et sept tests](08_questions/terrain-2026-12-30-bolsa-patrimoine.md). Liaison avec les détours sur [Pedro et Miguel](09_output/detour-deux-freres-exils.md) et [le Carmo](09_output/detour-porto-rio-carmo.md). Enrichissement éditorial hors graphe ; compteurs PT-R21 inchangés.
