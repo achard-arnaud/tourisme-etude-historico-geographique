@@ -52,6 +52,8 @@ Le vin a aussi un coût pendant qu’il attend. En décembre 1842, les négocian
 
 > **[Trois années de vin en attente sur le Douro](detour-ricardo-douro.md)** · De Methuen à Ricardo, de la Compagnie à la Bourse, qui peut attendre que les Anglais achètent ? Le premier siège de la confrérie du vin relie le palais à la mémoire des voyages d’Henri le Navigateur.
 
+> **[Douro et Porto, qui signe la bouteille ?](detour-douro-porto-champagne.md)** · Une enfant reçoit un vignoble pour son baptême. Sa famille vend la maison de négoce et garde les terres. Du Douro à la Champagne, que faut-il pour retrouver son nom sur la bouteille ?
+
 ## 5. Quand le roi prend la mer
 
 En 1806, Napoléon veut fermer les ports portugais aux navires britanniques. En 1807, les troupes françaises et espagnoles entrent au Portugal. La flotte britannique protège la traversée de la cour vers le Brésil. De l’autre côté de l’océan, le prince régent ouvre dès janvier 1808 les ports brésiliens aux nations amies. Des marchandises peuvent désormais partir directement du Brésil vers leur acheteur étranger. Des droits restent dus. C’est l’obligation du détour qui disparaît pour ces cargaisons. [F077](https://www.infopedia.pt/artigos/%24guerra-peninsular?uri=lingua-portuguesa%2Fcaminhada) [F078](https://www.nam.ac.uk/explore/battle-salamanca?source=post_page---------------------------) [F079](https://www.infopedia.pt/artigos/%24guerra-peninsular?uri=lingua-portuguesa%2Fcaminhada) [F080](https://www.gov.br/arquivonacional/pt-br/sites_eventos/mow/pdf/Catalogo_exposicao_Arquivos_do_Brasil_Memoria_do_Mundo_compressed.pdf/%40%40download/file#page=27)
