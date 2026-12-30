@@ -13,7 +13,8 @@
   "payoff": "Séparer le contrat fiscal du mouvement des biens.",
   "map_eligible": false,
   "reader_policy": {
-    "min_age": 14
+    "min_age": 14,
+    "long_form": false
   },
   "lineage": {
     "claim_ids": [
@@ -39,7 +40,7 @@
   "visual": null,
   "content": {
     "takeaway": "Séparer le contrat fiscal du mouvement des biens.",
-    "body_markdown": "À Freixo, en 1517, un compte exige 900 reais pour deux charges évaluées à 9 000. Dans une autre clause, huit draps engagent le marchand à 300 reais chacun, même s’il ne les fait pas entrer. Voilà 2 400 reais promis et peut-être aucun drap sur la route. Dessiner une carte des échanges à partir des seules rentrées fiscales ferait circuler des marchandises imaginaires.",
+    "body_markdown": "À Freixo, en 1517, un compte exige 900 reais pour deux charges évaluées à 9 000. Dans une autre clause, huit draps engagent le marchand à 300 reais chacun, même s’il ne les fait pas entrer. Voilà 2 400 reais promis et peut-être aucun drap sur la route. Une quittance dirait ce que le marchand doit. Pour savoir ce que transporte sa mule, il faudrait retrouver la trace du chargement, par exemple dans le livre de son correspondant. Dessiner une carte des échanges à partir des seules rentrées fiscales ferait circuler des marchandises imaginaires.",
     "legacy_titles": []
   },
   "render": {

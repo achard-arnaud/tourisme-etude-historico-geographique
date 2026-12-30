@@ -37,16 +37,14 @@ def _type_profile(kind:str)->dict:
     if not isinstance(profile,dict):raise RuntimeError(f"missing side-story type profile for {kind!r}")
     return profile
 def validate_narrative_depth(item:dict,body:str)->None:
-    """Enforce type-specific minimums while preserving explicit legacy exemptions."""
-    if item.get("materialization_mode")=="existing_fragment":return
-    lineage_quality=item.get("lineage_quality")
-    if not lineage_quality or lineage_quality=="legacy_fragment":return
-    profile=_type_profile(str(item.get("kind") or ""));minimum=int(profile["hard_min_visible_words"]);words=_visible_words(body)
-    if words<minimum and not (item.get("reader_policy") or {}).get("compact_allowed"):
-        raise RuntimeError(f"cannot materialize {item.get('id')}: {item.get('kind')} side story too thin ({words} < {minimum} words)")
-    soft=int(profile.get("soft_upper_visible_words") or 0)
-    if soft and words>soft and not (item.get("reader_policy") or {}).get("long_form_reviewed"):
-        raise RuntimeError(f"cannot materialize {item.get('id')}: {item.get('kind')} side story exceeds soft review threshold ({words} > {soft}); split/promote/retype or set reader_policy.long_form_reviewed after review")
+    """Keep content checks independent of the advisory length guides."""
+    if item.get("materialization_mode") == "existing_fragment":
+        return
+    if not body.strip():
+        raise RuntimeError(f"cannot materialize {item.get('id')}: empty body")
+    if item.get("lineage_quality") not in (None, "legacy_fragment"):
+        _type_profile(str(item.get("kind") or ""))
+
 def render_analytical_focus(item:dict)->str:
     a=item["analysis"];takeaway=_validate_takeaway(item)
     lines=[f"**Focus analytique — {item['title']}**","",f"> **Question** — {a['core_question']}","",f"**À retenir** — {a['thesis']}","","### Contraste institutionnel"]

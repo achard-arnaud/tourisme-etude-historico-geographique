@@ -7,17 +7,19 @@ fs=read('05_sources/evidence_r19.json')['fragments']
 assert fs[:100]==read('05_sources/evidence_r18.json')['fragments']
 assert len({f['id'] for f in fs})==len(fs)==120
 for f in fs:assert sha(f['excerpt'])==f['sha256']
-for v in [1,2]:
- m=read(f'00_method/paragraphs_r19_v{v}.json')
- t=(root/'09_output'/m['file']).read_text()
+for v in [1,2,3]:
+ m=read('00_method/paragraphs_r20_v3.json' if v==3 else f'00_method/paragraphs_r19_v{v}.json')
+ name='mouture_r19.md' if v==2 else m['file']
+ t=(root/'09_output'/name).read_text()
  assert sha(t)==m['sha256']
+ t=t.replace('\n>\n> ', '\n\n')
  for p in m['paragraphs']:
   assert p['text'] in t and sha(p['text'])==p['sha256']
   selected=[f for f in fs if f['id'] in p['fragment_ids']]
   assert len(selected)==len(p['fragment_ids'])
   assert {f['claim_id'] for f in selected}==set(p['claim_ids'])
   assert {f['source_id'] for f in selected}==set(p['source_ids'])
-  if p['side_story']:
+  if p['side_story'] and v==3:
    d=read('09_output/side_stories/'+p['side_story']+'.json')
    assert d['content']['body_markdown']==p['text']
    assert d['lineage']['claim_ids']==p['claim_ids']

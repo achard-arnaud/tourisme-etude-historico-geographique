@@ -13,16 +13,19 @@
   "payoff": "Éviter de confondre institution religieuse et soutien constant au régime.",
   "map_eligible": false,
   "reader_policy": {
-    "min_age": 14
+    "min_age": 14,
+    "long_form": false
   },
   "lineage": {
     "claim_ids": [
       "PT-C232",
-      "PT-C268"
+      "PT-C268",
+      "PT-C243"
     ],
     "source_ids": [
       "PT-S198",
-      "PT-S225"
+      "PT-S225",
+      "PT-S203"
     ],
     "bridge_ids": [],
     "hil_ids": [
@@ -41,7 +44,7 @@
   "visual": null,
   "content": {
     "takeaway": "Éviter de confondre institution religieuse et soutien constant au régime.",
-    "body_markdown": "En 1808, l’évêque de Porto préside un gouvernement de crise. En 1959, après avoir écrit à Salazar, un autre évêque de Porto, António Ferreira Gomes, part pour dix ans d’exil forcé. La même charge donne accès à la parole publique. Ce qu’il en coûte de s’en servir a changé.",
+    "body_markdown": "En 1808, l’évêque de Porto préside un gouvernement de crise. En 1959, après avoir écrit à Salazar, un autre évêque de Porto, António Ferreira Gomes, part pour dix ans d’exil forcé. En remontant de la rue du Heroísmo jusqu’à la Sé, on peut mesurer la distance entre deux formes d’autorité dans la même ville. La même charge donne accès à la parole publique. Ce qu’il en coûte de s’en servir a changé.",
     "legacy_titles": []
   },
   "render": {
