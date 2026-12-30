@@ -1,0 +1,16 @@
+{
+  "id": "PT-C250",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La censure fait partie du dispositif de l’Estado Novo.",
+  "claim": "La censure fait partie du dispositif de l’Estado Novo.",
+  "bounded_by": "Exécution locale à documenter.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S202"
+  ]
+}

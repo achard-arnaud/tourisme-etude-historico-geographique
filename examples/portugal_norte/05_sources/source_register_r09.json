@@ -1,0 +1,260 @@
+[
+  {
+    "id": "PT-S54",
+    "title": "RTP Ensina",
+    "url": "https://ensina.rtp.pt/artigo/a-conquista-de-ceuta-um-dia-de-combate/",
+    "date": "1415",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "RTP Ensina",
+    "scope": "La conquête de Ceuta précède l’union des couronnes.",
+    "limitations": "Repère militaire, pas une explication unique de l’expansion.",
+    "claims_supported": [
+      "PT-C56"
+    ]
+  },
+  {
+    "id": "PT-S55",
+    "title": "Anthony Disney • Malacca",
+    "url": "https://www.cambridge.org/core/books/abs/portuguese-and-lusoasian-legacies-in-southeast-asia-15112011-vol-1/malacca-in-the-era-of-viceroy-linhares-162935/33EC10FB96BFB87308E3475C3F9E33F2",
+    "date": "1641",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Anthony Disney",
+    "scope": "Malacca capitule le 14 janvier 1641 après un siège.",
+    "limitations": "Ce recul asiatique précède la vapeur.",
+    "claims_supported": [
+      "PT-C57"
+    ]
+  },
+  {
+    "id": "PT-S56",
+    "title": "Assembleia da República • Cronologia",
+    "url": "https://www.parlamento.pt/Parlamento/Paginas/Cronologia.aspx",
+    "date": "1807–1820",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Assembleia da República",
+    "scope": "Le départ de la cour accompagne la première invasion française en 1807. Le mouvement libéral débute à Porto le 24 août 1820.",
+    "limitations": "Séquence, sans déterminisme.",
+    "claims_supported": [
+      "PT-C58",
+      "PT-C237",
+      "PT-C239"
+    ]
+  },
+  {
+    "id": "PT-S57",
+    "title": "Assembleia da República • A Revolução Liberal",
+    "url": "https://www.parlamento.pt/Parlamento/Paginas/A-Revolucao-Liberal-1820-2.aspx",
+    "date": "1808–1810",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Assembleia da República",
+    "scope": "La suppression de l’exclusivité et le traité britannique pénalisent les négociants portugais, notamment lisboètes.",
+    "limitations": "Ne pas attribuer toute la baisse aux tarifs ni la transposer à Porto.",
+    "claims_supported": [
+      "PT-C59",
+      "PT-C238"
+    ]
+  },
+  {
+    "id": "PT-S58",
+    "title": "Gouvernement brésilien • commémoration",
+    "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/central-de-conteudo/redes/Twitter.pdf/%40%40download/file#page=197",
+    "date": "1825",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Gouvernement brésilien",
+    "scope": "La médiation britannique accompagne l’accord de reconnaissance.",
+    "limitations": "Distinguer proclamation de 1822 et reconnaissance.",
+    "claims_supported": [
+      "PT-C60"
+    ]
+  },
+  {
+    "id": "PT-S59",
+    "title": "DGEG • étude sur São Pedro da Cova",
+    "url": "https://roteirodasminas.dgeg.gov.pt/media/kg5datdl/2007_d018916.pdf#page=24",
+    "date": "1804–1809",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "DGEG",
+    "scope": "Des ventes sont documentées dès 1804–1809. Le débouché du XIXe siècle est surtout le marché de Porto.",
+    "limitations": "Existence de houille ne signifie pas autonomie énergétique.",
+    "claims_supported": [
+      "PT-C61"
+    ]
+  },
+  {
+    "id": "PT-S60",
+    "title": "Marinha Portuguesa • Primeiro Vapor Português",
+    "url": "https://www.marinha.pt/pt/media-center/efemerides/Paginas/Efemeride-Primeiro-Vapor-Portugues.aspx",
+    "date": "1820",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Marinha Portuguesa",
+    "scope": "Le premier vapeur sous pavillon portugais arrive à Lisbonne le 14 octobre 1820.",
+    "limitations": "Usage d’abord fluvial. Aucun tonnage national déduit.",
+    "claims_supported": [
+      "PT-C62"
+    ]
+  },
+  {
+    "id": "PT-S61",
+    "title": "Boyns et Gray • charbon gallois",
+    "url": "https://pure.port.ac.uk/ws/files/3055929/Boyns_Gray_Welsh_coalMB_2015_09_25_cleaned_up_version_.pdf#page=14",
+    "date": "1869",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Boyns et Gray",
+    "scope": "En 1869 le tonnage des vapeurs britanniques en commerce international sortant des ports anglais dépasse celui des voiliers britanniques. Des dépôts espacés imposent davantage de combustible embarqué au détriment du fret.",
+    "limitations": "Flux de sorties, pas nombre de bâtiments ni comparaison avec la marine portugaise.",
+    "claims_supported": [
+      "PT-C63"
+    ]
+  },
+  {
+    "id": "PT-S62",
+    "title": "Acte général de Berlin • reproduction",
+    "url": "https://afrolegends.com/wp-content/uploads/2017/06/berlin-conference_general-act-of-the-berlin-conference-on-west-africa.pdf#page=1",
+    "date": "1885",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Acte général de Berlin",
+    "scope": "Le Portugal figure parmi les signataires du 26 février.",
+    "limitations": "La signature ne mesure pas le poids diplomatique.",
+    "claims_supported": [
+      "PT-C64"
+    ]
+  },
+  {
+    "id": "PT-S63",
+    "title": "Assembleia da República • Ultimato britânico",
+    "url": "https://www.parlamento.pt/Parlamento/Paginas/Ultimato-britanico.aspx",
+    "date": "1890",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Assembleia da República",
+    "scope": "L’ultimatum ruine le projet de continuité territoriale et nourrit la contestation de la monarchie.",
+    "limitations": "Ne pas réduire la révolution républicaine à cet épisode.",
+    "claims_supported": [
+      "PT-C65"
+    ]
+  },
+  {
+    "id": "PT-S64",
+    "title": "Ministère français des Armées • Chemins de mémoire",
+    "url": "https://www.cheminsdememoire.gouv.fr/fr/hommages-aux-soldats-portugais-morts-pendant-la-grande-guerre",
+    "date": "1918",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Ministère français des Armées",
+    "scope": "Le corps portugais est engagé dans le nord de la France en 1918.",
+    "limitations": "Échelle régionale, distincte du poids dans la coalition.",
+    "claims_supported": [
+      "PT-C66"
+    ]
+  },
+  {
+    "id": "PT-S65",
+    "title": "LNEC • base des Lajes",
+    "url": "https://rea.azores.gov.pt/store/asa-terceira/LNEC_424_2010%E2%80%93NAS.pdf#page=23",
+    "date": "1943",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "LNEC",
+    "scope": "Sous couvert de l’alliance, Lisbonne accorde à la RAF l’usage de Lajes aux Açores.",
+    "limitations": "Facilités militaires compatibles en pratique avec la neutralité déclarée.",
+    "claims_supported": [
+      "PT-C67"
+    ]
+  },
+  {
+    "id": "PT-S66",
+    "title": "Assembleia da República • Dias da ditadura",
+    "url": "https://www.parlamento.pt/Parlamento/Paginas/dias-ditadura.aspx",
+    "date": "1926–1933",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Assembleia da República",
+    "scope": "Le Parlement est fermé en 1926. L’Estado Novo est institutionnalisé en 1933.",
+    "limitations": "Distinguer régimes et conjoncture économique.",
+    "claims_supported": [
+      "PT-C68"
+    ]
+  },
+  {
+    "id": "PT-S67",
+    "title": "Orçamento do Estado 2003 • rétrospective",
+    "url": "https://static.publico.pt/docs/economia/Rel-2003.pdf#page=30",
+    "date": "1960–1973",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Orçamento do Estado 2003",
+    "scope": "L’entrée de 1960 accompagne une forte croissance du PIB par habitant jusqu’en 1973.",
+    "limitations": "Pas de causalité exclusive ni mesure du bien-être ou des libertés.",
+    "claims_supported": [
+      "PT-C69"
+    ]
+  },
+  {
+    "id": "PT-S68",
+    "title": "Secrétariat général des Finances • 25 de Abril",
+    "url": "https://publicacoes.sgmf.gov.pt/Arquivo/Newsletters/aspx/Newsletter_73_Jul-Set_24_ficheiros/em_destaque/Catalogo_%2025_de_abril_em_12_acordes.pdf#page=8",
+    "date": "1961–1974",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Secrétariat général des Finances",
+    "scope": "Trois théâtres de guerre marquent la période 1961–1974.",
+    "limitations": "Les trois conflits ne débutent pas simultanément.",
+    "claims_supported": [
+      "PT-C70"
+    ]
+  },
+  {
+    "id": "PT-S69",
+    "title": "Assembleia da República • Construção da democracia",
+    "url": "https://www.parlamento.pt/Parlamento/Paginas/construcao-democracia_1974-1976.aspx",
+    "date": "1974–1976",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Assembleia da República",
+    "scope": "Le 25 avril 1974 ouvre la transition démocratique et la sortie des guerres coloniales.",
+    "limitations": "Distinguer rupture politique et cycle du PIB.",
+    "claims_supported": [
+      "PT-C71"
+    ]
+  },
+  {
+    "id": "PT-S70",
+    "title": "Commission européenne au Portugal",
+    "url": "https://portugal.representation.ec.europa.eu/em-2026-portugal-celebra-40-anos-na-uniao-europeia_pt?prefLang=da",
+    "date": "1977–1986",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Commission européenne au Portugal",
+    "scope": "Demande en 1977, signature en 1985 et adhésion le 1er janvier 1986.",
+    "limitations": "Ne date pas le début de l’ouverture économique.",
+    "claims_supported": [
+      "PT-C72"
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-007",
+  "type": "source_fact",
+  "claim": "En juin 1940, le département du Nord est placé sous le commandement militaire allemand de Bruxelles.",
+  "confidence": "B",
+  "zoom": "Z2",
+  "causal_role": "context",
+  "arc": "A06_guerres_mondiales",
+  "hil": "HIL-01_institutions-chronology",
+  "source_ids": [
+    "LILLE3945"
+  ],
+  "bounded_by": "Le commandement militaire allemand ne transforme pas le Nord en territoire belge.",
+  "notes": "Proposition candidate établie sur synthèse institutionnelle ; compléter les mécanismes et points de vue."
+}

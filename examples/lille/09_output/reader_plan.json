@@ -3,7 +3,12 @@
   "content_temperature": 3,
   "story_template": "templates/storytelling/educated_generalist.md",
   "story_scaffold": "09_output/story_scaffold.json",
-  "eligible_side_story_ids": [],
+  "eligible_side_story_ids": [
+    "SS-LIL-014",
+    "SS-LIL-012",
+    "SS-LIL-013",
+    "SS-LIL-011"
+  ],
   "arc_recap_ids": [],
   "selected_map_ids": [],
   "map_rule": "max one human-approved map per subsection/side-story slot",

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C66",
+  "arc": "ARC-04",
+  "hil": "HIL-06",
+  "zoom": "Z3",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S64"
+  ],
+  "statement": "Le corps portugais est engagé dans le nord de la France en 1918.",
+  "bounded_by": "Échelle régionale, distincte du poids dans la coalition.",
+  "run": "PT-R09",
+  "claim": "Le corps portugais est engagé dans le nord de la France en 1918."
+}

@@ -2,7 +2,7 @@
   "schema_version": "1.2",
   "class": "side_story",
   "id": "SS-LIL-009",
-  "kind": "portrait",
+  "kind": "detour",
   "status": "candidate",
   "lineage_quality": "full",
   "title": "Vies sous occupation : engagements et survie",
@@ -29,8 +29,8 @@
     "origin_paths": []
   },
   "placement": {
-    "section_anchor": "Industriels, habitants et occupations",
-    "return_to": "anchor:Industriels, habitants et occupations"
+    "section_anchor": "1914–1918 : une occupation longue",
+    "return_to": "anchor:1914–1918 : une occupation longue"
   },
   "zoom_excursion": null,
   "analysis": null,
@@ -41,8 +41,13 @@
     "legacy_titles": []
   },
   "render": {
-    "label": "Personnage",
+    "label": "Petit détour",
     "marker": "[SIDE-STORY:SS-LIL-009]",
     "required_in_reader": false
+  },
+  "research_review": {
+    "status": "reviewed_with_open_questions",
+    "audit": "08_questions/revue_individuelle_side_stories_001_011.md",
+    "limitation": "Question ouverte, non fausse piste réfutée ni portrait individuel."
   }
 }

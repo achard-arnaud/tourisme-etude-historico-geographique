@@ -1,0 +1,17 @@
+{
+  "id": "PT-C103",
+  "arc": "ARC-01",
+  "hil": "HIL-06",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S93"
+  ],
+  "statement": "Pessanha contribue à l’organisation de la flotte à partir de 1317.",
+  "bounded_by": "Compétences génoises, pas preuve de crédit",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R14-atlantique.md",
+  "claim": "Pessanha contribue à l’organisation de la flotte à partir de 1317."
+}

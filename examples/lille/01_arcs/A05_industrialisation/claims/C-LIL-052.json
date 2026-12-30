@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-052",
+  "type": "source_fact",
+  "claim": "Dans son enquête publiée en 1840, Villermé rapporte, pour les manufactures lilloises qu’il décrit, une journée de quinze heures dont treize de travail effectif chez presque tous les fabricants.",
+  "confidence": "B",
+  "zoom": "Z1",
+  "causal_role": "context",
+  "arc": "A05_industrialisation",
+  "hil": "HIL-04_society-demography",
+  "source_ids": [
+    "VILLERME-1840-LILLE"
+  ],
+  "bounded_by": "Observation publiée et située des années 1830, point de vue de Villermé ; ne généralise pas à tous les secteurs ni à toutes les décennies.",
+  "notes": "Chapitre Lille, passage OCR consulté ; pagination imprimée non authentifiée."
+}

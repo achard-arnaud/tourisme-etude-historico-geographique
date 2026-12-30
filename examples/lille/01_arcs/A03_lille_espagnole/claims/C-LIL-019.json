@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-019",
+  "type": "source_fact",
+  "claim": "En 1662 Louis XIV rachète Dunkerque aux Anglais.",
+  "confidence": "B",
+  "zoom": "Z3",
+  "causal_role": "context",
+  "arc": "A03_lille_espagnole",
+  "hil": "HIL-07_regional-global-system",
+  "source_ids": [
+    "ARCHIVES-DUNKERQUE-1662"
+  ],
+  "bounded_by": "Dunkerque, 1662 ; ne démontre pas de trafic Lille–Dunkerque.",
+  "notes": "Fait précisément borné, source consultée ; ne valide pas à lui seul un mécanisme causal ou un récit global."
+}

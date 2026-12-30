@@ -1,0 +1,16 @@
+{
+  "id": "PT-C62",
+  "arc": "ARC-04",
+  "hil": "HIL-03",
+  "zoom": "Z3",
+  "type": "source_fact",
+  "confidence": "B",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S60"
+  ],
+  "statement": "Le premier vapeur sous pavillon portugais arrive à Lisbonne le 14 octobre 1820.",
+  "bounded_by": "Usage d’abord fluvial. Aucun tonnage national déduit.",
+  "run": "PT-R09",
+  "claim": "Le premier vapeur sous pavillon portugais arrive à Lisbonne le 14 octobre 1820."
+}

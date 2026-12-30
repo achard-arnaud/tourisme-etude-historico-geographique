@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-050",
+  "type": "source_fact",
+  "claim": "Selon Georges Declercq, deux auteurs cambrésiens mentionnent le castellum Islense à propos d’une expédition de 1054.",
+  "confidence": "B",
+  "zoom": "Z1",
+  "causal_role": "context",
+  "arc": "A01_flandre_medievale",
+  "hil": "HIL-01_institutions-chronology",
+  "source_ids": [
+    "DECLERCQ-LILLE-1054"
+  ],
+  "bounded_by": "Événement daté de 1054 par l’étude ; chroniques et transmission à distinguer d’un acte conservé et de la fondation de Lille.",
+  "notes": "Source consultée : étude historienne ou notice de collection, sans prétendre avoir examiné tous les originaux."
+}

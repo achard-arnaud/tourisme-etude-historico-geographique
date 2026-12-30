@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-022",
+  "type": "source_fact",
+  "claim": "En 1708, Lille est assiégée par une coalition alliée pendant la guerre de Succession d’Espagne.",
+  "confidence": "B",
+  "zoom": "Z2",
+  "causal_role": "context",
+  "arc": "A03_lille_espagnole",
+  "hil": "HIL-06_security-coercion",
+  "source_ids": [
+    "LIL-CITADELLE-MUSEE"
+  ],
+  "bounded_by": "Lille, 1708 ; ne prouve pas le lien direct avec un financement colonial.",
+  "notes": "Fait précisément borné, source consultée ; ne valide pas à lui seul un mécanisme causal ou un récit global."
+}

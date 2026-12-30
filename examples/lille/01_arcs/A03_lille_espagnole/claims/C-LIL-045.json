@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-045",
+  "type": "source_fact",
+  "claim": "Selon l’historien Alain Derville, en 1679 les autorités de Lens se plaignent que le seigneur de Pont-à-Vendin maintienne basses les vannes de son moulin, ce qui gênerait la navigation et favoriserait son rivage de Courrières.",
+  "confidence": "B",
+  "zoom": "Z2",
+  "causal_role": "context",
+  "arc": "A03_lille_espagnole",
+  "hil": "HIL-02_geography-environment",
+  "source_ids": [
+    "DERVILLE-VANNE-1679"
+  ],
+  "bounded_by": "Plainte rapportée par Derville p. 16, note 70 ; l’intention du seigneur est alléguée par Lens, pas un fait jugé. AD Nord C 983 et C 2048 non consultés.",
+  "notes": "L’énoncé conserve les positions divergentes et ne quantifie ni pertes ni effet régional."
+}

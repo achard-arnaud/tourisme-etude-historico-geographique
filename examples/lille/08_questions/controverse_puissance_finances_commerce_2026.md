@@ -1,0 +1,42 @@
+# Lille : examen des hypothèses — pouvoirs, guerre et échanges
+
+Statut : analyse de recherche, 14 décembre 2026 ; les propositions de l'utilisateur sont des questions à éprouver, non des preuves. Les axes ont été approuvés comme cadrage ; cela ne valide ni chaque fait ni le manuscrit. Échelles distinctes : Lille et environs ; Pays-Bas méridionaux et royaume ; Europe ; mondes atlantiques et asiatiques.
+
+## Tensions de lecture retenues
+
+1. **Puissance militaire ↔ fragilité financière** : prélèvements, crédit, intermédiaires, dépenses et révoltes. Éviter d'assimiler endettement à faillite ou d'additionner créanciers et débiteurs.
+2. **Offensive ↔ défensive** : fortifications, siège, batailles, artillerie, logistique et technologie ; les sièges et le mouvement coexistent. Les techniques circulent au-delà des frontières.
+3. **Terre ↔ mer** : complémentarité et concurrence pour hommes, bois, argent et coordination ; ne pas supposer un budget fixe ni établir un arbitrage chiffré sans données.
+4. **Circuits atlantiques ↔ asiatiques** : connexions, spécialisation variable, concurrence, violence et coopération ; on distingue esclavage, traite, cultures de plantation, monopoles et commerce de divers produits. Les peuples et acteurs locaux ne sont pas un décor.
+5. **Gains territoriaux ↔ coûts et contre-coalitions** : comparer gains durables, moyens militaires, fiscalité, vies, pertes et résultats des traités, selon les objectifs et points de vue.
+
+Chaque tension est une question non une loi binaire. Les liens ne sont promus comme causaux que lorsque dates, périmètres et mécanisme sont étayés ; le rapport Lille–océan Indien est ici une comparaison, non un trajet marchand individuel attesté.
+
+## Assertions examinées
+
+| Proposition | Décision et bornes | Appui pour poursuivre |
+|---|---|---|
+| Philippe le Hardi emporte une grande partie du trésor en 1388 | Non établi sous cette forme : son influence sur les finances royales est à étudier dans la durée, y compris après 1392. Ne pas inventer proportion ou transfert unique. | [Finances de Philippe le Hardi](https://www.economie.gouv.fr/igpde-editions-publications/nos-ouvrages/finances-et-gestion-dune-principaute-au-xive-siecle-le) |
+| La Bourgogne est hors de l'Empire et constamment en paix | Faux comme généralisation : Flandre et duché ont des attaches au royaume, tandis que le comté de Bourgogne relève de l'Empire ; territoires et guerres varient. L'ensemble n'est pas continu. | [Expansion bourguignonne](https://connaitrelawallonie.wallonie.be/histoire-et-symboles/histoire/atlas-historique/expansion-bourguignonne-de-philippe-le-hardi) |
+| La prospérité lilloise naît des ducs | À nuancer : des réseaux et activités sont antérieurs ; les institutions princières créent ensuite de nouvelles fonctions, sans preuve de gain uniforme pour tous. | [Lille et les ducs](https://www.persee.fr/doc/rnord_0035-2624_1974_num_56_222_3260) |
+| Rhône–Saône explique directement la fortune de Lille | Hypothèse ouverte : reconstituer produits, intermédiaires, trajets et périodes ; ne pas tracer une liaison directe dans le graphe. | [Voies navigables régionales](https://www.persee.fr/doc/rnord_0035-2624_1990_num_72_284_4508) |
+| L'argent américain n'a pas enrichi l'Espagne et fut seulement dilapidé | Trop absolu : recettes, dépenses, circuits privés, inflation et crédit sont différents ; l'argent a financé des activités et des guerres. Évaluer les mécanismes plutôt qu'un verdict total. | [Fiscalité de la Carrera de Indias](https://www.cambridge.org/core/journals/revista-de-historia-economica-journal-of-iberian-and-latin-american-economic-history/article/fiscal-transformation-of-the-spanish-carrera-de-indias-in-the-17th-century-a-reinterpretation/F65D19D3EC5832C85AD26C15D095183F) |
+| La technique anti-tercio explique la victoire française | Réduction excessive : batailles, commandements, alliances, ressources et logistique ; Rocroi n'est ni fin immédiate des tercios ni fin des sièges. | [Cambridge, puissance française](https://www.cambridge.org/core/books/abs/state-in-early-modern-france/twenty-years-crisis-16351654/3D1FA4D0DAAA87E5B36B2496F1BF3034) |
+| La France ne fut jamais la première puissance européenne | À rejeter si l'on parle de puissance militaire terrestre à la fin du XVIIe ; primauté contestée, variable selon dates et critère, ne signifie pas domination totale et durable. | [Stratégie de Louis XIV](https://www.cambridge.org/core/books/abs/cambridge-history-of-strategy/strategy-of-louis-xiv/67D4CB45BDE5359A2A837BB26E36ECF1) |
+| Britanniques et Néerlandais s'évitent en occupant des routes distinctes | Faux comme règle : concurrence et conflits directs, mais aussi coopération et alliance à d'autres moments. Attention aux chronologies et à l'autonomie des compagnies. | [Compagnies et îles aux épices](https://academic.oup.com/book/40553/chapter-abstract/347898196) |
+| Les Néerlandais et Portugais sont surtout orientés vers les épices et les autres vers la traite | Trop réducteur : les Néerlandais et Portugais participent activement à l'esclavage atlantique ; des compagnies anglaises et françaises commercent aussi en Asie. | [Traite néerlandaise atlantique](https://academic.oup.com/edited-volume/61663/chapter-abstract/553417907) |
+| Le commerce n'est qu'un transfert de richesse européen | Une rente et son paiement redistribuent des revenus ; transport, intermédiaires, innovations et disponibilité de biens peuvent aussi créer de la valeur. Gains nets et coûts imposés à d'autres ne sont pas connus sans comparaison précise ; ne pas traiter le prix comme profit net. | [Cadrage Sri Lanka](../../sri_lanka_pre_1948/09_output/run41_cinnamon/bridge_systeme_global_cannelle.md) |
+| Puissance maritime britannique sans coûts de guerre | Faux : flotte, dette, fiscalité, logistique et subsides à des alliés terrestres financent l'effort. Leur incidence varie selon acteurs et années. | [Financement militaire anglo-néerlandais](https://www.cambridge.org/core/journals/financial-history-review/article/whole-art-of-war-is-reduced-to-money-remittances-shortterm-credit-and-financial-intermediation-in-anglodutch-military-finance-16881713/D23D42B8CA57146515016584D67539FA) |
+| Domination maritime britannique sans partage pendant deux siècles | Trop absolu ; exemple contraire : la flotte française de Grasse contrarie le secours britannique à Chesapeake en 1781. L'échelle globale et la période doivent être définies. | [National Park Service : Chesapeake](https://www.nps.gov/york/learn/historyculture/battle-of-the-capes.htm) |
+| Guerre austro-hongroise fin XVIIe = fin de la guerre de siège | Identification probable à la Grande guerre turque 1683–1699, à confirmer ; le terme Autriche-Hongrie est anachronique avant 1867. Sièges et batailles se poursuivent ensemble aux XVIIIe et XIXe siècles. | [Musée militaire de Vienne](https://www.hgm.at/fileadmin/hgm/2024_2025/HGM/pdf/Saalzettel/Hall_1_1700_v280624_EN.pdf) |
+
+## Cas pour la future composition
+
+- **Wijnendale, 1708** : convoi allié de munitions vers les assiégeants de Lille, interception française et bataille en campagne : un siège dépend des communications. [Carte gravée publiée en 1711](https://www.rct.uk/collection/726010/map-of-wijnendale-1708-wijnendale-flanders-belgium-51-05-32-n-03-03-57-e).
+- **Ath, 1697** : Vauban attaque une place qu'il a fortifiée, puis la paix prévoit sa restitution. Distinguer prise militaire et possession durable ; les termes de capitulation sont à sourcer précisément.
+- **Ceylan** : partenariats et affrontements impliquent la VOC, les Portugais et le royaume de Kandy ; le contrôle des côtes ne signifie pas domination de toute l'île. [Dossier cannelle Run41](../../sri_lanka_pre_1948/09_output/run41_cinnamon/bridge_systeme_global_cannelle.md).
+- **Lille et ses habitants** : la chambre des comptes, la Vieille Bourse et la citadelle rendent lisibles fiscalité, négoce, sécurité et contrôle ; la fidélité des groupes et l'impact des frontières doivent rester différenciés.
+
+## Conditions de comparaison
+
+Ne pas classer épices, traite et conquête sans séries comparables : dates, pays, acteur, capitaux engagés, recettes brutes et nettes, frais de marine et de guerre, crédit, fiscalité, risques, pertes et conséquences pour les populations asservies ou dépossédées. Les effets externes ne deviennent pas nuls faute de prix connu. Le comparateur n'est placé dans le tronc lillois que si un mécanisme pertinent et une échelle suffisante sont documentés.

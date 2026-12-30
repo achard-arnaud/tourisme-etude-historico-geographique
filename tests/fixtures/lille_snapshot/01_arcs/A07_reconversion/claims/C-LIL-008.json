@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-008",
+  "type": "source_fact",
+  "claim": "L’Eurométropole Lille-Kortrijk-Tournai est créée en 2008 comme groupement européen de coopération territoriale.",
+  "confidence": "B",
+  "zoom": "Z2",
+  "causal_role": "context",
+  "arc": "A07_reconversion",
+  "hil": "HIL-07_regional-global-system",
+  "source_ids": [
+    "EUROMETROPOLE"
+  ],
+  "bounded_by": "Coopération transfrontalière et Métropole européenne de Lille sont deux structures distinctes.",
+  "notes": "Proposition candidate établie sur synthèse institutionnelle ; compléter les mécanismes et points de vue."
+}

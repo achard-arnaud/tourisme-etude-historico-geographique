@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.2",
+  "class": "side_story",
+  "id": "PT-SS03",
+  "kind": "object_focus",
+  "status": "candidate",
+  "lineage_quality": "full",
+  "title": "Les 11 552 pipes manquantes",
+  "arc": "ARC-03",
+  "related_arcs": [],
+  "purpose": "Distinguer volume exporté et contrôle du financement.",
+  "reason_off_trunk": "Changement de focale vers un cas circonscrit. Distinguer volume exporté et contrôle du financement.",
+  "payoff": "Distinguer volume exporté et contrôle du financement.",
+  "map_eligible": false,
+  "reader_policy": {
+    "min_age": 14,
+    "long_form": true
+  },
+  "lineage": {
+    "claim_ids": [
+      "PT-C259",
+      "PT-C260",
+      "PT-C261",
+      "PT-C230",
+      "PT-C237"
+    ],
+    "source_ids": [
+      "PT-S218",
+      "PT-S219",
+      "PT-S197",
+      "PT-S56"
+    ],
+    "bridge_ids": [],
+    "hil_ids": [
+      "HIL-03"
+    ],
+    "drift_paths": [],
+    "origin_paths": []
+  },
+  "placement": {
+    "section_anchor": "5. Quand le roi prend la mer",
+    "return_to": "anchor:En 1810, les Britanniques"
+  },
+  "zoom_excursion": null,
+  "analysis": null,
+  "visual": null,
+  "content": {
+    "takeaway": "Distinguer volume exporté et contrôle du financement.",
+    "body_markdown": "Sur les quais de Porto, à quoi ressemblerait une année de commerce perdue ? Pour 1808, on peut au moins donner une mesure à ce qui manque. Elle s’appelle la pipe. Les comptes d’exportation s’en servent pour exprimer des volumes de vin. Gardons cette unité. Elle permet de comparer deux années sans avoir à décider combien de litres contenait chaque fût.\n\nEn 1808, Porto expédie 37 306 pipes. Le nombre qui nous intéresse se trouve juste à côté dans le relevé. Il en manque 11 552 par rapport à l’année précédente. En remontant le calcul, on retrouve les 48 858 pipes de 1807. Sur quatre mesures de vin qui passaient alors par le port, à peine plus de trois passent encore en 1808. En un an, la baisse atteint 23,6 %.\n\nEssayons de suivre une seule de ces pipes absentes. Le vin est-il resté dans une cave de Gaia en attendant un acheteur ? Un négociant a-t-il renoncé à une commande avant même que le vin descende le Douro ? Un départ prévu en décembre a-t-il simplement glissé au mois de janvier ? Chacune de ces histoires produirait le même blanc dans la colonne des exportations. Chacune ferait porter le coût de la crise à quelqu’un de différent.\n\nDans la première, il faut avancer de l’argent pour garder le vin. Dans la deuxième, le producteur cherche un autre débouché. Dans la troisième, le compteur du port change d’année avant que le navire ait levé l’ancre. Pour choisir entre ces scénarios, il faudrait pouvoir ouvrir, à côté du registre des sorties, un livre de cave, une correspondance commerciale et un journal de bord.\n\nUn autre registre, trois ans plus tard, pose une énigme plus surprenante encore. En 1811, parmi les destinataires enregistrés des marchandises expédiées de Porto vers le Brésil, l’étude ne relève aucune maison britannique. Voilà qui paraît étrange au moment même où les Britanniques viennent d’obtenir un accès facilité au marché brésilien.\n\nIl faut pour le comprendre se placer un instant à la table d’un négociant anglais. Depuis l’ouverture des ports brésiliens aux nations amies en 1808, il peut envisager de traiter directement avec un correspondant au Brésil. S’il choisit cette voie, quelle raison aurait-il de figurer dans le registre des marchandises parties de Porto ? Plus son accès au marché s’améliore, moins il pourrait laisser de traces dans les papiers de son ancien intermédiaire.\n\nUne autre possibilité subsiste. Même sur un voyage au départ du Douro, celui qui finance la cargaison peut être différent de celui qui la reçoit. Un nom absent de la colonne des destinataires peut fort bien apparaître au bas d’une lettre de crédit. Le relevé de 1811 ne permet pas de trancher entre ces deux lectures.\n\nReste une différence décisive pour Porto. Un tonneau immobilisé peut reprendre la mer l’année suivante. Un acheteur qui a appris à se passer d’un intermédiaire peut fort bien continuer après la paix. Pour les maisons du Douro, la question la plus inquiétante tenait peut-être là. Parmi les affaires perdues pendant la guerre, lesquelles avaient encore une raison de revenir ?",
+    "legacy_titles": []
+  },
+  "render": {
+    "label": "Objet / terrain",
+    "marker": "[SIDE-STORY:PT-SS03]",
+    "required_in_reader": false
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C169",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La notice situe le pilori à proximité de la Domus avant le déplacement de 1860.",
+  "claim": "La notice situe le pilori à proximité de la Domus avant le déplacement de 1860.",
+  "bounded_by": "Aucune sentence n’est localisée.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S137"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C70",
+  "arc": "ARC-04",
+  "hil": "HIL-06",
+  "zoom": "Z3",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S68"
+  ],
+  "statement": "Trois théâtres de guerre marquent la période 1961–1974.",
+  "bounded_by": "Les trois conflits ne débutent pas simultanément.",
+  "run": "PT-R09",
+  "claim": "Trois théâtres de guerre marquent la période 1961–1974."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C57",
+  "arc": "ARC-03",
+  "hil": "HIL-07",
+  "zoom": "Z3",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S55"
+  ],
+  "statement": "Malacca capitule le 14 janvier 1641 après un siège.",
+  "bounded_by": "Ce recul asiatique précède la vapeur.",
+  "run": "PT-R09",
+  "claim": "Malacca capitule le 14 janvier 1641 après un siège."
+}

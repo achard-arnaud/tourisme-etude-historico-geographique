@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.2",
+  "class": "side_story",
+  "id": "SS-LIL-013",
+  "kind": "detour",
+  "status": "promoted",
+  "lineage_quality": "full",
+  "title": "Wijnendale, 1708 : une bataille pour poursuivre un siège",
+  "arc": "A03_lille_espagnole",
+  "related_arcs": [],
+  "purpose": "Montrer le lien entre combat en campagne et ravitaillement des assiégeants de Lille",
+  "reason_off_trunk": "La scène se déroule hors des remparts mais son convoi éclaire directement le siège.",
+  "payoff": "Revenir à la contrainte logistique des armées autour de Lille.",
+  "map_eligible": false,
+  "reader_policy": {
+    "min_age": 10
+  },
+  "lineage": {
+    "claim_ids": [
+      "C-LIL-028"
+    ],
+    "source_ids": [
+      "RCT-WIJNENDALE-1708",
+      "BRANDON-CREDIT-2018"
+    ],
+    "bridge_ids": [],
+    "hil_ids": [
+      "HIL-03_economy-infrastructure",
+      "HIL-06_security-coercion"
+    ],
+    "drift_paths": [],
+    "origin_paths": []
+  },
+  "placement": {
+    "section_anchor": "Le 28 septembre 1708, à Wijnendale",
+    "return_to": "anchor:La mer : concurrence, complémentarité et violence"
+  },
+  "zoom_excursion": null,
+  "analysis": null,
+  "visual": null,
+  "content": {
+    "takeaway": "Un siège dépend aussi des hommes et des convois qui restent loin des remparts.",
+    "body_markdown": "Le 28 septembre 1708, alors que les Alliés assiègent Lille, des troupes françaises tentent d’intercepter un convoi de munitions à Wijnendale. Son escorte repousse l’attaque : des combats en campagne protègent ici le ravitaillement nécessaire à la poursuite d’un siège. Une [carte gravée publiée en 1711](https://www.rct.uk/collection/726010/map-of-wijnendale-1708-wijnendale-flanders-belgium-51-05-32-n-03-03-57-e) montre l’opération. La bataille ne suffit pas à elle seule à expliquer la chute de Lille : la durée, la défense, le financement et les autres communications comptent aussi.",
+    "legacy_titles": []
+  },
+  "render": {
+    "label": "Petit détour",
+    "marker": "[SIDE-STORY:SS-LIL-013]",
+    "required_in_reader": true
+  },
+  "materialization_mode": "existing_fragment"
+}

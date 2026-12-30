@@ -1,0 +1,16 @@
+{
+  "id": "PT-C258",
+  "arc": "ARC-02",
+  "hil": "HIL-05",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Pose de la première pierre de Santo António le 15 juillet 1770.",
+  "claim": "Pose de la première pierre de Santo António le 15 juillet 1770.",
+  "bounded_by": "Misericórdia distincte du diocèse.",
+  "run": "PT-R19",
+  "source_ids": [
+    "PT-S217"
+  ]
+}

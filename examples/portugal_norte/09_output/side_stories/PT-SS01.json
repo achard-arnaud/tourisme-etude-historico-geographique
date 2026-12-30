@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.2",
+  "class": "side_story",
+  "id": "PT-SS01",
+  "kind": "object_focus",
+  "status": "candidate",
+  "lineage_quality": "full",
+  "title": "Les huit draps qui pouvaient rester chez eux",
+  "arc": "ARC-02",
+  "related_arcs": [],
+  "purpose": "Séparer le contrat fiscal du mouvement des biens.",
+  "reason_off_trunk": "Changement de focale vers un cas circonscrit. Séparer le contrat fiscal du mouvement des biens.",
+  "payoff": "Séparer le contrat fiscal du mouvement des biens.",
+  "map_eligible": false,
+  "reader_policy": {
+    "min_age": 14,
+    "long_form": false
+  },
+  "lineage": {
+    "claim_ids": [
+      "PT-C26",
+      "PT-C27"
+    ],
+    "source_ids": [
+      "PT-S141"
+    ],
+    "bridge_ids": [],
+    "hil_ids": [
+      "HIL-03"
+    ],
+    "drift_paths": [],
+    "origin_paths": []
+  },
+  "placement": {
+    "section_anchor": "2. La ville de l’évêque",
+    "return_to": "anchor:Le pouvoir de choisir la langue"
+  },
+  "zoom_excursion": null,
+  "analysis": null,
+  "visual": null,
+  "content": {
+    "takeaway": "Séparer le contrat fiscal du mouvement des biens.",
+    "body_markdown": "À Freixo, en 1517, un compte exige 900 reais pour deux charges évaluées à 9 000. Dans une autre clause, huit draps engagent le marchand à 300 reais chacun, même s’il ne les fait pas entrer. Voilà 2 400 reais promis et peut-être aucun drap sur la route. Une quittance dirait ce que le marchand doit. Pour savoir ce que transporte sa mule, il faudrait retrouver la trace du chargement, par exemple dans le livre de son correspondant. Dessiner une carte des échanges à partir des seules rentrées fiscales ferait circuler des marchandises imaginaires.",
+    "legacy_titles": []
+  },
+  "render": {
+    "label": "Objet / terrain",
+    "marker": "[SIDE-STORY:PT-SS01]",
+    "required_in_reader": false
+  }
+}

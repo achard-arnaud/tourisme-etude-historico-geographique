@@ -1,0 +1,16 @@
+{
+  "id": "PT-C217",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La Junta das Obras Públicas de Porto est créée en 1763.",
+  "claim": "La Junta das Obras Públicas de Porto est créée en 1763.",
+  "bounded_by": "Motif sismique à prouver.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S185"
+  ]
+}

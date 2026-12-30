@@ -1,0 +1,16 @@
+{
+  "id": "PT-C185",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "L’historique douanier relie les péages du bourg à la charte de 1123.",
+  "claim": "L’historique douanier relie les péages du bourg à la charte de 1123.",
+  "bounded_by": "Pas de montant de recette.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S153"
+  ]
+}

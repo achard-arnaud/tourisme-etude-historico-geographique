@@ -1,0 +1,16 @@
+{
+  "id": "PT-C260",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le recul annuel est de 11 552 pipes.",
+  "claim": "Le recul annuel est de 11 552 pipes.",
+  "bounded_by": "Même série que le total.",
+  "run": "PT-R19",
+  "source_ids": [
+    "PT-S218"
+  ]
+}

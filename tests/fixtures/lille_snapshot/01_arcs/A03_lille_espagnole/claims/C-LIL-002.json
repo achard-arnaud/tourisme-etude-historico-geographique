@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-002",
+  "type": "source_fact",
+  "claim": "La Vieille Bourse de Lille est construite en 1652–1653.",
+  "confidence": "B",
+  "zoom": "Z0",
+  "causal_role": "context",
+  "arc": "A03_lille_espagnole",
+  "hil": "HIL-01_institutions-chronology",
+  "source_ids": [
+    "VILLE-BOURSE"
+  ],
+  "bounded_by": "La date de construction ne suffit pas à caractériser tous les échanges lillois.",
+  "notes": "Proposition initiale candidate ; analyse causale à compléter."
+}

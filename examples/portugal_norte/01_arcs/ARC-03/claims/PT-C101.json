@@ -1,0 +1,17 @@
+{
+  "id": "PT-C101",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S91"
+  ],
+  "statement": "La charte de 1293 organise la mutualisation de pertes maritimes.",
+  "bounded_by": "Ne démontre aucun programme indien",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R14-atlantique.md",
+  "claim": "La charte de 1293 organise la mutualisation de pertes maritimes."
+}

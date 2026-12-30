@@ -1,0 +1,31 @@
+{"id": "LILLE", "type": "place", "label": "Lille", "last_reviewed": "2026-12-13"}
+{"id": "HOSPICE", "type": "place", "label": "Hospice Comtesse", "last_reviewed": "2026-12-13"}
+{"id": "JEANNE", "type": "person", "label": "Jeanne de Flandre", "last_reviewed": "2026-12-13"}
+{"id": "BOURSE", "type": "artifact", "label": "Vieille Bourse", "last_reviewed": "2026-12-13"}
+{"id": "PAYS-BAS", "type": "place", "label": "Pays-Bas historiques", "last_reviewed": "2026-12-13"}
+{"id": "PROVINCES", "type": "institution", "label": "Provinces-Unies", "last_reviewed": "2026-12-13"}
+{"id": "LOUIS14", "type": "person", "label": "Louis XIV", "last_reviewed": "2026-12-13"}
+{"id": "LILLE1667", "type": "event", "label": "Conquête de Lille en 1667", "last_reviewed": "2026-12-13"}
+{"id": "MINES", "type": "place", "label": "Bassin minier du Nord-Pas de Calais", "last_reviewed": "2026-12-13"}
+{"id": "SIEGE1792", "type": "event", "label": "Siège de Lille, 1792", "last_reviewed": "2026-12-13"}
+{"id": "VALMY1792", "type": "event", "label": "Bataille de Valmy, 1792", "last_reviewed": "2026-12-13"}
+{"id": "OCC1914", "type": "event", "label": "Occupation de Lille, 1914–1918", "last_reviewed": "2026-12-13"}
+{"id": "OCC1940", "type": "event", "label": "Occupation de Lille, 1940–1944", "last_reviewed": "2026-12-13"}
+{"id": "EUROMETROPOLE", "type": "institution", "label": "Eurométropole Lille-Kortrijk-Tournai", "last_reviewed": "2026-12-13"}
+{"id": "NORD", "type": "place", "label": "Département du Nord", "last_reviewed": "2026-12-13"}
+{"id": "INSEEINDUSTRIE", "type": "concept", "label": "Industries régionales", "last_reviewed": "2026-12-13"}
+{"id": "CONSTR-BOURSE", "type": "event", "label": "Construction de la Vieille Bourse, 1652–1653", "last_reviewed": "2026-12-13"}
+{"id": "PAIX-MUNSTER", "type": "event", "label": "Paix de Münster, 1648", "last_reviewed": "2026-12-13"}
+{"id": "GUERRE80", "type": "event", "label": "Guerre de Quatre-Vingts Ans", "last_reviewed": "2026-12-13"}
+{"id": "DEULE", "type": "place", "label": "Deûle", "last_reviewed": "2026-12-13"}
+{"id": "LYS", "type": "place", "label": "Lys", "last_reviewed": "2026-12-13"}
+{"id": "ESCAUT", "type": "place", "label": "Escaut", "last_reviewed": "2026-12-13"}
+{"id": "GAND", "type": "place", "label": "Gand", "last_reviewed": "2026-12-13"}
+{"id": "ANVERS", "type": "place", "label": "Anvers", "last_reviewed": "2026-12-13"}
+{"id": "DUNKERQUE", "type": "place", "label": "Dunkerque", "last_reviewed": "2026-12-13"}
+{"id": "CALAIS", "type": "place", "label": "Calais", "last_reviewed": "2026-12-13"}
+{"id": "BOULOGNE", "type": "place", "label": "Boulogne-sur-Mer", "last_reviewed": "2026-12-13"}
+{"id": "TOURCOING", "type": "place", "label": "Tourcoing", "last_reviewed": "2026-12-13"}
+{"id": "ROUBAIX", "type": "place", "label": "Roubaix", "last_reviewed": "2026-12-13"}
+{"id": "DOUAI", "type": "place", "label": "Douai", "last_reviewed": "2026-12-13"}
+{"id": "COMINES", "type": "place", "label": "Comines", "last_reviewed": "2026-12-13"}

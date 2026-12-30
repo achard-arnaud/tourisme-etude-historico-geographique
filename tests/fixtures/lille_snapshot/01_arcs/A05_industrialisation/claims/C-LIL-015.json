@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-015",
+  "type": "source_fact",
+  "claim": "Le bassin minier voisin contribue à l’approvisionnement en charbon et Dunkerque à l’importation de matières premières textiles.",
+  "confidence": "B",
+  "zoom": "Z2",
+  "causal_role": "context",
+  "arc": "A05_industrialisation",
+  "hil": "HIL-03_economy-infrastructure",
+  "source_ids": [
+    "BNF-TEXTILES"
+  ],
+  "bounded_by": "Métropole lilloise et Nord, XIXe–XXe siècles ; ne suffit pas à démontrer l’effet causal net ou une série de flux.",
+  "notes": "Proposition candidate, vérifier passages et conditions de comparabilité."
+}

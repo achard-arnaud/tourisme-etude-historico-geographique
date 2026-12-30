@@ -1,0 +1,16 @@
+{
+  "id": "PT-C21",
+  "arc": "ARC-04",
+  "hil": "HIL-02",
+  "zoom": "Z0",
+  "type": "source_fact",
+  "confidence": "B",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S21"
+  ],
+  "statement": "Vergílio Taborda est présenté comme auteur de O Alto Trás-os-Montes.",
+  "bounded_by": "Contrôler titre bibliographique et cartes.",
+  "run": "PT-R02",
+  "claim": "Vergílio Taborda est présenté comme auteur de O Alto Trás-os-Montes."
+}

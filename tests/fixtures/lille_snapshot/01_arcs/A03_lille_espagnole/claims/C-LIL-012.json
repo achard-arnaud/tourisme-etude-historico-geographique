@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-012",
+  "type": "source_fact",
+  "claim": "La jonction Scarpe–Deûle à Lille est ouverte en 1693 ; les objectifs militaires comptent dans ce projet.",
+  "confidence": "B",
+  "zoom": "Z2",
+  "causal_role": "context",
+  "arc": "A03_lille_espagnole",
+  "hil": "HIL-03_economy-infrastructure",
+  "source_ids": [
+    "VOIES-INDUS-1979"
+  ],
+  "bounded_by": "Lille et Douai, 1693 ; ne suffit pas à démontrer l’effet causal net ou une série de flux.",
+  "notes": "Proposition candidate, vérifier passages et conditions de comparabilité."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-009",
+  "type": "source_fact",
+  "claim": "La région a été marquée par les industries textiles, charbonnières et métallurgiques.",
+  "confidence": "B",
+  "zoom": "Z2",
+  "causal_role": "context",
+  "arc": "A05_industrialisation",
+  "hil": "HIL-03_economy-infrastructure",
+  "source_ids": [
+    "INSEE-INDUSTRIE"
+  ],
+  "bounded_by": "Le bassin houiller régional ne se confond pas avec la commune de Lille.",
+  "notes": "Proposition candidate établie sur synthèse institutionnelle ; compléter les mécanismes et points de vue."
+}

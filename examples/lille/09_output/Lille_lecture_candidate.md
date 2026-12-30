@@ -1,3 +1,5 @@
+> **Version historique remplacée.** Des corrections documentaires ont été intégrées au [récit de travail actuel](report.md) ; ce fichier est conservé comme état antérieur et ne doit pas servir de référence factuelle sans recoupement.
+
 
 
 DOSSIER DE LECTURE · VERSION DE TRAVAIL · 13 DÉCEMBRE 2026

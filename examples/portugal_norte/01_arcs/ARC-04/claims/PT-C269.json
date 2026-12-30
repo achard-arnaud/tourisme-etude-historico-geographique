@@ -1,0 +1,16 @@
+{
+  "id": "PT-C269",
+  "arc": "ARC-04",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Luís Rego relie son départ pour la France au refus de la mobilisation.",
+  "claim": "Luís Rego relie son départ pour la France au refus de la mobilisation.",
+  "bounded_by": "Récit individuel sans théâtre d’affectation établi.",
+  "run": "PT-R19",
+  "source_ids": [
+    "PT-S226"
+  ]
+}

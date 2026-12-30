@@ -1,0 +1,16 @@
+{
+  "id": "PT-C213",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Les rances sous la misaine portent les piles de doris.",
+  "claim": "Les rances sous la misaine portent les piles de doris.",
+  "bounded_by": "Configuration décrite pour les voiliers.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S181"
+  ]
+}

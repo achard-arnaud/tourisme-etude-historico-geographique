@@ -1,0 +1,16 @@
+{
+  "id": "PT-C48",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "B",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S46"
+  ],
+  "statement": "Les cargaisons de poivre intactes dégagent environ 150 % de profit brut, mais deux caraques seulement de la compagnie reviennent avec un chargement largement intact parmi les départs de Goa antérieurs à 1633.",
+  "bounded_by": "Épisode particulier. Ne pas étendre le rendement aux flottes royales du XVIe siècle.",
+  "run": "PT-R08",
+  "claim": "Les cargaisons de poivre intactes dégagent environ 150 % de profit brut, mais deux caraques seulement de la compagnie reviennent avec un chargement largement intact parmi les départs de Goa antérieurs à 1633."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C249",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Les travaux du port artificiel d’abri de Leixões s’achèvent en 1895.",
+  "claim": "Les travaux du port artificiel d’abri de Leixões s’achèvent en 1895.",
+  "bounded_by": "Ne date pas le transfert du trafic.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S209"
+  ]
+}

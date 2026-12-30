@@ -1,0 +1,16 @@
+{
+  "id": "PT-C49",
+  "arc": "ARC-02",
+  "hil": "HIL-03",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S47"
+  ],
+  "statement": "La canne introduite depuis les îles prospère notamment à Bahia et au Pernambouc.",
+  "bounded_by": "Transfert agricole. L’origine des capitaux reste ouverte.",
+  "run": "PT-R08",
+  "claim": "La canne introduite depuis les îles prospère notamment à Bahia et au Pernambouc."
+}

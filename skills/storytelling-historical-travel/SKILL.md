@@ -184,9 +184,8 @@ The executable/editorial profile for each kind lives in `templates/side-stories/
 - narrative job;
 - mandatory beats;
 - differentiated storytelling rules;
-- hard minimum visible words;
-- normal target range;
-- soft upper review threshold;
+- advisory word ranges for ordinary stories, adjustable to the evidence and reading rhythm;
+- about two rendered pages for analytical focuses or stories marked reader_policy.long_form. Prefer actual pagination over word counts. A shorter or longer story needs no waiver. Never pad, cut evidence or block publication for length alone;
 - default embedded position;
 - interstitial affinity for density arbitration.
 

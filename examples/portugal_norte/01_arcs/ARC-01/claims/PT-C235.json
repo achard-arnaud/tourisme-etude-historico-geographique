@@ -1,0 +1,16 @@
+{
+  "id": "PT-C235",
+  "arc": "ARC-01",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Les Britanniques combattent avec des alliés espagnols et portugais en 1809.",
+  "claim": "Les Britanniques combattent avec des alliés espagnols et portugais en 1809.",
+  "bounded_by": "Commandement non nécessairement unifié.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S201"
+  ]
+}

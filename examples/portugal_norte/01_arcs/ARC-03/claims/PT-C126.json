@@ -1,0 +1,17 @@
+{
+  "id": "PT-C126",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S120"
+  ],
+  "statement": "Treccani associe le Florentin Marchionni à l’Annunciata de Cabral en 1500.",
+  "bounded_by": "Propriété et crédit distincts",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R14-atlantique.md",
+  "claim": "Treccani associe le Florentin Marchionni à l’Annunciata de Cabral en 1500."
+}

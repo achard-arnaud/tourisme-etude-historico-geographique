@@ -1,0 +1,16 @@
+{
+  "id": "PT-C31",
+  "arc": "ARC-03",
+  "hil": "HIL-06",
+  "zoom": "Z3",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S29"
+  ],
+  "statement": "La levée de 1648 attribuée à sa factoría inclut des hommes recrutés par des tiers.",
+  "bounded_by": "Aucune affectation directe des taxes lainières à la levée démontrée.",
+  "run": "PT-R05",
+  "claim": "La levée de 1648 attribuée à sa factoría inclut des hommes recrutés par des tiers."
+}

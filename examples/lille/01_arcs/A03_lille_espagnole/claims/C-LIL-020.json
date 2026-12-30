@@ -1,0 +1,16 @@
+{
+  "id": "C-LIL-020",
+  "type": "source_fact",
+  "claim": "Le traité franco-espagnol de Nimègue de 1678 prévoit la remise d’Ath à la couronne espagnole et attribue à la France plusieurs places de Flandre et du Hainaut.",
+  "confidence": "B",
+  "zoom": "Z3",
+  "causal_role": "context",
+  "arc": "A03_lille_espagnole",
+  "hil": "HIL-06_security-coercion",
+  "source_ids": [
+    "WALLONIE-NIMEGUE",
+    "NIMEGUE-1678-ART4"
+  ],
+  "bounded_by": "Dispositions des articles IV et XI du traité ; ratification et remise effective distinctes, aucun coût net quantifié.",
+  "notes": "Fait précisément borné, source consultée ; ne valide pas à lui seul un mécanisme causal ou un récit global. Source complémentaire : NIMEGUE-1678-ART4. Transcription universitaire ; Ath doit être remise après l’échange des ratifications, ce qui distingue texte et remise effective."
+}

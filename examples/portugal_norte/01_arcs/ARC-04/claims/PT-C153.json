@@ -1,0 +1,15 @@
+{
+  "id": "PT-C153",
+  "arc": "ARC-04",
+  "hil": "HIL-04",
+  "zoom": "Z4",
+  "type": "question",
+  "confidence": "U",
+  "causal_role": "none",
+  "source_ids": [],
+  "statement": "Pimentel et Henriques Pereira convergent-ils à Anvers vers 1657 ?",
+  "claim": "Pimentel et Henriques Pereira convergent-ils à Anvers vers 1657 ?",
+  "bounded_by": "Minutes de Bayonne, Bordeaux et Anvers. Distinguer accueil marchand et liberté de culte.",
+  "run": "PT-R16",
+  "input_note": "04_graph/revue_r16.md"
+}

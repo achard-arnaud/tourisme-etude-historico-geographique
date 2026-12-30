@@ -1,5 +1,8 @@
 import json,subprocess,sys,unittest
 from pathlib import Path
+if __name__ == '__main__':
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from tests.corpus_fixture import isolated_repo
 REPO=Path(__file__).resolve().parents[1];PROJECT=REPO/'examples/sri_lanka_pre_1948'
 class Pre1948FunctionalBaselineTests(unittest.TestCase):
     def test_canonical_project_scaffold_is_materialized(self):
@@ -16,5 +19,16 @@ class Pre1948FunctionalBaselineTests(unittest.TestCase):
         self.assertTrue((PROJECT/'08_questions/baseline_questions.md').exists());manifest=json.loads((REPO/'docs/RUN11_COMPOSITION_PIPELINE_MANIFEST.json').read_text(encoding='utf-8'));known={p.parent.name for p in (REPO/'skills').glob('*/SKILL.md')};self.assertEqual(known,{x['skill'] for x in manifest['dispatched_skills']})
         sys.path.insert(0,str(REPO/'scripts'));from side_story_contract import side_story_coverage;self.assertEqual(0,side_story_coverage(PROJECT)['untracked'])
     def test_functional_runner_passes_on_canonical_fixture(self):
-        r=subprocess.run([sys.executable,'scripts/qa_functional_pre1948.py'],cwd=REPO,text=True,capture_output=True);self.assertEqual(0,r.returncode,r.stdout+r.stderr);self.assertIn('PRE1948 FUNCTIONAL QA OK',r.stdout)
+        with isolated_repo() as repo:
+            metrics = repo / 'docs/RUN12_COMPOSITION_RENDER_METRICS.json'
+            metrics.write_text('[]', encoding='utf-8')
+            r = subprocess.run(
+                [sys.executable, 'scripts/qa_functional_pre1948.py'],
+                cwd=repo, text=True, capture_output=True,
+            )
+            self.assertEqual(0, r.returncode, r.stdout + r.stderr)
+            self.assertIn('PRE1948 FUNCTIONAL QA OK', r.stdout)
+            rendered = json.loads(metrics.read_text(encoding='utf-8'))
+            self.assertEqual(['pre'], [item['project'] for item in rendered])
+            self.assertTrue((repo / rendered[0]['docx']).is_file())
 if __name__=='__main__':unittest.main()

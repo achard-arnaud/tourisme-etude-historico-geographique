@@ -39,7 +39,10 @@ def main():
         for e in errors:print('ERROR:',e,file=sys.stderr)
         return 1
     try:
-        run([sys.executable,'scripts/audit_skill.py','.']);run([sys.executable,'scripts/audit_workflow.py','--latest']);run([sys.executable,'scripts/qa_project.py',str(PROJECT)]);run([sys.executable,'scripts/qa_composition_pipeline.py',str(PROJECT)])
+        run([sys.executable,'scripts/audit_skill.py','.'])
+        run([sys.executable,'scripts/audit_workflow.py','--latest','--project',PROJECT.relative_to(REPO).as_posix()])
+        run([sys.executable,'scripts/qa_project.py',str(PROJECT)])
+        run([sys.executable,'scripts/qa_composition_pipeline.py',str(PROJECT)])
         rendered=run([sys.executable,'scripts/render_composed_reader.py','--project','pre']);metric=json.loads(rendered.stdout)[0];ret=float(metric['retention_vs_baseline_percent']);reader=(PROJECT/'09_output/report_v3_full.md').read_text(encoding='utf-8');rendered_recaps=assert_rendered_arc_recaps(PROJECT,reader)
         if ret<100:raise RuntimeError(f'retention {ret}%')
         if metric.get('arc_recaps')!=required_recaps or rendered_recaps!=required_recaps:raise RuntimeError(f'arc recap render mismatch: metric={metric.get("arc_recaps")}, rendered={rendered_recaps}, required={required_recaps}, registered={recaps}')

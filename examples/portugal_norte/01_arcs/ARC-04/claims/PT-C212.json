@@ -1,0 +1,16 @@
+{
+  "id": "PT-C212",
+  "arc": "ARC-04",
+  "hil": "HIL-07",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Sur la Costa da Mina, des textiles marocains et des manilles de cuivre servent à acquérir de l’or.",
+  "claim": "Sur la Costa da Mina, des textiles marocains et des manilles de cuivre servent à acquérir de l’or.",
+  "bounded_by": "Liste partielle incluant aussi la traite, sans proportions.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S180"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "PT-C137",
+  "arc": "ARC-04",
+  "hil": "HIL-04",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S130"
+  ],
+  "statement": "La population municipale diminue entre 2021 et 2025.",
+  "bounded_by": "Ne valide pas le recul intérieur sur cinquante ans",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R15-arte.md",
+  "claim": "La population municipale diminue entre 2021 et 2025."
+}

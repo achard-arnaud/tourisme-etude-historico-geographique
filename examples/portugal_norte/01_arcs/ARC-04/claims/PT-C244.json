@@ -1,0 +1,16 @@
+{
+  "id": "PT-C244",
+  "arc": "ARC-04",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le plan fixe un minimum de 6 000 logements en dix ans pour reloger notamment les habitants des ilhas.",
+  "claim": "Le plan fixe un minimum de 6 000 logements en dix ans pour reloger notamment les habitants des ilhas.",
+  "bounded_by": "Objectif et non livraisons.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S204"
+  ]
+}

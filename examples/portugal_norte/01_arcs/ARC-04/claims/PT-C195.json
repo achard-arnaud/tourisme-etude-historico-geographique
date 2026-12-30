@@ -1,0 +1,16 @@
+{
+  "id": "PT-C195",
+  "arc": "ARC-04",
+  "hil": "HIL-07",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Sewell rapporte une offre préférentielle également adressée à Bijapur.",
+  "claim": "Sewell rapporte une offre préférentielle également adressée à Bijapur.",
+  "bounded_by": "Offre conditionnelle, distincte d’un traité exécuté.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S163"
+  ]
+}

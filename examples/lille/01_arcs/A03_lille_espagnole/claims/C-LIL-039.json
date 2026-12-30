@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-039",
+  "type": "source_fact",
+  "claim": "La Compagnie néerlandaise des Indes occidentales et des marchands néerlandais participent à la traite atlantique au XVIIe siècle.",
+  "confidence": "B",
+  "zoom": "Z3",
+  "causal_role": "context",
+  "arc": "A03_lille_espagnole",
+  "hil": "HIL-07_regional-global-system",
+  "source_ids": [
+    "OXFORD-DUTCH-SLAVE-TRADE"
+  ],
+  "bounded_by": "Résumé indexé consulté, texte intégral non obtenu ; aucun lien direct avec Lille établi.",
+  "notes": "Assertion bornée ; source et réserves indiquées, mécanismes causaux examinés séparément."
+}

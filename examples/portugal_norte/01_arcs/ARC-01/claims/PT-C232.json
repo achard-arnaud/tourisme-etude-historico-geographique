@@ -1,0 +1,16 @@
+{
+  "id": "PT-C232",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "L’évêque préside la junte constituée à Porto en juin 1808.",
+  "claim": "L’évêque préside la junte constituée à Porto en juin 1808.",
+  "bounded_by": "Autorité de crise.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S198"
+  ]
+}

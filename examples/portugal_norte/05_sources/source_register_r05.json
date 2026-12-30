@@ -1,0 +1,125 @@
+[
+  {
+    "id": "PT-S25",
+    "title": "Universidade do Porto • Freixo de Espada à Cinta, 1517, entrées Esteves et Gomes, ANTT Núcleo Antigo 825",
+    "author_or_institution": "Universidade do Porto",
+    "url": "https://ler.letras.up.pt/uploads/ficheiros/9388.pdf",
+    "date": "consulté le 29 décembre 2026",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "scope": "Universidade do Porto • Freixo de Espada à Cinta, 1517, entrées Esteves et Gomes, ANTT Núcleo Antigo 825",
+    "limitations": "Étude ou catalogue. Aucun manuscrit original collationné.",
+    "claims_supported": [
+      "PT-C25",
+      "PT-C26",
+      "PT-C27"
+    ]
+  },
+  {
+    "id": "PT-S26",
+    "title": "Carmen Sanz Ayán • Los Cortizos, pp. 3, 18–19, note 53 (AHPM 8999, f. 81r)",
+    "author_or_institution": "Carmen Sanz Ayán",
+    "url": "https://media.timtul.com/media/web_aehe/_wp-content_uploads_2001_10_sanzayan.pdf",
+    "date": "consulté le 29 décembre 2026",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "scope": "Carmen Sanz Ayán • Los Cortizos, pp. 3, 18–19, note 53 (AHPM 8999, f. 81r)",
+    "limitations": "Étude ou catalogue. Aucun manuscrit original collationné.",
+    "claims_supported": [
+      "PT-C29",
+      "PT-C30"
+    ]
+  },
+  {
+    "id": "PT-S27",
+    "title": "Álvaro Sánchez Durán • UAM, tableau des rentes, p. 40",
+    "author_or_institution": "Álvaro Sánchez Durán",
+    "url": "https://repositorio.uam.es/bitstream/handle/10486/692723/sanchez_duran_alvaro.pdf?isAllowed=y&sequence=1",
+    "date": "consulté le 29 décembre 2026",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "scope": "Álvaro Sánchez Durán • UAM, tableau des rentes, p. 40",
+    "limitations": "Étude ou catalogue. Aucun manuscrit original collationné.",
+    "claims_supported": [
+      "PT-C29"
+    ]
+  },
+  {
+    "id": "PT-S28",
+    "title": "Universidad de Valladolid • Los puertos secos de Castilla, p. 35",
+    "author_or_institution": "Universidad de Valladolid",
+    "url": "https://uvadoc.uva.es/bitstream/handle/10324/52222/EdUVa-Sistema-aduanero-Corona-Castilla.pdf?sequence=1",
+    "date": "consulté le 29 décembre 2026",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "scope": "Universidad de Valladolid • Los puertos secos de Castilla, p. 35",
+    "limitations": "Étude ou catalogue. Aucun manuscrit original collationné.",
+    "claims_supported": [
+      "PT-C28"
+    ]
+  },
+  {
+    "id": "PT-S29",
+    "title": "Hispania • La leva de Manuel Cortizos, bilan p. 32",
+    "author_or_institution": "Hispania",
+    "url": "https://hispania.revistas.csic.es/index.php/hispania/article/download/495/489/0",
+    "date": "consulté le 29 décembre 2026",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "scope": "Hispania • La leva de Manuel Cortizos, bilan p. 32",
+    "limitations": "Étude ou catalogue. Aucun manuscrit original collationné.",
+    "claims_supported": [
+      "PT-C31"
+    ]
+  },
+  {
+    "id": "PT-S30",
+    "title": "Sociedade Portuguesa de Matemática • Para a História da Álgebra em Portugal I",
+    "author_or_institution": "Sociedade Portuguesa de Matemática",
+    "url": "https://gazeta.spm.pt/getArtigo?gid=509",
+    "date": "consulté le 29 décembre 2026",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "scope": "Sociedade Portuguesa de Matemática • Para a História da Álgebra em Portugal I",
+    "limitations": "Étude ou catalogue. Aucun manuscrit original collationné.",
+    "claims_supported": [
+      "PT-C32"
+    ]
+  },
+  {
+    "id": "PT-S31",
+    "title": "Musée du Louvre • Le prêteur et sa femme",
+    "author_or_institution": "Musée du Louvre",
+    "url": "https://collections.louvre.fr/ark%3A/53355/cl010061690",
+    "date": "consulté le 29 décembre 2026",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "scope": "Musée du Louvre • Le prêteur et sa femme",
+    "limitations": "Étude ou catalogue. Aucun manuscrit original collationné.",
+    "claims_supported": [
+      "PT-C33"
+    ]
+  },
+  {
+    "id": "PT-S32",
+    "title": "Musées royaux des Beaux-Arts de Belgique • dossier Bruegel p. 10",
+    "author_or_institution": "Musées royaux des Beaux-Arts de Belgique",
+    "url": "https://fine-arts-museum.be/uploads/releases/files/bruegel_unseen_masterpieces_press_file_fr.pdf",
+    "date": "consulté le 29 décembre 2026",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "scope": "Musées royaux des Beaux-Arts de Belgique • dossier Bruegel p. 10",
+    "limitations": "Étude ou catalogue. Aucun manuscrit original collationné.",
+    "claims_supported": [
+      "PT-C34"
+    ]
+  }
+]

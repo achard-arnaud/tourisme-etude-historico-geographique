@@ -1,0 +1,274 @@
+[
+  {
+    "id": "PT-S210",
+    "title": "Étude de la chancellerie de Dinis",
+    "url": "https://imprensanacional.pt/wp-content/uploads/2022/10/AF_Forais-D.-Dinis.pdf#page=36",
+    "date": "1291",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Étude de la chancellerie de Dinis",
+    "scope": "Étude de la chancellerie de Dinis",
+    "limitations": "Un registre de chancellerie.",
+    "claims_supported": [
+      "PT-C251"
+    ]
+  },
+  {
+    "id": "PT-S211",
+    "title": "Salamanque • Tomar, disposition citée",
+    "url": "https://gredos.usal.es/bitstream/handle/10366/145288/Brandao%20Ramalho%20de%20Brito%2C%20Sylvia%20%28vr%29.pdf?isAllowed=y&sequence=1#page=172",
+    "date": "1581",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Salamanque",
+    "scope": "Salamanque • Tomar, disposition citée",
+    "limitations": "Texte transmis par une thèse, application à contrôler.",
+    "claims_supported": [
+      "PT-C252"
+    ]
+  },
+  {
+    "id": "PT-S212",
+    "title": "Université de Porto • Algumas notas sobre os papéis",
+    "url": "https://ler.letras.up.pt/uploads/ficheiros/5380.pdf#page=9",
+    "date": "1640",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Université de Porto",
+    "scope": "Université de Porto • Algumas notas sobre os papéis",
+    "limitations": "Ne mesure pas le consensus local.",
+    "claims_supported": [
+      "PT-C253"
+    ]
+  },
+  {
+    "id": "PT-S213",
+    "title": "ONU • A/HRC/42/38/Add.1",
+    "url": "https://digitallibrary.un.org/record/3850405/files/A_HRC_42_38_Add.1-ES.pdf#page=3",
+    "date": "1450-1460",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "ONU",
+    "scope": "ONU • A/HRC/42/38/Add.1",
+    "limitations": "Ne tranche pas les contacts antérieurs.",
+    "claims_supported": [
+      "PT-C254"
+    ]
+  },
+  {
+    "id": "PT-S214",
+    "title": "Pimentel • Ellipsis 6",
+    "url": "https://apsa.us/ellipsis/6/pimentel.pdf#page=1",
+    "date": "1466",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Pimentel",
+    "scope": "Pimentel • Ellipsis 6",
+    "limitations": "Conditions ultérieures à distinguer.",
+    "claims_supported": [
+      "PT-C255"
+    ]
+  },
+  {
+    "id": "PT-S215",
+    "title": "Gobierno de Canarias • Conquista",
+    "url": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/.content/publicaciones/archivos/documento/libro_huellas_pasado.pdf#page=27",
+    "date": "1478-1496",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Gobierno de Canarias",
+    "scope": "Gobierno de Canarias • Conquista",
+    "limitations": "Chronologies différentes par île.",
+    "claims_supported": [
+      "PT-C256"
+    ]
+  },
+  {
+    "id": "PT-S216",
+    "title": "Conceição Martins • thèse I, PDF 96",
+    "url": "https://dspace.uevora.pt/rdpc/bitstream/10174/21554/1/Maria%20da%20Concei%C3%A7%C3%A3o%20Couto%20de%20Andrade%20Martins%20-%20Tese%20de%20Doutoramento%20-%20Volume%20I%20-%2095742.pdf#page=96",
+    "date": "1754",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Conceição Martins",
+    "scope": "Conceição Martins • thèse I, PDF 96",
+    "limitations": "Lettre connue par étude.",
+    "claims_supported": [
+      "PT-C257"
+    ]
+  },
+  {
+    "id": "PT-S217",
+    "title": "Santa Casa do Porto • Esculápio",
+    "url": "https://portaldasaude.scmp.pt/assets/misc/AF_MP%20esculapio%20revista%20v04.pdf#page=18",
+    "date": "1770",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Santa Casa do Porto",
+    "scope": "Santa Casa do Porto • Esculápio",
+    "limitations": "Misericórdia distincte du diocèse.",
+    "claims_supported": [
+      "PT-C258"
+    ]
+  },
+  {
+    "id": "PT-S218",
+    "title": "Southampton • 356160, p.51 note 63",
+    "url": "https://eprints.soton.ac.uk/461423/1/356160.pdf#page=61",
+    "date": "1808",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Southampton",
+    "scope": "Southampton • 356160, p.51 note 63",
+    "limitations": "Volume global, toutes causes.",
+    "claims_supported": [
+      "PT-C259",
+      "PT-C260"
+    ]
+  },
+  {
+    "id": "PT-S219",
+    "title": "Southampton • 356160, p.75 note 101",
+    "url": "https://eprints.soton.ac.uk/461423/1/356160.pdf#page=85",
+    "date": "1811",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Southampton",
+    "scope": "Southampton • 356160, p.75 note 101",
+    "limitations": "Ne dit rien des prêteurs ou des autres routes.",
+    "claims_supported": [
+      "PT-C261"
+    ]
+  },
+  {
+    "id": "PT-S220",
+    "title": "Parlement • Revolução Liberal",
+    "url": "https://www.parlamento.pt/Parlamento/paginas/a-revolucao-liberal-1820.aspx",
+    "date": "1818-1820",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Parlement",
+    "scope": "Parlement • Revolução Liberal",
+    "limitations": "Une profession ne donne pas une motivation.",
+    "claims_supported": [
+      "PT-C262",
+      "PT-C263"
+    ]
+  },
+  {
+    "id": "PT-S221",
+    "title": "O fiel amigo • lettre citée via Bellotto",
+    "url": "https://scielo.pt/scielo.php?pid=S0873-65612013000300010&script=sci_arttext",
+    "date": "1773",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "O fiel amigo",
+    "scope": "O fiel amigo • lettre citée via Bellotto",
+    "limitations": "Une maison, origine du poisson inconnue.",
+    "claims_supported": [
+      "PT-C264"
+    ]
+  },
+  {
+    "id": "PT-S222",
+    "title": "CP • Linha do Douro",
+    "url": "https://www.cp.pt/info/pt/w/institucional/a-linha-do-douro",
+    "date": "1887",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "CP",
+    "scope": "CP • Linha do Douro",
+    "limitations": "Ne passe pas par Bragança.",
+    "claims_supported": [
+      "PT-C265"
+    ]
+  },
+  {
+    "id": "PT-S223",
+    "title": "Ministère • réponse à la pétition 119/XI/2",
+    "url": "https://app.parlamento.pt/webutils/docs/doc.pdf?Inline=true&fich=ed74361e-fef8-4b84-94f1-4270f1c3eb91.pdf&path=6148523063446f764c324679626d56304c334e706447567a4c31684a5447566e4c304e50545338355130395156454d765247396a6457316c626e52766331426c64476c6a595738765a5751334e444d324d5755745a6d566d4f433030596a67304c546b305a6a45744e4449334d475978597a4e6c596a6b784c6e426b5a673d3d#page=2",
+    "date": "1906",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Ministère",
+    "scope": "Ministère • réponse à la pétition 119/XI/2",
+    "limitations": "Ne donne pas de tarif.",
+    "claims_supported": [
+      "PT-C266"
+    ]
+  },
+  {
+    "id": "PT-S224",
+    "title": "Université de Porto • Construção clandestina, tableau 7",
+    "url": "https://ler.letras.up.pt/uploads/ficheiros/1572.pdf#page=37",
+    "date": "1966",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Université de Porto",
+    "scope": "Université de Porto • Construção clandestina, tableau 7",
+    "limitations": "Ni satisfaction ni temps de trajet.",
+    "claims_supported": [
+      "PT-C267"
+    ]
+  },
+  {
+    "id": "PT-S225",
+    "title": "RTP • Fotobiografia",
+    "url": "https://www.rtp.pt/noticias/pais/fotobiografia-de-d-antonio-ferreira-gomes-lancada-no-porto_n30193",
+    "date": "1959-1969",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "RTP",
+    "scope": "RTP • Fotobiografia",
+    "limitations": "Cas individuel.",
+    "claims_supported": [
+      "PT-C268"
+    ]
+  },
+  {
+    "id": "PT-S226",
+    "title": "RTP Ensina • Luís Rego",
+    "url": "https://ensina.rtp.pt/artigo/luis-rego-de-costas-para-guerra/",
+    "date": "1960-1974",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "RTP Ensina",
+    "scope": "RTP Ensina • Luís Rego",
+    "limitations": "Récit individuel sans théâtre d’affectation établi.",
+    "claims_supported": [
+      "PT-C269"
+    ]
+  },
+  {
+    "id": "PT-S227",
+    "title": "Gouvernement portugais • Fonds européens",
+    "url": "https://cultalg.gov.pt/downloads/magallanes/49#page=14",
+    "date": "1986",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Gouvernement portugais",
+    "scope": "Gouvernement portugais • Fonds européens",
+    "limitations": "Aucun montant local prouvé.",
+    "claims_supported": [
+      "PT-C270"
+    ]
+  }
+]

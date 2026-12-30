@@ -1,0 +1,16 @@
+{
+  "id": "PT-C240",
+  "arc": "ARC-01",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le siège de Porto s’étend de juillet 1832 à août 1833.",
+  "claim": "Le siège de Porto s’étend de juillet 1832 à août 1833.",
+  "bounded_by": "Guerre civile distincte des invasions.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S154"
+  ]
+}

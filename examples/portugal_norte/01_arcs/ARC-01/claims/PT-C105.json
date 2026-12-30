@@ -1,0 +1,17 @@
+{
+  "id": "PT-C105",
+  "arc": "ARC-01",
+  "hil": "HIL-06",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S94"
+  ],
+  "statement": "Castille et Portugal combattent ensemble au Salado en 1340.",
+  "bounded_by": "Alliance ponctuelle",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R14-atlantique.md",
+  "claim": "Castille et Portugal combattent ensemble au Salado en 1340."
+}

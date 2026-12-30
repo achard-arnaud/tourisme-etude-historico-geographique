@@ -1,0 +1,16 @@
+{
+  "id": "PT-C14",
+  "arc": "ARC-04",
+  "hil": "HIL-05",
+  "zoom": "Z1",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S14"
+  ],
+  "statement": "La judiaria de l’Olival était délimitée par deux portes, dont une aux actuels Escadas da Vitória.",
+  "bounded_by": "Reconstitution municipale à confronter à la documentation foncière.",
+  "run": "PT-R02",
+  "claim": "La judiaria de l’Olival était délimitée par deux portes, dont une aux actuels Escadas da Vitória."
+}

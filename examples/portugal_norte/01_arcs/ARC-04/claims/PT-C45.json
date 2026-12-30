@@ -1,0 +1,16 @@
+{
+  "id": "PT-C45",
+  "arc": "ARC-04",
+  "hil": "HIL-08",
+  "zoom": "Z3",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S43"
+  ],
+  "statement": "Le modèle suppose le Portugal plus productif dans les deux biens, avec un avantage relatif supérieur dans le vin.",
+  "bounded_by": "Les besoins de travail illustrent un raisonnement, sans reconstituer les tarifs ni les rendements de 1453.",
+  "run": "PT-R07",
+  "claim": "Le modèle suppose le Portugal plus productif dans les deux biens, avec un avantage relatif supérieur dans le vin."
+}

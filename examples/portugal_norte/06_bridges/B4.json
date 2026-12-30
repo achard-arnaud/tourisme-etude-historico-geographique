@@ -1,0 +1,20 @@
+{
+  "id": "PT-B4",
+  "from_claim": "PT-C12",
+  "to_claim": "PT-C11",
+  "source_ids": [
+    "PT-S12",
+    "PT-S11"
+  ],
+  "result": "U",
+  "comparative": true,
+  "home_claim": "PT-C12",
+  "comparator_claim": "PT-C11",
+  "bounded_by": "Régulation nationale et objet maritime local",
+  "transmission_channel": "Comparer la filière morutière par campagnes",
+  "time_lag": "appariement annuel à faire",
+  "scale": "Z1–Z3",
+  "confounders": "Régulation nationale et objet maritime local",
+  "transportability": "à tester",
+  "integration_action": "Garder en question ouverte avant corroboration"
+}

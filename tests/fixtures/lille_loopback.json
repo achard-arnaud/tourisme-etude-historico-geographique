@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "case_id": null,
+  "inventory_sha256": "b63c83a570dabc8c3b71fde61c208f8632fcbcd53c869d5588039d69bc8d0148",
+  "focus": {
+    "nodes": [
+      "ANVERS",
+      "BOULOGNE",
+      "BOURSE",
+      "CALAIS",
+      "COMINES",
+      "CONSTR-BOURSE",
+      "DEULE",
+      "DOUAI",
+      "DUNKERQUE",
+      "ESCAUT",
+      "EUROMETROPOLE",
+      "GAND",
+      "GUERRE80",
+      "HOSPICE",
+      "INSEEINDUSTRIE",
+      "JEANNE",
+      "LILLE",
+      "LILLE1667",
+      "LOUIS14",
+      "LYS",
+      "MINES",
+      "NORD",
+      "OCC1914",
+      "OCC1940",
+      "PAIX-MUNSTER",
+      "PAYS-BAS",
+      "PROVINCES",
+      "ROUBAIX",
+      "SIEGE1792",
+      "TOURCOING",
+      "VALMY1792"
+    ],
+    "claims": [
+      "C-LIL-001",
+      "C-LIL-002",
+      "C-LIL-003",
+      "C-LIL-004",
+      "C-LIL-005",
+      "C-LIL-006",
+      "C-LIL-007",
+      "C-LIL-008",
+      "C-LIL-009",
+      "C-LIL-010",
+      "C-LIL-011",
+      "C-LIL-012",
+      "C-LIL-013",
+      "C-LIL-014",
+      "C-LIL-015",
+      "C-LIL-016",
+      "C-LIL-017",
+      "C-LIL-018"
+    ]
+  },
+  "questions": [
+    {
+      "claim_id": "C-LIL-011",
+      "hil": "HIL-03_economy-infrastructure",
+      "question": "En 1418, l’envasement de la Basse-Deûle a-t-il perturbé l’approvisionnement de Lille en blé ?",
+      "mechanism": "La réduction du tirant d’eau aurait renchéri le transbordement avant l’entrée en ville.",
+      "alternative": "Une pénurie de récolte ou un changement de péage expliquerait la variation des arrivées.",
+      "falsifier": "Comparer les arrivées de blé au même point avant et après l’obstruction. Des volumes et coûts stables pendant un épisode documenté contrediraient ce mécanisme.",
+      "stop": "Un passage localisé de RIVIERES-1990 et un compte contemporain, ou consigner leur indisponibilité.",
+      "max_sources": 2
+    },
+    {
+      "claim_id": "C-LIL-008",
+      "hil": "HIL-07_regional-global-system",
+      "question": "La création du GECT en 2008 correspond-elle à un changement de capacité transfrontalière ?",
+      "mechanism": "Une compétence commune aurait permis un projet auparavant bloqué par la frontière.",
+      "alternative": "Des conventions antérieures permettaient déjà ce projet à moyens constants.",
+      "falsifier": "Comparer les signataires, les compétences et le financement d’un même projet avant et après 2008. Un dispositif antérieur suffisant affaiblirait l’hypothèse.",
+      "stop": "Comparer un acte constitutif et une convention antérieure ou signaler les pièces manquantes.",
+      "max_sources": 2
+    },
+    {
+      "claim_id": "C-LIL-001",
+      "hil": "HIL-01_institutions-chronology",
+      "question": "Les mentions de 1467 et 1468 concernent-elles le même incendie de l’Hospice ? La fondation de 1237 sert uniquement de repère local.",
+      "mechanism": "Deux calendriers pourraient dater différemment un même événement.",
+      "alternative": "Les notices pourraient décrire deux événements distincts ou une erreur de transcription.",
+      "falsifier": "Chercher deux actes datés dans le même style calendaire décrivant des bâtiments ou sinistres distincts. Ne jamais trancher par le claim de fondation.",
+      "stop": "Comparer deux passages indépendants localisés, sinon laisser le désaccord ouvert.",
+      "max_sources": 2
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C52",
+  "arc": "ARC-04",
+  "hil": "HIL-03",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S50"
+  ],
+  "statement": "La moyenne annuelle à prix constants tombe à 11,6 % de son niveau antérieur.",
+  "bounded_by": "Ratio de niveaux, pas taux de baisse. Guerre, blocages et accès britannique se superposent.",
+  "run": "PT-R08",
+  "claim": "La moyenne annuelle à prix constants tombe à 11,6 % de son niveau antérieur."
+}

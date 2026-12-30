@@ -1,0 +1,16 @@
+{
+  "id": "PT-C173",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La compilation rapporte une offre de 400 bahars de cannelle à Galle.",
+  "claim": "La compilation rapporte une offre de 400 bahars de cannelle à Galle.",
+  "bounded_by": "Ni livraison ni recette nette. Conversion du bahar non établie.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S142"
+  ]
+}

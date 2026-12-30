@@ -1,0 +1,16 @@
+{
+  "id": "PT-C257",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "En septembre 1754 les commissionnaires anglais de Porto écrivent aux producteurs sur la crise du vin.",
+  "claim": "En septembre 1754 les commissionnaires anglais de Porto écrivent aux producteurs sur la crise du vin.",
+  "bounded_by": "Lettre connue par étude.",
+  "run": "PT-R19",
+  "source_ids": [
+    "PT-S216"
+  ]
+}

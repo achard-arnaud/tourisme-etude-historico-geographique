@@ -1,0 +1,16 @@
+{
+  "id": "PT-C40",
+  "arc": "ARC-03",
+  "hil": "HIL-04",
+  "zoom": "Z1",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S38"
+  ],
+  "statement": "Le financier issu de Vila Flor meurt à Anvers le 14 avril 1659.",
+  "bounded_by": "La date de décès ne fixe ni arrivée en 1657 ni religion vécue.",
+  "run": "PT-R06",
+  "claim": "Le financier issu de Vila Flor meurt à Anvers le 14 avril 1659."
+}

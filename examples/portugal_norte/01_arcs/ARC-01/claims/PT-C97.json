@@ -1,0 +1,19 @@
+{
+  "id": "PT-C97",
+  "arc": "ARC-01",
+  "hil": "HIL-06",
+  "zoom": "Z4",
+  "type": "question",
+  "confidence": "U",
+  "causal_role": "none",
+  "source_ids": [],
+  "statement": "Le verrouillage de Cadix et Gibraltar explique-t-il la prise de Ceuta ?",
+  "bounded_by": "Tester chronologie et objectifs de campagne, Gibraltar tombe en 1462",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R13-compostelle.md",
+  "claim": "Le verrouillage de Cadix et Gibraltar explique-t-il la prise de Ceuta ?",
+  "lead_source_ids": [
+    "PT-S87",
+    "PT-S88"
+  ]
+}

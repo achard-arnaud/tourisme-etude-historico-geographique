@@ -1,0 +1,17 @@
+{
+  "id": "PT-C130",
+  "arc": "ARC-04",
+  "hil": "HIL-07",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S123"
+  ],
+  "statement": "Une dépêche de 1564 signale des épices via Djeddah et Le Caire.",
+  "bounded_by": "Persistance du circuit, part inconnue",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R14-atlantique.md",
+  "claim": "Une dépêche de 1564 signale des épices via Djeddah et Le Caire."
+}

@@ -1,0 +1,6012 @@
+{
+  "after": {
+    "candidate_links": [],
+    "claims": {
+      "PT-C01": "gap",
+      "PT-C02": "gap",
+      "PT-C03": "gap",
+      "PT-C04": "gap",
+      "PT-C05": "gap",
+      "PT-C06": "gap",
+      "PT-C07": "gap",
+      "PT-C08": "gap",
+      "PT-C09": "gap",
+      "PT-C10": "gap",
+      "PT-C100": "gap",
+      "PT-C101": "gap",
+      "PT-C102": "gap",
+      "PT-C103": "gap",
+      "PT-C104": "gap",
+      "PT-C105": "gap",
+      "PT-C106": "gap",
+      "PT-C107": "gap",
+      "PT-C108": "gap",
+      "PT-C109": "gap",
+      "PT-C11": "gap",
+      "PT-C110": "gap",
+      "PT-C111": "gap",
+      "PT-C112": "gap",
+      "PT-C113": "gap",
+      "PT-C114": "gap",
+      "PT-C115": "gap",
+      "PT-C116": "gap",
+      "PT-C117": "gap",
+      "PT-C118": "gap",
+      "PT-C119": "gap",
+      "PT-C12": "gap",
+      "PT-C120": "gap",
+      "PT-C121": "gap",
+      "PT-C122": "gap",
+      "PT-C123": "gap",
+      "PT-C124": "gap",
+      "PT-C125": "gap",
+      "PT-C126": "gap",
+      "PT-C127": "gap",
+      "PT-C128": "gap",
+      "PT-C129": "gap",
+      "PT-C13": "gap",
+      "PT-C130": "gap",
+      "PT-C131": "gap",
+      "PT-C132": "gap",
+      "PT-C133": "gap",
+      "PT-C134": "gap",
+      "PT-C135": "gap",
+      "PT-C136": "gap",
+      "PT-C137": "gap",
+      "PT-C138": "gap",
+      "PT-C139": "gap",
+      "PT-C14": "gap",
+      "PT-C140": "gap",
+      "PT-C141": "gap",
+      "PT-C142": "gap",
+      "PT-C143": "gap",
+      "PT-C144": "gap",
+      "PT-C145": "gap",
+      "PT-C146": "gap",
+      "PT-C147": "gap",
+      "PT-C148": "gap",
+      "PT-C149": "gap",
+      "PT-C15": "gap",
+      "PT-C150": "gap",
+      "PT-C151": "gap",
+      "PT-C152": "gap",
+      "PT-C153": "gap",
+      "PT-C154": "gap",
+      "PT-C155": "gap",
+      "PT-C156": "gap",
+      "PT-C157": "gap",
+      "PT-C158": "gap",
+      "PT-C159": "gap",
+      "PT-C16": "gap",
+      "PT-C160": "gap",
+      "PT-C161": "gap",
+      "PT-C162": "gap",
+      "PT-C163": "gap",
+      "PT-C164": "gap",
+      "PT-C165": "gap",
+      "PT-C17": "gap",
+      "PT-C18": "gap",
+      "PT-C19": "gap",
+      "PT-C20": "gap",
+      "PT-C21": "gap",
+      "PT-C22": "gap",
+      "PT-C23": "gap",
+      "PT-C24": "gap",
+      "PT-C25": "gap",
+      "PT-C26": "gap",
+      "PT-C27": "gap",
+      "PT-C28": "gap",
+      "PT-C29": "gap",
+      "PT-C30": "gap",
+      "PT-C31": "gap",
+      "PT-C32": "gap",
+      "PT-C33": "gap",
+      "PT-C34": "gap",
+      "PT-C35": "gap",
+      "PT-C36": "gap",
+      "PT-C37": "gap",
+      "PT-C38": "gap",
+      "PT-C39": "gap",
+      "PT-C40": "gap",
+      "PT-C41": "gap",
+      "PT-C42": "gap",
+      "PT-C43": "gap",
+      "PT-C44": "gap",
+      "PT-C45": "gap",
+      "PT-C46": "gap",
+      "PT-C47": "gap",
+      "PT-C48": "gap",
+      "PT-C49": "gap",
+      "PT-C50": "gap",
+      "PT-C51": "gap",
+      "PT-C52": "gap",
+      "PT-C53": "gap",
+      "PT-C54": "gap",
+      "PT-C55": "gap",
+      "PT-C56": "gap",
+      "PT-C57": "gap",
+      "PT-C58": "gap",
+      "PT-C59": "gap",
+      "PT-C60": "gap",
+      "PT-C61": "gap",
+      "PT-C62": "gap",
+      "PT-C63": "gap",
+      "PT-C64": "gap",
+      "PT-C65": "gap",
+      "PT-C66": "gap",
+      "PT-C67": "gap",
+      "PT-C68": "gap",
+      "PT-C69": "gap",
+      "PT-C70": "gap",
+      "PT-C71": "gap",
+      "PT-C72": "gap",
+      "PT-C73": "gap",
+      "PT-C74": "gap",
+      "PT-C75": "gap",
+      "PT-C76": "gap",
+      "PT-C77": "gap",
+      "PT-C78": "gap",
+      "PT-C79": "gap",
+      "PT-C80": "gap",
+      "PT-C81": "gap",
+      "PT-C82": "gap",
+      "PT-C83": "gap",
+      "PT-C84": "gap",
+      "PT-C85": "gap",
+      "PT-C86": "gap",
+      "PT-C87": "gap",
+      "PT-C88": "gap",
+      "PT-C89": "gap",
+      "PT-C90": "gap",
+      "PT-C91": "gap",
+      "PT-C92": "gap",
+      "PT-C93": "gap",
+      "PT-C94": "gap",
+      "PT-C95": "gap",
+      "PT-C96": "gap",
+      "PT-C97": "gap",
+      "PT-C98": "gap",
+      "PT-C99": "gap"
+    },
+    "objections": {}
+  },
+  "agent": "codex",
+  "attempt": 1,
+  "automatic_mutations": false,
+  "automatic_promotion": false,
+  "before": null,
+  "candidate_approval": false,
+  "checks_run": [
+    "source_coverage",
+    "explicit_endpoints",
+    "claim_source_fragment_join",
+    "snapshot_binding"
+  ],
+  "engine": {
+    "audit_reader_lineage.py": "adf548e98cc30b9ee98d35ff2606c98b85bddbaa3cda9e53aeee05449a58c45c",
+    "audit_source_coverage.py": "e69965d33af6d9058ac962c9bd50d1df51ee734dc9ac160e7e888f9f3bfaf3d3",
+    "evidence_inventory.py": "da86b59e089fa9b14bc177ea8333826c5a004f6b77d7d6c11ec92d29e2fde21c",
+    "graph_loopback.py": "037e938794556819917f59667752c42700a2e547080778b408d15d458d1bb8a1",
+    "lineage_run.py": "ea2cbf182b7b32975ef1783ef330d3b2704cd1529cdb1948f1c2e43d864200c4",
+    "voyage_identity.py": "75f6c06d465e3425daaaebafc18156f96131746da82d52b0ca34472aaba552b3"
+  },
+  "evidence": {
+    "contested_claims": [],
+    "edges_without_fragments": [
+      [
+        "PT-C01",
+        "PORTE_SUR",
+        "PT-R07-N1"
+      ],
+      [
+        "PT-C02",
+        "PORTE_SUR",
+        "PT-T001"
+      ],
+      [
+        "PT-C02",
+        "PORTE_SUR",
+        "PT-T018"
+      ],
+      [
+        "PT-C03",
+        "PORTE_SUR",
+        "PT-T002"
+      ],
+      [
+        "PT-C04",
+        "PORTE_SUR",
+        "PT-T003"
+      ],
+      [
+        "PT-C05",
+        "PORTE_SUR",
+        "PT-T004"
+      ],
+      [
+        "PT-C05",
+        "PORTE_SUR",
+        "PT-T017"
+      ],
+      [
+        "PT-C06",
+        "PORTE_SUR",
+        "PT-T005"
+      ],
+      [
+        "PT-C07",
+        "PORTE_SUR",
+        "PT-T005"
+      ],
+      [
+        "PT-C08",
+        "PORTE_SUR",
+        "PT-T006"
+      ],
+      [
+        "PT-C09",
+        "PORTE_SUR",
+        "PT-T007"
+      ],
+      [
+        "PT-C10",
+        "PORTE_SUR",
+        "PT-T008"
+      ],
+      [
+        "PT-C10",
+        "PORTE_SUR",
+        "PT-T017"
+      ],
+      [
+        "PT-C10",
+        "PORTE_SUR",
+        "PT-T047"
+      ],
+      [
+        "PT-C100",
+        "QUESTION_SUR",
+        "PT-T032"
+      ],
+      [
+        "PT-C100",
+        "QUESTION_SUR",
+        "PT-T034"
+      ],
+      [
+        "PT-C101",
+        "PORTE_SUR",
+        "PT-R07-N1"
+      ],
+      [
+        "PT-C101",
+        "PORTE_SUR",
+        "PT-T018"
+      ],
+      [
+        "PT-C102",
+        "PORTE_SUR",
+        "PT-R07-N1"
+      ],
+      [
+        "PT-C102",
+        "PORTE_SUR",
+        "PT-T035"
+      ],
+      [
+        "PT-C103",
+        "PORTE_SUR",
+        "PT-T019"
+      ],
+      [
+        "PT-C103",
+        "PORTE_SUR",
+        "PT-T036"
+      ],
+      [
+        "PT-C104",
+        "PORTE_SUR",
+        "PT-R07-N1"
+      ],
+      [
+        "PT-C104",
+        "PORTE_SUR",
+        "PT-T037"
+      ],
+      [
+        "PT-C105",
+        "PORTE_SUR",
+        "PT-R07-N1"
+      ],
+      [
+        "PT-C105",
+        "PORTE_SUR",
+        "PT-T035"
+      ],
+      [
+        "PT-C106",
+        "QUESTION_SUR",
+        "PT-R09-N1"
+      ],
+      [
+        "PT-C106",
+        "QUESTION_SUR",
+        "PT-T035"
+      ],
+      [
+        "PT-C107",
+        "PORTE_SUR",
+        "PT-T032"
+      ],
+      [
+        "PT-C107",
+        "PORTE_SUR",
+        "PT-T033"
+      ],
+      [
+        "PT-C108",
+        "PORTE_SUR",
+        "PT-T019"
+      ],
+      [
+        "PT-C108",
+        "PORTE_SUR",
+        "PT-T033"
+      ],
+      [
+        "PT-C109",
+        "PORTE_SUR",
+        "PT-T019"
+      ],
+      [
+        "PT-C109",
+        "PORTE_SUR",
+        "PT-T038"
+      ],
+      [
+        "PT-C11",
+        "PORTE_SUR",
+        "PT-T009"
+      ],
+      [
+        "PT-C110",
+        "PORTE_SUR",
+        "PT-T035"
+      ],
+      [
+        "PT-C110",
+        "PORTE_SUR",
+        "PT-T037"
+      ],
+      [
+        "PT-C111",
+        "PORTE_SUR",
+        "PT-R07-N1"
+      ],
+      [
+        "PT-C111",
+        "PORTE_SUR",
+        "PT-T039"
+      ],
+      [
+        "PT-C112",
+        "PORTE_SUR",
+        "PT-T035"
+      ],
+      [
+        "PT-C112",
+        "PORTE_SUR",
+        "PT-T039"
+      ],
+      [
+        "PT-C113",
+        "PORTE_SUR",
+        "PT-T037"
+      ],
+      [
+        "PT-C113",
+        "PORTE_SUR",
+        "PT-T039"
+      ],
+      [
+        "PT-C114",
+        "PORTE_SUR",
+        "PT-R07-N1"
+      ],
+      [
+        "PT-C114",
+        "PORTE_SUR",
+        "PT-T040"
+      ],
+      [
+        "PT-C115",
+        "PORTE_SUR",
+        "PT-R07-N1"
+      ],
+      [
+        "PT-C115",
+        "PORTE_SUR",
+        "PT-T040"
+      ],
+      [
+        "PT-C116",
+        "PORTE_SUR",
+        "PT-R07-N1"
+      ],
+      [
+        "PT-C116",
+        "PORTE_SUR",
+        "PT-T002"
+      ],
+      [
+        "PT-C117",
+        "PORTE_SUR",
+        "PT-R07-N1"
+      ],
+      [
+        "PT-C117",
+        "PORTE_SUR",
+        "PT-T002"
+      ],
+      [
+        "PT-C118",
+        "PORTE_SUR",
+        "PT-T035"
+      ],
+      [
+        "PT-C118",
+        "PORTE_SUR",
+        "PT-T041"
+      ],
+      [
+        "PT-C119",
+        "PORTE_SUR",
+        "PT-T019"
+      ],
+      [
+        "PT-C119",
+        "PORTE_SUR",
+        "PT-T041"
+      ],
+      [
+        "PT-C12",
+        "PORTE_SUR",
+        "PT-T009"
+      ],
+      [
+        "PT-C120",
+        "PORTE_SUR",
+        "PT-T040"
+      ],
+      [
+        "PT-C120",
+        "PORTE_SUR",
+        "PT-T041"
+      ],
+      [
+        "PT-C121",
+        "PORTE_SUR",
+        "PT-R08-N6"
+      ],
+      [
+        "PT-C121",
+        "PORTE_SUR",
+        "PT-T042"
+      ],
+      [
+        "PT-C122",
+        "PORTE_SUR",
+        "PT-T007"
+      ],
+      [
+        "PT-C122",
+        "PORTE_SUR",
+        "PT-T039"
+      ],
+      [
+        "PT-C123",
+        "PORTE_SUR",
+        "PT-T039"
+      ],
+      [
+        "PT-C123",
+        "PORTE_SUR",
+        "PT-T043"
+      ],
+      [
+        "PT-C124",
+        "PORTE_SUR",
+        "PT-T007"
+      ],
+      [
+        "PT-C124",
+        "PORTE_SUR",
+        "PT-T043"
+      ],
+      [
+        "PT-C125",
+        "QUESTION_SUR",
+        "PT-T007"
+      ],
+      [
+        "PT-C125",
+        "QUESTION_SUR",
+        "PT-T043"
+      ],
+      [
+        "PT-C126",
+        "PORTE_SUR",
+        "PT-T007"
+      ],
+      [
+        "PT-C126",
+        "PORTE_SUR",
+        "PT-T043"
+      ],
+      [
+        "PT-C127",
+        "PORTE_SUR",
+        "PT-T007"
+      ],
+      [
+        "PT-C127",
+        "PORTE_SUR",
+        "PT-T043"
+      ],
+      [
+        "PT-C128",
+        "PORTE_SUR",
+        "PT-T007"
+      ],
+      [
+        "PT-C128",
+        "PORTE_SUR",
+        "PT-T043"
+      ],
+      [
+        "PT-C129",
+        "PORTE_SUR",
+        "PT-R06-N4"
+      ],
+      [
+        "PT-C129",
+        "PORTE_SUR",
+        "PT-T007"
+      ],
+      [
+        "PT-C13",
+        "PORTE_SUR",
+        "PT-T010"
+      ],
+      [
+        "PT-C130",
+        "PORTE_SUR",
+        "PT-T007"
+      ],
+      [
+        "PT-C130",
+        "PORTE_SUR",
+        "PT-T044"
+      ],
+      [
+        "PT-C131",
+        "QUESTION_SUR",
+        "PT-T043"
+      ],
+      [
+        "PT-C131",
+        "QUESTION_SUR",
+        "PT-T044"
+      ],
+      [
+        "PT-C132",
+        "PORTE_SUR",
+        "PT-T019"
+      ],
+      [
+        "PT-C132",
+        "PORTE_SUR",
+        "PT-T045"
+      ],
+      [
+        "PT-C133",
+        "PORTE_SUR",
+        "PT-T007"
+      ],
+      [
+        "PT-C133",
+        "PORTE_SUR",
+        "PT-T045"
+      ],
+      [
+        "PT-C134",
+        "PORTE_SUR",
+        "PT-T007"
+      ],
+      [
+        "PT-C134",
+        "PORTE_SUR",
+        "PT-T019"
+      ],
+      [
+        "PT-C135",
+        "PORTE_SUR",
+        "PT-R07-N1"
+      ],
+      [
+        "PT-C135",
+        "PORTE_SUR",
+        "PT-T014"
+      ],
+      [
+        "PT-C136",
+        "PORTE_SUR",
+        "PT-T004"
+      ],
+      [
+        "PT-C136",
+        "PORTE_SUR",
+        "PT-T010"
+      ],
+      [
+        "PT-C137",
+        "PORTE_SUR",
+        "PT-T010"
+      ],
+      [
+        "PT-C137",
+        "PORTE_SUR",
+        "PT-T046"
+      ],
+      [
+        "PT-C138",
+        "PORTE_SUR",
+        "PT-R07-N1"
+      ],
+      [
+        "PT-C138",
+        "PORTE_SUR",
+        "PT-T038"
+      ],
+      [
+        "PT-C139",
+        "PORTE_SUR",
+        "PT-R07-N1"
+      ],
+      [
+        "PT-C139",
+        "PORTE_SUR",
+        "PT-T038"
+      ],
+      [
+        "PT-C14",
+        "PORTE_SUR",
+        "PT-T011"
+      ],
+      [
+        "PT-C14",
+        "PORTE_SUR",
+        "PT-T017"
+      ],
+      [
+        "PT-C140",
+        "QUESTION_SUR",
+        "PT-R08-N7"
+      ],
+      [
+        "PT-C140",
+        "QUESTION_SUR",
+        "PT-T018"
+      ],
+      [
+        "PT-C141",
+        "QUESTION_SUR",
+        "PT-T004"
+      ],
+      [
+        "PT-C141",
+        "QUESTION_SUR",
+        "PT-T010"
+      ],
+      [
+        "PT-C142",
+        "QUESTION_SUR",
+        "PT-R07-N1"
+      ],
+      [
+        "PT-C142",
+        "QUESTION_SUR",
+        "PT-T021"
+      ],
+      [
+        "PT-C143",
+        "QUESTION_SUR",
+        "PT-T011"
+      ],
+      [
+        "PT-C143",
+        "QUESTION_SUR",
+        "PT-T016"
+      ],
+      [
+        "PT-C144",
+        "QUESTION_SUR",
+        "PT-T008"
+      ],
+      [
+        "PT-C144",
+        "QUESTION_SUR",
+        "PT-T012"
+      ],
+      [
+        "PT-C145",
+        "QUESTION_SUR",
+        "PT-T006"
+      ],
+      [
+        "PT-C145",
+        "QUESTION_SUR",
+        "PT-T024"
+      ],
+      [
+        "PT-C146",
+        "QUESTION_SUR",
+        "PT-T005"
+      ],
+      [
+        "PT-C146",
+        "QUESTION_SUR",
+        "PT-T016"
+      ],
+      [
+        "PT-C147",
+        "QUESTION_SUR",
+        "PT-T016"
+      ],
+      [
+        "PT-C147",
+        "QUESTION_SUR",
+        "PT-T026"
+      ],
+      [
+        "PT-C148",
+        "QUESTION_SUR",
+        "PT-T006"
+      ],
+      [
+        "PT-C148",
+        "QUESTION_SUR",
+        "PT-T009"
+      ],
+      [
+        "PT-C149",
+        "QUESTION_SUR",
+        "PT-R06-N4"
+      ],
+      [
+        "PT-C149",
+        "QUESTION_SUR",
+        "PT-T007"
+      ],
+      [
+        "PT-C15",
+        "PORTE_SUR",
+        "PT-T012"
+      ],
+      [
+        "PT-C15",
+        "PORTE_SUR",
+        "PT-T017"
+      ],
+      [
+        "PT-C150",
+        "QUESTION_SUR",
+        "PT-T007"
+      ],
+      [
+        "PT-C150",
+        "QUESTION_SUR",
+        "PT-T043"
+      ],
+      [
+        "PT-C151",
+        "QUESTION_SUR",
+        "PT-R08-N7"
+      ],
+      [
+        "PT-C151",
+        "QUESTION_SUR",
+        "PT-T042"
+      ],
+      [
+        "PT-C152",
+        "QUESTION_SUR",
+        "PT-T011"
+      ],
+      [
+        "PT-C152",
+        "QUESTION_SUR",
+        "PT-T018"
+      ],
+      [
+        "PT-C153",
+        "QUESTION_SUR",
+        "PT-R06-N4"
+      ],
+      [
+        "PT-C153",
+        "QUESTION_SUR",
+        "PT-T017"
+      ],
+      [
+        "PT-C154",
+        "QUESTION_SUR",
+        "PT-R06-N8"
+      ],
+      [
+        "PT-C154",
+        "QUESTION_SUR",
+        "PT-T017"
+      ],
+      [
+        "PT-C155",
+        "QUESTION_SUR",
+        "PT-T001"
+      ],
+      [
+        "PT-C155",
+        "QUESTION_SUR",
+        "PT-T017"
+      ],
+      [
+        "PT-C156",
+        "QUESTION_SUR",
+        "PT-T003"
+      ],
+      [
+        "PT-C156",
+        "QUESTION_SUR",
+        "PT-T017"
+      ],
+      [
+        "PT-C157",
+        "QUESTION_SUR",
+        "PT-T017"
+      ],
+      [
+        "PT-C157",
+        "QUESTION_SUR",
+        "PT-T026"
+      ],
+      [
+        "PT-C158",
+        "QUESTION_SUR",
+        "PT-T004"
+      ],
+      [
+        "PT-C158",
+        "QUESTION_SUR",
+        "PT-T017"
+      ],
+      [
+        "PT-C159",
+        "QUESTION_SUR",
+        "PT-T004"
+      ],
+      [
+        "PT-C159",
+        "QUESTION_SUR",
+        "PT-T017"
+      ],
+      [
+        "PT-C16",
+        "PORTE_SUR",
+        "PT-T013"
+      ],
+      [
+        "PT-C160",
+        "QUESTION_SUR",
+        "PT-T010"
+      ],
+      [
+        "PT-C160",
+        "QUESTION_SUR",
+        "PT-T021"
+      ],
+      [
+        "PT-C161",
+        "QUESTION_SUR",
+        "PT-T019"
+      ],
+      [
+        "PT-C161",
+        "QUESTION_SUR",
+        "PT-T025"
+      ],
+      [
+        "PT-C162",
+        "QUESTION_SUR",
+        "PT-T023"
+      ],
+      [
+        "PT-C162",
+        "QUESTION_SUR",
+        "PT-T043"
+      ],
+      [
+        "PT-C163",
+        "QUESTION_SUR",
+        "PT-R07-N1"
+      ],
+      [
+        "PT-C163",
+        "QUESTION_SUR",
+        "PT-T035"
+      ],
+      [
+        "PT-C164",
+        "QUESTION_SUR",
+        "PT-T001"
+      ],
+      [
+        "PT-C164",
+        "QUESTION_SUR",
+        "PT-T038"
+      ],
+      [
+        "PT-C165",
+        "QUESTION_SUR",
+        "PT-R07-N1"
+      ],
+      [
+        "PT-C165",
+        "QUESTION_SUR",
+        "PT-T021"
+      ],
+      [
+        "PT-C17",
+        "PORTE_SUR",
+        "PT-T014"
+      ],
+      [
+        "PT-C18",
+        "PORTE_SUR",
+        "PT-T014"
+      ],
+      [
+        "PT-C19",
+        "PORTE_SUR",
+        "PT-T015"
+      ],
+      [
+        "PT-C20",
+        "PORTE_SUR",
+        "PT-T015"
+      ],
+      [
+        "PT-C21",
+        "PORTE_SUR",
+        "PT-T014"
+      ],
+      [
+        "PT-C22",
+        "PORTE_SUR",
+        "PT-T008"
+      ],
+      [
+        "PT-C22",
+        "PORTE_SUR",
+        "PT-T017"
+      ],
+      [
+        "PT-C23",
+        "PORTE_SUR",
+        "PT-T004"
+      ],
+      [
+        "PT-C24",
+        "PORTE_SUR",
+        "PT-T008"
+      ],
+      [
+        "PT-C25",
+        "A_POUR_SUJET",
+        "PT-R05-N1"
+      ],
+      [
+        "PT-C25",
+        "PORTE_SUR",
+        "PT-T006"
+      ],
+      [
+        "PT-C26",
+        "A_POUR_SUJET",
+        "PT-R05-N3"
+      ],
+      [
+        "PT-C26",
+        "PORTE_SUR",
+        "PT-T006"
+      ],
+      [
+        "PT-C27",
+        "A_POUR_SUJET",
+        "PT-R05-N5"
+      ],
+      [
+        "PT-C27",
+        "PORTE_SUR",
+        "PT-T006"
+      ],
+      [
+        "PT-C28",
+        "A_POUR_SUJET",
+        "PT-R05-N7"
+      ],
+      [
+        "PT-C28",
+        "PORTE_SUR",
+        "PT-T006"
+      ],
+      [
+        "PT-C29",
+        "A_POUR_SUJET",
+        "PT-R05-N9"
+      ],
+      [
+        "PT-C29",
+        "PORTE_SUR",
+        "PT-T016"
+      ],
+      [
+        "PT-C29",
+        "PORTE_SUR",
+        "PT-T024"
+      ],
+      [
+        "PT-C30",
+        "A_POUR_SUJET",
+        "PT-R05-N9"
+      ],
+      [
+        "PT-C30",
+        "PORTE_SUR",
+        "PT-T016"
+      ],
+      [
+        "PT-C31",
+        "A_POUR_SUJET",
+        "PT-R05-N9"
+      ],
+      [
+        "PT-C31",
+        "PORTE_SUR",
+        "PT-T024"
+      ],
+      [
+        "PT-C32",
+        "A_POUR_SUJET",
+        "PT-R05-N13"
+      ],
+      [
+        "PT-C32",
+        "PORTE_SUR",
+        "PT-T023"
+      ],
+      [
+        "PT-C33",
+        "A_POUR_SUJET",
+        "PT-R05-N15"
+      ],
+      [
+        "PT-C33",
+        "PORTE_SUR",
+        "PT-T023"
+      ],
+      [
+        "PT-C34",
+        "A_POUR_SUJET",
+        "PT-R05-N17"
+      ],
+      [
+        "PT-C34",
+        "PORTE_SUR",
+        "PT-T023"
+      ],
+      [
+        "PT-C35",
+        "A_POUR_SUJET",
+        "PT-R06-N1"
+      ],
+      [
+        "PT-C35",
+        "PORTE_SUR",
+        "PT-T017"
+      ],
+      [
+        "PT-C35",
+        "PORTE_SUR",
+        "PT-T022"
+      ],
+      [
+        "PT-C36",
+        "A_POUR_SUJET",
+        "PT-R06-N3"
+      ],
+      [
+        "PT-C36",
+        "PORTE_SUR",
+        "PT-T007"
+      ],
+      [
+        "PT-C36",
+        "PORTE_SUR",
+        "PT-T017"
+      ],
+      [
+        "PT-C37",
+        "A_POUR_SUJET",
+        "PT-R06-N5"
+      ],
+      [
+        "PT-C37",
+        "PORTE_SUR",
+        "PT-T017"
+      ],
+      [
+        "PT-C38",
+        "A_POUR_SUJET",
+        "PT-R06-N4"
+      ],
+      [
+        "PT-C38",
+        "PORTE_SUR",
+        "PT-T017"
+      ],
+      [
+        "PT-C39",
+        "A_POUR_SUJET",
+        "PT-R06-N7"
+      ],
+      [
+        "PT-C39",
+        "PORTE_SUR",
+        "PT-T017"
+      ],
+      [
+        "PT-C40",
+        "A_POUR_SUJET",
+        "PT-R06-N9"
+      ],
+      [
+        "PT-C40",
+        "PORTE_SUR",
+        "PT-T017"
+      ],
+      [
+        "PT-C41",
+        "A_POUR_SUJET",
+        "PT-R06-N10"
+      ],
+      [
+        "PT-C41",
+        "PORTE_SUR",
+        "PT-T017"
+      ],
+      [
+        "PT-C42",
+        "A_POUR_SUJET",
+        "PT-R07-N0"
+      ],
+      [
+        "PT-C42",
+        "PORTE_SUR",
+        "PT-T018"
+      ],
+      [
+        "PT-C43",
+        "A_POUR_SUJET",
+        "PT-R07-N2"
+      ],
+      [
+        "PT-C43",
+        "PORTE_SUR",
+        "PT-T018"
+      ],
+      [
+        "PT-C44",
+        "A_POUR_SUJET",
+        "PT-R07-N4"
+      ],
+      [
+        "PT-C44",
+        "PORTE_SUR",
+        "PT-T018"
+      ],
+      [
+        "PT-C45",
+        "A_POUR_SUJET",
+        "PT-R07-N6"
+      ],
+      [
+        "PT-C45",
+        "PORTE_SUR",
+        "PT-T016"
+      ],
+      [
+        "PT-C45",
+        "PORTE_SUR",
+        "PT-T018"
+      ],
+      [
+        "PT-C46",
+        "A_POUR_SUJET",
+        "PT-R08-N0"
+      ],
+      [
+        "PT-C46",
+        "PORTE_SUR",
+        "PT-T007"
+      ],
+      [
+        "PT-C47",
+        "A_POUR_SUJET",
+        "PT-R08-N2"
+      ],
+      [
+        "PT-C47",
+        "PORTE_SUR",
+        "PT-T007"
+      ],
+      [
+        "PT-C48",
+        "A_POUR_SUJET",
+        "PT-R08-N4"
+      ],
+      [
+        "PT-C48",
+        "PORTE_SUR",
+        "PT-T007"
+      ],
+      [
+        "PT-C49",
+        "A_POUR_SUJET",
+        "PT-R08-N6"
+      ],
+      [
+        "PT-C49",
+        "PORTE_SUR",
+        "PT-R08-N7"
+      ],
+      [
+        "PT-C50",
+        "A_POUR_SUJET",
+        "PT-R08-N8"
+      ],
+      [
+        "PT-C51",
+        "A_POUR_SUJET",
+        "PT-R08-N10"
+      ],
+      [
+        "PT-C51",
+        "PORTE_SUR",
+        "PT-R08-N7"
+      ],
+      [
+        "PT-C52",
+        "A_POUR_SUJET",
+        "PT-R08-N12"
+      ],
+      [
+        "PT-C52",
+        "PORTE_SUR",
+        "PT-R08-N7"
+      ],
+      [
+        "PT-C53",
+        "A_POUR_SUJET",
+        "PT-R08-N14"
+      ],
+      [
+        "PT-C53",
+        "PORTE_SUR",
+        "PT-R08-N7"
+      ],
+      [
+        "PT-C54",
+        "A_POUR_SUJET",
+        "PT-R08-N16"
+      ],
+      [
+        "PT-C54",
+        "PORTE_SUR",
+        "PT-R08-N7"
+      ],
+      [
+        "PT-C55",
+        "A_POUR_SUJET",
+        "PT-R08-N18"
+      ],
+      [
+        "PT-C55",
+        "PORTE_SUR",
+        "PT-R08-N7"
+      ],
+      [
+        "PT-C56",
+        "A_POUR_SUJET",
+        "PT-R09-N0"
+      ],
+      [
+        "PT-C57",
+        "A_POUR_SUJET",
+        "PT-R09-N2"
+      ],
+      [
+        "PT-C57",
+        "PORTE_SUR",
+        "PT-T003"
+      ],
+      [
+        "PT-C57",
+        "PORTE_SUR",
+        "PT-T007"
+      ],
+      [
+        "PT-C58",
+        "A_POUR_SUJET",
+        "PT-R09-N4"
+      ],
+      [
+        "PT-C58",
+        "PORTE_SUR",
+        "PT-T011"
+      ],
+      [
+        "PT-C58",
+        "PORTE_SUR",
+        "PT-T047"
+      ],
+      [
+        "PT-C59",
+        "A_POUR_SUJET",
+        "PT-R09-N6"
+      ],
+      [
+        "PT-C59",
+        "PORTE_SUR",
+        "PT-R08-N7"
+      ],
+      [
+        "PT-C59",
+        "PORTE_SUR",
+        "PT-T018"
+      ],
+      [
+        "PT-C59",
+        "PORTE_SUR",
+        "PT-T047"
+      ],
+      [
+        "PT-C60",
+        "A_POUR_SUJET",
+        "PT-R09-N8"
+      ],
+      [
+        "PT-C60",
+        "PORTE_SUR",
+        "PT-R08-N7"
+      ],
+      [
+        "PT-C61",
+        "A_POUR_SUJET",
+        "PT-R09-N10"
+      ],
+      [
+        "PT-C61",
+        "PORTE_SUR",
+        "PT-T011"
+      ],
+      [
+        "PT-C61",
+        "PORTE_SUR",
+        "PT-T019"
+      ],
+      [
+        "PT-C62",
+        "A_POUR_SUJET",
+        "PT-R09-N12"
+      ],
+      [
+        "PT-C62",
+        "PORTE_SUR",
+        "PT-T019"
+      ],
+      [
+        "PT-C63",
+        "A_POUR_SUJET",
+        "PT-R09-N14"
+      ],
+      [
+        "PT-C63",
+        "PORTE_SUR",
+        "PT-T019"
+      ],
+      [
+        "PT-C64",
+        "A_POUR_SUJET",
+        "PT-R09-N0"
+      ],
+      [
+        "PT-C64",
+        "PORTE_SUR",
+        "PT-T020"
+      ],
+      [
+        "PT-C65",
+        "A_POUR_SUJET",
+        "PT-R09-N17"
+      ],
+      [
+        "PT-C65",
+        "PORTE_SUR",
+        "PT-T020"
+      ],
+      [
+        "PT-C66",
+        "A_POUR_SUJET",
+        "PT-R09-N19"
+      ],
+      [
+        "PT-C66",
+        "PORTE_SUR",
+        "PT-T022"
+      ],
+      [
+        "PT-C67",
+        "A_POUR_SUJET",
+        "PT-R09-N0"
+      ],
+      [
+        "PT-C67",
+        "PORTE_SUR",
+        "PT-T001"
+      ],
+      [
+        "PT-C68",
+        "A_POUR_SUJET",
+        "PT-R09-N22"
+      ],
+      [
+        "PT-C68",
+        "PORTE_SUR",
+        "PT-T021"
+      ],
+      [
+        "PT-C69",
+        "A_POUR_SUJET",
+        "PT-R09-N0"
+      ],
+      [
+        "PT-C69",
+        "PORTE_SUR",
+        "PT-T021"
+      ],
+      [
+        "PT-C70",
+        "A_POUR_SUJET",
+        "PT-R09-N25"
+      ],
+      [
+        "PT-C70",
+        "PORTE_SUR",
+        "PT-T020"
+      ],
+      [
+        "PT-C70",
+        "PORTE_SUR",
+        "PT-T021"
+      ],
+      [
+        "PT-C71",
+        "A_POUR_SUJET",
+        "PT-R09-N27"
+      ],
+      [
+        "PT-C71",
+        "PORTE_SUR",
+        "PT-T021"
+      ],
+      [
+        "PT-C72",
+        "A_POUR_SUJET",
+        "PT-R09-N0"
+      ],
+      [
+        "PT-C72",
+        "PORTE_SUR",
+        "PT-T021"
+      ],
+      [
+        "PT-C73",
+        "QUESTION_SUR",
+        "PT-T003"
+      ],
+      [
+        "PT-C73",
+        "QUESTION_SUR",
+        "PT-T004"
+      ],
+      [
+        "PT-C74",
+        "QUESTION_SUR",
+        "PT-T004"
+      ],
+      [
+        "PT-C74",
+        "QUESTION_SUR",
+        "PT-T011"
+      ],
+      [
+        "PT-C75",
+        "QUESTION_SUR",
+        "PT-T004"
+      ],
+      [
+        "PT-C75",
+        "QUESTION_SUR",
+        "PT-T025"
+      ],
+      [
+        "PT-C76",
+        "QUESTION_SUR",
+        "PT-T004"
+      ],
+      [
+        "PT-C76",
+        "QUESTION_SUR",
+        "PT-T026"
+      ],
+      [
+        "PT-C77",
+        "QUESTION_SUR",
+        "PT-T027"
+      ],
+      [
+        "PT-C77",
+        "QUESTION_SUR",
+        "PT-T028"
+      ],
+      [
+        "PT-C78",
+        "QUESTION_SUR",
+        "PT-T004"
+      ],
+      [
+        "PT-C78",
+        "QUESTION_SUR",
+        "PT-T015"
+      ],
+      [
+        "PT-C79",
+        "QUESTION_SUR",
+        "PT-T004"
+      ],
+      [
+        "PT-C79",
+        "QUESTION_SUR",
+        "PT-T006"
+      ],
+      [
+        "PT-C80",
+        "PORTE_SUR",
+        "PT-T004"
+      ],
+      [
+        "PT-C80",
+        "PORTE_SUR",
+        "PT-T028"
+      ],
+      [
+        "PT-C81",
+        "QUESTION_SUR",
+        "PT-T004"
+      ],
+      [
+        "PT-C81",
+        "QUESTION_SUR",
+        "PT-T028"
+      ],
+      [
+        "PT-C82",
+        "PORTE_SUR",
+        "PT-T013"
+      ],
+      [
+        "PT-C82",
+        "PORTE_SUR",
+        "PT-T029"
+      ],
+      [
+        "PT-C83",
+        "PORTE_SUR",
+        "PT-T013"
+      ],
+      [
+        "PT-C83",
+        "PORTE_SUR",
+        "PT-T029"
+      ],
+      [
+        "PT-C84",
+        "QUESTION_SUR",
+        "PT-T013"
+      ],
+      [
+        "PT-C84",
+        "QUESTION_SUR",
+        "PT-T029"
+      ],
+      [
+        "PT-C85",
+        "QUESTION_SUR",
+        "PT-T013"
+      ],
+      [
+        "PT-C85",
+        "QUESTION_SUR",
+        "PT-T028"
+      ],
+      [
+        "PT-C86",
+        "QUESTION_SUR",
+        "PT-T008"
+      ],
+      [
+        "PT-C86",
+        "QUESTION_SUR",
+        "PT-T028"
+      ],
+      [
+        "PT-C87",
+        "PORTE_SUR",
+        "PT-T004"
+      ],
+      [
+        "PT-C87",
+        "PORTE_SUR",
+        "PT-T030"
+      ],
+      [
+        "PT-C88",
+        "PORTE_SUR",
+        "PT-T030"
+      ],
+      [
+        "PT-C88",
+        "PORTE_SUR",
+        "PT-T031"
+      ],
+      [
+        "PT-C89",
+        "PORTE_SUR",
+        "PT-T030"
+      ],
+      [
+        "PT-C89",
+        "PORTE_SUR",
+        "PT-T031"
+      ],
+      [
+        "PT-C90",
+        "PORTE_SUR",
+        "PT-T015"
+      ],
+      [
+        "PT-C90",
+        "PORTE_SUR",
+        "PT-T030"
+      ],
+      [
+        "PT-C91",
+        "QUESTION_SUR",
+        "PT-T029"
+      ],
+      [
+        "PT-C91",
+        "QUESTION_SUR",
+        "PT-T030"
+      ],
+      [
+        "PT-C92",
+        "PORTE_SUR",
+        "PT-T004"
+      ],
+      [
+        "PT-C92",
+        "PORTE_SUR",
+        "PT-T032"
+      ],
+      [
+        "PT-C93",
+        "PORTE_SUR",
+        "PT-T032"
+      ],
+      [
+        "PT-C93",
+        "PORTE_SUR",
+        "PT-T033"
+      ],
+      [
+        "PT-C94",
+        "PORTE_SUR",
+        "PT-R07-N1"
+      ],
+      [
+        "PT-C94",
+        "PORTE_SUR",
+        "PT-T034"
+      ],
+      [
+        "PT-C95",
+        "PORTE_SUR",
+        "PT-R07-N1"
+      ],
+      [
+        "PT-C95",
+        "PORTE_SUR",
+        "PT-T034"
+      ],
+      [
+        "PT-C96",
+        "PORTE_SUR",
+        "PT-R07-N1"
+      ],
+      [
+        "PT-C96",
+        "PORTE_SUR",
+        "PT-T035"
+      ],
+      [
+        "PT-C97",
+        "QUESTION_SUR",
+        "PT-R09-N1"
+      ],
+      [
+        "PT-C97",
+        "QUESTION_SUR",
+        "PT-T035"
+      ],
+      [
+        "PT-C98",
+        "PORTE_SUR",
+        "PT-R07-N1"
+      ],
+      [
+        "PT-C98",
+        "PORTE_SUR",
+        "PT-T034"
+      ],
+      [
+        "PT-C99",
+        "PORTE_SUR",
+        "PT-T032"
+      ],
+      [
+        "PT-C99",
+        "PORTE_SUR",
+        "PT-T033"
+      ],
+      [
+        "PT-R05-N1",
+        "PARTAGE_REGISTRE_AVEC",
+        "PT-R05-N2"
+      ],
+      [
+        "PT-R05-N13",
+        "PUBLIE",
+        "PT-R05-N14"
+      ],
+      [
+        "PT-R05-N15",
+        "PEINT",
+        "PT-R05-N16"
+      ],
+      [
+        "PT-R05-N17",
+        "SIGNALENT_ATTRIBUTION_INCERTAINE",
+        "PT-R05-N18"
+      ],
+      [
+        "PT-R05-N3",
+        "DOIT",
+        "PT-R05-N4"
+      ],
+      [
+        "PT-R05-N5",
+        "SOUSCRIT",
+        "PT-R05-N6"
+      ],
+      [
+        "PT-R05-N7",
+        "PRENNENT_A_FERME",
+        "PT-R05-N8"
+      ],
+      [
+        "PT-R05-N9",
+        "ACHETE_PAR_INTERMEDIAIRE",
+        "PT-R05-N11"
+      ],
+      [
+        "PT-R05-N9",
+        "ADMINISTRE",
+        "PT-R05-N10"
+      ],
+      [
+        "PT-R05-N9",
+        "PARTICIPE_A",
+        "PT-R05-N12"
+      ],
+      [
+        "PT-R06-N1",
+        "BANNIT",
+        "PT-R06-N2"
+      ],
+      [
+        "PT-R06-N10",
+        "DISPOSE_D_UNE_SYNAGOGUE_A",
+        "PT-R06-N8"
+      ],
+      [
+        "PT-R06-N3",
+        "UTILISENT_COMME_RELAIS",
+        "PT-R06-N4"
+      ],
+      [
+        "PT-R06-N4",
+        "APPLIQUE_UN_DELAI_DE_CONVERSION_OU_DEPART",
+        "PT-R06-N6"
+      ],
+      [
+        "PT-R06-N5",
+        "TROUVENT_UNE_TOLERANCE_LIMITEE",
+        "PT-R06-N4"
+      ],
+      [
+        "PT-R06-N7",
+        "SE_REFUGIENT_A",
+        "PT-R06-N8"
+      ],
+      [
+        "PT-R06-N9",
+        "MEURT_A",
+        "PT-R06-N4"
+      ],
+      [
+        "PT-R07-N0",
+        "IMPORTE_DE",
+        "PT-R07-N1"
+      ],
+      [
+        "PT-R07-N2",
+        "CHANGE_DE_FOURNISSEURS",
+        "PT-R07-N3"
+      ],
+      [
+        "PT-R07-N4",
+        "PLAFONNE_RELATIVEMENT",
+        "PT-R07-N5"
+      ],
+      [
+        "PT-R07-N6",
+        "ILLUSTRE_PAR",
+        "PT-R07-N7"
+      ],
+      [
+        "PT-R08-N0",
+        "CONCENTRE_REEXPORTATIONS_A",
+        "PT-R08-N1"
+      ],
+      [
+        "PT-R08-N1",
+        "MEME_ENTITE",
+        "PT-R06-N4"
+      ],
+      [
+        "PT-R08-N10",
+        "OUVRE_AUX_PUISSANCES_AMIES",
+        "PT-R08-N11"
+      ],
+      [
+        "PT-R08-N11",
+        "MEME_ENTITE",
+        "PT-R08-N8"
+      ],
+      [
+        "PT-R08-N12",
+        "MEME_ENTITE",
+        "PT-R07-N1"
+      ],
+      [
+        "PT-R08-N12",
+        "SUBIT_CONTRACTION",
+        "PT-R08-N13"
+      ],
+      [
+        "PT-R08-N14",
+        "PROPOSE",
+        "PT-R08-N15"
+      ],
+      [
+        "PT-R08-N16",
+        "ESTIME",
+        "PT-R08-N17"
+      ],
+      [
+        "PT-R08-N18",
+        "OCCUPE_EN_PARTIE",
+        "PT-R08-N19"
+      ],
+      [
+        "PT-R08-N2",
+        "FOURNIT",
+        "PT-R08-N3"
+      ],
+      [
+        "PT-R08-N3",
+        "MEME_ENTITE",
+        "PT-R07-N1"
+      ],
+      [
+        "PT-R08-N4",
+        "EXPOSEE_A",
+        "PT-R08-N5"
+      ],
+      [
+        "PT-R08-N6",
+        "TRANSMETTENT_LA_CULTURE_DE_LA_CANNE_A",
+        "PT-R08-N7"
+      ],
+      [
+        "PT-R08-N8",
+        "ORGANISENT_DES_TRAVERSEES_VERS",
+        "PT-R08-N9"
+      ],
+      [
+        "PT-R09-N0",
+        "ADHERE_A",
+        "PT-R09-N24"
+      ],
+      [
+        "PT-R09-N0",
+        "ADHERE_A",
+        "PT-R09-N29"
+      ],
+      [
+        "PT-R09-N0",
+        "AUTORISE",
+        "PT-R09-N21"
+      ],
+      [
+        "PT-R09-N0",
+        "MEME_ENTITE",
+        "PT-R07-N1"
+      ],
+      [
+        "PT-R09-N0",
+        "PREND",
+        "PT-R09-N1"
+      ],
+      [
+        "PT-R09-N0",
+        "SIGNE",
+        "PT-R09-N16"
+      ],
+      [
+        "PT-R09-N10",
+        "COMMERCIALISE",
+        "PT-R09-N11"
+      ],
+      [
+        "PT-R09-N12",
+        "CONSTRUIT_A",
+        "PT-R09-N13"
+      ],
+      [
+        "PT-R09-N14",
+        "DEPASSE_EN_TONNAGE",
+        "PT-R09-N15"
+      ],
+      [
+        "PT-R09-N17",
+        "CONTRARIE",
+        "PT-R09-N18"
+      ],
+      [
+        "PT-R09-N19",
+        "COMBAT_SUR",
+        "PT-R09-N20"
+      ],
+      [
+        "PT-R09-N2",
+        "CAPITULE_DEVANT",
+        "PT-R09-N3"
+      ],
+      [
+        "PT-R09-N22",
+        "PRECEDE",
+        "PT-R09-N23"
+      ],
+      [
+        "PT-R09-N25",
+        "CONCERNENT",
+        "PT-R09-N26"
+      ],
+      [
+        "PT-R09-N27",
+        "RENVERSE",
+        "PT-R09-N28"
+      ],
+      [
+        "PT-R09-N4",
+        "PART_VERS",
+        "PT-R09-N5"
+      ],
+      [
+        "PT-R09-N5",
+        "MEME_ENTITE",
+        "PT-R08-N7"
+      ],
+      [
+        "PT-R09-N6",
+        "AFFECTENT",
+        "PT-R09-N7"
+      ],
+      [
+        "PT-R09-N8",
+        "CONCLUENT",
+        "PT-R09-N9"
+      ],
+      [
+        "PT-S01",
+        "DOCUMENTS",
+        "PT-C01"
+      ],
+      [
+        "PT-S02",
+        "DOCUMENTS",
+        "PT-C02"
+      ],
+      [
+        "PT-S03",
+        "DOCUMENTS",
+        "PT-C03"
+      ],
+      [
+        "PT-S04",
+        "DOCUMENTS",
+        "PT-C04"
+      ],
+      [
+        "PT-S05",
+        "DOCUMENTS",
+        "PT-C05"
+      ],
+      [
+        "PT-S06",
+        "DOCUMENTS",
+        "PT-C06"
+      ],
+      [
+        "PT-S07",
+        "DOCUMENTS",
+        "PT-C07"
+      ],
+      [
+        "PT-S08",
+        "DOCUMENTS",
+        "PT-C08"
+      ],
+      [
+        "PT-S09",
+        "DOCUMENTS",
+        "PT-C09"
+      ],
+      [
+        "PT-S10",
+        "DOCUMENTS",
+        "PT-C10"
+      ],
+      [
+        "PT-S11",
+        "DOCUMENTS",
+        "PT-C11"
+      ],
+      [
+        "PT-S12",
+        "DOCUMENTS",
+        "PT-C12"
+      ],
+      [
+        "PT-S13",
+        "DOCUMENTS",
+        "PT-C13"
+      ],
+      [
+        "PT-S14",
+        "DOCUMENTS",
+        "PT-C14"
+      ],
+      [
+        "PT-S15",
+        "DOCUMENTS",
+        "PT-C15"
+      ],
+      [
+        "PT-S16",
+        "DOCUMENTS",
+        "PT-C16"
+      ],
+      [
+        "PT-S17",
+        "DOCUMENTS",
+        "PT-C17"
+      ],
+      [
+        "PT-S18",
+        "DOCUMENTS",
+        "PT-C18"
+      ],
+      [
+        "PT-S19",
+        "DOCUMENTS",
+        "PT-C19"
+      ],
+      [
+        "PT-S20",
+        "DOCUMENTS",
+        "PT-C20"
+      ],
+      [
+        "PT-S21",
+        "DOCUMENTS",
+        "PT-C21"
+      ],
+      [
+        "PT-S22",
+        "DOCUMENTS",
+        "PT-C22"
+      ],
+      [
+        "PT-S23",
+        "DOCUMENTS",
+        "PT-C23"
+      ],
+      [
+        "PT-S24",
+        "DOCUMENTS",
+        "PT-C24"
+      ]
+    ],
+    "fragments": {},
+    "unmatched_edge_sources": [
+      {
+        "edge": [
+          "PT-C01",
+          "PORTE_SUR",
+          "PT-R07-N1"
+        ],
+        "source_ids": [
+          "PT-S01"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C02",
+          "PORTE_SUR",
+          "PT-T001"
+        ],
+        "source_ids": [
+          "PT-S02"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C02",
+          "PORTE_SUR",
+          "PT-T018"
+        ],
+        "source_ids": [
+          "PT-S02"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C03",
+          "PORTE_SUR",
+          "PT-T002"
+        ],
+        "source_ids": [
+          "PT-S03"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C04",
+          "PORTE_SUR",
+          "PT-T003"
+        ],
+        "source_ids": [
+          "PT-S04"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C05",
+          "PORTE_SUR",
+          "PT-T004"
+        ],
+        "source_ids": [
+          "PT-S05"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C05",
+          "PORTE_SUR",
+          "PT-T017"
+        ],
+        "source_ids": [
+          "PT-S05"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C06",
+          "PORTE_SUR",
+          "PT-T005"
+        ],
+        "source_ids": [
+          "PT-S06"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C07",
+          "PORTE_SUR",
+          "PT-T005"
+        ],
+        "source_ids": [
+          "PT-S07"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C08",
+          "PORTE_SUR",
+          "PT-T006"
+        ],
+        "source_ids": [
+          "PT-S08"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C09",
+          "PORTE_SUR",
+          "PT-T007"
+        ],
+        "source_ids": [
+          "PT-S09"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C10",
+          "PORTE_SUR",
+          "PT-T008"
+        ],
+        "source_ids": [
+          "PT-S10"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C10",
+          "PORTE_SUR",
+          "PT-T017"
+        ],
+        "source_ids": [
+          "PT-S10"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C10",
+          "PORTE_SUR",
+          "PT-T047"
+        ],
+        "source_ids": [
+          "PT-S10"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C101",
+          "PORTE_SUR",
+          "PT-R07-N1"
+        ],
+        "source_ids": [
+          "PT-S91"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C101",
+          "PORTE_SUR",
+          "PT-T018"
+        ],
+        "source_ids": [
+          "PT-S91"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C102",
+          "PORTE_SUR",
+          "PT-R07-N1"
+        ],
+        "source_ids": [
+          "PT-S92"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C102",
+          "PORTE_SUR",
+          "PT-T035"
+        ],
+        "source_ids": [
+          "PT-S92"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C103",
+          "PORTE_SUR",
+          "PT-T019"
+        ],
+        "source_ids": [
+          "PT-S93"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C103",
+          "PORTE_SUR",
+          "PT-T036"
+        ],
+        "source_ids": [
+          "PT-S93"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C104",
+          "PORTE_SUR",
+          "PT-R07-N1"
+        ],
+        "source_ids": [
+          "PT-S93"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C104",
+          "PORTE_SUR",
+          "PT-T037"
+        ],
+        "source_ids": [
+          "PT-S93"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C105",
+          "PORTE_SUR",
+          "PT-R07-N1"
+        ],
+        "source_ids": [
+          "PT-S94"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C105",
+          "PORTE_SUR",
+          "PT-T035"
+        ],
+        "source_ids": [
+          "PT-S94"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C107",
+          "PORTE_SUR",
+          "PT-T032"
+        ],
+        "source_ids": [
+          "PT-S96"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C107",
+          "PORTE_SUR",
+          "PT-T033"
+        ],
+        "source_ids": [
+          "PT-S96"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C108",
+          "PORTE_SUR",
+          "PT-T019"
+        ],
+        "source_ids": [
+          "PT-S97"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C108",
+          "PORTE_SUR",
+          "PT-T033"
+        ],
+        "source_ids": [
+          "PT-S97"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C109",
+          "PORTE_SUR",
+          "PT-T019"
+        ],
+        "source_ids": [
+          "PT-S98"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C109",
+          "PORTE_SUR",
+          "PT-T038"
+        ],
+        "source_ids": [
+          "PT-S98"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C11",
+          "PORTE_SUR",
+          "PT-T009"
+        ],
+        "source_ids": [
+          "PT-S11"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C110",
+          "PORTE_SUR",
+          "PT-T035"
+        ],
+        "source_ids": [
+          "PT-S99"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C110",
+          "PORTE_SUR",
+          "PT-T037"
+        ],
+        "source_ids": [
+          "PT-S99"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C111",
+          "PORTE_SUR",
+          "PT-R07-N1"
+        ],
+        "source_ids": [
+          "PT-S100",
+          "PT-S101",
+          "PT-S102"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C111",
+          "PORTE_SUR",
+          "PT-T039"
+        ],
+        "source_ids": [
+          "PT-S100",
+          "PT-S101",
+          "PT-S102"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C112",
+          "PORTE_SUR",
+          "PT-T035"
+        ],
+        "source_ids": [
+          "PT-S103",
+          "PT-S104"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C112",
+          "PORTE_SUR",
+          "PT-T039"
+        ],
+        "source_ids": [
+          "PT-S103",
+          "PT-S104"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C113",
+          "PORTE_SUR",
+          "PT-T037"
+        ],
+        "source_ids": [
+          "PT-S105"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C113",
+          "PORTE_SUR",
+          "PT-T039"
+        ],
+        "source_ids": [
+          "PT-S105"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C114",
+          "PORTE_SUR",
+          "PT-R07-N1"
+        ],
+        "source_ids": [
+          "PT-S106"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C114",
+          "PORTE_SUR",
+          "PT-T040"
+        ],
+        "source_ids": [
+          "PT-S106"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C115",
+          "PORTE_SUR",
+          "PT-R07-N1"
+        ],
+        "source_ids": [
+          "PT-S107",
+          "PT-S108"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C115",
+          "PORTE_SUR",
+          "PT-T040"
+        ],
+        "source_ids": [
+          "PT-S107",
+          "PT-S108"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C116",
+          "PORTE_SUR",
+          "PT-R07-N1"
+        ],
+        "source_ids": [
+          "PT-S109"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C116",
+          "PORTE_SUR",
+          "PT-T002"
+        ],
+        "source_ids": [
+          "PT-S109"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C117",
+          "PORTE_SUR",
+          "PT-R07-N1"
+        ],
+        "source_ids": [
+          "PT-S110"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C117",
+          "PORTE_SUR",
+          "PT-T002"
+        ],
+        "source_ids": [
+          "PT-S110"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C118",
+          "PORTE_SUR",
+          "PT-T035"
+        ],
+        "source_ids": [
+          "PT-S87"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C118",
+          "PORTE_SUR",
+          "PT-T041"
+        ],
+        "source_ids": [
+          "PT-S87"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C119",
+          "PORTE_SUR",
+          "PT-T019"
+        ],
+        "source_ids": [
+          "PT-S111"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C119",
+          "PORTE_SUR",
+          "PT-T041"
+        ],
+        "source_ids": [
+          "PT-S111"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C12",
+          "PORTE_SUR",
+          "PT-T009"
+        ],
+        "source_ids": [
+          "PT-S12"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C120",
+          "PORTE_SUR",
+          "PT-T040"
+        ],
+        "source_ids": [
+          "PT-S112"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C120",
+          "PORTE_SUR",
+          "PT-T041"
+        ],
+        "source_ids": [
+          "PT-S112"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C121",
+          "PORTE_SUR",
+          "PT-R08-N6"
+        ],
+        "source_ids": [
+          "PT-S113"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C121",
+          "PORTE_SUR",
+          "PT-T042"
+        ],
+        "source_ids": [
+          "PT-S113"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C122",
+          "PORTE_SUR",
+          "PT-T007"
+        ],
+        "source_ids": [
+          "PT-S114"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C122",
+          "PORTE_SUR",
+          "PT-T039"
+        ],
+        "source_ids": [
+          "PT-S114"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C123",
+          "PORTE_SUR",
+          "PT-T039"
+        ],
+        "source_ids": [
+          "PT-S115"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C123",
+          "PORTE_SUR",
+          "PT-T043"
+        ],
+        "source_ids": [
+          "PT-S115"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C124",
+          "PORTE_SUR",
+          "PT-T007"
+        ],
+        "source_ids": [
+          "PT-S116",
+          "PT-S117",
+          "PT-S118"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C124",
+          "PORTE_SUR",
+          "PT-T043"
+        ],
+        "source_ids": [
+          "PT-S116",
+          "PT-S117",
+          "PT-S118"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C126",
+          "PORTE_SUR",
+          "PT-T007"
+        ],
+        "source_ids": [
+          "PT-S120"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C126",
+          "PORTE_SUR",
+          "PT-T043"
+        ],
+        "source_ids": [
+          "PT-S120"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C127",
+          "PORTE_SUR",
+          "PT-T007"
+        ],
+        "source_ids": [
+          "PT-S121"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C127",
+          "PORTE_SUR",
+          "PT-T043"
+        ],
+        "source_ids": [
+          "PT-S121"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C128",
+          "PORTE_SUR",
+          "PT-T007"
+        ],
+        "source_ids": [
+          "PT-S121"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C128",
+          "PORTE_SUR",
+          "PT-T043"
+        ],
+        "source_ids": [
+          "PT-S121"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C129",
+          "PORTE_SUR",
+          "PT-R06-N4"
+        ],
+        "source_ids": [
+          "PT-S122"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C129",
+          "PORTE_SUR",
+          "PT-T007"
+        ],
+        "source_ids": [
+          "PT-S122"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C13",
+          "PORTE_SUR",
+          "PT-T010"
+        ],
+        "source_ids": [
+          "PT-S13"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C130",
+          "PORTE_SUR",
+          "PT-T007"
+        ],
+        "source_ids": [
+          "PT-S123"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C130",
+          "PORTE_SUR",
+          "PT-T044"
+        ],
+        "source_ids": [
+          "PT-S123"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C132",
+          "PORTE_SUR",
+          "PT-T019"
+        ],
+        "source_ids": [
+          "PT-S124"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C132",
+          "PORTE_SUR",
+          "PT-T045"
+        ],
+        "source_ids": [
+          "PT-S124"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C133",
+          "PORTE_SUR",
+          "PT-T007"
+        ],
+        "source_ids": [
+          "PT-S125"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C133",
+          "PORTE_SUR",
+          "PT-T045"
+        ],
+        "source_ids": [
+          "PT-S125"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C134",
+          "PORTE_SUR",
+          "PT-T007"
+        ],
+        "source_ids": [
+          "PT-S126",
+          "PT-S127"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C134",
+          "PORTE_SUR",
+          "PT-T019"
+        ],
+        "source_ids": [
+          "PT-S126",
+          "PT-S127"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C135",
+          "PORTE_SUR",
+          "PT-R07-N1"
+        ],
+        "source_ids": [
+          "PT-S128"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C135",
+          "PORTE_SUR",
+          "PT-T014"
+        ],
+        "source_ids": [
+          "PT-S128"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C136",
+          "PORTE_SUR",
+          "PT-T004"
+        ],
+        "source_ids": [
+          "PT-S129"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C136",
+          "PORTE_SUR",
+          "PT-T010"
+        ],
+        "source_ids": [
+          "PT-S129"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C137",
+          "PORTE_SUR",
+          "PT-T010"
+        ],
+        "source_ids": [
+          "PT-S130"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C137",
+          "PORTE_SUR",
+          "PT-T046"
+        ],
+        "source_ids": [
+          "PT-S130"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C138",
+          "PORTE_SUR",
+          "PT-R07-N1"
+        ],
+        "source_ids": [
+          "PT-S131"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C138",
+          "PORTE_SUR",
+          "PT-T038"
+        ],
+        "source_ids": [
+          "PT-S131"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C139",
+          "PORTE_SUR",
+          "PT-R07-N1"
+        ],
+        "source_ids": [
+          "PT-S132",
+          "PT-S133"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C139",
+          "PORTE_SUR",
+          "PT-T038"
+        ],
+        "source_ids": [
+          "PT-S132",
+          "PT-S133"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C14",
+          "PORTE_SUR",
+          "PT-T011"
+        ],
+        "source_ids": [
+          "PT-S14"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C14",
+          "PORTE_SUR",
+          "PT-T017"
+        ],
+        "source_ids": [
+          "PT-S14"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C15",
+          "PORTE_SUR",
+          "PT-T012"
+        ],
+        "source_ids": [
+          "PT-S15"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C15",
+          "PORTE_SUR",
+          "PT-T017"
+        ],
+        "source_ids": [
+          "PT-S15"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C16",
+          "PORTE_SUR",
+          "PT-T013"
+        ],
+        "source_ids": [
+          "PT-S16"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C17",
+          "PORTE_SUR",
+          "PT-T014"
+        ],
+        "source_ids": [
+          "PT-S17"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C18",
+          "PORTE_SUR",
+          "PT-T014"
+        ],
+        "source_ids": [
+          "PT-S18"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C19",
+          "PORTE_SUR",
+          "PT-T015"
+        ],
+        "source_ids": [
+          "PT-S19"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C20",
+          "PORTE_SUR",
+          "PT-T015"
+        ],
+        "source_ids": [
+          "PT-S20"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C21",
+          "PORTE_SUR",
+          "PT-T014"
+        ],
+        "source_ids": [
+          "PT-S21"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C22",
+          "PORTE_SUR",
+          "PT-T008"
+        ],
+        "source_ids": [
+          "PT-S22"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C22",
+          "PORTE_SUR",
+          "PT-T017"
+        ],
+        "source_ids": [
+          "PT-S22"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C23",
+          "PORTE_SUR",
+          "PT-T004"
+        ],
+        "source_ids": [
+          "PT-S23"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C24",
+          "PORTE_SUR",
+          "PT-T008"
+        ],
+        "source_ids": [
+          "PT-S24"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C25",
+          "A_POUR_SUJET",
+          "PT-R05-N1"
+        ],
+        "source_ids": [
+          "PT-S25"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C25",
+          "PORTE_SUR",
+          "PT-T006"
+        ],
+        "source_ids": [
+          "PT-S25"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C26",
+          "A_POUR_SUJET",
+          "PT-R05-N3"
+        ],
+        "source_ids": [
+          "PT-S25"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C26",
+          "PORTE_SUR",
+          "PT-T006"
+        ],
+        "source_ids": [
+          "PT-S25"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C27",
+          "A_POUR_SUJET",
+          "PT-R05-N5"
+        ],
+        "source_ids": [
+          "PT-S25"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C27",
+          "PORTE_SUR",
+          "PT-T006"
+        ],
+        "source_ids": [
+          "PT-S25"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C28",
+          "A_POUR_SUJET",
+          "PT-R05-N7"
+        ],
+        "source_ids": [
+          "PT-S28"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C28",
+          "PORTE_SUR",
+          "PT-T006"
+        ],
+        "source_ids": [
+          "PT-S28"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C29",
+          "A_POUR_SUJET",
+          "PT-R05-N9"
+        ],
+        "source_ids": [
+          "PT-S26",
+          "PT-S27"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C29",
+          "PORTE_SUR",
+          "PT-T016"
+        ],
+        "source_ids": [
+          "PT-S26",
+          "PT-S27"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C29",
+          "PORTE_SUR",
+          "PT-T024"
+        ],
+        "source_ids": [
+          "PT-S26",
+          "PT-S27"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C30",
+          "A_POUR_SUJET",
+          "PT-R05-N9"
+        ],
+        "source_ids": [
+          "PT-S26"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C30",
+          "PORTE_SUR",
+          "PT-T016"
+        ],
+        "source_ids": [
+          "PT-S26"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C31",
+          "A_POUR_SUJET",
+          "PT-R05-N9"
+        ],
+        "source_ids": [
+          "PT-S29"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C31",
+          "PORTE_SUR",
+          "PT-T024"
+        ],
+        "source_ids": [
+          "PT-S29"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C32",
+          "A_POUR_SUJET",
+          "PT-R05-N13"
+        ],
+        "source_ids": [
+          "PT-S30"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C32",
+          "PORTE_SUR",
+          "PT-T023"
+        ],
+        "source_ids": [
+          "PT-S30"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C33",
+          "A_POUR_SUJET",
+          "PT-R05-N15"
+        ],
+        "source_ids": [
+          "PT-S31"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C33",
+          "PORTE_SUR",
+          "PT-T023"
+        ],
+        "source_ids": [
+          "PT-S31"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C34",
+          "A_POUR_SUJET",
+          "PT-R05-N17"
+        ],
+        "source_ids": [
+          "PT-S32"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C34",
+          "PORTE_SUR",
+          "PT-T023"
+        ],
+        "source_ids": [
+          "PT-S32"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C35",
+          "A_POUR_SUJET",
+          "PT-R06-N1"
+        ],
+        "source_ids": [
+          "PT-S33"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C35",
+          "PORTE_SUR",
+          "PT-T017"
+        ],
+        "source_ids": [
+          "PT-S33"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C35",
+          "PORTE_SUR",
+          "PT-T022"
+        ],
+        "source_ids": [
+          "PT-S33"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C36",
+          "A_POUR_SUJET",
+          "PT-R06-N3"
+        ],
+        "source_ids": [
+          "PT-S34"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C36",
+          "PORTE_SUR",
+          "PT-T007"
+        ],
+        "source_ids": [
+          "PT-S34"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C36",
+          "PORTE_SUR",
+          "PT-T017"
+        ],
+        "source_ids": [
+          "PT-S34"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C37",
+          "A_POUR_SUJET",
+          "PT-R06-N5"
+        ],
+        "source_ids": [
+          "PT-S35"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C37",
+          "PORTE_SUR",
+          "PT-T017"
+        ],
+        "source_ids": [
+          "PT-S35"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C38",
+          "A_POUR_SUJET",
+          "PT-R06-N4"
+        ],
+        "source_ids": [
+          "PT-S36"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C38",
+          "PORTE_SUR",
+          "PT-T017"
+        ],
+        "source_ids": [
+          "PT-S36"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C39",
+          "A_POUR_SUJET",
+          "PT-R06-N7"
+        ],
+        "source_ids": [
+          "PT-S37"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C39",
+          "PORTE_SUR",
+          "PT-T017"
+        ],
+        "source_ids": [
+          "PT-S37"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C40",
+          "A_POUR_SUJET",
+          "PT-R06-N9"
+        ],
+        "source_ids": [
+          "PT-S38"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C40",
+          "PORTE_SUR",
+          "PT-T017"
+        ],
+        "source_ids": [
+          "PT-S38"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C41",
+          "A_POUR_SUJET",
+          "PT-R06-N10"
+        ],
+        "source_ids": [
+          "PT-S39"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C41",
+          "PORTE_SUR",
+          "PT-T017"
+        ],
+        "source_ids": [
+          "PT-S39"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C42",
+          "A_POUR_SUJET",
+          "PT-R07-N0"
+        ],
+        "source_ids": [
+          "PT-S40"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C42",
+          "PORTE_SUR",
+          "PT-T018"
+        ],
+        "source_ids": [
+          "PT-S40"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C43",
+          "A_POUR_SUJET",
+          "PT-R07-N2"
+        ],
+        "source_ids": [
+          "PT-S41"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C43",
+          "PORTE_SUR",
+          "PT-T018"
+        ],
+        "source_ids": [
+          "PT-S41"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C44",
+          "A_POUR_SUJET",
+          "PT-R07-N4"
+        ],
+        "source_ids": [
+          "PT-S42"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C44",
+          "PORTE_SUR",
+          "PT-T018"
+        ],
+        "source_ids": [
+          "PT-S42"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C45",
+          "A_POUR_SUJET",
+          "PT-R07-N6"
+        ],
+        "source_ids": [
+          "PT-S43"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C45",
+          "PORTE_SUR",
+          "PT-T016"
+        ],
+        "source_ids": [
+          "PT-S43"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C45",
+          "PORTE_SUR",
+          "PT-T018"
+        ],
+        "source_ids": [
+          "PT-S43"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C46",
+          "A_POUR_SUJET",
+          "PT-R08-N0"
+        ],
+        "source_ids": [
+          "PT-S44"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C46",
+          "PORTE_SUR",
+          "PT-T007"
+        ],
+        "source_ids": [
+          "PT-S44"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C47",
+          "A_POUR_SUJET",
+          "PT-R08-N2"
+        ],
+        "source_ids": [
+          "PT-S45"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C47",
+          "PORTE_SUR",
+          "PT-T007"
+        ],
+        "source_ids": [
+          "PT-S45"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C48",
+          "A_POUR_SUJET",
+          "PT-R08-N4"
+        ],
+        "source_ids": [
+          "PT-S46"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C48",
+          "PORTE_SUR",
+          "PT-T007"
+        ],
+        "source_ids": [
+          "PT-S46"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C49",
+          "A_POUR_SUJET",
+          "PT-R08-N6"
+        ],
+        "source_ids": [
+          "PT-S47"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C49",
+          "PORTE_SUR",
+          "PT-R08-N7"
+        ],
+        "source_ids": [
+          "PT-S47"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C50",
+          "A_POUR_SUJET",
+          "PT-R08-N8"
+        ],
+        "source_ids": [
+          "PT-S48"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C51",
+          "A_POUR_SUJET",
+          "PT-R08-N10"
+        ],
+        "source_ids": [
+          "PT-S49"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C51",
+          "PORTE_SUR",
+          "PT-R08-N7"
+        ],
+        "source_ids": [
+          "PT-S49"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C52",
+          "A_POUR_SUJET",
+          "PT-R08-N12"
+        ],
+        "source_ids": [
+          "PT-S50"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C52",
+          "PORTE_SUR",
+          "PT-R08-N7"
+        ],
+        "source_ids": [
+          "PT-S50"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C53",
+          "A_POUR_SUJET",
+          "PT-R08-N14"
+        ],
+        "source_ids": [
+          "PT-S51"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C53",
+          "PORTE_SUR",
+          "PT-R08-N7"
+        ],
+        "source_ids": [
+          "PT-S51"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C54",
+          "A_POUR_SUJET",
+          "PT-R08-N16"
+        ],
+        "source_ids": [
+          "PT-S52"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C54",
+          "PORTE_SUR",
+          "PT-R08-N7"
+        ],
+        "source_ids": [
+          "PT-S52"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C55",
+          "A_POUR_SUJET",
+          "PT-R08-N18"
+        ],
+        "source_ids": [
+          "PT-S53"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C55",
+          "PORTE_SUR",
+          "PT-R08-N7"
+        ],
+        "source_ids": [
+          "PT-S53"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C56",
+          "A_POUR_SUJET",
+          "PT-R09-N0"
+        ],
+        "source_ids": [
+          "PT-S54"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C57",
+          "A_POUR_SUJET",
+          "PT-R09-N2"
+        ],
+        "source_ids": [
+          "PT-S55"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C57",
+          "PORTE_SUR",
+          "PT-T003"
+        ],
+        "source_ids": [
+          "PT-S55"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C57",
+          "PORTE_SUR",
+          "PT-T007"
+        ],
+        "source_ids": [
+          "PT-S55"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C58",
+          "A_POUR_SUJET",
+          "PT-R09-N4"
+        ],
+        "source_ids": [
+          "PT-S56"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C58",
+          "PORTE_SUR",
+          "PT-T011"
+        ],
+        "source_ids": [
+          "PT-S56"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C58",
+          "PORTE_SUR",
+          "PT-T047"
+        ],
+        "source_ids": [
+          "PT-S56"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C59",
+          "A_POUR_SUJET",
+          "PT-R09-N6"
+        ],
+        "source_ids": [
+          "PT-S57"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C59",
+          "PORTE_SUR",
+          "PT-R08-N7"
+        ],
+        "source_ids": [
+          "PT-S57"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C59",
+          "PORTE_SUR",
+          "PT-T018"
+        ],
+        "source_ids": [
+          "PT-S57"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C59",
+          "PORTE_SUR",
+          "PT-T047"
+        ],
+        "source_ids": [
+          "PT-S57"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C60",
+          "A_POUR_SUJET",
+          "PT-R09-N8"
+        ],
+        "source_ids": [
+          "PT-S58"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C60",
+          "PORTE_SUR",
+          "PT-R08-N7"
+        ],
+        "source_ids": [
+          "PT-S58"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C61",
+          "A_POUR_SUJET",
+          "PT-R09-N10"
+        ],
+        "source_ids": [
+          "PT-S59"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C61",
+          "PORTE_SUR",
+          "PT-T011"
+        ],
+        "source_ids": [
+          "PT-S59"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C61",
+          "PORTE_SUR",
+          "PT-T019"
+        ],
+        "source_ids": [
+          "PT-S59"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C62",
+          "A_POUR_SUJET",
+          "PT-R09-N12"
+        ],
+        "source_ids": [
+          "PT-S60"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C62",
+          "PORTE_SUR",
+          "PT-T019"
+        ],
+        "source_ids": [
+          "PT-S60"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C63",
+          "A_POUR_SUJET",
+          "PT-R09-N14"
+        ],
+        "source_ids": [
+          "PT-S61"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C63",
+          "PORTE_SUR",
+          "PT-T019"
+        ],
+        "source_ids": [
+          "PT-S61"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C64",
+          "A_POUR_SUJET",
+          "PT-R09-N0"
+        ],
+        "source_ids": [
+          "PT-S62"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C64",
+          "PORTE_SUR",
+          "PT-T020"
+        ],
+        "source_ids": [
+          "PT-S62"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C65",
+          "A_POUR_SUJET",
+          "PT-R09-N17"
+        ],
+        "source_ids": [
+          "PT-S63"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C65",
+          "PORTE_SUR",
+          "PT-T020"
+        ],
+        "source_ids": [
+          "PT-S63"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C66",
+          "A_POUR_SUJET",
+          "PT-R09-N19"
+        ],
+        "source_ids": [
+          "PT-S64"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C66",
+          "PORTE_SUR",
+          "PT-T022"
+        ],
+        "source_ids": [
+          "PT-S64"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C67",
+          "A_POUR_SUJET",
+          "PT-R09-N0"
+        ],
+        "source_ids": [
+          "PT-S65"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C67",
+          "PORTE_SUR",
+          "PT-T001"
+        ],
+        "source_ids": [
+          "PT-S65"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C68",
+          "A_POUR_SUJET",
+          "PT-R09-N22"
+        ],
+        "source_ids": [
+          "PT-S66"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C68",
+          "PORTE_SUR",
+          "PT-T021"
+        ],
+        "source_ids": [
+          "PT-S66"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C69",
+          "A_POUR_SUJET",
+          "PT-R09-N0"
+        ],
+        "source_ids": [
+          "PT-S67"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C69",
+          "PORTE_SUR",
+          "PT-T021"
+        ],
+        "source_ids": [
+          "PT-S67"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C70",
+          "A_POUR_SUJET",
+          "PT-R09-N25"
+        ],
+        "source_ids": [
+          "PT-S68"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C70",
+          "PORTE_SUR",
+          "PT-T020"
+        ],
+        "source_ids": [
+          "PT-S68"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C70",
+          "PORTE_SUR",
+          "PT-T021"
+        ],
+        "source_ids": [
+          "PT-S68"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C71",
+          "A_POUR_SUJET",
+          "PT-R09-N27"
+        ],
+        "source_ids": [
+          "PT-S69"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C71",
+          "PORTE_SUR",
+          "PT-T021"
+        ],
+        "source_ids": [
+          "PT-S69"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C72",
+          "A_POUR_SUJET",
+          "PT-R09-N0"
+        ],
+        "source_ids": [
+          "PT-S70"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C72",
+          "PORTE_SUR",
+          "PT-T021"
+        ],
+        "source_ids": [
+          "PT-S70"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C80",
+          "PORTE_SUR",
+          "PT-T004"
+        ],
+        "source_ids": [
+          "PT-S75"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C80",
+          "PORTE_SUR",
+          "PT-T028"
+        ],
+        "source_ids": [
+          "PT-S75"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C82",
+          "PORTE_SUR",
+          "PT-T013"
+        ],
+        "source_ids": [
+          "PT-S16"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C82",
+          "PORTE_SUR",
+          "PT-T029"
+        ],
+        "source_ids": [
+          "PT-S16"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C83",
+          "PORTE_SUR",
+          "PT-T013"
+        ],
+        "source_ids": [
+          "PT-S77"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C83",
+          "PORTE_SUR",
+          "PT-T029"
+        ],
+        "source_ids": [
+          "PT-S77"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C87",
+          "PORTE_SUR",
+          "PT-T004"
+        ],
+        "source_ids": [
+          "PT-S80"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C87",
+          "PORTE_SUR",
+          "PT-T030"
+        ],
+        "source_ids": [
+          "PT-S80"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C88",
+          "PORTE_SUR",
+          "PT-T030"
+        ],
+        "source_ids": [
+          "PT-S81"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C88",
+          "PORTE_SUR",
+          "PT-T031"
+        ],
+        "source_ids": [
+          "PT-S81"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C89",
+          "PORTE_SUR",
+          "PT-T030"
+        ],
+        "source_ids": [
+          "PT-S82"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C89",
+          "PORTE_SUR",
+          "PT-T031"
+        ],
+        "source_ids": [
+          "PT-S82"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C90",
+          "PORTE_SUR",
+          "PT-T015"
+        ],
+        "source_ids": [
+          "PT-S82"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C90",
+          "PORTE_SUR",
+          "PT-T030"
+        ],
+        "source_ids": [
+          "PT-S82"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C92",
+          "PORTE_SUR",
+          "PT-T004"
+        ],
+        "source_ids": [
+          "PT-S83"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C92",
+          "PORTE_SUR",
+          "PT-T032"
+        ],
+        "source_ids": [
+          "PT-S83"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C93",
+          "PORTE_SUR",
+          "PT-T032"
+        ],
+        "source_ids": [
+          "PT-S84"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C93",
+          "PORTE_SUR",
+          "PT-T033"
+        ],
+        "source_ids": [
+          "PT-S84"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C94",
+          "PORTE_SUR",
+          "PT-R07-N1"
+        ],
+        "source_ids": [
+          "PT-S85"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C94",
+          "PORTE_SUR",
+          "PT-T034"
+        ],
+        "source_ids": [
+          "PT-S85"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C95",
+          "PORTE_SUR",
+          "PT-R07-N1"
+        ],
+        "source_ids": [
+          "PT-S85"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C95",
+          "PORTE_SUR",
+          "PT-T034"
+        ],
+        "source_ids": [
+          "PT-S85"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C96",
+          "PORTE_SUR",
+          "PT-R07-N1"
+        ],
+        "source_ids": [
+          "PT-S86"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C96",
+          "PORTE_SUR",
+          "PT-T035"
+        ],
+        "source_ids": [
+          "PT-S86"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C98",
+          "PORTE_SUR",
+          "PT-R07-N1"
+        ],
+        "source_ids": [
+          "PT-S89"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C98",
+          "PORTE_SUR",
+          "PT-T034"
+        ],
+        "source_ids": [
+          "PT-S89"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C99",
+          "PORTE_SUR",
+          "PT-T032"
+        ],
+        "source_ids": [
+          "PT-S90"
+        ]
+      },
+      {
+        "edge": [
+          "PT-C99",
+          "PORTE_SUR",
+          "PT-T033"
+        ],
+        "source_ids": [
+          "PT-S90"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R05-N1",
+          "PARTAGE_REGISTRE_AVEC",
+          "PT-R05-N2"
+        ],
+        "source_ids": [
+          "PT-S25"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R05-N13",
+          "PUBLIE",
+          "PT-R05-N14"
+        ],
+        "source_ids": [
+          "PT-S30"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R05-N15",
+          "PEINT",
+          "PT-R05-N16"
+        ],
+        "source_ids": [
+          "PT-S31"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R05-N17",
+          "SIGNALENT_ATTRIBUTION_INCERTAINE",
+          "PT-R05-N18"
+        ],
+        "source_ids": [
+          "PT-S32"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R05-N3",
+          "DOIT",
+          "PT-R05-N4"
+        ],
+        "source_ids": [
+          "PT-S25"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R05-N5",
+          "SOUSCRIT",
+          "PT-R05-N6"
+        ],
+        "source_ids": [
+          "PT-S25"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R05-N7",
+          "PRENNENT_A_FERME",
+          "PT-R05-N8"
+        ],
+        "source_ids": [
+          "PT-S28"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R05-N9",
+          "ACHETE_PAR_INTERMEDIAIRE",
+          "PT-R05-N11"
+        ],
+        "source_ids": [
+          "PT-S26"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R05-N9",
+          "ADMINISTRE",
+          "PT-R05-N10"
+        ],
+        "source_ids": [
+          "PT-S26",
+          "PT-S27"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R05-N9",
+          "PARTICIPE_A",
+          "PT-R05-N12"
+        ],
+        "source_ids": [
+          "PT-S29"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R06-N1",
+          "BANNIT",
+          "PT-R06-N2"
+        ],
+        "source_ids": [
+          "PT-S33"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R06-N10",
+          "DISPOSE_D_UNE_SYNAGOGUE_A",
+          "PT-R06-N8"
+        ],
+        "source_ids": [
+          "PT-S39"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R06-N3",
+          "UTILISENT_COMME_RELAIS",
+          "PT-R06-N4"
+        ],
+        "source_ids": [
+          "PT-S34"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R06-N4",
+          "APPLIQUE_UN_DELAI_DE_CONVERSION_OU_DEPART",
+          "PT-R06-N6"
+        ],
+        "source_ids": [
+          "PT-S36"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R06-N5",
+          "TROUVENT_UNE_TOLERANCE_LIMITEE",
+          "PT-R06-N4"
+        ],
+        "source_ids": [
+          "PT-S35"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R06-N7",
+          "SE_REFUGIENT_A",
+          "PT-R06-N8"
+        ],
+        "source_ids": [
+          "PT-S37"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R06-N9",
+          "MEURT_A",
+          "PT-R06-N4"
+        ],
+        "source_ids": [
+          "PT-S38"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R07-N0",
+          "IMPORTE_DE",
+          "PT-R07-N1"
+        ],
+        "source_ids": [
+          "PT-S40"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R07-N2",
+          "CHANGE_DE_FOURNISSEURS",
+          "PT-R07-N3"
+        ],
+        "source_ids": [
+          "PT-S41"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R07-N4",
+          "PLAFONNE_RELATIVEMENT",
+          "PT-R07-N5"
+        ],
+        "source_ids": [
+          "PT-S42"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R07-N6",
+          "ILLUSTRE_PAR",
+          "PT-R07-N7"
+        ],
+        "source_ids": [
+          "PT-S43"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R08-N0",
+          "CONCENTRE_REEXPORTATIONS_A",
+          "PT-R08-N1"
+        ],
+        "source_ids": [
+          "PT-S44"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R08-N1",
+          "MEME_ENTITE",
+          "PT-R06-N4"
+        ],
+        "source_ids": [
+          "PT-S44"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R08-N10",
+          "OUVRE_AUX_PUISSANCES_AMIES",
+          "PT-R08-N11"
+        ],
+        "source_ids": [
+          "PT-S49"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R08-N11",
+          "MEME_ENTITE",
+          "PT-R08-N8"
+        ],
+        "source_ids": [
+          "PT-S49"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R08-N12",
+          "MEME_ENTITE",
+          "PT-R07-N1"
+        ],
+        "source_ids": [
+          "PT-S50"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R08-N12",
+          "SUBIT_CONTRACTION",
+          "PT-R08-N13"
+        ],
+        "source_ids": [
+          "PT-S50"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R08-N14",
+          "PROPOSE",
+          "PT-R08-N15"
+        ],
+        "source_ids": [
+          "PT-S51"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R08-N16",
+          "ESTIME",
+          "PT-R08-N17"
+        ],
+        "source_ids": [
+          "PT-S52"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R08-N18",
+          "OCCUPE_EN_PARTIE",
+          "PT-R08-N19"
+        ],
+        "source_ids": [
+          "PT-S53"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R08-N2",
+          "FOURNIT",
+          "PT-R08-N3"
+        ],
+        "source_ids": [
+          "PT-S45"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R08-N3",
+          "MEME_ENTITE",
+          "PT-R07-N1"
+        ],
+        "source_ids": [
+          "PT-S45"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R08-N4",
+          "EXPOSEE_A",
+          "PT-R08-N5"
+        ],
+        "source_ids": [
+          "PT-S46"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R08-N6",
+          "TRANSMETTENT_LA_CULTURE_DE_LA_CANNE_A",
+          "PT-R08-N7"
+        ],
+        "source_ids": [
+          "PT-S47"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R08-N8",
+          "ORGANISENT_DES_TRAVERSEES_VERS",
+          "PT-R08-N9"
+        ],
+        "source_ids": [
+          "PT-S48"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R09-N0",
+          "ADHERE_A",
+          "PT-R09-N24"
+        ],
+        "source_ids": [
+          "PT-S67"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R09-N0",
+          "ADHERE_A",
+          "PT-R09-N29"
+        ],
+        "source_ids": [
+          "PT-S70"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R09-N0",
+          "AUTORISE",
+          "PT-R09-N21"
+        ],
+        "source_ids": [
+          "PT-S65"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R09-N0",
+          "MEME_ENTITE",
+          "PT-R07-N1"
+        ],
+        "source_ids": [
+          "PT-S54"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R09-N0",
+          "PREND",
+          "PT-R09-N1"
+        ],
+        "source_ids": [
+          "PT-S54"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R09-N0",
+          "SIGNE",
+          "PT-R09-N16"
+        ],
+        "source_ids": [
+          "PT-S62"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R09-N10",
+          "COMMERCIALISE",
+          "PT-R09-N11"
+        ],
+        "source_ids": [
+          "PT-S59"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R09-N12",
+          "CONSTRUIT_A",
+          "PT-R09-N13"
+        ],
+        "source_ids": [
+          "PT-S60"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R09-N14",
+          "DEPASSE_EN_TONNAGE",
+          "PT-R09-N15"
+        ],
+        "source_ids": [
+          "PT-S61"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R09-N17",
+          "CONTRARIE",
+          "PT-R09-N18"
+        ],
+        "source_ids": [
+          "PT-S63"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R09-N19",
+          "COMBAT_SUR",
+          "PT-R09-N20"
+        ],
+        "source_ids": [
+          "PT-S64"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R09-N2",
+          "CAPITULE_DEVANT",
+          "PT-R09-N3"
+        ],
+        "source_ids": [
+          "PT-S55"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R09-N22",
+          "PRECEDE",
+          "PT-R09-N23"
+        ],
+        "source_ids": [
+          "PT-S66"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R09-N25",
+          "CONCERNENT",
+          "PT-R09-N26"
+        ],
+        "source_ids": [
+          "PT-S68"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R09-N27",
+          "RENVERSE",
+          "PT-R09-N28"
+        ],
+        "source_ids": [
+          "PT-S69"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R09-N4",
+          "PART_VERS",
+          "PT-R09-N5"
+        ],
+        "source_ids": [
+          "PT-S56"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R09-N5",
+          "MEME_ENTITE",
+          "PT-R08-N7"
+        ],
+        "source_ids": [
+          "PT-S56"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R09-N6",
+          "AFFECTENT",
+          "PT-R09-N7"
+        ],
+        "source_ids": [
+          "PT-S57"
+        ]
+      },
+      {
+        "edge": [
+          "PT-R09-N8",
+          "CONCLUENT",
+          "PT-R09-N9"
+        ],
+        "source_ids": [
+          "PT-S58"
+        ]
+      },
+      {
+        "edge": [
+          "PT-S01",
+          "DOCUMENTS",
+          "PT-C01"
+        ],
+        "source_ids": [
+          "PT-S01"
+        ]
+      },
+      {
+        "edge": [
+          "PT-S02",
+          "DOCUMENTS",
+          "PT-C02"
+        ],
+        "source_ids": [
+          "PT-S02"
+        ]
+      },
+      {
+        "edge": [
+          "PT-S03",
+          "DOCUMENTS",
+          "PT-C03"
+        ],
+        "source_ids": [
+          "PT-S03"
+        ]
+      },
+      {
+        "edge": [
+          "PT-S04",
+          "DOCUMENTS",
+          "PT-C04"
+        ],
+        "source_ids": [
+          "PT-S04"
+        ]
+      },
+      {
+        "edge": [
+          "PT-S05",
+          "DOCUMENTS",
+          "PT-C05"
+        ],
+        "source_ids": [
+          "PT-S05"
+        ]
+      },
+      {
+        "edge": [
+          "PT-S06",
+          "DOCUMENTS",
+          "PT-C06"
+        ],
+        "source_ids": [
+          "PT-S06"
+        ]
+      },
+      {
+        "edge": [
+          "PT-S07",
+          "DOCUMENTS",
+          "PT-C07"
+        ],
+        "source_ids": [
+          "PT-S07"
+        ]
+      },
+      {
+        "edge": [
+          "PT-S08",
+          "DOCUMENTS",
+          "PT-C08"
+        ],
+        "source_ids": [
+          "PT-S08"
+        ]
+      },
+      {
+        "edge": [
+          "PT-S09",
+          "DOCUMENTS",
+          "PT-C09"
+        ],
+        "source_ids": [
+          "PT-S09"
+        ]
+      },
+      {
+        "edge": [
+          "PT-S10",
+          "DOCUMENTS",
+          "PT-C10"
+        ],
+        "source_ids": [
+          "PT-S10"
+        ]
+      },
+      {
+        "edge": [
+          "PT-S11",
+          "DOCUMENTS",
+          "PT-C11"
+        ],
+        "source_ids": [
+          "PT-S11"
+        ]
+      },
+      {
+        "edge": [
+          "PT-S12",
+          "DOCUMENTS",
+          "PT-C12"
+        ],
+        "source_ids": [
+          "PT-S12"
+        ]
+      },
+      {
+        "edge": [
+          "PT-S13",
+          "DOCUMENTS",
+          "PT-C13"
+        ],
+        "source_ids": [
+          "PT-S13"
+        ]
+      },
+      {
+        "edge": [
+          "PT-S14",
+          "DOCUMENTS",
+          "PT-C14"
+        ],
+        "source_ids": [
+          "PT-S14"
+        ]
+      },
+      {
+        "edge": [
+          "PT-S15",
+          "DOCUMENTS",
+          "PT-C15"
+        ],
+        "source_ids": [
+          "PT-S15"
+        ]
+      },
+      {
+        "edge": [
+          "PT-S16",
+          "DOCUMENTS",
+          "PT-C16"
+        ],
+        "source_ids": [
+          "PT-S16"
+        ]
+      },
+      {
+        "edge": [
+          "PT-S17",
+          "DOCUMENTS",
+          "PT-C17"
+        ],
+        "source_ids": [
+          "PT-S17"
+        ]
+      },
+      {
+        "edge": [
+          "PT-S18",
+          "DOCUMENTS",
+          "PT-C18"
+        ],
+        "source_ids": [
+          "PT-S18"
+        ]
+      },
+      {
+        "edge": [
+          "PT-S19",
+          "DOCUMENTS",
+          "PT-C19"
+        ],
+        "source_ids": [
+          "PT-S19"
+        ]
+      },
+      {
+        "edge": [
+          "PT-S20",
+          "DOCUMENTS",
+          "PT-C20"
+        ],
+        "source_ids": [
+          "PT-S20"
+        ]
+      },
+      {
+        "edge": [
+          "PT-S21",
+          "DOCUMENTS",
+          "PT-C21"
+        ],
+        "source_ids": [
+          "PT-S21"
+        ]
+      },
+      {
+        "edge": [
+          "PT-S22",
+          "DOCUMENTS",
+          "PT-C22"
+        ],
+        "source_ids": [
+          "PT-S22"
+        ]
+      },
+      {
+        "edge": [
+          "PT-S23",
+          "DOCUMENTS",
+          "PT-C23"
+        ],
+        "source_ids": [
+          "PT-S23"
+        ]
+      },
+      {
+        "edge": [
+          "PT-S24",
+          "DOCUMENTS",
+          "PT-C24"
+        ],
+        "source_ids": [
+          "PT-S24"
+        ]
+      }
+    ],
+    "unread_sources": [
+      "PT-S01",
+      "PT-S02",
+      "PT-S03",
+      "PT-S04",
+      "PT-S05",
+      "PT-S06",
+      "PT-S07",
+      "PT-S08",
+      "PT-S09",
+      "PT-S10",
+      "PT-S100",
+      "PT-S101",
+      "PT-S102",
+      "PT-S103",
+      "PT-S104",
+      "PT-S105",
+      "PT-S106",
+      "PT-S107",
+      "PT-S108",
+      "PT-S109",
+      "PT-S11",
+      "PT-S110",
+      "PT-S111",
+      "PT-S112",
+      "PT-S113",
+      "PT-S114",
+      "PT-S115",
+      "PT-S116",
+      "PT-S117",
+      "PT-S118",
+      "PT-S12",
+      "PT-S120",
+      "PT-S121",
+      "PT-S122",
+      "PT-S123",
+      "PT-S124",
+      "PT-S125",
+      "PT-S126",
+      "PT-S127",
+      "PT-S128",
+      "PT-S129",
+      "PT-S13",
+      "PT-S130",
+      "PT-S131",
+      "PT-S132",
+      "PT-S133",
+      "PT-S14",
+      "PT-S15",
+      "PT-S16",
+      "PT-S17",
+      "PT-S18",
+      "PT-S19",
+      "PT-S20",
+      "PT-S21",
+      "PT-S22",
+      "PT-S23",
+      "PT-S24",
+      "PT-S25",
+      "PT-S26",
+      "PT-S27",
+      "PT-S28",
+      "PT-S29",
+      "PT-S30",
+      "PT-S31",
+      "PT-S32",
+      "PT-S33",
+      "PT-S34",
+      "PT-S35",
+      "PT-S36",
+      "PT-S37",
+      "PT-S38",
+      "PT-S39",
+      "PT-S40",
+      "PT-S41",
+      "PT-S42",
+      "PT-S43",
+      "PT-S44",
+      "PT-S45",
+      "PT-S46",
+      "PT-S47",
+      "PT-S48",
+      "PT-S49",
+      "PT-S50",
+      "PT-S51",
+      "PT-S52",
+      "PT-S53",
+      "PT-S54",
+      "PT-S55",
+      "PT-S56",
+      "PT-S57",
+      "PT-S58",
+      "PT-S59",
+      "PT-S60",
+      "PT-S61",
+      "PT-S62",
+      "PT-S63",
+      "PT-S64",
+      "PT-S65",
+      "PT-S66",
+      "PT-S67",
+      "PT-S68",
+      "PT-S69",
+      "PT-S70",
+      "PT-S75",
+      "PT-S77",
+      "PT-S80",
+      "PT-S81",
+      "PT-S82",
+      "PT-S83",
+      "PT-S84",
+      "PT-S85",
+      "PT-S86",
+      "PT-S87",
+      "PT-S89",
+      "PT-S90",
+      "PT-S91",
+      "PT-S92",
+      "PT-S93",
+      "PT-S94",
+      "PT-S96",
+      "PT-S97",
+      "PT-S98",
+      "PT-S99"
+    ],
+    "unreciprocated": {}
+  },
+  "focus": {
+    "claims": [
+      "PT-C01",
+      "PT-C02",
+      "PT-C03",
+      "PT-C04",
+      "PT-C05",
+      "PT-C06",
+      "PT-C07",
+      "PT-C08",
+      "PT-C09",
+      "PT-C10",
+      "PT-C100",
+      "PT-C101",
+      "PT-C102",
+      "PT-C103",
+      "PT-C104",
+      "PT-C105",
+      "PT-C106",
+      "PT-C107",
+      "PT-C108",
+      "PT-C109",
+      "PT-C11",
+      "PT-C110",
+      "PT-C111",
+      "PT-C112",
+      "PT-C113",
+      "PT-C114",
+      "PT-C115",
+      "PT-C116",
+      "PT-C117",
+      "PT-C118",
+      "PT-C119",
+      "PT-C12",
+      "PT-C120",
+      "PT-C121",
+      "PT-C122",
+      "PT-C123",
+      "PT-C124",
+      "PT-C125",
+      "PT-C126",
+      "PT-C127",
+      "PT-C128",
+      "PT-C129",
+      "PT-C13",
+      "PT-C130",
+      "PT-C131",
+      "PT-C132",
+      "PT-C133",
+      "PT-C134",
+      "PT-C135",
+      "PT-C136",
+      "PT-C137",
+      "PT-C138",
+      "PT-C139",
+      "PT-C14",
+      "PT-C140",
+      "PT-C141",
+      "PT-C142",
+      "PT-C143",
+      "PT-C144",
+      "PT-C145",
+      "PT-C146",
+      "PT-C147",
+      "PT-C148",
+      "PT-C149",
+      "PT-C15",
+      "PT-C150",
+      "PT-C151",
+      "PT-C152",
+      "PT-C153",
+      "PT-C154",
+      "PT-C155",
+      "PT-C156",
+      "PT-C157",
+      "PT-C158",
+      "PT-C159",
+      "PT-C16",
+      "PT-C160",
+      "PT-C161",
+      "PT-C162",
+      "PT-C163",
+      "PT-C164",
+      "PT-C165",
+      "PT-C17",
+      "PT-C18",
+      "PT-C19",
+      "PT-C20",
+      "PT-C21",
+      "PT-C22",
+      "PT-C23",
+      "PT-C24",
+      "PT-C25",
+      "PT-C26",
+      "PT-C27",
+      "PT-C28",
+      "PT-C29",
+      "PT-C30",
+      "PT-C31",
+      "PT-C32",
+      "PT-C33",
+      "PT-C34",
+      "PT-C35",
+      "PT-C36",
+      "PT-C37",
+      "PT-C38",
+      "PT-C39",
+      "PT-C40",
+      "PT-C41",
+      "PT-C42",
+      "PT-C43",
+      "PT-C44",
+      "PT-C45",
+      "PT-C46",
+      "PT-C47",
+      "PT-C48",
+      "PT-C49",
+      "PT-C50",
+      "PT-C51",
+      "PT-C52",
+      "PT-C53",
+      "PT-C54",
+      "PT-C55",
+      "PT-C56",
+      "PT-C57",
+      "PT-C58",
+      "PT-C59",
+      "PT-C60",
+      "PT-C61",
+      "PT-C62",
+      "PT-C63",
+      "PT-C64",
+      "PT-C65",
+      "PT-C66",
+      "PT-C67",
+      "PT-C68",
+      "PT-C69",
+      "PT-C70",
+      "PT-C71",
+      "PT-C72",
+      "PT-C73",
+      "PT-C74",
+      "PT-C75",
+      "PT-C76",
+      "PT-C77",
+      "PT-C78",
+      "PT-C79",
+      "PT-C80",
+      "PT-C81",
+      "PT-C82",
+      "PT-C83",
+      "PT-C84",
+      "PT-C85",
+      "PT-C86",
+      "PT-C87",
+      "PT-C88",
+      "PT-C89",
+      "PT-C90",
+      "PT-C91",
+      "PT-C92",
+      "PT-C93",
+      "PT-C94",
+      "PT-C95",
+      "PT-C96",
+      "PT-C97",
+      "PT-C98",
+      "PT-C99"
+    ],
+    "nodes": [
+      "PT-R05-N1",
+      "PT-R05-N10",
+      "PT-R05-N11",
+      "PT-R05-N12",
+      "PT-R05-N13",
+      "PT-R05-N14",
+      "PT-R05-N15",
+      "PT-R05-N16",
+      "PT-R05-N17",
+      "PT-R05-N18",
+      "PT-R05-N2",
+      "PT-R05-N3",
+      "PT-R05-N4",
+      "PT-R05-N5",
+      "PT-R05-N6",
+      "PT-R05-N7",
+      "PT-R05-N8",
+      "PT-R05-N9",
+      "PT-R06-N1",
+      "PT-R06-N10",
+      "PT-R06-N2",
+      "PT-R06-N3",
+      "PT-R06-N4",
+      "PT-R06-N5",
+      "PT-R06-N6",
+      "PT-R06-N7",
+      "PT-R06-N8",
+      "PT-R06-N9",
+      "PT-R07-N0",
+      "PT-R07-N1",
+      "PT-R07-N2",
+      "PT-R07-N3",
+      "PT-R07-N4",
+      "PT-R07-N5",
+      "PT-R07-N6",
+      "PT-R07-N7",
+      "PT-R08-N0",
+      "PT-R08-N1",
+      "PT-R08-N10",
+      "PT-R08-N11",
+      "PT-R08-N12",
+      "PT-R08-N13",
+      "PT-R08-N14",
+      "PT-R08-N15",
+      "PT-R08-N16",
+      "PT-R08-N17",
+      "PT-R08-N18",
+      "PT-R08-N19",
+      "PT-R08-N2",
+      "PT-R08-N3",
+      "PT-R08-N4",
+      "PT-R08-N5",
+      "PT-R08-N6",
+      "PT-R08-N7",
+      "PT-R08-N8",
+      "PT-R08-N9",
+      "PT-R09-N0",
+      "PT-R09-N1",
+      "PT-R09-N10",
+      "PT-R09-N11",
+      "PT-R09-N12",
+      "PT-R09-N13",
+      "PT-R09-N14",
+      "PT-R09-N15",
+      "PT-R09-N16",
+      "PT-R09-N17",
+      "PT-R09-N18",
+      "PT-R09-N19",
+      "PT-R09-N2",
+      "PT-R09-N20",
+      "PT-R09-N21",
+      "PT-R09-N22",
+      "PT-R09-N23",
+      "PT-R09-N24",
+      "PT-R09-N25",
+      "PT-R09-N26",
+      "PT-R09-N27",
+      "PT-R09-N28",
+      "PT-R09-N29",
+      "PT-R09-N3",
+      "PT-R09-N4",
+      "PT-R09-N5",
+      "PT-R09-N6",
+      "PT-R09-N7",
+      "PT-R09-N8",
+      "PT-R09-N9",
+      "PT-S01",
+      "PT-S02",
+      "PT-S03",
+      "PT-S04",
+      "PT-S05",
+      "PT-S06",
+      "PT-S07",
+      "PT-S08",
+      "PT-S09",
+      "PT-S10",
+      "PT-S11",
+      "PT-S12",
+      "PT-S13",
+      "PT-S14",
+      "PT-S15",
+      "PT-S16",
+      "PT-S17",
+      "PT-S18",
+      "PT-S19",
+      "PT-S20",
+      "PT-S21",
+      "PT-S22",
+      "PT-S23",
+      "PT-S24",
+      "PT-T001",
+      "PT-T002",
+      "PT-T003",
+      "PT-T004",
+      "PT-T005",
+      "PT-T006",
+      "PT-T007",
+      "PT-T008",
+      "PT-T009",
+      "PT-T010",
+      "PT-T011",
+      "PT-T012",
+      "PT-T013",
+      "PT-T014",
+      "PT-T015",
+      "PT-T016",
+      "PT-T017",
+      "PT-T018",
+      "PT-T019",
+      "PT-T020",
+      "PT-T021",
+      "PT-T022",
+      "PT-T023",
+      "PT-T024",
+      "PT-T025",
+      "PT-T026",
+      "PT-T027",
+      "PT-T028",
+      "PT-T029",
+      "PT-T030",
+      "PT-T031",
+      "PT-T032",
+      "PT-T033",
+      "PT-T034",
+      "PT-T035",
+      "PT-T036",
+      "PT-T037",
+      "PT-T038",
+      "PT-T039",
+      "PT-T040",
+      "PT-T041",
+      "PT-T042",
+      "PT-T043",
+      "PT-T044",
+      "PT-T045",
+      "PT-T046",
+      "PT-T047"
+    ]
+  },
+  "historical_review": "not_run",
+  "inputs": {
+    "01_arcs/ARC-01/claims/PT-C01.json": "fa46f77fa0444d8565e27ae6078c7251c22b38ae969aa100b65ab1146d0f1c78",
+    "01_arcs/ARC-01/claims/PT-C02.json": "19cee74cb0065803052b0a9bdd176e9f05b619292d0292057c96115a8c49450b",
+    "01_arcs/ARC-01/claims/PT-C102.json": "a2647c793735cc2736a37d0f004656a5c651b40cb32fe1214d45a024cfae2fc0",
+    "01_arcs/ARC-01/claims/PT-C103.json": "8a68a09471cbc350fb1e9e90846c14317b34754c5dbcb237f309144e10374e09",
+    "01_arcs/ARC-01/claims/PT-C105.json": "1f3d430e5e5d10b859a36fafa74d2fca7eae15d3e93b9f9ed433c346f92e5a61",
+    "01_arcs/ARC-01/claims/PT-C106.json": "ef7cd32e4defed4ec21413ed189514c9200faaa996059edc2452f4b4f57baa68",
+    "01_arcs/ARC-01/claims/PT-C109.json": "441bf71f07a1d267e331cf65c78b64baeba5b5053013bd52207570e6a219f665",
+    "01_arcs/ARC-01/claims/PT-C110.json": "75977311e3cc1a7b5dc88f314e1272babee472fd9defaa46886c4acc06e4c724",
+    "01_arcs/ARC-01/claims/PT-C112.json": "60ea8ef557e28478f14786807e560a91d6646f97375791fd0923349ea3cb57c4",
+    "01_arcs/ARC-01/claims/PT-C113.json": "2530db175a3af3fb3f829b6a5a5bfc9f8d1a1fe211bad17b6edc85d79f621352",
+    "01_arcs/ARC-01/claims/PT-C115.json": "5f8fe8920aec3871ab4676fa82ae218aa9ea9c915ab3c47af5d35554b17a1c48",
+    "01_arcs/ARC-01/claims/PT-C116.json": "875fda401fe65b52363c93a255280a48998b35369b0e59a6e70f2cd60af80be9",
+    "01_arcs/ARC-01/claims/PT-C117.json": "5ac7f158c19d270487f76972fd63a3ca440cc34bc26c6848cc7f3a467395db59",
+    "01_arcs/ARC-01/claims/PT-C133.json": "1ba43adfeaadba0266570dcb448a2ca1ff4b137d8c14fc5276758c7f797d913f",
+    "01_arcs/ARC-01/claims/PT-C134.json": "d018a9305ddbc77523bb1301ba13544854fc4e1b0a28199452edb25f2058ce50",
+    "01_arcs/ARC-01/claims/PT-C139.json": "26fce5b3ea1ec73f2ae5ea8043429ca8a15e882506850ce04b2e284accf69f84",
+    "01_arcs/ARC-01/claims/PT-C145.json": "c48e00878db795ddb524f6e798c1623779ada9ca739b0183d5e754e77101c828",
+    "01_arcs/ARC-01/claims/PT-C163.json": "d02301754e8155d61ef49fd302445e7f7beec807b9a8574480bdd695061f1cde",
+    "01_arcs/ARC-01/claims/PT-C23.json": "03a623a508f558152096f34896c0c8cc6366470c54415189fdd09f4167de97c1",
+    "01_arcs/ARC-01/claims/PT-C56.json": "d5a080197c14e0aa68c39f4d68033f723b6e8f33bb8869b82a29603ae9747cd7",
+    "01_arcs/ARC-01/claims/PT-C73.json": "020c8238e9622246ea66232cb689205b317e15cd9a2e56856322c627e333c734",
+    "01_arcs/ARC-01/claims/PT-C77.json": "70b4a74e3a0a455a8989425b5dc1ed0d1930cdd005d9c662db0815ff7d2e0066",
+    "01_arcs/ARC-01/claims/PT-C80.json": "a3192b4cd9ee2c8cbc50e08f37a1a18b6bc75aca86fbe8eb081681dddc59cdbc",
+    "01_arcs/ARC-01/claims/PT-C84.json": "95e8becac167ac439122122bc2fae8cf09d167bc7f21b9e0c2c8383d01d621bc",
+    "01_arcs/ARC-01/claims/PT-C85.json": "1c11ec78be2e80c574051a519b6a122458a598a55d599c6b76869f869deba9bb",
+    "01_arcs/ARC-01/claims/PT-C94.json": "640d05432dd5a8d3396960aae363f19891dac52dc9f98d195c65908595476f31",
+    "01_arcs/ARC-01/claims/PT-C95.json": "6e3e95d46b48b225768a0233803267a980234c659e62f486f0aaa88d95f4e271",
+    "01_arcs/ARC-01/claims/PT-C96.json": "566c98e2297c3cc9bb16f0bb6e4759e343e2087395593a15c026877c3b2aad81",
+    "01_arcs/ARC-01/claims/PT-C97.json": "40dfb0d7cc393a126b25af774a2e51e1268ca512e101611db2af194ca9f91c79",
+    "01_arcs/ARC-01/claims/PT-C98.json": "531abf843a4c8462fdac6fcb608047f00d24911784c0e19f39b8faba04fc1f9e",
+    "01_arcs/ARC-02/claims/PT-C07.json": "d41cbf982cf7438d94bdfe7d403f79697703a9eb889b0449644b8ec0b05124df",
+    "01_arcs/ARC-02/claims/PT-C09.json": "5964f1f6fb1b4c0dc8a7886b87b21a8efa0e286fec8f8de5592e28ba20e21ca0",
+    "01_arcs/ARC-02/claims/PT-C10.json": "cc268c165bb83a67618ac8f4ff610be6f4c574ad6eac2332bf0897d9de7b068d",
+    "01_arcs/ARC-02/claims/PT-C107.json": "9115df1dde6abbd10787d7f85b52e1d84ffd71194cc9cc3eb56b53a7916c558b",
+    "01_arcs/ARC-02/claims/PT-C111.json": "fd5887ffcb79f868624bc9f0857a2af9f9dbffea17d89113ca363ea198ad504f",
+    "01_arcs/ARC-02/claims/PT-C114.json": "62223f2d88e61a19b067fdb6515227dac45c2c25edda1a4f9bbd3c38baa6d618",
+    "01_arcs/ARC-02/claims/PT-C118.json": "70a98409c4f5dce9bf94e552ec653e936b041bf38b7f2e3e2cfbbab1f79abd3e",
+    "01_arcs/ARC-02/claims/PT-C119.json": "f2914d85f790e4f5162311618617e1fa8d8d526eb224a9e015c27bf052c7e1c8",
+    "01_arcs/ARC-02/claims/PT-C120.json": "008c1faeabca81140c3bda40ccc85086f87c3a714284322c68e9b67a10969bfa",
+    "01_arcs/ARC-02/claims/PT-C135.json": "00058a50960620f77e1a16a807a37fa3a140b1b7c5bf6649755cb6551ab1a3cb",
+    "01_arcs/ARC-02/claims/PT-C15.json": "db3963844e56521816d1a6f288fce8d363b151df9053897372ffcd25e73d51fa",
+    "01_arcs/ARC-02/claims/PT-C24.json": "18e6b00ea9c25227f018aa56bc52c414cc65bb207a57f5f3a30b94086f922374",
+    "01_arcs/ARC-02/claims/PT-C25.json": "c3370b1690c68df050a20520322d91cfde3cb5f0f23d2a857f28edf968ff9ed9",
+    "01_arcs/ARC-02/claims/PT-C26.json": "671d65ade8d3acf3cb72c53f6141d19c54966f77f8ddb4d213d614119fdb229d",
+    "01_arcs/ARC-02/claims/PT-C27.json": "9d2bc2a85457cc7872d618f98dadbdc027c4cbf3444fe91f52acef37d82969cb",
+    "01_arcs/ARC-02/claims/PT-C32.json": "ace39ec2370b58ab4a594006c2ae2f296cedf4ad7781b874de3d27b9d87009a5",
+    "01_arcs/ARC-02/claims/PT-C33.json": "5b6967ea0df82815fa9545aa24c82ea1b039b7e1858d75cf41dcae8bc4f1e275",
+    "01_arcs/ARC-02/claims/PT-C34.json": "91f6fe095870dfe80c25c11058429eac58c56cb8b60e096438eef21bf130a865",
+    "01_arcs/ARC-02/claims/PT-C35.json": "44ea01422d0d83935bf83057ffb05aaecb97f7afdddd721d85914a3339944e60",
+    "01_arcs/ARC-02/claims/PT-C36.json": "d77ae7a764292744ab3bb247685252b0d6e2b8208cf412a894ba58b3abf5d7ff",
+    "01_arcs/ARC-02/claims/PT-C37.json": "8816d9c5f42fab250edf2cdb75d8a72581b04c7bb789f8a1e02b799468852e0f",
+    "01_arcs/ARC-02/claims/PT-C38.json": "aff34a73d9c3df1619b72607ba67fc0afc2042617733cfcbc74a44d1307e3d9b",
+    "01_arcs/ARC-02/claims/PT-C39.json": "71ed794acd74ef3ae893a516de4798ae5beeef4f97962bca8504c04d88c1a22c",
+    "01_arcs/ARC-02/claims/PT-C42.json": "a5ae19ab4a63659e51b5252edb4331ca2e16d0921477bc43164fe28842401aac",
+    "01_arcs/ARC-02/claims/PT-C46.json": "b04f800bd58787a7fb4bc0dcb0d996b898166dd3a409f0099e2ff1372eab9df4",
+    "01_arcs/ARC-02/claims/PT-C47.json": "48946a9ff7d874945e4dc9f1e63e4e08fcea4dbd94f2d10575f6a3137114cb78",
+    "01_arcs/ARC-02/claims/PT-C49.json": "2327072e5123ecf2807a7bef5d0110e8ff629dea0a6548084360d674a99bd2c2",
+    "01_arcs/ARC-02/claims/PT-C78.json": "246d3407a7ea80c9d1b9e497fb35d98c54793fa06493c374a23a977a2bd31c1e",
+    "01_arcs/ARC-02/claims/PT-C81.json": "30afe481401eedc87f69779adac2f7401eb170ee82ef3d1b8f775d6ff181454c",
+    "01_arcs/ARC-02/claims/PT-C86.json": "4d2a02246bf70fdc720f021efede6c06f5eb5af694fdde15a3bb4642debc189c",
+    "01_arcs/ARC-02/claims/PT-C88.json": "b1e18f7102877fc39da852556d3136b41fee7f1dcf4bb0c337b4197500f953fa",
+    "01_arcs/ARC-02/claims/PT-C90.json": "b5585dbbc843b57ddcfad2da2f3aacd653fc007cb14a2db7f694d2ec272a6f09",
+    "01_arcs/ARC-02/claims/PT-C91.json": "affc1673a6c30d7453719a065eadd86e2f5c757bc0293d7c626b21d537ebd7c5",
+    "01_arcs/ARC-02/claims/PT-C93.json": "d901a415f44e78c690bf0b09646e47f9098ca195a2801bc2f7131e9b113545d6",
+    "01_arcs/ARC-03/claims/PT-C03.json": "d7ad123d5086a791cd77d9254d27e8c16cfc9836c87dfabd751aad91c70ecef1",
+    "01_arcs/ARC-03/claims/PT-C04.json": "e68ed2229a053ae2ab90389a5c39bb5785bbe793f888566a11d55a4896ed3791",
+    "01_arcs/ARC-03/claims/PT-C05.json": "c23cab1a394aa9047e32fd3db1946a4c52577c0dcc520ec97886050ea76fa022",
+    "01_arcs/ARC-03/claims/PT-C100.json": "07b51e4b664d3eedd89077f8966301cdbad6243b15943a44dc8dade71c41f17b",
+    "01_arcs/ARC-03/claims/PT-C101.json": "8bf8c0d60a3750856fdfbaefe67f8d93a6bc61b34c9ed3d74519c11c68da6100",
+    "01_arcs/ARC-03/claims/PT-C108.json": "1b1643cddf73e4bfd0aee1c6c0295733c80df14beeae679f9ffd26e58e17648d",
+    "01_arcs/ARC-03/claims/PT-C121.json": "1247cbee532849c2a6e6f301f4babebd5535e2c2117d1a9fc63c397d6432cf86",
+    "01_arcs/ARC-03/claims/PT-C122.json": "3020975881060f0092d6dc314e7c6d2245961ac0cdb21de78b6230821ae5d7b8",
+    "01_arcs/ARC-03/claims/PT-C123.json": "d33b1c625735ba1c529d53b52ccc14c7942cc9c556e3c03f93e82d1006cd6059",
+    "01_arcs/ARC-03/claims/PT-C125.json": "a337c381f32a9c39719ccf582fc1374c29136e6f292deea0ffbfffbcc164975f",
+    "01_arcs/ARC-03/claims/PT-C126.json": "8b76f9953a3311194e04f73e3495304b1542eb54d7007cde4a66358d70972559",
+    "01_arcs/ARC-03/claims/PT-C127.json": "122b8c79a8ff9fd3b4c8c999577b25fdaa1a087957124f9dc3c423ed67fefefc",
+    "01_arcs/ARC-03/claims/PT-C128.json": "ebb28d35644e745eca00ef0128772d5f7294c61cc339a8c1c61bc4ea80532f7e",
+    "01_arcs/ARC-03/claims/PT-C131.json": "58f154ae11ff97db359c29761f3e943eafe98714bce8e22db21f37b2fd207b4e",
+    "01_arcs/ARC-03/claims/PT-C140.json": "4bede357328cb349aeac4f1869989ec981e6674b380c40986bf87c5c334084d7",
+    "01_arcs/ARC-03/claims/PT-C142.json": "229a850095df7d055883ec3b796ee47c1b21714a159d1e5166b80cfa65273882",
+    "01_arcs/ARC-03/claims/PT-C143.json": "7b049e74e2d47e2aa219b2c356f05ed17ff2155f59befa92acf47cdaa7f83b22",
+    "01_arcs/ARC-03/claims/PT-C146.json": "b235baa106fbaa7905ba844263010bc81dedcd2819db283469c8db20fa3e2d68",
+    "01_arcs/ARC-03/claims/PT-C147.json": "47748d0c33a470f2bf878447ad5a744bd7cda90e96542a2998a19ff9162ab9bd",
+    "01_arcs/ARC-03/claims/PT-C148.json": "7818b70248228e230b2cf1585371eb6d204ccbc78ba5c17f64e633bc2b3d79b6",
+    "01_arcs/ARC-03/claims/PT-C150.json": "88bc77c1f939676da0e44b07df59fc0c2303b6459e7464def1d32f44db5a683b",
+    "01_arcs/ARC-03/claims/PT-C151.json": "49265c70736e454921a5a187df02ae648103c38287382aa472241ac81d510639",
+    "01_arcs/ARC-03/claims/PT-C160.json": "327fdc831a10ed9b7ae64fac28073500e779e330aff636ffded528c581580f2d",
+    "01_arcs/ARC-03/claims/PT-C165.json": "78e201d0a9353c7f4a504ff648b379bcacabd50cffaa2e2b6ad8f83e2a611e93",
+    "01_arcs/ARC-03/claims/PT-C28.json": "23f3d4491d5bddcedf615d0aa47d16dda91e8bc670e59cd536e3eef2aa43db92",
+    "01_arcs/ARC-03/claims/PT-C29.json": "ee79886f9cb9815c2d4d1be74fa167f3fe590221bb29b9db417c88326cc5f916",
+    "01_arcs/ARC-03/claims/PT-C30.json": "e3b18275478c4e178e142c0c987f4006849bfba4babc34c757e778ac4f9f7ebb",
+    "01_arcs/ARC-03/claims/PT-C31.json": "ef6470b07cc6e9b55a004e15a3d05b43b5d3dcbd95984a7ea0e3d415b2db267c",
+    "01_arcs/ARC-03/claims/PT-C40.json": "89d07f99936d7c9ea06fb0618ba4e1e00fa05aa825407438f4a6f84b6127562f",
+    "01_arcs/ARC-03/claims/PT-C41.json": "d49f73bf7a0c0e442daf838d42fe573d9918b826d76f006e4560e600da3cd93c",
+    "01_arcs/ARC-03/claims/PT-C43.json": "a41bac650872af0c23f6b15954a3303c7b499cd0d808100c12ab4121f6c59da0",
+    "01_arcs/ARC-03/claims/PT-C44.json": "7216238acbcfa4e717f0cdac19403a3869862c5ae4e9997ab9d16d616693c54b",
+    "01_arcs/ARC-03/claims/PT-C48.json": "0f1bf29c407c17ef06b1dc8e4d64f35f2104ae374e4d76628942361d6bbabaa0",
+    "01_arcs/ARC-03/claims/PT-C55.json": "30aa9aff7ee511f90efd9d64b3bfcd71bda0ad104996a19dafb7231f53ed6b84",
+    "01_arcs/ARC-03/claims/PT-C57.json": "eba3cf7826fccf00fe5bce8246d209af6ff29cfd626c2d5b617cdbb5c723f6e6",
+    "01_arcs/ARC-03/claims/PT-C74.json": "6c5f0bc2930709f7f7217c39ef91889bb7e9ad2088e738df572101c54bd06ff5",
+    "01_arcs/ARC-03/claims/PT-C75.json": "1e60e44aff9839e6a39c35c7c44e5b8bd05d9bbed9f1588a1e81cbbaad2535f4",
+    "01_arcs/ARC-03/claims/PT-C76.json": "be86e443fcfe770006ab5a0be73efb119cf70c4ba78c752a6e53311fa7c4c564",
+    "01_arcs/ARC-03/claims/PT-C99.json": "7a7e50e359526cb67bb69c475f42166810df9d15709e5c1f4563235ffce41f53",
+    "01_arcs/ARC-04/claims/PT-C06.json": "97e6979a415169abf246b870188ac956aa1304c4e37740d805618ec372c86aa5",
+    "01_arcs/ARC-04/claims/PT-C08.json": "a6fea57dc4ec7933fe3845eed87a4d247867b4de94fb99715c4854c6fe751d46",
+    "01_arcs/ARC-04/claims/PT-C104.json": "52c2a473beb601c197110dbb7ca8446ed4e7ccf6aa5ab702dd329e4e9ef15e76",
+    "01_arcs/ARC-04/claims/PT-C11.json": "1ea12d7e62e486cea58d4bccf16fbb140dff7f2c10e087e38399ee32f0f8365b",
+    "01_arcs/ARC-04/claims/PT-C12.json": "d5b4db371e491dfdd9835e24119e0cc58ed131aca512aa6c2f44578646ac1d0e",
+    "01_arcs/ARC-04/claims/PT-C124.json": "e6279b9e55b851738f1316360255a3b5c7922ff2d73513cd0632af53f22ac34a",
+    "01_arcs/ARC-04/claims/PT-C129.json": "8fcf6ee3b42b72f2052de928f9bf4cfcf48acf2d6aa737602b4bfa0cdd62d8af",
+    "01_arcs/ARC-04/claims/PT-C13.json": "7cc85e58f9e1924097970d20beeef92652266bf927abae194f85b560ba3126e8",
+    "01_arcs/ARC-04/claims/PT-C130.json": "70e083a2d5a730f59b6dfe3f9a0a1238a94a0e1db4032f63521db0ca84db1c43",
+    "01_arcs/ARC-04/claims/PT-C132.json": "0bdf1aadc3ed9e21e58d2cc3e6479a3b1592d71d8fd06b54223828cf8ae38a8a",
+    "01_arcs/ARC-04/claims/PT-C136.json": "d5c79d7b333f1fbe99d41a6b9656c9e74abac444ffa31c7c05d486b7b29a7da8",
+    "01_arcs/ARC-04/claims/PT-C137.json": "3cad42fe0269468f728c0d52c405ac64ca78a67aa06cb21cad6ee7c0efcfc7ee",
+    "01_arcs/ARC-04/claims/PT-C138.json": "ef8da84dc43e581cf6f053a9dbf8a9395062966a0505f917376d815def30a5aa",
+    "01_arcs/ARC-04/claims/PT-C14.json": "93266feb1c3a1f519754ed9244a05128fb59e8e78976e9b45bfb6fcf4ad96274",
+    "01_arcs/ARC-04/claims/PT-C141.json": "a68ac0dedf19a8fe6481726af44bdf49e1a0ee08dcecbf240bade6fb145caf0c",
+    "01_arcs/ARC-04/claims/PT-C144.json": "76c8da3abcf1ac5b7a615c6719de42b1b8575e956881e17192008b96a417d475",
+    "01_arcs/ARC-04/claims/PT-C149.json": "88480f93c2b36038f3f457503182ed48d67cd0ba56cc21a6cd9123f35d729445",
+    "01_arcs/ARC-04/claims/PT-C152.json": "ea432b50be3f52e4d113b67ff522d69713f888658febdc03263cc13cc017d0a5",
+    "01_arcs/ARC-04/claims/PT-C153.json": "c6a4cc119260a2c5efbede9431e2449176ae5dacc00a2200cbc83c71097fb599",
+    "01_arcs/ARC-04/claims/PT-C154.json": "b90255e1e8a0e2361c897d1de8b3b8ad04b63a4395697ee1b78078b7bb3d7be8",
+    "01_arcs/ARC-04/claims/PT-C155.json": "b6f28252668f7302ac24663b6db5f4dd36cde6cf03f5036c3103c2f91afe35b6",
+    "01_arcs/ARC-04/claims/PT-C156.json": "7d5308ae9c50c795b6f95ed96c131e58cb0ce0fc77941f9efb89e5fb01baf1a0",
+    "01_arcs/ARC-04/claims/PT-C157.json": "a49744220f823036badb7fce09349c2df62b189c88136a5614a4bb45f67f4b2e",
+    "01_arcs/ARC-04/claims/PT-C158.json": "246a5220fab3021316c5dfe9fd78dec06ba2f70e6e7b58532f933c3acdb69485",
+    "01_arcs/ARC-04/claims/PT-C159.json": "68e71ace980104c2242a41fb91ed33bfb1e3945aec6b87c1e3a30450e262b102",
+    "01_arcs/ARC-04/claims/PT-C16.json": "7e8eac3146cc8e0894c5ea8a6e261f5e6b7017057ab7453e4674973997f34995",
+    "01_arcs/ARC-04/claims/PT-C161.json": "d9fab0761479cea6e96c11e9e5403ec3a8425eba4f3d6f8f4167f507c4e7120e",
+    "01_arcs/ARC-04/claims/PT-C162.json": "196ab0e30fcdd055abe3068c54461684bf31e71d677789267d40ee5d4b377a7c",
+    "01_arcs/ARC-04/claims/PT-C164.json": "6122d779827562c6baf3d48367318a4ca6611412d369a7174ac287251bc50bfc",
+    "01_arcs/ARC-04/claims/PT-C17.json": "0f009250922c8fa1bd5d86ea218d230850847a1d84a6a24729de5a98de236e1d",
+    "01_arcs/ARC-04/claims/PT-C18.json": "b24324510fafc70317fb80254ed8a889750b4c252f35efc890d2f65311e2a481",
+    "01_arcs/ARC-04/claims/PT-C19.json": "9e0a1b4e5b94ebad83c27dc40e59726771c404eebc73289ad0a47e32eecdd47b",
+    "01_arcs/ARC-04/claims/PT-C20.json": "3ae390f8604d6b847bbccf015c37bc4a0708c02b8d51d4ee584f3658442b7669",
+    "01_arcs/ARC-04/claims/PT-C21.json": "a36e9147b2fb9e8954be88649c0f67ca684c060b8f756dcdd28a77e199415bdb",
+    "01_arcs/ARC-04/claims/PT-C22.json": "fafc839f94e1970d1bbed165d31cdf3434c060832e1c9008aa24288ce7a4a89e",
+    "01_arcs/ARC-04/claims/PT-C45.json": "c2920d7c1d4a4e751e34a511d2982eab650f68d333f1a536003d38966aedba99",
+    "01_arcs/ARC-04/claims/PT-C50.json": "e70b7e3313b82fedbbf4d1f50f0e759ba0b9795d43a85da525693fd378e8c562",
+    "01_arcs/ARC-04/claims/PT-C51.json": "1ee69cb2dc0c26e6684229ba0a16409c7d39c4d711bbecb332c9de206ce6e460",
+    "01_arcs/ARC-04/claims/PT-C52.json": "57e3d3a34e0571e6b1d07ff68e30b90577cffac3dab322ace8f970b5ea242790",
+    "01_arcs/ARC-04/claims/PT-C53.json": "066bc1f191bb7c332fe9836673a8cbc8016f6763450327586af45b383c12ef00",
+    "01_arcs/ARC-04/claims/PT-C54.json": "bba36b0a156bd4aa3873271e9ecbb39126c55f564f2937b8c801ad523be6abaa",
+    "01_arcs/ARC-04/claims/PT-C58.json": "99018a0bc3896d5a063a7c70d8e48eacc8c6364121ee3648f56dbc88667beaab",
+    "01_arcs/ARC-04/claims/PT-C59.json": "5f2d74f97aebbe6101680fc28c1bfb19cb5ff5a7da15dbeaea3640d8dfccc05c",
+    "01_arcs/ARC-04/claims/PT-C60.json": "6498e3c248514a3efbd269b1521eab0d1005f1b1cee37b5a5cf8d4af297dab08",
+    "01_arcs/ARC-04/claims/PT-C61.json": "3faf0a8669a208655dfd3f8b1215ebbc8786dacb3eb8c7f6421958d5153473cb",
+    "01_arcs/ARC-04/claims/PT-C62.json": "c901152f46430d7c86c09d4914d833a763ff2aac1ef7bce86483e9f032bfe250",
+    "01_arcs/ARC-04/claims/PT-C63.json": "a896799e5541087956313f1bd3b0c0c514bdbc7e22e4ce8a650a7656c1095e7d",
+    "01_arcs/ARC-04/claims/PT-C64.json": "fc677c2edd00ec7877d774dfcc2fa0cf156d5f3854522c528de44aa04aa85772",
+    "01_arcs/ARC-04/claims/PT-C65.json": "a4efa6aaecdd24a1817e6db02879655d74a35be8f1f93d04046a23b0e4d1cdf5",
+    "01_arcs/ARC-04/claims/PT-C66.json": "bd92c9dc3f1eb3a4b461c7d27cd95ebe280a44579919de006f4640c053e6557a",
+    "01_arcs/ARC-04/claims/PT-C67.json": "18f1d0ba2ce90c7936da9149fcab5b46e429f70c875dc58a7102e4618ad905af",
+    "01_arcs/ARC-04/claims/PT-C68.json": "af35863f949a86dbc5a58380161627cfa778f7613673a85bf3fc26d3184e5cb0",
+    "01_arcs/ARC-04/claims/PT-C69.json": "9c0bb2d4b4b0df23cab5df776b6fcc64af298d3d3e13eb740ef72cb328250bf2",
+    "01_arcs/ARC-04/claims/PT-C70.json": "5b24eee50381e15b4a20de023662219ec91c9a80f570ecaf01bcf208a2c4d3c6",
+    "01_arcs/ARC-04/claims/PT-C71.json": "bf42bc9fd7513abf899c2b4d4e04ac2f052771fdd19ad4e60c8e2fe2451c46a3",
+    "01_arcs/ARC-04/claims/PT-C72.json": "7dcc7442e8ff8e0b2b37a22025b3be910800b2fadb973999a3286e7763ff82e8",
+    "01_arcs/ARC-04/claims/PT-C79.json": "4ed2b4a653182b349ad3d5ae7fe5813736e6737cde3f0a356baf637ffdc52845",
+    "01_arcs/ARC-04/claims/PT-C82.json": "7464719c79139d600e05002545ce40f7e9b3cf4ea23eab99976ed4356de699b2",
+    "01_arcs/ARC-04/claims/PT-C83.json": "1a2c004a4879e6a1d0b88acfa22b84cc7eed1a306670095b7b2b1db21ab9f83b",
+    "01_arcs/ARC-04/claims/PT-C87.json": "07003172fbaf51f54be17957d17d66696676a460f21f4520921bc324d9cd34c7",
+    "01_arcs/ARC-04/claims/PT-C89.json": "724bd3cede7d135f59389db9766e04d2e06e6bc5d8789767a1bca5d2cdd89557",
+    "01_arcs/ARC-04/claims/PT-C92.json": "7db9903e1567e34e886da366757f533d2d342cd92bd636a39a10282814ae7891",
+    "04_graph/edges.jsonl": "5deaba8b4608893edeeeae27769dc85941b63e75142c3f4da61ae1abc79db627",
+    "04_graph/edges_r05.jsonl": "257ef8d5bc8083328b079e8abd191e5839915a9da5724addb647dab7ff652739",
+    "04_graph/edges_r06.jsonl": "68b9f6a8c66275052a48c6666462405aa6fcbc0653cee7b2df0a801db1d3ba4d",
+    "04_graph/edges_r07.jsonl": "9d6cc3fdbe30bbb3fd59f3c7be0082c4dc967d3271dbe043b9cec51ecc7b2a65",
+    "04_graph/edges_r08.jsonl": "a2d3a0a44402e994776193f0472002e9492992aeb8f5219488ac1e846e1b6530",
+    "04_graph/edges_r09.jsonl": "094ee3e0d9dcc9307655b653d0b62245191421b4d90a10b81468cfb3faaec635",
+    "04_graph/edges_r16.jsonl": "b0c456f62c9b11702b0a7a4c483a0225230292540bc4d31decf85289027755a9",
+    "04_graph/nodes.jsonl": "5ee4b0df6c20eedaf36f23e11a77a5db7ac58dacf93bbcf353279e9863c9aa86",
+    "04_graph/nodes_r05.jsonl": "e311c846306c86ada94e0de2dcdcd109ca872fa958f0fbb93ec82a2c2dc76023",
+    "04_graph/nodes_r06.jsonl": "3b3e1df175acb28a002558fbcb33762c7ef309ce5c26b976fc84e4459ba17083",
+    "04_graph/nodes_r07.jsonl": "11d500353adc69796c902fd64216220b3184ea4793b44007c789fba2b7be9507",
+    "04_graph/nodes_r08.jsonl": "7d4a50c6e564e7747363d139fc4a633a0c8cdca8356aa55e624a407fe09d73bf",
+    "04_graph/nodes_r09.jsonl": "5e1ede63eeb7bf6d51680c1a9ae4cf8220a934044b9f73fa12e22ada6145a62d",
+    "04_graph/nodes_r16.jsonl": "8007fad67abbd883041c7bd121eaa0d73003de815bc5f9096a84594e84456316",
+    "05_sources/source_register.json": "51ddb4197c10b853402a8632993c298de02973ffb9ba7297bd6ca1647d970655",
+    "05_sources/source_register_r05.json": "ff30e5bf504ae8732a57de62184baf9b9834d47f4a44f68ed896e4e7ef17b151",
+    "05_sources/source_register_r06.json": "945aea486797f1af311b9ea457f90fa77c2555db370f24874602b1f9169c6900",
+    "05_sources/source_register_r07.json": "ab50b48ba6357d957f51794d26d09cf6f729a353c19bc4d61c42412f1227c9fa",
+    "05_sources/source_register_r08.json": "a290bdef3c982429779333b2c1a621d1be42500fd956465d641fcb4a7d9b243f",
+    "05_sources/source_register_r09.json": "ef0dddc1e640054c6b6dc6ffbf8c8aceb8c181da242888bcc7c5ae88bce3b73d",
+    "05_sources/source_register_r16.json": "3a0006edf564abd37bd649447eaf82231383a1192ee796501a45ab81306cf9df",
+    "project.json": "41d6793042ea479df270f1a13ba79d2cf4c7aeea05c6ed8d094b10c4cd385b82"
+  },
+  "previous_sha256": null,
+  "proposals": [],
+  "questions": [],
+  "schema_version": 1,
+  "scope": {
+    "case_id": null,
+    "engine_sha256": "67c8b9baa06fc57fea7a9b1cd324e909049bcb5cf7782cf096b4e75aa9cc786c",
+    "plan_sha256": "c60a7961ddc4eaad1db4765865bba2f22108d9323b2861f5c79e72d2b1af0f43",
+    "run_id": "pt-r16",
+    "snapshot_sha256": "a8c8f0271d6538d3f8c948983ee6879a30f4cd20e2722ab916899ed103c2924b"
+  },
+  "status": "no_new_evidence",
+  "stop": null,
+  "structural": {
+    "edges_without_claims": [],
+    "isolated_claims": [],
+    "isolated_nodes": [],
+    "missing_sources": [],
+    "unknown_claims": [],
+    "unresolved_endpoints": []
+  },
+  "withdrawn_objections": []
+}

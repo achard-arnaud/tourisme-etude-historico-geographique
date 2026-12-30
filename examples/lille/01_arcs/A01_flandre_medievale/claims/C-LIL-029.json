@@ -1,0 +1,17 @@
+{
+  "id": "C-LIL-029",
+  "type": "source_fact",
+  "claim": "La Deûle est un affluent de la Lys, elle-même affluent de l’Escaut.",
+  "confidence": "B",
+  "zoom": "Z2",
+  "causal_role": "context",
+  "arc": "A01_flandre_medievale",
+  "hil": "HIL-02_geography-environment",
+  "source_ids": [
+    "COMINES-TONLIEU",
+    "SCALDIEN-XIII",
+    "PREFECTURE-DEULE-LYS-ESCAUT"
+  ],
+  "bounded_by": "Hydrographie régionale ; ni navigabilité continue ni volume de flux ou effet économique ne sont démontrés par ces seules relations.",
+  "notes": "Deûle–Lys : Duvosquel 2009, p. 343 ; bassin scaldien et Lys : Sivéry 1980. Les aménagements, itinéraires et ruptures de charge doivent être datés séparément. Préfecture du Nord, présentation hydrographique p. 44 : confluences à Deûlémont et à Gand."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "PT-C128",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S121"
+  ],
+  "statement": "Les mises allemandes citées totalisent 36 000 cruzados.",
+  "bounded_by": "Même montage, pas une deuxième confirmation",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R14-atlantique.md",
+  "claim": "Les mises allemandes citées totalisent 36 000 cruzados."
+}

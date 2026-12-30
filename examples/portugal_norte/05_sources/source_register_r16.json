@@ -1,0 +1,1039 @@
+[
+  {
+    "id": "PT-S71",
+    "title": "turismo.cm-braganca.pt • Bragança • Restauration",
+    "url": "https://turismo.cm-braganca.pt/visitbraganca/uploads/document/file/60/mapa_pt_2023.pdf",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "turismo.cm-braganca.pt",
+    "scope": "Piste ou extrait repris de PT-R10-portail-braganca.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [],
+    "questions": [
+      "PT-C73",
+      "PT-C75",
+      "PT-C76",
+      "PT-C79"
+    ]
+  },
+  {
+    "id": "PT-S72",
+    "title": "turismo.cm-braganca.pt • Bragança • Porto",
+    "url": "https://turismo.cm-braganca.pt/visitbraganca/uploads/document/file/78/roteiro_dos_museus_2020_pt.pdf",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "turismo.cm-braganca.pt",
+    "scope": "Piste ou extrait repris de PT-R10-portail-braganca.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [],
+    "questions": [
+      "PT-C74",
+      "PT-C78"
+    ]
+  },
+  {
+    "id": "PT-S73",
+    "title": "turismo.cm-braganca.pt • Sanceriz • Justice municipale",
+    "url": "https://turismo.cm-braganca.pt/visitbraganca/uploads/geo_article/brochure/51/folheto_pr7.pdf",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "turismo.cm-braganca.pt",
+    "scope": "Piste ou extrait repris de PT-R10-portail-braganca.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [],
+    "questions": [
+      "PT-C77"
+    ]
+  },
+  {
+    "id": "PT-S74",
+    "title": "turismo.cm-braganca.pt • Sanceriz • Justice municipale",
+    "url": "https://turismo.cm-braganca.pt/visitbraganca/uploads/geo_article/brochure/54/folheto_pr10.pdf",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "turismo.cm-braganca.pt",
+    "scope": "Piste ou extrait repris de PT-R10-portail-braganca.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [],
+    "questions": [
+      "PT-C77"
+    ]
+  },
+  {
+    "id": "PT-S75",
+    "title": "braganca • Bragança • Justice municipale",
+    "url": "field://braganca/pilori",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T4",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "Panneau municipal décrit dans la note",
+    "scope": "Piste ou extrait repris de PT-R11-justice-pluralisme.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C80"
+    ],
+    "questions": [
+      "PT-C86"
+    ]
+  },
+  {
+    "id": "PT-S76",
+    "title": "www.rotaterrafria.com • Bragança • Justice municipale",
+    "url": "https://www.rotaterrafria.com/uploads/document/file/15/EBOOK_TFT.pdf#page=62",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "www.rotaterrafria.com",
+    "scope": "Piste ou extrait repris de PT-R11-justice-pluralisme.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [],
+    "questions": [
+      "PT-C81"
+    ]
+  },
+  {
+    "id": "PT-S77",
+    "title": "Boletim CP 257 • justice de Rio de Onor",
+    "url": "https://www.cp.pt/info/documents/d/cp/boletim-257-1950?download=true#page=16",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "www.cp.pt",
+    "scope": "Piste ou extrait repris de PT-R11-justice-pluralisme.md",
+    "limitations": "Témoignage daté, pratique médiévale inconnue.",
+    "claims_supported": [
+      "PT-C83",
+      "PT-C167"
+    ],
+    "questions": [],
+    "review_r17": "Extrait localisé dans le paquet. Seul cet extrait est qualifié."
+  },
+  {
+    "id": "PT-S78",
+    "title": "cfe.uc.pt • Justice communautaire • Rio de Onor",
+    "url": "https://cfe.uc.pt/projetos/memorias-de-rio-de-onor/",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "cfe.uc.pt",
+    "scope": "Piste ou extrait repris de PT-R11-pluralisme-juridique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [],
+    "questions": [
+      "PT-C84",
+      "PT-C85"
+    ]
+  },
+  {
+    "id": "PT-S79",
+    "title": "aqualibri.cimcavado.pt • Justice communautaire • Rio de Onor",
+    "url": "https://aqualibri.cimcavado.pt/bitstream/20.500.12940/20167/5/Os%20pelourinhos%20portugueses_ocred.pdf#page=38",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "aqualibri.cimcavado.pt",
+    "scope": "Piste ou extrait repris de PT-R11-pluralisme-juridique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [],
+    "questions": [
+      "PT-C84"
+    ]
+  },
+  {
+    "id": "PT-S80",
+    "title": "braganca • Bragança • Masques",
+    "url": "field://braganca/masques",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T4",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "Panneau municipal décrit dans la note",
+    "scope": "Piste ou extrait repris de PT-R12-masques.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C87"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S81",
+    "title": "ich.unesco.org • Podence • Masques",
+    "url": "https://ich.unesco.org/en/Decisions/14.COM/10.b.30",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "ich.unesco.org",
+    "scope": "Piste ou extrait repris de PT-R12-masques.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C88"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S82",
+    "title": "ich.unesco.org • Masques • Podence",
+    "url": "https://ich.unesco.org/doc/src/39821.pdf",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "ich.unesco.org",
+    "scope": "Piste ou extrait repris de PT-R12-masques.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C89",
+      "PT-C90"
+    ],
+    "questions": [
+      "PT-C91"
+    ]
+  },
+  {
+    "id": "PT-S83",
+    "title": "www.diocesebm.pt • Bragança • Compostelle",
+    "url": "https://www.diocesebm.pt/node/4668",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "www.diocesebm.pt",
+    "scope": "Piste ou extrait repris de PT-R13-compostelle.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C92"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S84",
+    "title": "caminet.org • Compostelle • Pèlerinages",
+    "url": "https://caminet.org/files/original/b100feb5f82b21f827aa73ea2abd67fe531859f2.pdf#page=22",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "caminet.org",
+    "scope": "Piste ou extrait repris de PT-R13-compostelle.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C93"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S85",
+    "title": "egu.xunta.gal • Portugal • Galice",
+    "url": "https://egu.xunta.gal/gl/termo/69207",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "egu.xunta.gal",
+    "scope": "Piste ou extrait repris de PT-R13-compostelle.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C94",
+      "PT-C95"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S86",
+    "title": "historia-hispanica.rah.es • Portugal • Frontière ibérique",
+    "url": "https://historia-hispanica.rah.es/hechos/1439291-1267-16-ii",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "historia-hispanica.rah.es",
+    "scope": "Piste ou extrait repris de PT-R13-compostelle.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C96"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S87",
+    "title": "www.ign.es • Ceuta • Frontière ibérique",
+    "url": "https://www.ign.es/web/resources/docs/IGNCnig/ANE/Publicacion/04_Referencias-historicas_1995_1ed.pdf#page=27",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "www.ign.es",
+    "scope": "Piste ou extrait repris de PT-R13-compostelle.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C118"
+    ],
+    "questions": [
+      "PT-C97"
+    ]
+  },
+  {
+    "id": "PT-S88",
+    "title": "idus.us.es • Ceuta • Frontière ibérique",
+    "url": "https://idus.us.es/server/api/core/bitstreams/6c134f7b-3eb4-415c-b3cf-3c236b584f9a/content#page=13",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "idus.us.es",
+    "scope": "Piste ou extrait repris de PT-R13-compostelle.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [],
+    "questions": [
+      "PT-C97"
+    ]
+  },
+  {
+    "id": "PT-S89",
+    "title": "www.caminodesantiago.gal • Galice • Portugal",
+    "url": "https://www.caminodesantiago.gal/osdam/filestore/1/9/6/4/5_c236ab168bcb5ff/19645_0a647b320851844.pdf#page=109",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "www.caminodesantiago.gal",
+    "scope": "Piste ou extrait repris de PT-R13-compostelle.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C98"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S90",
+    "title": "ddd.uab.cat • Compostelle • Pèlerinages",
+    "url": "https://ddd.uab.cat/pub/tesis/2017/hdl_10803_458249/csm1de1.pdf#page=89",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "ddd.uab.cat",
+    "scope": "Piste ou extrait repris de PT-R13-compostelle.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C99"
+    ],
+    "questions": [
+      "PT-C100"
+    ]
+  },
+  {
+    "id": "PT-S91",
+    "title": "museuvirtualdoseguro.pt • Portugal • Commerce anglais",
+    "url": "https://museuvirtualdoseguro.pt/cronologia/1293/",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "museuvirtualdoseguro.pt",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C101"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S92",
+    "title": "ensina.rtp.pt • Frontière ibérique • Portugal",
+    "url": "https://ensina.rtp.pt/artigo/o-tratado-de-alcanizes/",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "ensina.rtp.pt",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C102"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S93",
+    "title": "www.cambridge.org • Navigation • Gênes",
+    "url": "https://www.cambridge.org/core/books/abs/sea-in-history-the-medieval-world/manuel-pessanha-et-lorganisation-de-la-flotte-portugaise-au-xive-siecle/BD8C29D6A6F99CEDDB4A632F96C3F002",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "www.cambridge.org",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C103",
+      "PT-C104"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S94",
+    "title": "ensina.rtp.pt • Portugal • Frontière ibérique",
+    "url": "https://ensina.rtp.pt/artigo/a-batalha-do-salado/",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "ensina.rtp.pt",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C105"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S95",
+    "title": "www.scielo.pt • Ceuta • Frontière ibérique",
+    "url": "https://www.scielo.pt/scielo.php?pid=S2183-31762015000200003&script=sci_arttext",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "www.scielo.pt",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [],
+    "questions": [
+      "PT-C106"
+    ]
+  },
+  {
+    "id": "PT-S96",
+    "title": "www.caminosantiago.org • Compostelle • Pèlerinages",
+    "url": "https://www.caminosantiago.org/cpperegrino/peregrinaciones/ifrperegrinaciones.asp",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "www.caminosantiago.org",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C107"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S97",
+    "title": "www.caminodesantiago.gal • Pèlerinages • Navigation",
+    "url": "https://www.caminodesantiago.gal/osdam/filestore/1/9/3/1/6_1762f7b598335c6/19316_6720f7abef2c1d0.pdf#page=117",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "www.caminodesantiago.gal",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C108"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S98",
+    "title": "Gouvernement des Açores • São Miguel",
+    "url": "https://turismo.azores.gov.pt/sao-miguel/",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "turismo.azores.gov.pt",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Notice de la charte, pas effectif.",
+    "claims_supported": [
+      "PT-C109"
+    ],
+    "questions": [],
+    "review_r17": "Extrait localisé dans le paquet. Seul cet extrait est qualifié."
+  },
+  {
+    "id": "PT-S99",
+    "title": "Disney • Atlantic Islands and Fisheries",
+    "url": "https://www.cambridge.org/core/books/abs/history-of-portugal-and-the-portuguese-empire/atlantic-islands-and-fisheries/14C4DA41C697DD1EF23A4090D8F27F33",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "www.cambridge.org",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Ne pas confondre résistance locale et partage diplomatique.",
+    "claims_supported": [
+      "PT-C110"
+    ],
+    "questions": [],
+    "review_r17": "Extrait localisé dans le paquet. Seul cet extrait est qualifié."
+  },
+  {
+    "id": "PT-S100",
+    "title": "en.wikisource.org • Guinée • Portugal",
+    "url": "https://en.wikisource.org/wiki/Romanus_Pontifex",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "en.wikisource.org",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C111"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S101",
+    "title": "african-century.org • Guinée • Portugal",
+    "url": "https://african-century.org/wp-content/uploads/2017/05/The-Bull-Romanus-Pontifex-1454.pdf#page=4",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "african-century.org",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C111"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S102",
+    "title": "antt.dglab.gov.pt • Guinée • Portugal",
+    "url": "https://antt.dglab.gov.pt/testemunhos-de-escravatura-exposicao-23-marco-27-junho-2017/",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "antt.dglab.gov.pt",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C111"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S103",
+    "title": "eve.fcsh.unl.pt • Guinée • Frontière ibérique",
+    "url": "https://eve.fcsh.unl.pt/en/politics/treaty-alcacovas-toledo",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "eve.fcsh.unl.pt",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C112"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S104",
+    "title": "eve.fcsh.unl.pt • Guinée • Frontière ibérique",
+    "url": "https://eve.fcsh.unl.pt/pt/cronologias/exploracao-do-atlantico-1419-1500",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "eve.fcsh.unl.pt",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C112"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S105",
+    "title": "Alcáçovas • édition Avalon",
+    "url": "https://avalon.law.yale.edu/15th_century/sppo01.asp",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "avalon.law.yale.edu",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Ne prouve pas la conquête effective des îles.",
+    "claims_supported": [
+      "PT-C113"
+    ],
+    "questions": [],
+    "review_r17": "Extrait localisé dans le paquet. Seul cet extrait est qualifié."
+  },
+  {
+    "id": "PT-S106",
+    "title": "www.messagestothemasses.org • Partage atlantique • Portugal",
+    "url": "https://www.messagestothemasses.org/library/inter-caetera-1493.html",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "www.messagestothemasses.org",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C114"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S107",
+    "title": "avalon.law.yale.edu • Partage atlantique • Portugal",
+    "url": "https://avalon.law.yale.edu/15th_century/mod001.asp",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "avalon.law.yale.edu",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C115"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S108",
+    "title": "www.unesco.org • Partage atlantique • Portugal",
+    "url": "https://www.unesco.org/fr/memory-world/treaty-tordesillas",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "www.unesco.org",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C115"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S109",
+    "title": "historia-hispanica.rah.es • Union ibérique • Portugal",
+    "url": "https://historia-hispanica.rah.es/hechos/1376322-1516-13-iii-14-iii",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "historia-hispanica.rah.es",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C116"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S110",
+    "title": "ensina.rtp.pt • Union ibérique • Portugal",
+    "url": "https://ensina.rtp.pt/artigo/a-aclamacao-de-filipe-i-e-o-pacto-de-tomar/",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "ensina.rtp.pt",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C117"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S111",
+    "title": "www.mmb.cat • Cartographie • Navigation",
+    "url": "https://www.mmb.cat/catalegs/carta-portolana-de-gabriel-de-vallseca/",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "www.mmb.cat",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C119"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S112",
+    "title": "smarthistory.org • Cartographie • Partage atlantique",
+    "url": "https://smarthistory.org/cantino-planisphere/",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "smarthistory.org",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C120"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S113",
+    "title": "www.cambridge.org • Madère et São Tomé • Sucre",
+    "url": "https://www.cambridge.org/core/journals/european-review/article/wine-and-portugal-a-brief-history/1D8A780317C586A218C446F31FBCE780",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "www.cambridge.org",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C121"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S114",
+    "title": "www.cambridge.org • Guinée • Route des Indes",
+    "url": "https://www.cambridge.org/core/books/abs/european-commercial-enterprise-in-pre-colonial-india/the-portuguese-in-india-15001640/CE4311F07871AEC543535444BC22A952",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "www.cambridge.org",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C122"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S115",
+    "title": "www.infopedia.pt • Guinée • Financement maritime",
+    "url": "https://www.infopedia.pt/artigos/%24fernao-gomes?uri=lingua-portuguesa%2Fgenu%C3%ADno",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "www.infopedia.pt",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C123"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S116",
+    "title": "exposicao-universal-da-matriz-portuguesa.webnode.pt • Route des Indes • Financement maritime",
+    "url": "https://exposicao-universal-da-matriz-portuguesa.webnode.pt/a-viagem-do-espanto-globalizacao/",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "exposicao-universal-da-matriz-portuguesa.webnode.pt",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C124"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S117",
+    "title": "www.loc.gov • Route des Indes • Financement maritime",
+    "url": "https://www.loc.gov/resource/gdcwdl.wdl_10068/?st=gallery",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "www.loc.gov",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C124"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S118",
+    "title": "www.unesco.org • Route des Indes • Financement maritime",
+    "url": "https://www.unesco.org/fr/memory-world/journal-first-voyage-vasco-da-gama-india-1497-1499",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "www.unesco.org",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C124"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S119",
+    "title": "www.iese.ac.mz • Financement maritime • Route des Indes",
+    "url": "https://www.iese.ac.mz/lib/PPI/IESE-PPI/pastas/governacao/geral/legislativo_documentos_oficiais/Colonialism_liberation.pdf#page=122",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "www.iese.ac.mz",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [],
+    "questions": [
+      "PT-C125"
+    ]
+  },
+  {
+    "id": "PT-S120",
+    "title": "www.treccani.it • Financement maritime • Route des Indes",
+    "url": "https://www.treccani.it/enciclopedia/bartolomeo-marchionni_%28Dizionario-Biografico%29/",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "www.treccani.it",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C126"
+    ],
+    "questions": [
+      "PT-C131"
+    ]
+  },
+  {
+    "id": "PT-S121",
+    "title": "cadernosarquivo.cm-lisboa.pt • Financement maritime • Route des Indes",
+    "url": "https://cadernosarquivo.cm-lisboa.pt/index.php/am/article/download/247/206#page=8",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "cadernosarquivo.cm-lisboa.pt",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C127",
+      "PT-C128"
+    ],
+    "questions": [
+      "PT-C131"
+    ]
+  },
+  {
+    "id": "PT-S122",
+    "title": "fenix.iseg.ulisboa.pt • Anvers • Route des Indes",
+    "url": "https://fenix.iseg.ulisboa.pt/downloadFile/1126033050836544/A.%20R.%20Disney%20-%20A%20History%20of%20Portugal%20and%20the%20Portuguese%20Empire_%20From%20Beginnings%20to%201807%20%28Volume%201%29%20%282009%29.pdf#page=179",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "fenix.iseg.ulisboa.pt",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C129"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S123",
+    "title": "makale.isam.org.tr • Route des Indes • Venise",
+    "url": "https://makale.isam.org.tr/server/api/core/bitstreams/5dcc216e-0056-48d2-ae28-276fb03ae481/content#page=10",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "makale.isam.org.tr",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C130"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S124",
+    "title": "cultura.marinha.pt • Navigation • Caravelle",
+    "url": "https://cultura.marinha.pt/pt/museumarinha_web/colecoes_web/pecasemdestaque_web/Paginas/caravela-latina.aspx",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "cultura.marinha.pt",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C132"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S125",
+    "title": "cultura.marinha.pt • Route des Indes • Caravelle",
+    "url": "https://cultura.marinha.pt/en/museumarinha_web/multimedia_web/Pages/efemeride-partida-vasco-gama-india-8jul.aspx",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "cultura.marinha.pt",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C133"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S126",
+    "title": "academia.marinha.pt • Navigation • Route des Indes",
+    "url": "https://academia.marinha.pt/pt/edicoes/historiadamarinha/HistoriaMarinhaPortuguesa_1500-1668.pdf#page=70",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "academia.marinha.pt",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C134"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S127",
+    "title": "cultura.marinha.pt • Navigation • Route des Indes",
+    "url": "https://cultura.marinha.pt/pt/museumarinha_web/multimedia_web/Paginas/cinco-navios-portugueses-ic%C3%B3nicos-gale%C3%A3o-s%C3%A3o-jo%C3%A3o-baptista.aspx",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "cultura.marinha.pt",
+    "scope": "Piste ou extrait repris de PT-R14-atlantique.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C134"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S128",
+    "title": "campus.arte.tv • Portugal • Historiographie régionale",
+    "url": "https://campus.arte.tv/program/le-dessous-des-cartes-portugal-petit-pays-devenu-grand-",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "campus.arte.tv",
+    "scope": "Piste ou extrait repris de PT-R15-arte.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C135"
+    ],
+    "questions": [
+      "PT-C141",
+      "PT-C142"
+    ]
+  },
+  {
+    "id": "PT-S129",
+    "title": "retratos.pordata.pt • Bragança • Émigration",
+    "url": "https://retratos.pordata.pt/populacao/braganca",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "retratos.pordata.pt",
+    "scope": "Piste ou extrait repris de PT-R15-arte.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C136"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S130",
+    "title": "retratos.pordata.pt • Vinhais • Émigration",
+    "url": "https://retratos.pordata.pt/populacao/vinhais",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "retratos.pordata.pt",
+    "scope": "Piste ou extrait repris de PT-R15-arte.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C137"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S131",
+    "title": "portugal.gov.pt • Portugal • Açores",
+    "url": "https://portugal.gov.pt/pt/gc22/comunicacao/documentos/estrategia-nacional-para-o-mar-2021-2030",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "portugal.gov.pt",
+    "scope": "Piste ou extrait repris de PT-R15-arte.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C138"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S132",
+    "title": "en.emepc.pt • Portugal • Açores",
+    "url": "https://en.emepc.pt/_files/ugd/f3d47f_0ba83f19fb614c15888235bddb84ed0e.pdf#page=4",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "en.emepc.pt",
+    "scope": "Piste ou extrait repris de PT-R15-arte.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C139"
+    ],
+    "questions": []
+  },
+  {
+    "id": "PT-S133",
+    "title": "www.un.org • Portugal • Açores",
+    "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/part6.htm",
+    "date": "2026-12-29 (inventaire)",
+    "tier": "T3",
+    "anchor_role": "lead",
+    "provenance": "index_cache",
+    "author_or_institution": "www.un.org",
+    "scope": "Piste ou extrait repris de PT-R15-arte.md",
+    "limitations": "Aucune nouvelle collation de l’original. Les références de questions sont des pistes.",
+    "claims_supported": [
+      "PT-C139"
+    ],
+    "questions": []
+  }
+]

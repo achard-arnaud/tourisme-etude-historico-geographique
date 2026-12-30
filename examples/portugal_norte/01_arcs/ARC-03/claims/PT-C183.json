@@ -1,0 +1,16 @@
+{
+  "id": "PT-C183",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "L’IVDP situe la première délimitation du Douro en 1757.",
+  "claim": "L’IVDP situe la première délimitation du Douro en 1757.",
+  "bounded_by": "Distinguer la compagnie créée en 1756. Aucun effet sismique établi.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S151"
+  ]
+}

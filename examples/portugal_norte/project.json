@@ -1,0 +1,12 @@
+{
+  "name": "Portugal • Bragança et Porto",
+  "method": "tourisme-etude-historico-geographique",
+  "version": 3,
+  "artifact_contract_version": 3,
+  "case_id": "bd831ec5-ef49-4cc9-bea0-e5ac269ec3c6",
+  "destination": "Bragança et Porto",
+  "stay": [
+    "2026-12-29",
+    "2026-12-29"
+  ]
+}

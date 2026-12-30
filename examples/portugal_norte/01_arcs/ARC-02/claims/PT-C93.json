@@ -1,0 +1,17 @@
+{
+  "id": "PT-C93",
+  "arc": "ARC-02",
+  "hil": "HIL-05",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S84"
+  ],
+  "statement": "La synthèse situe une forte affluence aux XIIe et XIIIe siècles.",
+  "bounded_by": "Aucun volume retenu",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R13-compostelle.md",
+  "claim": "La synthèse situe une forte affluence aux XIIe et XIIIe siècles."
+}

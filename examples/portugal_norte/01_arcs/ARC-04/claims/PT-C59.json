@@ -1,0 +1,16 @@
+{
+  "id": "PT-C59",
+  "arc": "ARC-04",
+  "hil": "HIL-03",
+  "zoom": "Z3",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S57"
+  ],
+  "statement": "La suppression de l’exclusivité et le traité britannique pénalisent les négociants portugais, notamment lisboètes.",
+  "bounded_by": "Ne pas attribuer toute la baisse aux tarifs ni la transposer à Porto.",
+  "run": "PT-R09",
+  "claim": "La suppression de l’exclusivité et le traité britannique pénalisent les négociants portugais, notamment lisboètes."
+}

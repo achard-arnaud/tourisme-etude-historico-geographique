@@ -1,0 +1,16 @@
+{
+  "id": "PT-C60",
+  "arc": "ARC-04",
+  "hil": "HIL-07",
+  "zoom": "Z3",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S58"
+  ],
+  "statement": "La médiation britannique accompagne l’accord de reconnaissance.",
+  "bounded_by": "Distinguer proclamation de 1822 et reconnaissance.",
+  "run": "PT-R09",
+  "claim": "La médiation britannique accompagne l’accord de reconnaissance."
+}

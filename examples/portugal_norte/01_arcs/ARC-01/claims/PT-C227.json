@@ -1,0 +1,16 @@
+{
+  "id": "PT-C227",
+  "arc": "ARC-01",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le blocus exige la fermeture des ports portugais aux navires anglais.",
+  "claim": "Le blocus exige la fermeture des ports portugais aux navires anglais.",
+  "bounded_by": "Injonction distincte de son exécution.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S195"
+  ]
+}

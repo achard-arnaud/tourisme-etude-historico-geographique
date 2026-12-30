@@ -1,0 +1,15 @@
+{
+  "id": "PT-C163",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "zoom": "Z4",
+  "type": "question",
+  "confidence": "U",
+  "causal_role": "none",
+  "source_ids": [],
+  "statement": "Comment les pouvoirs de Cordoue, du León et des dynasties maghrébines ont-ils successivement structuré le Nord ?",
+  "claim": "Comment les pouvoirs de Cordoue, du León et des dynasties maghrébines ont-ils successivement structuré le Nord ?",
+  "bounded_by": "Dater les ruptures et clarifier la mention Almeides avant toute assimilation.",
+  "run": "PT-R16",
+  "input_note": "04_graph/revue_r16.md"
+}

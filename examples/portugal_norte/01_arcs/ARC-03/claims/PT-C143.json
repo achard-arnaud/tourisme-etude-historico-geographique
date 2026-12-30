@@ -1,0 +1,19 @@
+{
+  "id": "PT-C143",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "zoom": "Z4",
+  "type": "question",
+  "confidence": "U",
+  "causal_role": "none",
+  "source_ids": [],
+  "statement": "L’or, les importations de tissus et le vin ont-ils freiné les ateliers du Nord ?",
+  "bounded_by": "Tester séries de salaires et prix avant et après 1808",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R15-arte.md",
+  "claim": "L’or, les importations de tissus et le vin ont-ils freiné les ateliers du Nord ?",
+  "lead_source_ids": [
+    "PT-S52",
+    "PT-S51"
+  ]
+}

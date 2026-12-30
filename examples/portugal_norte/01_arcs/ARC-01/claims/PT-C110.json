@@ -1,0 +1,17 @@
+{
+  "id": "PT-C110",
+  "arc": "ARC-01",
+  "hil": "HIL-06",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S99"
+  ],
+  "statement": "Disney identifie résistance locale et concurrence castillane.",
+  "bounded_by": "Ne pas réduire à la technologie",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R14-atlantique.md",
+  "claim": "Disney identifie résistance locale et concurrence castillane."
+}

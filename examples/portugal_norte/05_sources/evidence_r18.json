@@ -1,0 +1,3711 @@
+{
+  "case_id": "bd831ec5-ef49-4cc9-bea0-e5ac269ec3c6",
+  "claims": [
+    {
+      "id": "PT-C166",
+      "period": [
+        1505,
+        1505
+      ],
+      "scope": "Rem rapporte un contrat avec le roi pour armer trois navires."
+    },
+    {
+      "id": "PT-C127",
+      "period": [
+        1505,
+        1505
+      ],
+      "scope": "Pohle rapporte 65 400 cruzados pour trois navires de 1505."
+    },
+    {
+      "id": "PT-C124",
+      "period": [
+        1497,
+        1497
+      ],
+      "scope": "Le récit attribue à Manuel Ier l’envoi de quatre navires pour chercher des épices."
+    },
+    {
+      "id": "PT-C09",
+      "period": [
+        1497,
+        1499
+      ],
+      "scope": "Le manuscrit présenté est une copie du journal du premier voyage de Gama aux Indes."
+    },
+    {
+      "id": "PT-C167",
+      "period": [
+        1950,
+        1950
+      ],
+      "scope": "Le témoin décrit la perte du pâturage collectif en cas de refus de payer."
+    },
+    {
+      "id": "PT-C83",
+      "period": [
+        1950,
+        1950
+      ],
+      "scope": "Le témoignage publié en 1950 mentionne aussi une sanction monétaire."
+    },
+    {
+      "id": "PT-C168",
+      "period": [
+        1200,
+        1299
+      ],
+      "scope": "L’inventaire propose avec réserve le XIIIe siècle pour le pilori."
+    },
+    {
+      "id": "PT-C169",
+      "period": [
+        1860,
+        1860
+      ],
+      "scope": "La notice situe le pilori à proximité de la Domus avant le déplacement de 1860."
+    },
+    {
+      "id": "PT-C170",
+      "period": [
+        1708,
+        1708
+      ],
+      "scope": "La notice Carrança signale trois années de bannissement hors du royaume."
+    },
+    {
+      "id": "PT-C171",
+      "period": [
+        1703,
+        1703
+      ],
+      "scope": "Le texte prévoit la réadmission des lainages britanniques au Portugal."
+    },
+    {
+      "id": "PT-C44",
+      "period": [
+        1703,
+        1703
+      ],
+      "scope": "Le droit sur le vin portugais ne doit pas dépasser les deux tiers du droit sur la même quantité de vin français."
+    },
+    {
+      "id": "PT-C53",
+      "period": [
+        1800,
+        1800
+      ],
+      "scope": "Les auteurs estiment une trajectoire de revenu par habitant plus haute sans choc aurifère."
+    },
+    {
+      "id": "PT-C54",
+      "period": [
+        1500,
+        1800
+      ],
+      "scope": "Supprimer les liens économiques impériaux réduirait selon les auteurs le revenu par tête d’environ un cinquième à leur apogée."
+    },
+    {
+      "id": "PT-C172",
+      "period": [
+        1525,
+        1525
+      ],
+      "scope": "PARES date la confirmation du privilège de la Mesta du 9 novembre 1525."
+    },
+    {
+      "id": "PT-C26",
+      "period": [
+        1517,
+        1517
+      ],
+      "scope": "Le 28 décembre 1517, deux charges évaluées à 9 000 reais entraînent 900 reais de dízima, soit 10 % sur cette écriture."
+    },
+    {
+      "id": "PT-C27",
+      "period": [
+        1517,
+        1517
+      ],
+      "scope": "À Freixo en 1517, la clause prévoit 300 reais par drap sur huit draps même sans entrée effective."
+    },
+    {
+      "id": "PT-C173",
+      "period": [
+        1500,
+        1510
+      ],
+      "scope": "La compilation rapporte une offre de 400 bahars de cannelle à Galle."
+    },
+    {
+      "id": "PT-C109",
+      "period": [
+        1439,
+        1439
+      ],
+      "scope": "Une lettre de 1439 autorise le peuplement de sept îles."
+    },
+    {
+      "id": "PT-C174",
+      "period": [
+        1400,
+        1599
+      ],
+      "scope": "Madère combine travail libre et travail servile dans le sucre."
+    },
+    {
+      "id": "PT-C113",
+      "period": [
+        1479,
+        1479
+      ],
+      "scope": "Alcáçovas réserve les Canaries à la Castille en 1479."
+    },
+    {
+      "id": "PT-C175",
+      "period": [
+        1300,
+        1499
+      ],
+      "scope": "La synthèse rattache les mines de Bouré au pouvoir des mansas du Mali."
+    },
+    {
+      "id": "PT-C176",
+      "period": [
+        1400,
+        1499
+      ],
+      "scope": "Wilks attribue aux Wangara une position dominante avant l’entrée portugaise dans le commerce akan."
+    },
+    {
+      "id": "PT-C177",
+      "period": [
+        1605,
+        1605
+      ],
+      "scope": "La déception minière de Cambambe en 1605 concerne l’argent."
+    },
+    {
+      "id": "PT-C178",
+      "period": [
+        1600,
+        1699
+      ],
+      "scope": "La synthèse associe Massangano à la mise en esclavage au profit de l’économie luso-brésilienne."
+    },
+    {
+      "id": "PT-C179",
+      "period": [
+        1694,
+        1694
+      ],
+      "scope": "Les auteurs situent vers 1694 la découverte d’or alluvionnaire dans le futur Minas Gerais."
+    },
+    {
+      "id": "PT-C180",
+      "period": [
+        1700,
+        1799
+      ],
+      "scope": "La présentation décrit le prélèvement du quinto à la fonte."
+    },
+    {
+      "id": "PT-C181",
+      "period": [
+        1755,
+        1755
+      ],
+      "scope": "Le document catalogué concerne le séisme du 1er novembre 1755."
+    },
+    {
+      "id": "PT-C182",
+      "period": [
+        1755,
+        1755
+      ],
+      "scope": "Le bâtiment de la douane est détruit sur le front du Tage."
+    },
+    {
+      "id": "PT-C183",
+      "period": [
+        1757,
+        1757
+      ],
+      "scope": "L’IVDP situe la première délimitation du Douro en 1757."
+    },
+    {
+      "id": "PT-C184",
+      "period": [
+        900,
+        1299
+      ],
+      "scope": "Le guide rattache le nom Portugal à Portus Cale."
+    },
+    {
+      "id": "PT-C185",
+      "period": [
+        1123,
+        1123
+      ],
+      "scope": "L’historique douanier relie les péages du bourg à la charte de 1123."
+    },
+    {
+      "id": "PT-C186",
+      "period": [
+        1415,
+        1415
+      ],
+      "scope": "Henri commande le contingent naval parti des chantiers du Douro pour Ceuta."
+    },
+    {
+      "id": "PT-C187",
+      "period": [
+        1500,
+        1599
+      ],
+      "scope": "La description citée dénombre 227 charpentiers et 100 calfats à la Ribeira das Naus."
+    },
+    {
+      "id": "PT-C133",
+      "period": [
+        1497,
+        1497
+      ],
+      "scope": "La flotte de 1497 compte deux naus, une caravelle et un ravitailleur."
+    },
+    {
+      "id": "PT-C188",
+      "period": [
+        1600,
+        1610
+      ],
+      "scope": "Pyrard décrit les caraques comme bâtiments du service régulier."
+    },
+    {
+      "id": "PT-C189",
+      "period": [
+        1600,
+        1610
+      ],
+      "scope": "Pyrard cite les galions de Biscaye pour des départs extraordinaires."
+    },
+    {
+      "id": "PT-C190",
+      "period": [
+        1588,
+        1588
+      ],
+      "scope": "La Marine date le départ de l’Armada de Lisbonne du 27 mai 1588."
+    },
+    {
+      "id": "PT-C191",
+      "period": [
+        1588,
+        1588
+      ],
+      "scope": "Greenwich décrit huit brûlots anglais à Calais."
+    },
+    {
+      "id": "PT-C192",
+      "period": [
+        850,
+        1279
+      ],
+      "scope": "La chronologie proposée s’achève en 1279 pour la puissance chola."
+    },
+    {
+      "id": "PT-C193",
+      "period": [
+        1510,
+        1510
+      ],
+      "scope": "La notice attribue la conquête aux Portugais aidés par Timayya contre Bijapur."
+    },
+    {
+      "id": "PT-C194",
+      "period": [
+        1500,
+        1535
+      ],
+      "scope": "Le récit attribue au souverain de Narsinga une demande d’exclusivité sur les chevaux."
+    },
+    {
+      "id": "PT-C195",
+      "period": [
+        1510,
+        1515
+      ],
+      "scope": "Sewell rapporte une offre préférentielle également adressée à Bijapur."
+    },
+    {
+      "id": "PT-C196",
+      "period": [
+        1530,
+        1530
+      ],
+      "scope": "Goa remplace Cochin comme capitale orientale en 1530."
+    },
+    {
+      "id": "PT-C197",
+      "period": [
+        1500,
+        1599
+      ],
+      "scope": "Des campagnes saisonnières françaises, espagnoles et portugaises existent dès le début du XVIe siècle."
+    },
+    {
+      "id": "PT-C198",
+      "period": [
+        1500,
+        1899
+      ],
+      "scope": "L’étude cite l’abstinence de viande parmi les facteurs de demande."
+    },
+    {
+      "id": "PT-C199",
+      "period": [
+        1500,
+        1799
+      ],
+      "scope": "La voie dite verte conserve le poisson sous forte salaison pour le retour."
+    },
+    {
+      "id": "PT-C200",
+      "period": [
+        1903,
+        1903
+      ],
+      "scope": "Le musée recense 73 départs morutiers en mars 1903."
+    },
+    {
+      "id": "PT-C201",
+      "period": [
+        1900,
+        1950
+      ],
+      "scope": "Le musée décrit le transfert de la pêche du doris au voilier."
+    },
+    {
+      "id": "PT-C202",
+      "period": [
+        2018,
+        2018
+      ],
+      "scope": "Le récit d’Ílhavo associe la pêche à la ligne au dóri."
+    },
+    {
+      "id": "PT-C203",
+      "period": [
+        2025,
+        2025
+      ],
+      "scope": "Une exposition d’Ílhavo met en lumière le travail des femmes au séchage."
+    },
+    {
+      "id": "PT-C12",
+      "period": [
+        1934,
+        1934
+      ],
+      "scope": "La notice du décret du 5 juin signale la création de la commission de régulation du commerce de la morue."
+    },
+    {
+      "id": "PT-C204",
+      "period": [
+        1992,
+        1992
+      ],
+      "scope": "Le Canada ferme la pêche de la morue du Nord en juillet 1992."
+    },
+    {
+      "id": "PT-C205",
+      "period": [
+        2024,
+        2024
+      ],
+      "scope": "La réouverture commerciale de 2024 fixe un plafond canadien de 18 000 tonnes."
+    },
+    {
+      "id": "PT-C206",
+      "period": [
+        2025,
+        2026
+      ],
+      "scope": "Le plafond passe à 38 000 tonnes pour 2025–2026."
+    },
+    {
+      "id": "PT-C207",
+      "period": [
+        2026,
+        2027
+      ],
+      "scope": "La décision 2026–2027 établit un plafond de 59 000 tonnes."
+    },
+    {
+      "id": "PT-C208",
+      "period": [
+        2025,
+        2025
+      ],
+      "scope": "Le Portugal reçoit 94 % des exportations norvégiennes de morue salée en 2025."
+    },
+    {
+      "id": "PT-C209",
+      "period": [
+        2024,
+        2024
+      ],
+      "scope": "JPN visite deux commerces de morue à Porto avant Noël 2024."
+    },
+    {
+      "id": "PT-C110",
+      "period": [
+        1400,
+        1460
+      ],
+      "scope": "Disney identifie résistance locale et concurrence castillane."
+    },
+    {
+      "id": "PT-C88",
+      "period": [
+        2019,
+        2019
+      ],
+      "scope": "L’UNESCO inscrit les festivités carnavalesques en 2019."
+    },
+    {
+      "id": "PT-C210",
+      "period": [
+        1937,
+        1937
+      ],
+      "scope": "La Marine rattache le Creoula et le Santa Maria Manuela à la flotte blanche de Terre-Neuve."
+    },
+    {
+      "id": "PT-C211",
+      "period": [
+        2026,
+        2026
+      ],
+      "scope": "La cure traditionnelle portugaise prescrit le salage avant séchage."
+    },
+    {
+      "id": "PT-C212",
+      "period": [
+        1500,
+        1530
+      ],
+      "scope": "Sur la Costa da Mina, des textiles marocains et des manilles de cuivre servent à acquérir de l’or."
+    },
+    {
+      "id": "PT-C213",
+      "period": [
+        1903,
+        1903
+      ],
+      "scope": "Les rances sous la misaine portent les piles de doris."
+    },
+    {
+      "id": "PT-C214",
+      "period": [
+        1123,
+        1123
+      ],
+      "scope": "Silva associe les exemptions du foral d’Hugo à l’attraction de résidents."
+    },
+    {
+      "id": "PT-C215",
+      "period": [
+        1406,
+        1406
+      ],
+      "scope": "Après le contrat de 1406, le pouvoir royal devient prépondérant dans la ville."
+    },
+    {
+      "id": "PT-C216",
+      "period": [
+        1732,
+        1732
+      ],
+      "scope": "Le chantier de l’église des Clérigos commence en 1732 sous Nasoni."
+    },
+    {
+      "id": "PT-C217",
+      "period": [
+        1763,
+        1763
+      ],
+      "scope": "La Junta das Obras Públicas de Porto est créée en 1763."
+    },
+    {
+      "id": "PT-C218",
+      "period": [
+        1753,
+        1753
+      ],
+      "scope": "L’étude relève une atteinte à la réputation du vin du Douro dès 1753."
+    },
+    {
+      "id": "PT-C219",
+      "period": [
+        1756,
+        1756
+      ],
+      "scope": "L’IVDP date la création de la Compagnie du Haut-Douro de 1756."
+    },
+    {
+      "id": "PT-C220",
+      "period": [
+        1200,
+        1399
+      ],
+      "scope": "Les cantigas témoignent d’une tradition littéraire galaïco-portugaise partagée."
+    },
+    {
+      "id": "PT-C221",
+      "period": [
+        1200,
+        1599
+      ],
+      "scope": "Le centre de prestige culturel portugais se déplace vers Coimbra et Lisbonne."
+    },
+    {
+      "id": "PT-C222",
+      "period": [
+        1470,
+        1500
+      ],
+      "scope": "Le castillan progresse dans la documentation galicienne à la fin du XVe siècle."
+    },
+    {
+      "id": "PT-C223",
+      "period": [
+        1900,
+        2026
+      ],
+      "scope": "L’étude relève des continuités linguistiques des deux côtés de la frontière."
+    },
+    {
+      "id": "PT-C224",
+      "period": [
+        1478,
+        1496
+      ],
+      "scope": "La Castille prend directement en charge la seconde phase de conquête des Canaries."
+    },
+    {
+      "id": "PT-C225",
+      "period": [
+        1400,
+        1699
+      ],
+      "scope": "Les marchés du pastel açorien incluent Angleterre et Flandres."
+    },
+    {
+      "id": "PT-C226",
+      "period": [
+        1460,
+        1800
+      ],
+      "scope": "Ribeira Grande concentre des captifs dans la traite atlantique."
+    },
+    {
+      "id": "PT-C227",
+      "period": [
+        1806,
+        1806
+      ],
+      "scope": "Le blocus exige la fermeture des ports portugais aux navires anglais."
+    },
+    {
+      "id": "PT-C228",
+      "period": [
+        1807,
+        1807
+      ],
+      "scope": "Des forces françaises et espagnoles envahissent le Portugal en 1807."
+    },
+    {
+      "id": "PT-C229",
+      "period": [
+        1807,
+        1807
+      ],
+      "scope": "La marine britannique protège le départ de la famille royale vers le Brésil."
+    },
+    {
+      "id": "PT-C230",
+      "period": [
+        1808,
+        1808
+      ],
+      "scope": "La charte autorise l’exportation directe sous droits vers les nations amies, avec exception du bois-brésil."
+    },
+    {
+      "id": "PT-C231",
+      "period": [
+        1808,
+        1808
+      ],
+      "scope": "La Junte de Galice ordonne le retrait des troupes espagnoles de Porto."
+    },
+    {
+      "id": "PT-C232",
+      "period": [
+        1808,
+        1808
+      ],
+      "scope": "L’évêque préside la junte constituée à Porto en juin 1808."
+    },
+    {
+      "id": "PT-C233",
+      "period": [
+        1808,
+        1808
+      ],
+      "scope": "La Junte de Porto proclame le gouvernement français aboli le 19 juin."
+    },
+    {
+      "id": "PT-C234",
+      "period": [
+        1809,
+        1809
+      ],
+      "scope": "Le 12 mai les forces anglo-portugaises reprennent Porto à Soult."
+    },
+    {
+      "id": "PT-C235",
+      "period": [
+        1809,
+        1809
+      ],
+      "scope": "Les Britanniques combattent avec des alliés espagnols et portugais en 1809."
+    },
+    {
+      "id": "PT-C236",
+      "period": [
+        1810,
+        1811
+      ],
+      "scope": "Les lignes de Torres Vedras protègent la base de Lisbonne."
+    },
+    {
+      "id": "PT-C237",
+      "period": [
+        1810,
+        1810
+      ],
+      "scope": "Les accords de 1810 facilitent l’accès britannique au marché brésilien."
+    },
+    {
+      "id": "PT-C238",
+      "period": [
+        1808,
+        1820
+      ],
+      "scope": "Le Parlement souligne les pertes des intermédiaires surtout lisboètes."
+    },
+    {
+      "id": "PT-C239",
+      "period": [
+        1820,
+        1820
+      ],
+      "scope": "Le soulèvement libéral du 24 août part de Porto."
+    },
+    {
+      "id": "PT-C240",
+      "period": [
+        1832,
+        1833
+      ],
+      "scope": "Le siège de Porto s’étend de juillet 1832 à août 1833."
+    },
+    {
+      "id": "PT-C241",
+      "period": [
+        1932,
+        1968
+      ],
+      "scope": "Salazar préside le Conseil de 1932 à 1968."
+    },
+    {
+      "id": "PT-C242",
+      "period": [
+        1968,
+        1974
+      ],
+      "scope": "Caetano succède à Salazar jusqu’en 1974."
+    },
+    {
+      "id": "PT-C243",
+      "period": [
+        1945,
+        1969
+      ],
+      "scope": "La rue du Heroísmo abritait siège et prison de la police politique à Porto."
+    },
+    {
+      "id": "PT-C244",
+      "period": [
+        1956,
+        1966
+      ],
+      "scope": "Le plan fixe un minimum de 6 000 logements en dix ans pour reloger notamment les habitants des ilhas."
+    },
+    {
+      "id": "PT-C245",
+      "period": [
+        1933,
+        1933
+      ],
+      "scope": "La Constitution de 1933 est soumise à plébiscite."
+    },
+    {
+      "id": "PT-C246",
+      "period": [
+        1939,
+        1939
+      ],
+      "scope": "Salazar proclame la neutralité portugaise en 1939."
+    },
+    {
+      "id": "PT-C247",
+      "period": [
+        1943,
+        1945
+      ],
+      "scope": "Les Alliés obtiennent l’usage de Lajes en cours de guerre."
+    },
+    {
+      "id": "PT-C248",
+      "period": [
+        1961,
+        1974
+      ],
+      "scope": "Les guerres coloniales mobilisent le Portugal sur trois fronts africains."
+    },
+    {
+      "id": "PT-C249",
+      "period": [
+        1895,
+        1895
+      ],
+      "scope": "Les travaux du port artificiel d’abri de Leixões s’achèvent en 1895."
+    },
+    {
+      "id": "PT-C250",
+      "period": [
+        1933,
+        1974
+      ],
+      "scope": "La censure fait partie du dispositif de l’Estado Novo."
+    }
+  ],
+  "fragments": [
+    {
+      "claim_id": "PT-C166",
+      "excerpt": "fizemos o contrato com o rei de Portugal, acerca da armação de três navios",
+      "id": "PT-F001",
+      "locator": "p. 8 n.33, contrat de la flotte de 1505",
+      "period": [
+        1505,
+        1505
+      ],
+      "read": true,
+      "scope": "Rem rapporte un contrat avec le roi pour armer trois navires.",
+      "sha256": "6c918f03121bd0ee2e42185ed163e7fd5a8ff0d40584b1f190c55202f0cb7f76",
+      "source_id": "PT-S134",
+      "stance": "supports",
+      "version": "r17-f001"
+    },
+    {
+      "claim_id": "PT-C127",
+      "excerpt": "era necessário um capital de 65.400 cruzados",
+      "id": "PT-F002",
+      "locator": "p. 8 n.34",
+      "period": [
+        1505,
+        1505
+      ],
+      "read": true,
+      "scope": "Pohle rapporte 65 400 cruzados pour trois navires de 1505.",
+      "sha256": "087429e18bfb48adfb6b9b42a682caa3beed36db50d65929684f17c56b9a93b3",
+      "source_id": "PT-S135",
+      "stance": "supports",
+      "version": "r17-f002"
+    },
+    {
+      "claim_id": "PT-C124",
+      "excerpt": "mandou el-rei D. Manuel, o primeiro deste nome em Portugal, a descobrir quatro navios, os quais iam em busca da especiaria",
+      "id": "PT-F003",
+      "locator": "incipit Na era",
+      "period": [
+        1497,
+        1497
+      ],
+      "read": true,
+      "scope": "Le récit attribue à Manuel Ier l’envoi de quatre navires pour chercher des épices.",
+      "sha256": "ab0544ce9eb8ca0ebfda849b08f66a462c648f4a5bf6881a44ac603fdc824053",
+      "source_id": "PT-S136",
+      "stance": "supports",
+      "version": "r17-f003"
+    },
+    {
+      "claim_id": "PT-C09",
+      "excerpt": "only known copy of a journal",
+      "id": "PT-F004",
+      "locator": "About this item",
+      "period": [
+        1497,
+        1499
+      ],
+      "read": true,
+      "scope": "Le manuscrit présenté est une copie du journal du premier voyage de Gama aux Indes.",
+      "sha256": "b64ede6069d814249b5f245962cd2d3816ea2aff33ba64be2aec714ba88bfabb",
+      "source_id": "PT-S09",
+      "stance": "supports",
+      "version": "r17-f004"
+    },
+    {
+      "claim_id": "PT-C167",
+      "excerpt": "não pode o seu gado ser apascentado com o da povoação",
+      "id": "PT-F005",
+      "locator": "p.16, refus de paiement",
+      "period": [
+        1950,
+        1950
+      ],
+      "read": true,
+      "scope": "Le témoin décrit la perte du pâturage collectif en cas de refus de payer.",
+      "sha256": "83049ae62e92b7efa70874e2116b279a72e3afcef0ed9d820b736c81e3092f59",
+      "source_id": "PT-S77",
+      "stance": "supports",
+      "version": "r17-f005"
+    },
+    {
+      "claim_id": "PT-C83",
+      "excerpt": "condenada a pagar dez escudos",
+      "id": "PT-F006",
+      "locator": "p.16, examen des coupes",
+      "period": [
+        1950,
+        1950
+      ],
+      "read": true,
+      "scope": "Le témoignage publié en 1950 mentionne aussi une sanction monétaire.",
+      "sha256": "7c1ceb04eb1e51263a238dd96534352e1f32fa1894507b1df8121f6b546a3a9d",
+      "source_id": "PT-S77",
+      "stance": "supports",
+      "version": "r17-f006"
+    },
+    {
+      "claim_id": "PT-C168",
+      "excerpt": "presumivelmente do século XIII",
+      "id": "PT-F007",
+      "locator": "Nota Histórico-Artística, datation",
+      "period": [
+        1200,
+        1299
+      ],
+      "read": true,
+      "scope": "L’inventaire propose avec réserve le XIIIe siècle pour le pilori.",
+      "sha256": "e5d4bc167334960cc65fe3a12d3f8de63b6b611d21b9d26890b06b8cb55dcc67",
+      "source_id": "PT-S137",
+      "stance": "supports",
+      "version": "r17-f007"
+    },
+    {
+      "claim_id": "PT-C169",
+      "excerpt": "junto à famosa Domus Municipalis bragantina, levantando-se a partir de 1860",
+      "id": "PT-F008",
+      "locator": "Nota Histórico-Artística, emplacement",
+      "period": [
+        1860,
+        1860
+      ],
+      "read": true,
+      "scope": "La notice situe le pilori à proximité de la Domus avant le déplacement de 1860.",
+      "sha256": "40189c73300c2e576f56363909e9d8032289e710e0779b8d0dd969735d1983db",
+      "source_id": "PT-S137",
+      "stance": "supports",
+      "version": "r17-f008"
+    },
+    {
+      "claim_id": "PT-C170",
+      "excerpt": "degredo por tempo de três anos para fora do reino",
+      "id": "PT-F009",
+      "locator": "Sentença, 18 novembre",
+      "period": [
+        1708,
+        1708
+      ],
+      "read": true,
+      "scope": "La notice Carrança signale trois années de bannissement hors du royaume.",
+      "sha256": "74aaec9e99cda4ec7f4343b17cbcf37971d95cfb0a466e8944ff5047e3881a73",
+      "source_id": "PT-S05",
+      "stance": "supports",
+      "version": "r17-f009"
+    },
+    {
+      "claim_id": "PT-C171",
+      "excerpt": "the woollen cloths, and the rest of the woollen manufactures",
+      "id": "PT-F010",
+      "locator": "Art. I, admission",
+      "period": [
+        1703,
+        1703
+      ],
+      "read": true,
+      "scope": "Le texte prévoit la réadmission des lainages britanniques au Portugal.",
+      "sha256": "6e8e67d31465a050d11e988f3e6d05eb827cf61a80e236e0f5127b80acd07c26",
+      "source_id": "PT-S138",
+      "stance": "supports",
+      "version": "r17-f010"
+    },
+    {
+      "claim_id": "PT-C44",
+      "excerpt": "deducting or abating a third part of the custom or duty",
+      "id": "PT-F011",
+      "locator": "Art. II, French wine",
+      "period": [
+        1703,
+        1703
+      ],
+      "read": true,
+      "scope": "Le droit sur le vin portugais ne doit pas dépasser les deux tiers du droit sur la même quantité de vin français.",
+      "sha256": "9b0b18e95888892bf35a941e0d0071038737cea19a43d9619c9b274080e280ae",
+      "source_id": "PT-S138",
+      "stance": "supports",
+      "version": "r17-f011"
+    },
+    {
+      "claim_id": "PT-C53",
+      "excerpt": "40 percent lower than it would have been without its endowment of Brazilian gold",
+      "id": "PT-F012",
+      "locator": "Abstract, synthetic control",
+      "period": [
+        1800,
+        1800
+      ],
+      "read": true,
+      "scope": "Les auteurs estiment une trajectoire de revenu par habitant plus haute sans choc aurifère.",
+      "sha256": "56d891ff804f0cdf998cec7a3b55717ed233e81a1ffd1b4de031b4819bcc9e15",
+      "source_id": "PT-S139",
+      "stance": "supports",
+      "version": "r17-f012"
+    },
+    {
+      "claim_id": "PT-C54",
+      "excerpt": "capita income by roughly a fifth",
+      "id": "PT-F013",
+      "locator": "Abstract",
+      "period": [
+        1500,
+        1800
+      ],
+      "read": true,
+      "scope": "Supprimer les liens économiques impériaux réduirait selon les auteurs le revenu par tête d’environ un cinquième à leur apogée.",
+      "sha256": "d842a28379a60406eca7e76f6fb849d8c10ae265865a5f1e74a1d8a97c7ecd3c",
+      "source_id": "PT-S140",
+      "stance": "supports",
+      "version": "r17-f013"
+    },
+    {
+      "claim_id": "PT-C172",
+      "excerpt": "1525-11-09",
+      "id": "PT-F014",
+      "locator": "Titre et date 1525-11-09",
+      "period": [
+        1525,
+        1525
+      ],
+      "read": true,
+      "scope": "PARES date la confirmation du privilège de la Mesta du 9 novembre 1525.",
+      "sha256": "14657911d54a16f1d5975a2a07e0d7d02ccfc0a297061b46f8c9bd16e1911cee",
+      "source_id": "PT-S07",
+      "stance": "supports",
+      "version": "r17-f014"
+    },
+    {
+      "claim_id": "PT-C26",
+      "excerpt": "nove mill reais de que devia dizima novecentos reais",
+      "id": "PT-F015",
+      "locator": "p.98, Pedro de Gomes",
+      "period": [
+        1517,
+        1517
+      ],
+      "read": true,
+      "scope": "Le 28 décembre 1517, deux charges évaluées à 9 000 reais entraînent 900 reais de dízima, soit 10 % sur cette écriture.",
+      "sha256": "e5a123772c3bb8cdb92b01b6aa72a37ca72de4594fe909cdb1cf460dfd75938e",
+      "source_id": "PT-S141",
+      "stance": "supports",
+      "version": "r17-f015"
+    },
+    {
+      "claim_id": "PT-C27",
+      "excerpt": "outo panos e pagar por pano de dizima sisa trezentos reais quer os meta quer nom",
+      "id": "PT-F016",
+      "locator": "p.98, João Esteves",
+      "period": [
+        1517,
+        1517
+      ],
+      "read": true,
+      "scope": "À Freixo en 1517, la clause prévoit 300 reais par drap sur huit draps même sans entrée effective.",
+      "sha256": "e18bfb523dae4a852b3b886b540300e7ac798e72f1f1b1da42d01dd1db9b4b89",
+      "source_id": "PT-S141",
+      "stance": "supports",
+      "version": "r17-f016"
+    },
+    {
+      "claim_id": "PT-C173",
+      "excerpt": "an offer of 400 bahars of cinnamon",
+      "id": "PT-F017",
+      "locator": "Lorenzo, port of Gale",
+      "period": [
+        1500,
+        1510
+      ],
+      "read": true,
+      "scope": "La compilation rapporte une offre de 400 bahars de cannelle à Galle.",
+      "sha256": "69ee713779531e215bceb2e0cec930eaadb336350898304c22dae6370a394332",
+      "source_id": "PT-S142",
+      "stance": "supports",
+      "version": "r17-f017"
+    },
+    {
+      "claim_id": "PT-C109",
+      "excerpt": "nas sete ilhas dos Açores”, até à data descobertas, incluindo S. Miguel, como cede autorização para as povoar",
+      "id": "PT-F018",
+      "locator": "Carta Régia du 2 juillet",
+      "period": [
+        1439,
+        1439
+      ],
+      "read": true,
+      "scope": "Une lettre de 1439 autorise le peuplement de sept îles.",
+      "sha256": "a27f11c7802730d618d2e5fe50e41eb93073263c3f45c241641c235e539ec0dd",
+      "source_id": "PT-S98",
+      "stance": "supports",
+      "version": "r17-f018"
+    },
+    {
+      "claim_id": "PT-C174",
+      "excerpt": "homens livres (colonos) e também por escravos",
+      "id": "PT-F019",
+      "locator": "Historique de la culture",
+      "period": [
+        1400,
+        1599
+      ],
+      "read": true,
+      "scope": "Madère combine travail libre et travail servile dans le sucre.",
+      "sha256": "bc6f50cc38cc6d47639b9c3c4a2ff5ee6e4810edd70530678bde999cf889ec23",
+      "source_id": "PT-S143",
+      "stance": "supports",
+      "version": "r17-f019"
+    },
+    {
+      "claim_id": "PT-C113",
+      "excerpt": "excepting only the Canary Islands",
+      "id": "PT-F020",
+      "locator": "Exception castillane",
+      "period": [
+        1479,
+        1479
+      ],
+      "read": true,
+      "scope": "Alcáçovas réserve les Canaries à la Castille en 1479.",
+      "sha256": "9ddc5bdb7fec9d8a97d8340340a9932639f6fb7898b2cd26be883e58df367e0c",
+      "source_id": "PT-S105",
+      "stance": "supports",
+      "version": "r17-f020"
+    },
+    {
+      "claim_id": "PT-C175",
+      "excerpt": "mansas of Mali remained in control of the Bure gold-mines",
+      "id": "PT-F021",
+      "locator": "p.198, Bure",
+      "period": [
+        1300,
+        1499
+      ],
+      "read": true,
+      "scope": "La synthèse rattache les mines de Bouré au pouvoir des mansas du Mali.",
+      "sha256": "dddab01301ad27153fe3a6d540c5ee3555ad4d04b9927097b332fcbbdce74d7b",
+      "source_id": "PT-S144",
+      "stance": "supports",
+      "version": "r17-f021"
+    },
+    {
+      "claim_id": "PT-C176",
+      "excerpt": "the Wangara had enjoyed a monopolistic position in the Akan gold trade",
+      "id": "PT-F022",
+      "locator": "Extract, avant 1471",
+      "period": [
+        1400,
+        1499
+      ],
+      "read": true,
+      "scope": "Wilks attribue aux Wangara une position dominante avant l’entrée portugaise dans le commerce akan.",
+      "sha256": "2069fb2faec113918b664b0dcb597f750e0f9a30e305b19bbc948e0fdc534975",
+      "source_id": "PT-S145",
+      "stance": "supports",
+      "version": "r17-f022"
+    },
+    {
+      "claim_id": "PT-C177",
+      "excerpt": "reports of vast silver deposits in Cambambe were an illusion",
+      "id": "PT-F023",
+      "locator": "Passage sur Philip III",
+      "period": [
+        1605,
+        1605
+      ],
+      "read": true,
+      "scope": "La déception minière de Cambambe en 1605 concerne l’argent.",
+      "sha256": "f664cacc6bc972b5a63579327d29f506e2f498316c673bb8dbcc006be8114329",
+      "source_id": "PT-S146",
+      "stance": "supports",
+      "version": "r17-f023"
+    },
+    {
+      "claim_id": "PT-C178",
+      "excerpt": "obtenção de mão-de obra escrava para luso-brasileiros",
+      "id": "PT-F024",
+      "locator": "Massangano",
+      "period": [
+        1600,
+        1699
+      ],
+      "read": true,
+      "scope": "La synthèse associe Massangano à la mise en esclavage au profit de l’économie luso-brésilienne.",
+      "sha256": "dd3e22a14c1c70bc28c88040003764fdd2f4fc52f9df3c1c4e53186544dce23f",
+      "source_id": "PT-S147",
+      "stance": "supports",
+      "version": "r17-f024"
+    },
+    {
+      "claim_id": "PT-C179",
+      "excerpt": "alluvial gold was discovered in a province of Portuguese Brazil known today as Minas Gerais",
+      "id": "PT-F025",
+      "locator": "Around 1694",
+      "period": [
+        1694,
+        1694
+      ],
+      "read": true,
+      "scope": "Les auteurs situent vers 1694 la découverte d’or alluvionnaire dans le futur Minas Gerais.",
+      "sha256": "656dfabf1a8f4651a7e8ad1ab5ca7c1797a6783b2f463100751f7ef8898314c7",
+      "source_id": "PT-S51",
+      "stance": "supports",
+      "version": "r17-f025"
+    },
+    {
+      "claim_id": "PT-C180",
+      "excerpt": "20% eram retirados para pagar o imposto denominado “quinto”",
+      "id": "PT-F026",
+      "locator": "Casas de fundição",
+      "period": [
+        1700,
+        1799
+      ],
+      "read": true,
+      "scope": "La présentation décrit le prélèvement du quinto à la fonte.",
+      "sha256": "8fec34fe195c415f24bc939ce490dd1dbef2c8ae11f61f085369df1b38160ffa",
+      "source_id": "PT-S148",
+      "stance": "supports",
+      "version": "r17-f026"
+    },
+    {
+      "claim_id": "PT-C181",
+      "excerpt": "terramoto de 1 de novembro de 1755",
+      "id": "PT-F027",
+      "locator": "Titre de la pièce",
+      "period": [
+        1755,
+        1755
+      ],
+      "read": true,
+      "scope": "Le document catalogué concerne le séisme du 1er novembre 1755.",
+      "sha256": "a9306d2a7cba1d1d32d175d61181000927d23ce80f07281363feedc3fba8b273",
+      "source_id": "PT-S149",
+      "stance": "supports",
+      "version": "r17-f027"
+    },
+    {
+      "claim_id": "PT-C182",
+      "excerpt": "edifício da Alfândega, a nascente, arrasado",
+      "id": "PT-F028",
+      "locator": "Zona ribeirinha",
+      "period": [
+        1755,
+        1755
+      ],
+      "read": true,
+      "scope": "Le bâtiment de la douane est détruit sur le front du Tage.",
+      "sha256": "9cebd43d60d8ad2f82f932bc213aee4acd6eb6e20b1a3efdc5b110da1bb891de",
+      "source_id": "PT-S150",
+      "stance": "supports",
+      "version": "r17-f028"
+    },
+    {
+      "claim_id": "PT-C183",
+      "excerpt": "1ª DEMARCAÇÃO DA REGIÃO DO DOURO",
+      "id": "PT-F029",
+      "locator": "Tableau 1757",
+      "period": [
+        1757,
+        1757
+      ],
+      "read": true,
+      "scope": "L’IVDP situe la première délimitation du Douro en 1757.",
+      "sha256": "b768059a3223d34eef55ff98799ef29829b2bd253603be4078fba741872a60fd",
+      "source_id": "PT-S151",
+      "stance": "supports",
+      "version": "r17-f029"
+    },
+    {
+      "claim_id": "PT-C184",
+      "excerpt": "designação que estaria na génese do nome Portugal",
+      "id": "PT-F030",
+      "locator": "Portus Cale",
+      "period": [
+        900,
+        1299
+      ],
+      "read": true,
+      "scope": "Le guide rattache le nom Portugal à Portus Cale.",
+      "sha256": "7e6c8cb2a24fbcbe6e07ce7f0618fef4d11bb1a36575fc64f1812caf3bdf1790",
+      "source_id": "PT-S152",
+      "stance": "supports",
+      "version": "r17-f030"
+    },
+    {
+      "claim_id": "PT-C185",
+      "excerpt": "Foral de 14 de Julho de 1123",
+      "id": "PT-F031",
+      "locator": "Burgo do Porto",
+      "period": [
+        1123,
+        1123
+      ],
+      "read": true,
+      "scope": "L’historique douanier relie les péages du bourg à la charte de 1123.",
+      "sha256": "ff35e9b4b9dcb501f5f5e3f8afbd4d6a4d476c0800d55ca491f9413276822fcd",
+      "source_id": "PT-S153",
+      "stance": "supports",
+      "version": "r17-f031"
+    },
+    {
+      "claim_id": "PT-C186",
+      "excerpt": "comandou a frota que partiu dos estaleiros do rio Douro",
+      "id": "PT-F032",
+      "locator": "Ceuta, infante Henrique",
+      "period": [
+        1415,
+        1415
+      ],
+      "read": true,
+      "scope": "Henri commande le contingent naval parti des chantiers du Douro pour Ceuta.",
+      "sha256": "dbeff6c38d568fb2765950d594ea341c0bf63a12e1306156d870a279957e8b92",
+      "source_id": "PT-S154",
+      "stance": "supports",
+      "version": "r17-f032"
+    },
+    {
+      "claim_id": "PT-C187",
+      "excerpt": "227 carpinteiros e 100 calafates",
+      "id": "PT-F033",
+      "locator": "Ribeira das Naus, Oliveira",
+      "period": [
+        1500,
+        1599
+      ],
+      "read": true,
+      "scope": "La description citée dénombre 227 charpentiers et 100 calfats à la Ribeira das Naus.",
+      "sha256": "479b3a752958885595d5049520642e423e8635906fbb4e9382d3ceb871a4d87b",
+      "source_id": "PT-S155",
+      "stance": "supports",
+      "version": "r17-f033"
+    },
+    {
+      "claim_id": "PT-C133",
+      "excerpt": "as naus São Gabriel e São Rafael, a caravela Bérrio e uma naveta para transporte de mantimentos",
+      "id": "PT-F034",
+      "locator": "Composition de la flotte",
+      "period": [
+        1497,
+        1497
+      ],
+      "read": true,
+      "scope": "La flotte de 1497 compte deux naus, une caravelle et un ravitailleur.",
+      "sha256": "95547c098a90051b7fc800fe7b4bb6a6d865466f1eb47a3ca46dfec81a115530",
+      "source_id": "PT-S156",
+      "stance": "supports",
+      "version": "r17-f034"
+    },
+    {
+      "claim_id": "PT-C188",
+      "excerpt": "carracks, called by them naos “de voyage”",
+      "id": "PT-F035",
+      "locator": "Ch. XIV, ordinary course",
+      "period": [
+        1600,
+        1610
+      ],
+      "read": true,
+      "scope": "Pyrard décrit les caraques comme bâtiments du service régulier.",
+      "sha256": "a2ba9a0bcc1a7255066aca863e1e2b8f1422b16a53c72cc30eb35899098c9357",
+      "source_id": "PT-S157",
+      "stance": "supports",
+      "version": "r17-f035"
+    },
+    {
+      "claim_id": "PT-C189",
+      "excerpt": "such as Biscay galions",
+      "id": "PT-F036",
+      "locator": "Ch. XIV, extraordinary occasions",
+      "period": [
+        1600,
+        1610
+      ],
+      "read": true,
+      "scope": "Pyrard cite les galions de Biscaye pour des départs extraordinaires.",
+      "sha256": "819f73c177155fbb96af202dca144bd8cc01a179818ce0491eb08aaa7fc72b49",
+      "source_id": "PT-S157",
+      "stance": "supports",
+      "version": "r17-f036"
+    },
+    {
+      "claim_id": "PT-C190",
+      "excerpt": "saiu de Lisboa a 27 de maio",
+      "id": "PT-F037",
+      "locator": "Invencível Armada",
+      "period": [
+        1588,
+        1588
+      ],
+      "read": true,
+      "scope": "La Marine date le départ de l’Armada de Lisbonne du 27 mai 1588.",
+      "sha256": "d9a3e8e5d9a7dc818fdea7f801d65648a0163f16e58f613671cbd2ca4a16cbc4",
+      "source_id": "PT-S158",
+      "stance": "supports",
+      "version": "r17-f037"
+    },
+    {
+      "claim_id": "PT-C191",
+      "excerpt": "eight small ships packed with inflammables",
+      "id": "PT-F038",
+      "locator": "Description, 7 August",
+      "period": [
+        1588,
+        1588
+      ],
+      "read": true,
+      "scope": "Greenwich décrit huit brûlots anglais à Calais.",
+      "sha256": "c0b5049baa0a868b254ad9dc5d7ae23e96edf520a5cdcb83f7615efe9da57430",
+      "source_id": "PT-S159",
+      "stance": "supports",
+      "version": "r17-f038"
+    },
+    {
+      "claim_id": "PT-C192",
+      "excerpt": "850 – 1279 CE",
+      "id": "PT-F039",
+      "locator": "Introduction",
+      "period": [
+        850,
+        1279
+      ],
+      "read": true,
+      "scope": "La chronologie proposée s’achève en 1279 pour la puissance chola.",
+      "sha256": "2db50778aeaa7ee31c416b1621d4865b765b227ea15fde110d343ad74f852dd6",
+      "source_id": "PT-S160",
+      "stance": "supports",
+      "version": "r17-f039"
+    },
+    {
+      "claim_id": "PT-C193",
+      "excerpt": "defeated the ruling Bijapur kings with the help of a local ally, Timayya",
+      "id": "PT-F040",
+      "locator": "In 1510",
+      "period": [
+        1510,
+        1510
+      ],
+      "read": true,
+      "scope": "La notice attribue la conquête aux Portugais aidés par Timayya contre Bijapur.",
+      "sha256": "b634aa39aa6b08b793e0266cdcfb755c88911f8eb5e17ee752898b6fe7464ad3",
+      "source_id": "PT-S161",
+      "stance": "supports",
+      "version": "r17-f040"
+    },
+    {
+      "claim_id": "PT-C194",
+      "excerpt": "all the horses that came to Goa should come to him",
+      "id": "PT-F041",
+      "locator": "Narsinga, Ruy de Mello",
+      "period": [
+        1500,
+        1535
+      ],
+      "read": true,
+      "scope": "Le récit attribue au souverain de Narsinga une demande d’exclusivité sur les chevaux.",
+      "sha256": "afb08950d2d0b0c24ad0a2e88ae49a87ca944aa6d2bc9e8118492f99aa4b4516",
+      "source_id": "PT-S162",
+      "stance": "supports",
+      "version": "r17-f041"
+    },
+    {
+      "claim_id": "PT-C195",
+      "excerpt": "promising the Sultan the refusal of all horses",
+      "id": "PT-F042",
+      "locator": "After Albuquerque’s second capture, négociations",
+      "period": [
+        1510,
+        1515
+      ],
+      "read": true,
+      "scope": "Sewell rapporte une offre préférentielle également adressée à Bijapur.",
+      "sha256": "62fe3a6ab3565c02b04a2a1667331d765352851ad494084e6b79ac733c2730d1",
+      "source_id": "PT-S163",
+      "stance": "supports",
+      "version": "r17-f042"
+    },
+    {
+      "claim_id": "PT-C196",
+      "excerpt": "it became the capital of the Portuguese Empire of the East",
+      "id": "PT-F043",
+      "locator": "p.13, Cochin",
+      "period": [
+        1530,
+        1530
+      ],
+      "read": true,
+      "scope": "Goa remplace Cochin comme capitale orientale en 1530.",
+      "sha256": "3c52cd839094563c62738fb6e70ec865197e887b7dc2725522c283157a0e093f",
+      "source_id": "PT-S164",
+      "stance": "supports",
+      "version": "r17-f043"
+    },
+    {
+      "claim_id": "PT-C197",
+      "excerpt": "ships sailed to Newfoundland from France, Spain and Portugal each spring",
+      "id": "PT-F044",
+      "locator": "From the early 16th century",
+      "period": [
+        1500,
+        1599
+      ],
+      "read": true,
+      "scope": "Des campagnes saisonnières françaises, espagnoles et portugaises existent dès le début du XVIe siècle.",
+      "sha256": "f138a4c3fea5b50dbe9fca14b8b2fad1136f5773c03a02f3611f3c9663a2721f",
+      "source_id": "PT-S165",
+      "stance": "supports",
+      "version": "r17-f044"
+    },
+    {
+      "claim_id": "PT-C198",
+      "excerpt": "a Igreja impunha abstinência de carne",
+      "id": "PT-F045",
+      "locator": "Consumo, imperativos religiosos",
+      "period": [
+        1500,
+        1899
+      ],
+      "read": true,
+      "scope": "L’étude cite l’abstinence de viande parmi les facteurs de demande.",
+      "sha256": "32e06a967a5181948b5a9faef32bb2743a7baed063c366ef86381c487c319c0c",
+      "source_id": "PT-S166",
+      "stance": "supports",
+      "version": "r17-f045"
+    },
+    {
+      "claim_id": "PT-C199",
+      "excerpt": "preserved in heavy salt until they could be taken home",
+      "id": "PT-F046",
+      "locator": "Green fishery",
+      "period": [
+        1500,
+        1799
+      ],
+      "read": true,
+      "scope": "La voie dite verte conserve le poisson sous forte salaison pour le retour.",
+      "sha256": "4fe5fd73c817010086b9d31db138465c3c5ca68c45a277fe6d171f986a9f0bf7",
+      "source_id": "PT-S167",
+      "stance": "supports",
+      "version": "r17-f046"
+    },
+    {
+      "claim_id": "PT-C200",
+      "excerpt": "73 navires morutiers appareillent de Fécamp",
+      "id": "PT-F047",
+      "locator": "Mars 1903",
+      "period": [
+        1903,
+        1903
+      ],
+      "read": true,
+      "scope": "Le musée recense 73 départs morutiers en mars 1903.",
+      "sha256": "78b6e140cc5885ecec98dee461bf544c57c7bd68d633b648ace806a77267944f",
+      "source_id": "PT-S11",
+      "stance": "supports",
+      "version": "r17-f047"
+    },
+    {
+      "claim_id": "PT-C201",
+      "excerpt": "le patron retourne au voilier pour livrer la pêche",
+      "id": "PT-F048",
+      "locator": "F.1779, retour au voilier",
+      "period": [
+        1900,
+        1950
+      ],
+      "read": true,
+      "scope": "Le musée décrit le transfert de la pêche du doris au voilier.",
+      "sha256": "22f16965b6808165bd6cb436abf796c05f6b9936eb5db1a62006f31041b81e5d",
+      "source_id": "PT-S11",
+      "stance": "supports",
+      "version": "r17-f048"
+    },
+    {
+      "claim_id": "PT-C202",
+      "excerpt": "antes do dóri ser lançado à água",
+      "id": "PT-F049",
+      "locator": "A faina do pescador",
+      "period": [
+        2018,
+        2018
+      ],
+      "read": true,
+      "scope": "Le récit d’Ílhavo associe la pêche à la ligne au dóri.",
+      "sha256": "71e9f25dce70c054dba62cc811d3d5b0957aeb61a5d149e6741e61661027a6c7",
+      "source_id": "PT-S168",
+      "stance": "supports",
+      "version": "r17-f049"
+    },
+    {
+      "claim_id": "PT-C203",
+      "excerpt": "Virar o bacalhau: as mulheres das secas",
+      "id": "PT-F050",
+      "locator": "Exposição",
+      "period": [
+        2025,
+        2025
+      ],
+      "read": true,
+      "scope": "Une exposition d’Ílhavo met en lumière le travail des femmes au séchage.",
+      "sha256": "3de9cb0f1089e182bb79cc678bef08d86581c8bb1c312c8d896b369362b58786",
+      "source_id": "PT-S169",
+      "stance": "supports",
+      "version": "r17-f050"
+    },
+    {
+      "claim_id": "PT-C12",
+      "excerpt": "a Comissão Reguladora do Comércio de Bacalhau",
+      "id": "PT-F051",
+      "locator": "Sumário, 5 juin",
+      "period": [
+        1934,
+        1934
+      ],
+      "read": true,
+      "scope": "La notice du décret du 5 juin signale la création de la commission de régulation du commerce de la morue.",
+      "sha256": "07018b9dcd73632369de546a501a3645de45d33f174b3d902dc99e83acde00a6",
+      "source_id": "PT-S170",
+      "stance": "supports",
+      "version": "r17-f051"
+    },
+    {
+      "claim_id": "PT-C204",
+      "excerpt": "imposed a moratorium on the Northern cod fishery",
+      "id": "PT-F052",
+      "locator": "On 2 July",
+      "period": [
+        1992,
+        1992
+      ],
+      "read": true,
+      "scope": "Le Canada ferme la pêche de la morue du Nord en juillet 1992.",
+      "sha256": "3f37eb73aeeb69aa0d250f4bc48656f2b0fbe438c8424f1f88bd2c4a53af3659",
+      "source_id": "PT-S171",
+      "stance": "supports",
+      "version": "r17-f052"
+    },
+    {
+      "claim_id": "PT-C205",
+      "excerpt": "Canadian Total Allowable Catch (TAC) of 18,000 tonnes",
+      "id": "PT-F053",
+      "locator": "NAFO 2J3KL",
+      "period": [
+        2024,
+        2024
+      ],
+      "read": true,
+      "scope": "La réouverture commerciale de 2024 fixe un plafond canadien de 18 000 tonnes.",
+      "sha256": "0a00ce8073ac10c013ac20a427fec40d4e3355ab59262838ee00ebc9be9b4883",
+      "source_id": "PT-S172",
+      "stance": "supports",
+      "version": "r17-f053"
+    },
+    {
+      "claim_id": "PT-C206",
+      "excerpt": "from 18,000 tonnes (t) to 38,000 t",
+      "id": "PT-F054",
+      "locator": "Northern cod 2J3KL",
+      "period": [
+        2025,
+        2026
+      ],
+      "read": true,
+      "scope": "Le plafond passe à 38 000 tonnes pour 2025–2026.",
+      "sha256": "dad964e62f7bd3eff67c1e2700960eb3a89afec1a659bcf4b6e4160bec964bd4",
+      "source_id": "PT-S173",
+      "stance": "supports",
+      "version": "r17-f054"
+    },
+    {
+      "claim_id": "PT-C207",
+      "excerpt": "Total Allowable Catch (TAC) of 59,000 tonnes",
+      "id": "PT-F055",
+      "locator": "2J3KL, management approach",
+      "period": [
+        2026,
+        2027
+      ],
+      "read": true,
+      "scope": "La décision 2026–2027 établit un plafond de 59 000 tonnes.",
+      "sha256": "7f681fe4026ebcb3ad19331d6acf5792776216b968a54f9d146eabf213939fff",
+      "source_id": "PT-S174",
+      "stance": "supports",
+      "version": "r17-f055"
+    },
+    {
+      "claim_id": "PT-C208",
+      "excerpt": "94 per cent of total Norwegian exports of salted cod ended up in Portugal",
+      "id": "PT-F056",
+      "locator": "Salted cod, Portugal",
+      "period": [
+        2025,
+        2025
+      ],
+      "read": true,
+      "scope": "Le Portugal reçoit 94 % des exportations norvégiennes de morue salée en 2025.",
+      "sha256": "90fe7dd2ea48cb62ff2a691c33670ecebaba63098d7139eddcd6e63327d96e04",
+      "source_id": "PT-S175",
+      "stance": "supports",
+      "version": "r17-f056"
+    },
+    {
+      "claim_id": "PT-C209",
+      "excerpt": "O JPN foi à Feira do Bacalhau e à Casa Chinesa",
+      "id": "PT-F057",
+      "locator": "12 décembre, Bonjardim et Sá da Bandeira",
+      "period": [
+        2024,
+        2024
+      ],
+      "read": true,
+      "scope": "JPN visite deux commerces de morue à Porto avant Noël 2024.",
+      "sha256": "e000719e410d0835ab26673b6de623949aa929112a6d9ad6ab8984c00c7f88cd",
+      "source_id": "PT-S176",
+      "stance": "supports",
+      "version": "r17-f057"
+    },
+    {
+      "claim_id": "PT-C110",
+      "excerpt": "both native resistance and strong Castilian competition",
+      "id": "PT-F058",
+      "locator": "The Canaries",
+      "period": [
+        1400,
+        1460
+      ],
+      "read": true,
+      "scope": "Disney identifie résistance locale et concurrence castillane.",
+      "sha256": "44c1ac42a9f52329bdcec7128b30376cd4b50071d3f7deda2951f6e37902e243",
+      "source_id": "PT-S99",
+      "stance": "supports",
+      "version": "r17-f058"
+    },
+    {
+      "claim_id": "PT-C88",
+      "excerpt": "Inscribed in 2019",
+      "id": "PT-F059",
+      "locator": "Representative List",
+      "period": [
+        2019,
+        2019
+      ],
+      "read": true,
+      "scope": "L’UNESCO inscrit les festivités carnavalesques en 2019.",
+      "sha256": "1d572c7bcafb9a5d5bec70e4e497d4c3c7502f177a1cdf1b67cb0b00ecbbce1a",
+      "source_id": "PT-S177",
+      "stance": "supports",
+      "version": "r17-f059"
+    },
+    {
+      "claim_id": "PT-C210",
+      "excerpt": "pesca do bacalhau nos mares da Terra Nova e pertenciam à mítica Frota Branca Portuguesa",
+      "id": "PT-F060",
+      "locator": "Missão",
+      "period": [
+        1937,
+        1937
+      ],
+      "read": true,
+      "scope": "La Marine rattache le Creoula et le Santa Maria Manuela à la flotte blanche de Terre-Neuve.",
+      "sha256": "b7091689d21b34eae9539b6e4a2af9f051f8b33e0f85218289812a0af2a59cd3",
+      "source_id": "PT-S178",
+      "stance": "supports",
+      "version": "r17-f060"
+    },
+    {
+      "claim_id": "PT-C211",
+      "excerpt": "em primeiro lugar a salga e depois a secagem",
+      "id": "PT-F061",
+      "locator": "Características particulares",
+      "period": [
+        2026,
+        2026
+      ],
+      "read": true,
+      "scope": "La cure traditionnelle portugaise prescrit le salage avant séchage.",
+      "sha256": "bbc680164798ad56bae3ffa4915920cc5871f0b636060c11741a65a3c95671bf",
+      "source_id": "PT-S179",
+      "stance": "supports",
+      "version": "r17-f061"
+    },
+    {
+      "claim_id": "PT-C212",
+      "excerpt": "o metal precioso era obtido a troco de têxteis marroquinos, manilhas de cobre",
+      "id": "PT-F062",
+      "locator": "Costa da Mina p.32",
+      "period": [
+        1500,
+        1530
+      ],
+      "read": true,
+      "scope": "Sur la Costa da Mina, des textiles marocains et des manilles de cuivre servent à acquérir de l’or.",
+      "sha256": "bfa8da72b12d2bb1bc58a683cca8b32c6f220d4805e0ec5ce39070cb6925312f",
+      "source_id": "PT-S180",
+      "stance": "supports",
+      "version": "r17-f062"
+    },
+    {
+      "claim_id": "PT-C213",
+      "excerpt": "chevalets, appelés rances, situés sous le mât de misaine",
+      "id": "PT-F063",
+      "locator": "Trois-mâts, p.25",
+      "period": [
+        1903,
+        1903
+      ],
+      "read": true,
+      "scope": "Les rances sous la misaine portent les piles de doris.",
+      "sha256": "249f1573fae3b9983c4816283497df288ae5b1568aa38850be1f2cdd612e6016",
+      "source_id": "PT-S181",
+      "stance": "supports",
+      "version": "r17-f063"
+    },
+    {
+      "claim_id": "PT-C214",
+      "excerpt": "regalias e isenções no seu Foral passado em 1123",
+      "id": "PT-F064",
+      "locator": "Passage sur Clergé (1123), repère em 1123",
+      "period": [
+        1123,
+        1123
+      ],
+      "read": true,
+      "scope": "Silva associe les exemptions du foral d’Hugo à l’attraction de résidents.",
+      "sha256": "2010aef19619456c493a962a09666d215f72feed37586935dd3e4d0e2a41c0a5",
+      "source_id": "PT-S182",
+      "stance": "supports",
+      "version": "r18-f001"
+    },
+    {
+      "claim_id": "PT-C215",
+      "excerpt": "o poder régio dentro da cidade do Porto se avocou como o mais preponderante",
+      "id": "PT-F065",
+      "locator": "Passage sur Clergé (1406), repère mais preponderante",
+      "period": [
+        1406,
+        1406
+      ],
+      "read": true,
+      "scope": "Après le contrat de 1406, le pouvoir royal devient prépondérant dans la ville.",
+      "sha256": "56e319dd60d3dbb2bc9d4d4a041b81c0517f181e717393db0d35d786f64db8be",
+      "source_id": "PT-S183",
+      "stance": "supports",
+      "version": "r18-f002"
+    },
+    {
+      "claim_id": "PT-C216",
+      "excerpt": "projecto de Nicolau Nasoni iniciado em 1732",
+      "id": "PT-F066",
+      "locator": "Passage sur Clergé (1732), repère em 1732",
+      "period": [
+        1732,
+        1732
+      ],
+      "read": true,
+      "scope": "Le chantier de l’église des Clérigos commence en 1732 sous Nasoni.",
+      "sha256": "f5cb7784aeb1562b83981fd7b0e272e9270e2e8bfc216261d743b75b785f833e",
+      "source_id": "PT-S184",
+      "stance": "supports",
+      "version": "r18-f003"
+    },
+    {
+      "claim_id": "PT-C217",
+      "excerpt": "Criada em 1763, a Junta das Obras Públicas",
+      "id": "PT-F067",
+      "locator": "Passage sur Porto (1763), repère Obras Públicas",
+      "period": [
+        1763,
+        1763
+      ],
+      "read": true,
+      "scope": "La Junta das Obras Públicas de Porto est créée en 1763.",
+      "sha256": "3dac33889e15428ede1c126b4a10b55ce4f45e0d40a427223e865dd9b3c7fe5e",
+      "source_id": "PT-S185",
+      "stance": "supports",
+      "version": "r18-f004"
+    },
+    {
+      "claim_id": "PT-C218",
+      "excerpt": "vê-se aviltado em 1753 ao ser contraindicado como venenoso",
+      "id": "PT-F068",
+      "locator": "Passage sur Chocs urbains (1753), repère como venenoso",
+      "period": [
+        1753,
+        1753
+      ],
+      "read": true,
+      "scope": "L’étude relève une atteinte à la réputation du vin du Douro dès 1753.",
+      "sha256": "44e1545c79d70152386c9afa09d93da20d2938fdc701dd5a382c985431ab1cfe",
+      "source_id": "PT-S186",
+      "stance": "supports",
+      "version": "r18-f005"
+    },
+    {
+      "claim_id": "PT-C219",
+      "excerpt": "foi criada a Companhia Geral da Agricultura das Vinhas do Alto Douro",
+      "id": "PT-F069",
+      "locator": "Passage sur Porto (1756), repère Alto Douro",
+      "period": [
+        1756,
+        1756
+      ],
+      "read": true,
+      "scope": "L’IVDP date la création de la Compagnie du Haut-Douro de 1756.",
+      "sha256": "477643567be3e113388f596c52438c65c97951df6e2fd346154e20693851b04f",
+      "source_id": "PT-S187",
+      "stance": "supports",
+      "version": "r18-f006"
+    },
+    {
+      "claim_id": "PT-C220",
+      "excerpt": "escola lírica galego-portuguesa",
+      "id": "PT-F070",
+      "locator": "Passage sur Galice (1200-1399), repère lírica galego-portuguesa",
+      "period": [
+        1200,
+        1399
+      ],
+      "read": true,
+      "scope": "Les cantigas témoignent d’une tradition littéraire galaïco-portugaise partagée.",
+      "sha256": "6bf2edda9a0b56368a1f70305b838bc05c6929251f65294e3feafe92b1b62cb4",
+      "source_id": "PT-S188",
+      "stance": "supports",
+      "version": "r18-f007"
+    },
+    {
+      "claim_id": "PT-C221",
+      "excerpt": "do norte conservador galego-português para o sul, no eixo Coimbra-Lisboa",
+      "id": "PT-F071",
+      "locator": "Passage sur Langue (1200-1599), repère eixo Coimbra-Lisboa",
+      "period": [
+        1200,
+        1599
+      ],
+      "read": true,
+      "scope": "Le centre de prestige culturel portugais se déplace vers Coimbra et Lisbonne.",
+      "sha256": "84b50599ad24b1fc8b29088674237b85887cbaf6d83702cb8ebe9ba079755406",
+      "source_id": "PT-S189",
+      "stance": "supports",
+      "version": "r18-f008"
+    },
+    {
+      "claim_id": "PT-C222",
+      "excerpt": "progresiva presencia do castelán",
+      "id": "PT-F072",
+      "locator": "Passage sur Galice (1470-1500), repère do castelán",
+      "period": [
+        1470,
+        1500
+      ],
+      "read": true,
+      "scope": "Le castillan progresse dans la documentation galicienne à la fin du XVe siècle.",
+      "sha256": "ee44f130d3f55a5017592a729e923e08da3bcff08f646f1671fdb0e248b1f70b",
+      "source_id": "PT-S190",
+      "stance": "supports",
+      "version": "r18-f009"
+    },
+    {
+      "claim_id": "PT-C223",
+      "excerpt": "continuidade cultural e linguística nas duas margens",
+      "id": "PT-F073",
+      "locator": "Passage sur Galice (1900-2026), repère duas margens",
+      "period": [
+        1900,
+        2026
+      ],
+      "read": true,
+      "scope": "L’étude relève des continuités linguistiques des deux côtés de la frontière.",
+      "sha256": "58e7f8c7f09c572215eda2fb03d2f4336a6f68f953f98fdeae72e3fd2fd148c8",
+      "source_id": "PT-S191",
+      "stance": "supports",
+      "version": "r18-f010"
+    },
+    {
+      "claim_id": "PT-C224",
+      "excerpt": "la Corona de Castilla se ocupó de la conquista",
+      "id": "PT-F074",
+      "locator": "Passage sur Canaries (1478-1496), repère la conquista",
+      "period": [
+        1478,
+        1496
+      ],
+      "read": true,
+      "scope": "La Castille prend directement en charge la seconde phase de conquête des Canaries.",
+      "sha256": "fefd6283d622c55701844b310020c8048fe30e163c03c8c976b14581c1abfda3",
+      "source_id": "PT-S192",
+      "stance": "supports",
+      "version": "r18-f011"
+    },
+    {
+      "claim_id": "PT-C225",
+      "excerpt": "exportada para Portugal Continental, Espanha, França, Inglaterra e Flandres",
+      "id": "PT-F075",
+      "locator": "Passage sur Açores (1400-1699), repère e Flandres",
+      "period": [
+        1400,
+        1699
+      ],
+      "read": true,
+      "scope": "Les marchés du pastel açorien incluent Angleterre et Flandres.",
+      "sha256": "deca73cd3c95001620e5cdda18c8fc862452d048d54da50652ffa073e73be4fe",
+      "source_id": "PT-S193",
+      "stance": "supports",
+      "version": "r18-f012"
+    },
+    {
+      "claim_id": "PT-C226",
+      "excerpt": "A place of concentration of enslaved persons",
+      "id": "PT-F076",
+      "locator": "Passage sur Cap-Vert (1460-1800), repère enslaved persons",
+      "period": [
+        1460,
+        1800
+      ],
+      "read": true,
+      "scope": "Ribeira Grande concentre des captifs dans la traite atlantique.",
+      "sha256": "0dc257d80cdf0c72a38525123155ba932b0977649497abeb7c5ab8d7e5d0668b",
+      "source_id": "PT-S194",
+      "stance": "supports",
+      "version": "r18-f013"
+    },
+    {
+      "claim_id": "PT-C227",
+      "excerpt": "proibia a entrada de navios ingleses em portos portugueses",
+      "id": "PT-F077",
+      "locator": "Passage sur Blocus continental (1806), repère portos portugueses",
+      "period": [
+        1806,
+        1806
+      ],
+      "read": true,
+      "scope": "Le blocus exige la fermeture des ports portugais aux navires anglais.",
+      "sha256": "9f6dc862f27ec51fee939316f2ad828d0d19bd5a5a825d970c6720ce6a8a9c0c",
+      "source_id": "PT-S195",
+      "stance": "supports",
+      "version": "r18-f014"
+    },
+    {
+      "claim_id": "PT-C228",
+      "excerpt": "French and Spanish invasion of Portugal in 1807",
+      "id": "PT-F078",
+      "locator": "Passage sur Blocus continental (1807), repère in 1807",
+      "period": [
+        1807,
+        1807
+      ],
+      "read": true,
+      "scope": "Des forces françaises et espagnoles envahissent le Portugal en 1807.",
+      "sha256": "d0c7dd609b6569fba281bb593d9d4704c52a6bd68e2ed7dea17f29279be2a555",
+      "source_id": "PT-S196",
+      "stance": "supports",
+      "version": "r18-f015"
+    },
+    {
+      "claim_id": "PT-C229",
+      "excerpt": "com a proteção da marinha inglesa, embarcam para o Brasil",
+      "id": "PT-F079",
+      "locator": "Passage sur Blocus continental (1807), repère o Brasil",
+      "period": [
+        1807,
+        1807
+      ],
+      "read": true,
+      "scope": "La marine britannique protège le départ de la famille royale vers le Brésil.",
+      "sha256": "9385108aee295aafcf807a334a5e90945f5c8b8638d3b1d15e9c9b22298c17ea",
+      "source_id": "PT-S195",
+      "stance": "supports",
+      "version": "r18-f016"
+    },
+    {
+      "claim_id": "PT-C230",
+      "excerpt": "exportados diretamente às nações amigas mediante o pagamento dos devidos impostos",
+      "id": "PT-F080",
+      "locator": "Passage sur Brésil (1808), repère devidos impostos",
+      "period": [
+        1808,
+        1808
+      ],
+      "read": true,
+      "scope": "La charte autorise l’exportation directe sous droits vers les nations amies, avec exception du bois-brésil.",
+      "sha256": "994fc698580977357cc6b4180241f3aa53911318fa9eec04c881946939016ca4",
+      "source_id": "PT-S197",
+      "stance": "supports",
+      "version": "r18-f017"
+    },
+    {
+      "claim_id": "PT-C231",
+      "excerpt": "por ordem da Junta da Galiza",
+      "id": "PT-F081",
+      "locator": "Passage sur Galice (1808), repère da Galiza",
+      "period": [
+        1808,
+        1808
+      ],
+      "read": true,
+      "scope": "La Junte de Galice ordonne le retrait des troupes espagnoles de Porto.",
+      "sha256": "b282c3a71676ddc2296ba7722f1e2fab0c82ed13524965b856784843b666b7c3",
+      "source_id": "PT-S198",
+      "stance": "supports",
+      "version": "r18-f018"
+    },
+    {
+      "claim_id": "PT-C232",
+      "excerpt": "da qual é presidente o Bispo do Porto",
+      "id": "PT-F082",
+      "locator": "Passage sur Clergé (1808), repère do Porto",
+      "period": [
+        1808,
+        1808
+      ],
+      "read": true,
+      "scope": "L’évêque préside la junte constituée à Porto en juin 1808.",
+      "sha256": "61fefc0ccb9304773ad2865f9119ed49a9fa18d32074826cef1750a4c799885c",
+      "source_id": "PT-S198",
+      "stance": "supports",
+      "version": "r18-f019"
+    },
+    {
+      "claim_id": "PT-C233",
+      "excerpt": "o Governo Francez se acha inteiramente abolido",
+      "id": "PT-F083",
+      "locator": "Passage sur Guerre péninsulaire (1808), repère inteiramente abolido",
+      "period": [
+        1808,
+        1808
+      ],
+      "read": true,
+      "scope": "La Junte de Porto proclame le gouvernement français aboli le 19 juin.",
+      "sha256": "b57ceef707d14da407f46751491e1e632e6bafd72e0f56edab071a22a1837113",
+      "source_id": "PT-S199",
+      "stance": "supports",
+      "version": "r18-f020"
+    },
+    {
+      "claim_id": "PT-C234",
+      "excerpt": "defeated Marshal Nicolas Soult’s French troops and took back the city of Porto",
+      "id": "PT-F084",
+      "locator": "Passage sur Guerre péninsulaire (1809), repère of Porto",
+      "period": [
+        1809,
+        1809
+      ],
+      "read": true,
+      "scope": "Le 12 mai les forces anglo-portugaises reprennent Porto à Soult.",
+      "sha256": "acc749997134679e915c30f9e007fb175aa75b986306d7ac1e99acbc0b1d313b",
+      "source_id": "PT-S200",
+      "stance": "supports",
+      "version": "r18-f021"
+    },
+    {
+      "claim_id": "PT-C235",
+      "excerpt": "British and their Portuguese and Spanish allies",
+      "id": "PT-F085",
+      "locator": "Passage sur Guerre péninsulaire (1809), repère Spanish allies",
+      "period": [
+        1809,
+        1809
+      ],
+      "read": true,
+      "scope": "Les Britanniques combattent avec des alliés espagnols et portugais en 1809.",
+      "sha256": "34ad22151d2b85c1967316eabd6afb7ef0fee1e705452c6bb0f87b4bca61a3a7",
+      "source_id": "PT-S201",
+      "stance": "supports",
+      "version": "r18-f022"
+    },
+    {
+      "claim_id": "PT-C236",
+      "excerpt": "secured Lisbon behind the Lines of Torres Vedras",
+      "id": "PT-F086",
+      "locator": "Passage sur Guerre péninsulaire (1810-1811), repère Torres Vedras",
+      "period": [
+        1810,
+        1811
+      ],
+      "read": true,
+      "scope": "Les lignes de Torres Vedras protègent la base de Lisbonne.",
+      "sha256": "8c66ea72992d5ab1bc9138a3ffdef551443efd6036f3fa4d0744cd56f23a6d26",
+      "source_id": "PT-S196",
+      "stance": "supports",
+      "version": "r18-f023"
+    },
+    {
+      "claim_id": "PT-C237",
+      "excerpt": "facilita o acesso dos britânicos ao mercado brasileiro",
+      "id": "PT-F087",
+      "locator": "Passage sur Commerce anglais (1810), repère mercado brasileiro",
+      "period": [
+        1810,
+        1810
+      ],
+      "read": true,
+      "scope": "Les accords de 1810 facilitent l’accès britannique au marché brésilien.",
+      "sha256": "e9ea87723314bef984f7f4c975b5040f9148b2b7f10d6edaa9831b6e7cfb5008",
+      "source_id": "PT-S56",
+      "stance": "supports",
+      "version": "r18-f024"
+    },
+    {
+      "claim_id": "PT-C238",
+      "excerpt": "prejuízos aos comerciantes portugueses, especialmente aos de Lisboa",
+      "id": "PT-F088",
+      "locator": "Passage sur Chocs urbains (1808-1820), repère de Lisboa",
+      "period": [
+        1808,
+        1820
+      ],
+      "read": true,
+      "scope": "Le Parlement souligne les pertes des intermédiaires surtout lisboètes.",
+      "sha256": "8a7fe9f50a91358270a42c541fb5c0b7ce6dcc72990e88ae07e2c84bdaaacecb",
+      "source_id": "PT-S57",
+      "stance": "supports",
+      "version": "r18-f025"
+    },
+    {
+      "claim_id": "PT-C239",
+      "excerpt": "Revolução Liberal - pronunciamento militar no Porto",
+      "id": "PT-F089",
+      "locator": "Passage sur Porto (1820), repère no Porto",
+      "period": [
+        1820,
+        1820
+      ],
+      "read": true,
+      "scope": "Le soulèvement libéral du 24 août part de Porto.",
+      "sha256": "2346efeaf00f6ae7760798d02412383b86c565a9cb7b4ecca7f0c29c5d417e1e",
+      "source_id": "PT-S56",
+      "stance": "supports",
+      "version": "r18-f026"
+    },
+    {
+      "claim_id": "PT-C240",
+      "excerpt": "entre julho de 1832 e agosto de 1833",
+      "id": "PT-F090",
+      "locator": "Passage sur Porto (1832-1833), repère de 1833",
+      "period": [
+        1832,
+        1833
+      ],
+      "read": true,
+      "scope": "Le siège de Porto s’étend de juillet 1832 à août 1833.",
+      "sha256": "3b88f55e17c5587f5b7ad939cc253bb28534c6e30fd76dda1526ef01007b87da",
+      "source_id": "PT-S154",
+      "stance": "supports",
+      "version": "r18-f027"
+    },
+    {
+      "claim_id": "PT-C241",
+      "excerpt": "entre 1932 e 1968 foi António de Oliveira Salazar",
+      "id": "PT-F091",
+      "locator": "Passage sur Estado Novo (1932-1968), repère Oliveira Salazar",
+      "period": [
+        1932,
+        1968
+      ],
+      "read": true,
+      "scope": "Salazar préside le Conseil de 1932 à 1968.",
+      "sha256": "56d980a013bdb40d23e809c04738edd41d7a62f190045abb391a83a5cbb0ea3f",
+      "source_id": "PT-S202",
+      "stance": "supports",
+      "version": "r18-f028"
+    },
+    {
+      "claim_id": "PT-C242",
+      "excerpt": "entre 1968 e 1974 Marcelo Caetano",
+      "id": "PT-F092",
+      "locator": "Passage sur Estado Novo (1968-1974), repère Marcelo Caetano",
+      "period": [
+        1968,
+        1974
+      ],
+      "read": true,
+      "scope": "Caetano succède à Salazar jusqu’en 1974.",
+      "sha256": "53d78f7d5c4651d07ca0b9a41fdebb6ea3feac6211fc3403e48c65feca40b3dc",
+      "source_id": "PT-S202",
+      "stance": "supports",
+      "version": "r18-f029"
+    },
+    {
+      "claim_id": "PT-C243",
+      "excerpt": "a antiga prisão e sede da PIDE",
+      "id": "PT-F093",
+      "locator": "Passage sur Estado Novo (1945-1969), repère da PIDE",
+      "period": [
+        1945,
+        1969
+      ],
+      "read": true,
+      "scope": "La rue du Heroísmo abritait siège et prison de la police politique à Porto.",
+      "sha256": "c6da239a987318acc0b98a3025a9a43ed8f92f3bce7bebe902fe71244e6eea67",
+      "source_id": "PT-S203",
+      "stance": "supports",
+      "version": "r18-f030"
+    },
+    {
+      "claim_id": "PT-C244",
+      "excerpt": "construção no prazo de dez anos de um mínimo de seis mil habitações",
+      "id": "PT-F094",
+      "locator": "Passage sur Estado Novo (1956-1966), repère mil habitações",
+      "period": [
+        1956,
+        1966
+      ],
+      "read": true,
+      "scope": "Le plan fixe un minimum de 6 000 logements en dix ans pour reloger notamment les habitants des ilhas.",
+      "sha256": "e937a36fb455efd835ee418ac8dbe55046983a293205eaf6b912b0a53aef6f00",
+      "source_id": "PT-S204",
+      "stance": "supports",
+      "version": "r18-f031"
+    },
+    {
+      "claim_id": "PT-C245",
+      "excerpt": "a Constituição de 1933 foi plebiscitada",
+      "id": "PT-F095",
+      "locator": "Passage sur Estado Novo (1933), repère foi plebiscitada",
+      "period": [
+        1933,
+        1933
+      ],
+      "read": true,
+      "scope": "La Constitution de 1933 est soumise à plébiscite.",
+      "sha256": "159e542e12658b3ed7baaf4ee1136a21be57653cd1ec0ae229c93ebeb12f6742",
+      "source_id": "PT-S205",
+      "stance": "supports",
+      "version": "r18-f032"
+    },
+    {
+      "claim_id": "PT-C246",
+      "excerpt": "a declarar a neutralidade de Portugal na guerra",
+      "id": "PT-F096",
+      "locator": "Passage sur Estado Novo (1939), repère na guerra",
+      "period": [
+        1939,
+        1939
+      ],
+      "read": true,
+      "scope": "Salazar proclame la neutralité portugaise en 1939.",
+      "sha256": "08228891c76103791f059f8a047237752c20637c69efc8076eea9fbfdc379368",
+      "source_id": "PT-S206",
+      "stance": "supports",
+      "version": "r18-f033"
+    },
+    {
+      "claim_id": "PT-C247",
+      "excerpt": "base das Lajes nos Açores, cujo uso foi cedido aos Aliados",
+      "id": "PT-F097",
+      "locator": "Passage sur Estado Novo (1943-1945), repère aos Aliados",
+      "period": [
+        1943,
+        1945
+      ],
+      "read": true,
+      "scope": "Les Alliés obtiennent l’usage de Lajes en cours de guerre.",
+      "sha256": "a43fbb848aacee869a5a5be71838451e85ad2a6ef1a1af427363d5fa79bc3f71",
+      "source_id": "PT-S207",
+      "stance": "supports",
+      "version": "r18-f034"
+    },
+    {
+      "claim_id": "PT-C248",
+      "excerpt": "Angola, Moçambique e Guiné-Bissau",
+      "id": "PT-F098",
+      "locator": "Passage sur Estado Novo (1961-1974), repère e Guiné-Bissau",
+      "period": [
+        1961,
+        1974
+      ],
+      "read": true,
+      "scope": "Les guerres coloniales mobilisent le Portugal sur trois fronts africains.",
+      "sha256": "7ed3a2814bf1f31fc4f41dc8c663aa01010bd6b5c35c4710308fe1f531e2d23c",
+      "source_id": "PT-S208",
+      "stance": "supports",
+      "version": "r18-f035"
+    },
+    {
+      "claim_id": "PT-C249",
+      "excerpt": "porto de abrigo artificial foram finalizados em 1895",
+      "id": "PT-F099",
+      "locator": "Passage sur Leixões (1895), repère em 1895",
+      "period": [
+        1895,
+        1895
+      ],
+      "read": true,
+      "scope": "Les travaux du port artificiel d’abri de Leixões s’achèvent en 1895.",
+      "sha256": "af528cdf6aafee9e2c3af5cf55289f37aa360fea05b96649340c7f67fa53e96a",
+      "source_id": "PT-S209",
+      "stance": "supports",
+      "version": "r18-f036"
+    },
+    {
+      "claim_id": "PT-C250",
+      "excerpt": "propaganda, de censura",
+      "id": "PT-F100",
+      "locator": "Passage sur Estado Novo (1933-1974), repère de censura",
+      "period": [
+        1933,
+        1974
+      ],
+      "read": true,
+      "scope": "La censure fait partie du dispositif de l’Estado Novo.",
+      "sha256": "1ba6ae266caeac2937b83d02e7787362f52581a861c5dd22c993a71a0d36c2cb",
+      "source_id": "PT-S202",
+      "stance": "supports",
+      "version": "r18-f037"
+    }
+  ],
+  "inventory_sha256": "d79e67538efc11a7dd7210cfdf426286f3b5a057f0c5b089ccf067d5e30777e3",
+  "readings": [
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • p. 8 n.33, contrat de la flotte de 1505",
+      "edition_sha256": "b9052ded3de5af74b5c8271a85e7027c0bef027313067dc79db434f2752ae9fa",
+      "locators": [
+        "p. 8 n.33, contrat de la flotte de 1505"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S134",
+      "status": "read",
+      "tier_reason": "Acte, témoignage ou publication du producteur, le cas échéant en transcription ou traduction",
+      "version": "r17-f001"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • p. 8 n.34",
+      "edition_sha256": "5e79af5c8d0e611319fa40e6dbe2419c43e73255aebd684b08debff57f4d5acc",
+      "locators": [
+        "p. 8 n.34"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S135",
+      "status": "read",
+      "tier_reason": "Analyse ou synthèse historique",
+      "version": "r17-f002"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • incipit Na era",
+      "edition_sha256": "c0a3e03e57502c5b58a39f341f7515b12f31a27ee16e85ec7c3256ec53b10277",
+      "locators": [
+        "incipit Na era"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S136",
+      "status": "read",
+      "tier_reason": "Acte, témoignage ou publication du producteur, le cas échéant en transcription ou traduction",
+      "version": "r17-f003"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • About this item",
+      "edition_sha256": "d9bb44f8e12424d7972d9a22093005ba8d4f60f37c297c2fc1f94355e88483fd",
+      "locators": [
+        "About this item"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S09",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r17-f004"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • p.16, refus de paiement",
+      "edition_sha256": "4880419b495d6197f5494352f523b1a4bd8811d316eae4add8fb1bb953071c10",
+      "locators": [
+        "p.16, refus de paiement"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S77",
+      "status": "read",
+      "tier_reason": "Acte, témoignage ou publication du producteur, le cas échéant en transcription ou traduction",
+      "version": "r17-f005"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • p.16, examen des coupes",
+      "edition_sha256": "802f29c8b3b8a53b0807b3db8d3f52facc25b268dd6f3cabb98320ef6dee3c5a",
+      "locators": [
+        "p.16, examen des coupes"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S77",
+      "status": "read",
+      "tier_reason": "Acte, témoignage ou publication du producteur, le cas échéant en transcription ou traduction",
+      "version": "r17-f006"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Nota Histórico-Artística, datation",
+      "edition_sha256": "a5919d55739018e9f5707b0651edc8946e5d80da5e9dd68f3050f71dc23b9d77",
+      "locators": [
+        "Nota Histórico-Artística, datation"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S137",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r17-f007"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Nota Histórico-Artística, emplacement",
+      "edition_sha256": "ead1a2ba15727eaa1002b73e84b66b793ea5f3f2eca559efabfe68bafa3c3f3a",
+      "locators": [
+        "Nota Histórico-Artística, emplacement"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S137",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r17-f008"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Sentença, 18 novembre",
+      "edition_sha256": "a0951fd9409fc72268ce232c57907d3c78e0c2b9fabedaa26837dfa3b545deaa",
+      "locators": [
+        "Sentença, 18 novembre"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S05",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r17-f009"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Art. I, admission",
+      "edition_sha256": "b3cc44ce685452d6c517f02e23cfc6048d2772dcfe0e95c51f38f5eb9286b1f6",
+      "locators": [
+        "Art. I, admission"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S138",
+      "status": "read",
+      "tier_reason": "Acte, témoignage ou publication du producteur, le cas échéant en transcription ou traduction",
+      "version": "r17-f010"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Art. II, French wine",
+      "edition_sha256": "468bd60d5b4551a2a7d9d5b39bf5d1e33316d73350a8dc451280ac4004943e39",
+      "locators": [
+        "Art. II, French wine"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S138",
+      "status": "read",
+      "tier_reason": "Acte, témoignage ou publication du producteur, le cas échéant en transcription ou traduction",
+      "version": "r17-f011"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Abstract, synthetic control",
+      "edition_sha256": "bef1e80d902b8beb1567b29d46a7bf03a844d513931592d5373999a3e12c4ce8",
+      "locators": [
+        "Abstract, synthetic control"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S139",
+      "status": "read",
+      "tier_reason": "Analyse ou synthèse historique",
+      "version": "r17-f012"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Abstract",
+      "edition_sha256": "d11914d41fcccbb9a5022a141af3669435441fd694a08b46793e7c654d267611",
+      "locators": [
+        "Abstract"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S140",
+      "status": "read",
+      "tier_reason": "Analyse ou synthèse historique",
+      "version": "r17-f013"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Titre et date 1525-11-09",
+      "edition_sha256": "f19be92c40fcc431de5e6b2974c37114b379c02a075f171e75fdc0575bc2a0e7",
+      "locators": [
+        "Titre et date 1525-11-09"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S07",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r17-f014"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • p.98, Pedro de Gomes",
+      "edition_sha256": "e1eec35875d51b9190dd7b9fa482ad8ed928019528adfc5639f89c2ce423ecd5",
+      "locators": [
+        "p.98, Pedro de Gomes"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S141",
+      "status": "read",
+      "tier_reason": "Acte, témoignage ou publication du producteur, le cas échéant en transcription ou traduction",
+      "version": "r17-f015"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • p.98, João Esteves",
+      "edition_sha256": "95011d2d8830f8dad9ad28f0c161a031c4d1232eab045bce7e376b9bbaf81d25",
+      "locators": [
+        "p.98, João Esteves"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S141",
+      "status": "read",
+      "tier_reason": "Acte, témoignage ou publication du producteur, le cas échéant en transcription ou traduction",
+      "version": "r17-f016"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Lorenzo, port of Gale",
+      "edition_sha256": "57e4c0687c60c9933399f9479f8dcbe44d92f43e923c187babff9841815b3e35",
+      "locators": [
+        "Lorenzo, port of Gale"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S142",
+      "status": "read",
+      "tier_reason": "Analyse ou synthèse historique",
+      "version": "r17-f017"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Carta Régia du 2 juillet",
+      "edition_sha256": "3c8c04707314ef7209243e7fd517a7c95f2f8e01dad7e1662084cb1627ac75ba",
+      "locators": [
+        "Carta Régia du 2 juillet"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S98",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r17-f018"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Historique de la culture",
+      "edition_sha256": "9bb70b7f7247591f119c9c9e4583fb2592da18de5d007fd4a9e5248c3cd135c6",
+      "locators": [
+        "Historique de la culture"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S143",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r17-f019"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Exception castillane",
+      "edition_sha256": "529b5043393c180c6c010b09cf43437b8d0e08e8b6f543ba607c481d3de9e073",
+      "locators": [
+        "Exception castillane"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S105",
+      "status": "read",
+      "tier_reason": "Acte, témoignage ou publication du producteur, le cas échéant en transcription ou traduction",
+      "version": "r17-f020"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • p.198, Bure",
+      "edition_sha256": "da551b2e3b6129bb32113632add3004058bab078265c0ec848b0a64f305532d0",
+      "locators": [
+        "p.198, Bure"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S144",
+      "status": "read",
+      "tier_reason": "Analyse ou synthèse historique",
+      "version": "r17-f021"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Extract, avant 1471",
+      "edition_sha256": "140a385c095eedd247112cfaa4b8d80736239ee050b88fc3df9af1ac59e3cdc2",
+      "locators": [
+        "Extract, avant 1471"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S145",
+      "status": "read",
+      "tier_reason": "Analyse ou synthèse historique",
+      "version": "r17-f022"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Philip III",
+      "edition_sha256": "6c4cd04ef304c89f18e44cc9177efa409ea80dcd0bafd6848f858870898ed0a3",
+      "locators": [
+        "Passage sur Philip III"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S146",
+      "status": "read",
+      "tier_reason": "Analyse ou synthèse historique",
+      "version": "r17-f023"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Massangano",
+      "edition_sha256": "efcaf4e07215f6d1d3066e3d397a880e78ac0e29ee061fcac24f24737bf3ed7d",
+      "locators": [
+        "Massangano"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S147",
+      "status": "read",
+      "tier_reason": "Analyse ou synthèse historique",
+      "version": "r17-f024"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Around 1694",
+      "edition_sha256": "36279153931ee22a313a131f9d386814f5ef54208179db951a9b3eb3caa14f77",
+      "locators": [
+        "Around 1694"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S51",
+      "status": "read",
+      "tier_reason": "Analyse ou synthèse historique",
+      "version": "r17-f025"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Casas de fundição",
+      "edition_sha256": "51f44b8127aa33e036ef00abaaa93914e1007baf43a48210ee41b007a04042d0",
+      "locators": [
+        "Casas de fundição"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S148",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r17-f026"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Titre de la pièce",
+      "edition_sha256": "6c6b007bbdb5671534058b23f5dc075fd196df0f625ebf204e774b7f42b0004f",
+      "locators": [
+        "Titre de la pièce"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S149",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r17-f027"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Zona ribeirinha",
+      "edition_sha256": "a54991efca7e508ce34b1334cc9c472f5b116eebbd9a50a88888872d22ed3e4b",
+      "locators": [
+        "Zona ribeirinha"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S150",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r17-f028"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Tableau 1757",
+      "edition_sha256": "dff56fe2d2efdbbe658ae7cd95e7b24fe1ad0db7c0d084b3ec9c306eed08aa2d",
+      "locators": [
+        "Tableau 1757"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S151",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r17-f029"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Portus Cale",
+      "edition_sha256": "16c5e60a6342bf2fd6a52a5f15b814c2276213d80417e4f152b8cdda6cb3acb7",
+      "locators": [
+        "Portus Cale"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S152",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r17-f030"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Burgo do Porto",
+      "edition_sha256": "1e45c5c1e63a86db1673af6bb43246b94a43557c59497ee7a087226f6fb40e35",
+      "locators": [
+        "Burgo do Porto"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S153",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r17-f031"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Ceuta, infante Henrique",
+      "edition_sha256": "8eaf52f950a940e7823f7419f8b52b47030e678d1bd94fe359bea268e8904606",
+      "locators": [
+        "Ceuta, infante Henrique"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S154",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r17-f032"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Ribeira das Naus, Oliveira",
+      "edition_sha256": "cd66a1780d4227ea80591f337eec845ade36187c6dd7dfef76ac33e592e7577f",
+      "locators": [
+        "Ribeira das Naus, Oliveira"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S155",
+      "status": "read",
+      "tier_reason": "Analyse ou synthèse historique",
+      "version": "r17-f033"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Composition de la flotte",
+      "edition_sha256": "d4df51e9cd2446c7875b7bbc1e9e9f56d06fb8da154bde12c85219790183424e",
+      "locators": [
+        "Composition de la flotte"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S156",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r17-f034"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Ch. XIV, ordinary course",
+      "edition_sha256": "e346e32b58463e229e2ddec9c0d4a28e9693272548353bd262abaa53db74ec93",
+      "locators": [
+        "Ch. XIV, ordinary course"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S157",
+      "status": "read",
+      "tier_reason": "Acte, témoignage ou publication du producteur, le cas échéant en transcription ou traduction",
+      "version": "r17-f035"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Ch. XIV, extraordinary occasions",
+      "edition_sha256": "e73e959640182c5ea80c4cf65c21ddfac20541843275e102d7cdbdc6dc2fbcfa",
+      "locators": [
+        "Ch. XIV, extraordinary occasions"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S157",
+      "status": "read",
+      "tier_reason": "Acte, témoignage ou publication du producteur, le cas échéant en transcription ou traduction",
+      "version": "r17-f036"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Invencível Armada",
+      "edition_sha256": "d7b42f49523de8c6ac97386f3bf3e06fce2848918ad65f0a1ed6eb4646197c0e",
+      "locators": [
+        "Invencível Armada"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S158",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r17-f037"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Description, 7 August",
+      "edition_sha256": "8da05429cf0a0beced290aaf3446f1a062f57ddde9596cb084c5d22c54f18e6d",
+      "locators": [
+        "Description, 7 August"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S159",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r17-f038"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Introduction",
+      "edition_sha256": "55660f101ea2175abb7b319f0864a8c30404a4482401a7e0f9a4952f7044be49",
+      "locators": [
+        "Introduction"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S160",
+      "status": "read",
+      "tier_reason": "Analyse ou synthèse historique",
+      "version": "r17-f039"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • In 1510",
+      "edition_sha256": "b495ba1ad4d6feca15316f679531aa89e53c2d7872bc8b720bda4ee091a04bef",
+      "locators": [
+        "In 1510"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S161",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r17-f040"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Narsinga, Ruy de Mello",
+      "edition_sha256": "7ff396bca53f70e79ccfccb3c14e169757b4c6afa3c27b0dd68b496f8eb5984e",
+      "locators": [
+        "Narsinga, Ruy de Mello"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S162",
+      "status": "read",
+      "tier_reason": "Acte, témoignage ou publication du producteur, le cas échéant en transcription ou traduction",
+      "version": "r17-f041"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • After Albuquerque’s second capture, négociations",
+      "edition_sha256": "8bfbec957000fa8836d85d4dcf497707ddb5f03820d855e6ca80e5dfdba44156",
+      "locators": [
+        "After Albuquerque’s second capture, négociations"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S163",
+      "status": "read",
+      "tier_reason": "Analyse ou synthèse historique",
+      "version": "r17-f042"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • p.13, Cochin",
+      "edition_sha256": "fe2457e7d5d5d000d680f9923ed3a3b4b8be7225ad98887606004831cf9be15f",
+      "locators": [
+        "p.13, Cochin"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S164",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r17-f043"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • From the early 16th century",
+      "edition_sha256": "1e427200dde685b980255379577f6a052ddbff2f6c1be4316696231f64823d75",
+      "locators": [
+        "From the early 16th century"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S165",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r17-f044"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Consumo, imperativos religiosos",
+      "edition_sha256": "763fc413ded0951af0c163504a4e07aee6f2bbcecfc05401456056c186c45a35",
+      "locators": [
+        "Consumo, imperativos religiosos"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S166",
+      "status": "read",
+      "tier_reason": "Analyse ou synthèse historique",
+      "version": "r17-f045"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Green fishery",
+      "edition_sha256": "768e5e8c1b229ab8416ff34486440d809d48a2e55d550607c87e659e53f4d91c",
+      "locators": [
+        "Green fishery"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S167",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r17-f046"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Mars 1903",
+      "edition_sha256": "bfffd8a2b634e67ab99285b11208e655773d7662abfa056c40a7fc541c7de135",
+      "locators": [
+        "Mars 1903"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S11",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r17-f047"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • F.1779, retour au voilier",
+      "edition_sha256": "83cec4f7f004319dff8f4b7b4a9a32e0481cdb29ecb6b1d50dbc5ccc2117f09a",
+      "locators": [
+        "F.1779, retour au voilier"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S11",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r17-f048"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • A faina do pescador",
+      "edition_sha256": "89ca889509bd0265980614956872e30ea53aeb0a6bd64e4929c3425d2ff38913",
+      "locators": [
+        "A faina do pescador"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S168",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r17-f049"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Exposição",
+      "edition_sha256": "ce8b975608bebe10e5984d758f51810ae7c3e29a5aa0ac1068993ac7971c08c5",
+      "locators": [
+        "Exposição"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S169",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r17-f050"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Sumário, 5 juin",
+      "edition_sha256": "22f8eccb3748d8ac5fdaa1724112b8a04a925df9acde0f95d5179bd3565020da",
+      "locators": [
+        "Sumário, 5 juin"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S170",
+      "status": "read",
+      "tier_reason": "Acte, témoignage ou publication du producteur, le cas échéant en transcription ou traduction",
+      "version": "r17-f051"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • On 2 July",
+      "edition_sha256": "5a86ac4434e2ea217eddb82858e8c4aa66ed965c10becada4c8462e64978c355",
+      "locators": [
+        "On 2 July"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S171",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r17-f052"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • NAFO 2J3KL",
+      "edition_sha256": "e6c72224ebdda1f07b1f55f232fb57fed8ec1febe7457d9e65270fa6b41d7df6",
+      "locators": [
+        "NAFO 2J3KL"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S172",
+      "status": "read",
+      "tier_reason": "Acte, témoignage ou publication du producteur, le cas échéant en transcription ou traduction",
+      "version": "r17-f053"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Northern cod 2J3KL",
+      "edition_sha256": "4a0a4ef60fecfa84d850697e24dc4facb5544742afacf5f8b36a43a476615de7",
+      "locators": [
+        "Northern cod 2J3KL"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S173",
+      "status": "read",
+      "tier_reason": "Acte, témoignage ou publication du producteur, le cas échéant en transcription ou traduction",
+      "version": "r17-f054"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • 2J3KL, management approach",
+      "edition_sha256": "16f9e12f7b538e50ef67fec207908b6232665ddd446280f05eb8c2a0c3ea947f",
+      "locators": [
+        "2J3KL, management approach"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S174",
+      "status": "read",
+      "tier_reason": "Acte, témoignage ou publication du producteur, le cas échéant en transcription ou traduction",
+      "version": "r17-f055"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Salted cod, Portugal",
+      "edition_sha256": "b304b8d1cb05d72f5caeedda26879fef05f09b7c81433bf968681ea5db1fa9dd",
+      "locators": [
+        "Salted cod, Portugal"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S175",
+      "status": "read",
+      "tier_reason": "Acte, témoignage ou publication du producteur, le cas échéant en transcription ou traduction",
+      "version": "r17-f056"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • 12 décembre, Bonjardim et Sá da Bandeira",
+      "edition_sha256": "49b944f4357f047075861e50d033fd15bce17b6a6837fa2ffcd8135810378af4",
+      "locators": [
+        "12 décembre, Bonjardim et Sá da Bandeira"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S176",
+      "status": "read",
+      "tier_reason": "Acte, témoignage ou publication du producteur, le cas échéant en transcription ou traduction",
+      "version": "r17-f057"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • The Canaries",
+      "edition_sha256": "411102f19550f13aedc1de653b5ef53dce75b7f9d5dbf8a556a44c1123ca09b0",
+      "locators": [
+        "The Canaries"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S99",
+      "status": "read",
+      "tier_reason": "Analyse ou synthèse historique",
+      "version": "r17-f058"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Representative List",
+      "edition_sha256": "010dfb26ab5b12f3935c4bade4a175c23671e5e3f2408f82bd4ea5b105375070",
+      "locators": [
+        "Representative List"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S177",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r17-f059"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Missão",
+      "edition_sha256": "f0b57522c7be7f36a2a1156713985ccc345fa0cda6e903b027c00968b28c272f",
+      "locators": [
+        "Missão"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S178",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r17-f060"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Características particulares",
+      "edition_sha256": "65a5f6c9c9ce51f1a6e6a419c12aed4de60cb956caa7e2a221c24f5693331d03",
+      "locators": [
+        "Características particulares"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S179",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r17-f061"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Costa da Mina p.32",
+      "edition_sha256": "5216547b6dcc6b53bae9cab9c2f296a8d3d3e3d29b55a924a23503e02db8f37c",
+      "locators": [
+        "Costa da Mina p.32"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S180",
+      "status": "read",
+      "tier_reason": "Analyse ou synthèse historique",
+      "version": "r17-f062"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Trois-mâts, p.25",
+      "edition_sha256": "b3e40547f004c95249775552246857e4f459edd51b971af3987939d96b44ade6",
+      "locators": [
+        "Trois-mâts, p.25"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S181",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r17-f063"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Clergé (1123), repère em 1123",
+      "edition_sha256": "1574ffb72bb087cb8cdabbd34ffda96061ae5100544023b6c8bb1ba28faf9720",
+      "locators": [
+        "Passage sur Clergé (1123), repère em 1123"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S182",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r18-f001"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Clergé (1406), repère mais preponderante",
+      "edition_sha256": "11889f8c19b1e0d983e3f1346d98006916c31f32e98414a0bedfbe2c08225fbb",
+      "locators": [
+        "Passage sur Clergé (1406), repère mais preponderante"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S183",
+      "status": "read",
+      "tier_reason": "Analyse ou synthèse historique",
+      "version": "r18-f002"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Clergé (1732), repère em 1732",
+      "edition_sha256": "e54e2d9a355cdc0ae39252cfaba4ce0cbbe94d72489d8dcab87a66ecdbcbdc2b",
+      "locators": [
+        "Passage sur Clergé (1732), repère em 1732"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S184",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r18-f003"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Porto (1763), repère Obras Públicas",
+      "edition_sha256": "494c30d101de3e2c71903f5fb4a46f8792d02526049331c280ae7f4a0887e97c",
+      "locators": [
+        "Passage sur Porto (1763), repère Obras Públicas"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S185",
+      "status": "read",
+      "tier_reason": "Analyse ou synthèse historique",
+      "version": "r18-f004"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Chocs urbains (1753), repère como venenoso",
+      "edition_sha256": "876269b252e97e3f6e5ab4b43a999d1c74b4cc0736b96e0eb3f3e96b4b18375a",
+      "locators": [
+        "Passage sur Chocs urbains (1753), repère como venenoso"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S186",
+      "status": "read",
+      "tier_reason": "Analyse ou synthèse historique",
+      "version": "r18-f005"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Porto (1756), repère Alto Douro",
+      "edition_sha256": "4f59dc13fd911f7f4bf69a526cca67acac4805ae0ff4bf763b96a76a8cf00c91",
+      "locators": [
+        "Passage sur Porto (1756), repère Alto Douro"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S187",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r18-f006"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Galice (1200-1399), repère lírica galego-portuguesa",
+      "edition_sha256": "584cf8a5ed52d0917473a56790add878ff25190fd045fc2ea3e6229665bbfee5",
+      "locators": [
+        "Passage sur Galice (1200-1399), repère lírica galego-portuguesa"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S188",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r18-f007"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Langue (1200-1599), repère eixo Coimbra-Lisboa",
+      "edition_sha256": "d7a92847333ecb5d6f616bc04e01e114626208eb43c5546935e923e81ac2be7a",
+      "locators": [
+        "Passage sur Langue (1200-1599), repère eixo Coimbra-Lisboa"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S189",
+      "status": "read",
+      "tier_reason": "Analyse ou synthèse historique",
+      "version": "r18-f008"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Galice (1470-1500), repère do castelán",
+      "edition_sha256": "0ddac22b36b071bb4d105cceefacf1770cba63ed8839c823fd7c8ac95cbdc320",
+      "locators": [
+        "Passage sur Galice (1470-1500), repère do castelán"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S190",
+      "status": "read",
+      "tier_reason": "Analyse ou synthèse historique",
+      "version": "r18-f009"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Galice (1900-2026), repère duas margens",
+      "edition_sha256": "59b292937a6ab187996d7b3e486c898bc5ed91a32f960a7676cee8c1e703ff2d",
+      "locators": [
+        "Passage sur Galice (1900-2026), repère duas margens"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S191",
+      "status": "read",
+      "tier_reason": "Analyse ou synthèse historique",
+      "version": "r18-f010"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Canaries (1478-1496), repère la conquista",
+      "edition_sha256": "a0fd35877e4bf069bd7b687001bc5798d7f98ffec1aafc75892c0e8116cacbec",
+      "locators": [
+        "Passage sur Canaries (1478-1496), repère la conquista"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S192",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r18-f011"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Açores (1400-1699), repère e Flandres",
+      "edition_sha256": "d7deb2c2950d444d08916ec3cae70926115b8c00a1325744832d51bc20268566",
+      "locators": [
+        "Passage sur Açores (1400-1699), repère e Flandres"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S193",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r18-f012"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Cap-Vert (1460-1800), repère enslaved persons",
+      "edition_sha256": "c4158e179a00aea4ce583b8b82edd98daa11a8ebb0b269f0fd1aae8e03caf0be",
+      "locators": [
+        "Passage sur Cap-Vert (1460-1800), repère enslaved persons"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S194",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r18-f013"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Blocus continental (1806), repère portos portugueses",
+      "edition_sha256": "9c86b557fe4c3d6fdcea8b0390bd20446e8477a08a1566f0cba25cf227bbf78e",
+      "locators": [
+        "Passage sur Blocus continental (1806), repère portos portugueses"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S195",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r18-f014"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Blocus continental (1807), repère in 1807",
+      "edition_sha256": "95783e61b5c7c041f8e82efec499ba90694bc59e071bbb8381dafbf721883fb0",
+      "locators": [
+        "Passage sur Blocus continental (1807), repère in 1807"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S196",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r18-f015"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Blocus continental (1807), repère o Brasil",
+      "edition_sha256": "00bf55a90d8f587f224ae317cdf3bbddc44cfe13df14d573d50672c67d3cebc7",
+      "locators": [
+        "Passage sur Blocus continental (1807), repère o Brasil"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S195",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r18-f016"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Brésil (1808), repère devidos impostos",
+      "edition_sha256": "ecc08311824ff2859cdac954bf826a6c92fd80404554928b52ed51fcf419a9bc",
+      "locators": [
+        "Passage sur Brésil (1808), repère devidos impostos"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S197",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r18-f017"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Galice (1808), repère da Galiza",
+      "edition_sha256": "8e2cf3c5685e31d070fefdfc7583ba470b71e9e869b8620ca8ba7377f19c0905",
+      "locators": [
+        "Passage sur Galice (1808), repère da Galiza"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S198",
+      "status": "read",
+      "tier_reason": "Analyse ou synthèse historique",
+      "version": "r18-f018"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Clergé (1808), repère do Porto",
+      "edition_sha256": "385ab2d7f36727d7ee8bcbceca2fa83b1f5e292717ddceed88ccbbf7ffb4d5a6",
+      "locators": [
+        "Passage sur Clergé (1808), repère do Porto"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S198",
+      "status": "read",
+      "tier_reason": "Analyse ou synthèse historique",
+      "version": "r18-f019"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Guerre péninsulaire (1808), repère inteiramente abolido",
+      "edition_sha256": "f981937e9f5b65c7c1fb8645640ef8e84dcaca91a23cdf3d873128369ea856d7",
+      "locators": [
+        "Passage sur Guerre péninsulaire (1808), repère inteiramente abolido"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S199",
+      "status": "read",
+      "tier_reason": "Acte, témoignage ou publication du producteur, le cas échéant en transcription ou traduction",
+      "version": "r18-f020"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Guerre péninsulaire (1809), repère of Porto",
+      "edition_sha256": "0c240446147205632ea370ac77a1fffa0493a9538dfc105ad8aa98f7c097e505",
+      "locators": [
+        "Passage sur Guerre péninsulaire (1809), repère of Porto"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S200",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r18-f021"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Guerre péninsulaire (1809), repère Spanish allies",
+      "edition_sha256": "24d8eeed63ed1f9ca24388a20fb026f7489dd077af49778ef170d7047806d2b6",
+      "locators": [
+        "Passage sur Guerre péninsulaire (1809), repère Spanish allies"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S201",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r18-f022"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Guerre péninsulaire (1810-1811), repère Torres Vedras",
+      "edition_sha256": "f9d4a4daf1b485f50e594fa49bbed903077e763621e1a0ee886527d551ca26c0",
+      "locators": [
+        "Passage sur Guerre péninsulaire (1810-1811), repère Torres Vedras"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S196",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r18-f023"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Commerce anglais (1810), repère mercado brasileiro",
+      "edition_sha256": "a344f4e92c83510499953a7038eb24b0c51634eaa350d9dfbf0349b8ea902d74",
+      "locators": [
+        "Passage sur Commerce anglais (1810), repère mercado brasileiro"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S56",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r18-f024"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Chocs urbains (1808-1820), repère de Lisboa",
+      "edition_sha256": "4f790f499e4cb12ce484b97a86648629d8c8b797d64b1cd74f884d49a98c72b9",
+      "locators": [
+        "Passage sur Chocs urbains (1808-1820), repère de Lisboa"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S57",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r18-f025"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Porto (1820), repère no Porto",
+      "edition_sha256": "6de713a416095f46fcf8623a52e89426598baa437e8c04bfe4b02f46400bb71e",
+      "locators": [
+        "Passage sur Porto (1820), repère no Porto"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S56",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r18-f026"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Porto (1832-1833), repère de 1833",
+      "edition_sha256": "a766391473deef8a6f6a691331699747fb84aaec8ad55046c4b8f0cfd3a8a451",
+      "locators": [
+        "Passage sur Porto (1832-1833), repère de 1833"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S154",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r18-f027"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Estado Novo (1932-1968), repère Oliveira Salazar",
+      "edition_sha256": "88fc7518e06b4536c4faa3023490b72df771f69b138c508aa97806d75dc42616",
+      "locators": [
+        "Passage sur Estado Novo (1932-1968), repère Oliveira Salazar"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S202",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r18-f028"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Estado Novo (1968-1974), repère Marcelo Caetano",
+      "edition_sha256": "1faa6e679c8dbc55da73e89e8576970d1442cd1f55e7acda6e144a3c7932fef7",
+      "locators": [
+        "Passage sur Estado Novo (1968-1974), repère Marcelo Caetano"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S202",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r18-f029"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Estado Novo (1945-1969), repère da PIDE",
+      "edition_sha256": "7854f945641ac37564783a823633ead2df4ef4d34d7d54dd59a2aae514aa2d56",
+      "locators": [
+        "Passage sur Estado Novo (1945-1969), repère da PIDE"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S203",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r18-f030"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Estado Novo (1956-1966), repère mil habitações",
+      "edition_sha256": "5583f97d0e80d83a628a5650f3560bc3cca2f62ba5dee4149f836959222e7deb",
+      "locators": [
+        "Passage sur Estado Novo (1956-1966), repère mil habitações"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S204",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r18-f031"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Estado Novo (1933), repère foi plebiscitada",
+      "edition_sha256": "755991df65b3fa2668e1134f06710bc3d6404c38e36ba28fba9c7601ef4117cf",
+      "locators": [
+        "Passage sur Estado Novo (1933), repère foi plebiscitada"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S205",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r18-f032"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Estado Novo (1939), repère na guerra",
+      "edition_sha256": "4b0af2108f461ea9af94f1e0e4f1c02ca1cd5afcffb1b9e6f432a5bd9dd89b99",
+      "locators": [
+        "Passage sur Estado Novo (1939), repère na guerra"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S206",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r18-f033"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Estado Novo (1943-1945), repère aos Aliados",
+      "edition_sha256": "50f05a9f10b90c203e761f9d18ec93f565773376b9d458510156f129acf25a75",
+      "locators": [
+        "Passage sur Estado Novo (1943-1945), repère aos Aliados"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S207",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r18-f034"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Estado Novo (1961-1974), repère e Guiné-Bissau",
+      "edition_sha256": "05b180bf1b8cf32eecd4053a83fb467eb20de798781dc465b2ca78c7d38be34f",
+      "locators": [
+        "Passage sur Estado Novo (1961-1974), repère e Guiné-Bissau"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S208",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r18-f035"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Leixões (1895), repère em 1895",
+      "edition_sha256": "d0b5062eaab0d001f47cdd72e672db8a5cec92b5c4eb4df3a32691834b24ce14",
+      "locators": [
+        "Passage sur Leixões (1895), repère em 1895"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S209",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r18-f036"
+    },
+    {
+      "agent": "codex-collecte",
+      "coverage": "Extrait indexé uniquement • Passage sur Estado Novo (1933-1974), repère de censura",
+      "edition_sha256": "4f908fd344aafae262fa23e41835427499f8e34a8ec2e0517cd3b4209930528b",
+      "locators": [
+        "Passage sur Estado Novo (1933-1974), repère de censura"
+      ],
+      "read_at": "2026-12-29",
+      "source_id": "PT-S202",
+      "status": "read",
+      "tier_reason": "Description institutionnelle ou notice",
+      "version": "r18-f037"
+    }
+  ],
+  "schema_version": 1
+}

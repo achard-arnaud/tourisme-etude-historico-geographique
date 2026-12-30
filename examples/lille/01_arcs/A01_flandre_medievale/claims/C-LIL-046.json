@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-046",
+  "type": "source_fact",
+  "claim": "L’hôpital Notre-Dame, appelé Hospice Comtesse, est situé à Lille.",
+  "confidence": "B",
+  "zoom": "Z1",
+  "causal_role": "context",
+  "arc": "A01_flandre_medievale",
+  "hil": "HIL-02_geography-environment",
+  "source_ids": [
+    "MUSEE-HOSPICE"
+  ],
+  "bounded_by": "La localisation de l’institution ne date pas les bâtiments actuels.",
+  "notes": "Assertion élémentaire ajoutée pour rendre explicite le périmètre et la source du lien de graphe."
+}

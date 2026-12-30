@@ -1,0 +1,17 @@
+{
+  "id": "PT-C132",
+  "arc": "ARC-04",
+  "hil": "HIL-02",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S124"
+  ],
+  "statement": "La caravelle latine permet de remonter au vent en tirant des bords.",
+  "bounded_by": "Ne suffit pas à expliquer les conquêtes",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R14-atlantique.md",
+  "claim": "La caravelle latine permet de remonter au vent en tirant des bords."
+}

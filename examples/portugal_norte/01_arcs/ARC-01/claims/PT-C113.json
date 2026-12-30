@@ -1,0 +1,17 @@
+{
+  "id": "PT-C113",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S105"
+  ],
+  "statement": "Alcáçovas réserve les Canaries à la Castille en 1479.",
+  "bounded_by": "Reconnaissance entre signataires",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R14-atlantique.md",
+  "claim": "Alcáçovas réserve les Canaries à la Castille en 1479."
+}

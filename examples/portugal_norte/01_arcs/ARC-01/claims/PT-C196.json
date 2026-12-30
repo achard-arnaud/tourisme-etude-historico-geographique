@@ -1,0 +1,16 @@
+{
+  "id": "PT-C196",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Goa remplace Cochin comme capitale orientale en 1530.",
+  "claim": "Goa remplace Cochin comme capitale orientale en 1530.",
+  "bounded_by": "Compétence politique, pas monopole des flux.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S164"
+  ]
+}

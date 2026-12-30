@@ -1,0 +1,16 @@
+{
+  "id": "PT-C04",
+  "arc": "ARC-03",
+  "hil": "HIL-01",
+  "zoom": "Z3",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S04"
+  ],
+  "statement": "João IV convoque les Cortes après son acclamation et les représentants se réunissent en janvier 1641.",
+  "bounded_by": "Cette mobilisation ne mesure pas un consensus populaire.",
+  "run": "PT-R01",
+  "claim": "João IV convoque les Cortes après son acclamation et les représentants se réunissent en janvier 1641."
+}

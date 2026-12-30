@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.2",
+  "class": "side_story",
+  "id": "PT-SS02",
+  "kind": "false_lead",
+  "status": "candidate",
+  "lineage_quality": "full",
+  "title": "Le galion arrive trop tard",
+  "arc": "ARC-01",
+  "related_arcs": [],
+  "purpose": "Distinguer exploration, fret régulier et mission exceptionnelle.",
+  "reason_off_trunk": "Changement de focale vers un cas circonscrit. Distinguer exploration, fret régulier et mission exceptionnelle.",
+  "payoff": "Distinguer exploration, fret régulier et mission exceptionnelle.",
+  "map_eligible": false,
+  "reader_policy": {
+    "min_age": 14,
+    "long_form": false
+  },
+  "lineage": {
+    "claim_ids": [
+      "PT-C133",
+      "PT-C188",
+      "PT-C189",
+      "PT-C186"
+    ],
+    "source_ids": [
+      "PT-S156",
+      "PT-S157",
+      "PT-S154"
+    ],
+    "bridge_ids": [],
+    "hil_ids": [
+      "HIL-06",
+      "HIL-07"
+    ],
+    "drift_paths": [],
+    "origin_paths": []
+  },
+  "placement": {
+    "section_anchor": "3. Des îles qui ne se ressemblent pas",
+    "return_to": "anchor:À Goa, qui pourra acheter"
+  },
+  "zoom_excursion": null,
+  "analysis": null,
+  "visual": null,
+  "content": {
+    "takeaway": "Distinguer exploration, fret régulier et mission exceptionnelle.",
+    "body_markdown": "Pour le voyage de 1497, faites l’inventaire. Deux naus, une caravelle et un ravitailleur. Les premiers navires du Douro avaient déjà pris la direction de Ceuta en 1415. On cherchera donc en vain un galion à l’origine de ces départs. Un siècle après le voyage de 1497, le voyageur Pyrard distingue les grandes caraques du service courant et certains départs exceptionnels en galions de Biscaye. La bonne question pour un chantier du Douro est alors précise. Quel navire a-t-il livré, pour quelle mission et à quelle date ?",
+    "legacy_titles": []
+  },
+  "render": {
+    "label": "Fausse piste",
+    "marker": "[SIDE-STORY:PT-SS02]",
+    "required_in_reader": false
+  }
+}

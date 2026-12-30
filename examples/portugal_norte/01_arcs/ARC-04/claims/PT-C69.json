@@ -1,0 +1,16 @@
+{
+  "id": "PT-C69",
+  "arc": "ARC-04",
+  "hil": "HIL-03",
+  "zoom": "Z3",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S67"
+  ],
+  "statement": "L’entrée de 1960 accompagne une forte croissance du PIB par habitant jusqu’en 1973.",
+  "bounded_by": "Pas de causalité exclusive ni mesure du bien-être ou des libertés.",
+  "run": "PT-R09",
+  "claim": "L’entrée de 1960 accompagne une forte croissance du PIB par habitant jusqu’en 1973."
+}

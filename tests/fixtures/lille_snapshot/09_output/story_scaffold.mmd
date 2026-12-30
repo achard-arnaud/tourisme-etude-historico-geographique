@@ -1,0 +1,32 @@
+flowchart TD
+%% 10 claims; 10 graph-orphan claims; 0 illustrations
+  n0["BOURSE"]
+  n1["CONSTR-BOURSE"]
+  n2["GUERRE80"]
+  n3["HOSPICE"]
+  n4["INSEEINDUSTRIE"]
+  n5["JEANNE"]
+  n6["LILLE"]
+  n7["LILLE1667"]
+  n8["LOUIS14"]
+  n9["MINES"]
+  n10["NORD"]
+  n11["OCC1914"]
+  n12["OCC1940"]
+  n13["PAIX-MUNSTER"]
+  n14["PAYS-BAS"]
+  n15["PROVINCES"]
+  n16["SIEGE1792"]
+  n5 -->|"FOUNDED"| n3
+  n3 -->|"LOCATED_IN"| n6
+  n0 -->|"LOCATED_IN"| n6
+  n6 -->|"PART_OF"| n14
+  n8 -->|"CONQUERED"| n7
+  n7 -->|"AFFECTED"| n6
+  n15 -->|"SEPARATED_FROM"| n14
+  n16 -->|"AFFECTED"| n6
+  n11 -->|"AFFECTED"| n6
+  n12 -->|"AFFECTED"| n10
+  n4 -->|"INCLUDES"| n9
+  n1 -->|"CREATED"| n0
+  n13 -->|"ENDED"| n2

@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-049",
+  "type": "source_fact",
+  "claim": "Le traité de Münster de 1648 reconnaît la souveraineté des Provinces-Unies après leur séparation des Pays-Bas des Habsbourg.",
+  "confidence": "B",
+  "zoom": "Z3",
+  "causal_role": "context",
+  "arc": "A03_lille_espagnole",
+  "hil": "HIL-01_institutions-chronology",
+  "source_ids": [
+    "MUNSTER-1648-ART1"
+  ],
+  "bounded_by": "La révolte, la séparation de fait et la reconnaissance diplomatique se déroulent en plusieurs étapes.",
+  "notes": "Assertion élémentaire ajoutée pour rendre explicite le périmètre et la source du lien de graphe."
+}

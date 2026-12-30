@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "run_id": "PT-20261229",
+  "status": "draft",
+  "mode": "research",
+  "project_roots": [
+    "examples/portugal_norte"
+  ],
+  "runtime_context_files": [],
+  "state_before": {
+    "research": "",
+    "canonical_markdown": "",
+    "reader_export": ""
+  },
+  "dispatched_skills": [],
+  "skipped_skills": [],
+  "validations": [],
+  "state_after": {
+    "research": "270 fiches, 594 arêtes, 120 candidates.",
+    "canonical_markdown": "09_output/report.md",
+    "reader_export": ""
+  },
+  "promotion_decision": "hold",
+  "next": [
+    "04_graph/revue_r19.md"
+  ],
+  "runs": [
+    "PT-R01",
+    "PT-R02",
+    "PT-R03",
+    "PT-R04",
+    "PT-R05",
+    "PT-R06",
+    "PT-R07",
+    "PT-R08",
+    "PT-R09",
+    "PT-R16",
+    "PT-R17",
+    "PT-R18",
+    "PT-R19"
+  ]
+}

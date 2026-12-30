@@ -1,0 +1,16 @@
+{
+  "id": "PT-C214",
+  "arc": "ARC-02",
+  "hil": "HIL-05",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Silva associe les exemptions du foral d’Hugo à l’attraction de résidents.",
+  "claim": "Silva associe les exemptions du foral d’Hugo à l’attraction de résidents.",
+  "bounded_by": "Effet démographique à mesurer.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S182"
+  ]
+}

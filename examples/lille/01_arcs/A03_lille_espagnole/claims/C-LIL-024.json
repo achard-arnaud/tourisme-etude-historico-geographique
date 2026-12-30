@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-024",
+  "type": "source_fact",
+  "claim": "À Lille, une nouvelle enceinte adopte les principes de la fortification bastionnée dès 1617, avant la conquête française.",
+  "confidence": "B",
+  "zoom": "Z1",
+  "causal_role": "context",
+  "arc": "A03_lille_espagnole",
+  "hil": "HIL-06_security-coercion",
+  "source_ids": [
+    "VAUBAN-LILLE-RESEAU"
+  ],
+  "bounded_by": "Lille, 1617 ; antériorité locale ne rend pas les modifications ultérieures négligeables.",
+  "notes": "Fait précisément borné, source consultée ; ne valide pas à lui seul un mécanisme causal ou un récit global."
+}

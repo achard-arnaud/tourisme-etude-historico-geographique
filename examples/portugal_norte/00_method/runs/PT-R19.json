@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "run_id": "PT-R19",
+  "status": "draft",
+  "mode": "research",
+  "project_roots": [
+    "examples/portugal_norte"
+  ],
+  "runtime_context_files": [],
+  "state_before": {
+    "research": "250 fiches, 557 arêtes. 100 candidates dans le lot cumulé. Aucune promotion.",
+    "canonical_markdown": "",
+    "reader_export": ""
+  },
+  "dispatched_skills": [
+    "dc-atomize-evidence",
+    "dc-review-knowledge-graph",
+    "dc-draft-from-scratch",
+    "dc-compose-side-stories",
+    "dc-revise-iteratively"
+  ],
+  "skipped_skills": [],
+  "validations": [],
+  "state_after": {
+    "research": "270 fiches, 594 arêtes, 120 candidates.",
+    "canonical_markdown": "09_output/report.md",
+    "reader_export": ""
+  },
+  "promotion_decision": "hold",
+  "next": [
+    "04_graph/revue_r19.md"
+  ],
+  "claim_ids": [
+    "PT-C251",
+    "PT-C252",
+    "PT-C253",
+    "PT-C254",
+    "PT-C255",
+    "PT-C256",
+    "PT-C257",
+    "PT-C258",
+    "PT-C259",
+    "PT-C260",
+    "PT-C261",
+    "PT-C262",
+    "PT-C263",
+    "PT-C264",
+    "PT-C265",
+    "PT-C266",
+    "PT-C267",
+    "PT-C268",
+    "PT-C269",
+    "PT-C270"
+  ],
+  "scope": "Neuf questions, récit et relecture"
+}

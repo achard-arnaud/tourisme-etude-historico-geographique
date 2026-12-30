@@ -1,0 +1,16 @@
+{
+  "id": "PT-C166",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Rem rapporte un contrat avec le roi pour armer trois navires.",
+  "claim": "Rem rapporte un contrat avec le roi pour armer trois navires.",
+  "bounded_by": "Traduction citée. Le journal ne donne pas ici la répartition des pertes.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S134"
+  ]
+}

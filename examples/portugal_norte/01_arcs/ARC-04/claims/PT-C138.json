@@ -1,0 +1,17 @@
+{
+  "id": "PT-C138",
+  "arc": "ARC-04",
+  "hil": "HIL-02",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S131"
+  ],
+  "statement": "La stratégie nationale chiffre la ZEE à environ 1,7 million de km².",
+  "bounded_by": "Inclut les archipels",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R15-arte.md",
+  "claim": "La stratégie nationale chiffre la ZEE à environ 1,7 million de km²."
+}

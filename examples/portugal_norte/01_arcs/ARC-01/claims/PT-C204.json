@@ -1,0 +1,16 @@
+{
+  "id": "PT-C204",
+  "arc": "ARC-01",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le Canada ferme la pêche de la morue du Nord en juillet 1992.",
+  "claim": "Le Canada ferme la pêche de la morue du Nord en juillet 1992.",
+  "bounded_by": "Ne concerne pas tout l’Atlantique.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S171"
+  ]
+}

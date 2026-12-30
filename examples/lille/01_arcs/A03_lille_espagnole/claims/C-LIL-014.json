@@ -8,8 +8,9 @@
   "arc": "A03_lille_espagnole",
   "hil": "HIL-03_economy-infrastructure",
   "source_ids": [
-    "LILLE-ANVERS-XVI"
+    "LILLE-ANVERS-XVI",
+    "AUDIT-2026-014"
   ],
   "bounded_by": "Lille et Anvers, XVIe siècle ; ne suffit pas à démontrer l’effet causal net ou une série de flux.",
-  "notes": "Proposition candidate, vérifier passages et conditions de comparabilité."
+  "notes": "Étude bornée : Étude identifiée sur échanges au XVIe siècle ; aucune preuve de lien avec la traite."
 }

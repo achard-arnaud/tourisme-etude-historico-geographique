@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-005",
+  "type": "source_fact",
+  "claim": "La bataille de Valmy a lieu le 20 septembre 1792.",
+  "confidence": "B",
+  "zoom": "Z2",
+  "causal_role": "context",
+  "arc": "A04_revolution",
+  "hil": "HIL-06_security-coercion",
+  "source_ids": [
+    "VALMY"
+  ],
+  "bounded_by": "Valmy se situe en Champagne et ne désigne pas le siège de Lille.",
+  "notes": "Proposition candidate établie sur synthèse institutionnelle ; compléter les mécanismes et points de vue."
+}

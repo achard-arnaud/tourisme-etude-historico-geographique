@@ -1,0 +1,16 @@
+{
+  "id": "PT-C33",
+  "arc": "ARC-02",
+  "hil": "HIL-08",
+  "zoom": "Z0",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S31"
+  ],
+  "statement": "Le Louvre donne 1514 pour cette œuvre.",
+  "bounded_by": "Aucune identification des personnages avec des contribuables ibériques.",
+  "run": "PT-R05",
+  "claim": "Le Louvre donne 1514 pour cette œuvre."
+}

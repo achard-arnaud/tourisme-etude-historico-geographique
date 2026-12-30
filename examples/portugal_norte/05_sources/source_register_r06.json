@@ -1,0 +1,107 @@
+[
+  {
+    "id": "PT-S33",
+    "title": "Alain Lottin, Revue du Nord, p. 481–498",
+    "url": "https://www.persee.fr/doc/rnord_0035-2624_1984_num_66_261_4023",
+    "date": "1579–1582",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Alain Lottin",
+    "scope": "Les bannissements suivent la paix d’Arras puis le complot de mai 1581.",
+    "limitations": "Aucune destination individuelle déduite.",
+    "claims_supported": [
+      "PT-C35"
+    ]
+  },
+  {
+    "id": "PT-S34",
+    "title": "Victoria Christman, Trade in Tolerance",
+    "url": "https://www.cambridge.org/core/books/abs/religious-diaspora-in-early-modern-europe/trade-in-tolerance-the-portuguese-new-christians-of-antwerp-153050/148102DCA50A2F9A22973BFAC82FA9F6",
+    "date": "1530–1550",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Victoria Christman",
+    "scope": "Le port sert de relais pour les épices des Indes portugaises vers l’Empire ottoman.",
+    "limitations": "Aucune origine ceylanaise précise ni pratique religieuse individuelle déduite.",
+    "claims_supported": [
+      "PT-C36"
+    ]
+  },
+  {
+    "id": "PT-S35",
+    "title": "Aline Goosens, Instituto Cervantes",
+    "url": "https://cvc.cervantes.es/literatura/espana_flandes/4_goossens.htm",
+    "date": "1520–1567",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Aline Goosens",
+    "scope": "Des arrivées directes du Portugal sont signalées dès les années 1520 malgré la prohibition du judaïsme.",
+    "limitations": "Ne pas généraliser à 1657.",
+    "claims_supported": [
+      "PT-C37"
+    ]
+  },
+  {
+    "id": "PT-S36",
+    "title": "OKV, Schilderkunst na de val van Antwerpen",
+    "url": "https://www.okv.be/sites/default/files/2020-10/Schilderkunst%20na%20de%20val%20van%20Antwerpen%20%281585%29.pdf#page=9",
+    "date": "1585",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "OKV",
+    "scope": "Après la capitulation, le délai de conversion ou départ atteint quatre ans à Anvers.",
+    "limitations": "Les motifs de départ peuvent aussi être économiques.",
+    "claims_supported": [
+      "PT-C38"
+    ]
+  },
+  {
+    "id": "PT-S37",
+    "title": "Stadsarchief Amsterdam, Maarten Luther",
+    "url": "https://www.amsterdam.nl/stadsarchief/maarten-luther",
+    "date": "après 1585",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Stadsarchief Amsterdam",
+    "scope": "Les archives municipales signalent des arrivées de luthériens fuyant les persécutions après 1585.",
+    "limitations": "Ne pas confondre avec des bannis de Lille.",
+    "claims_supported": [
+      "PT-C39"
+    ]
+  },
+  {
+    "id": "PT-S38",
+    "title": "Real Academia de la Historia, Fernando Montesinos",
+    "url": "https://historia-hispanica.rah.es/biografias/31041-fernando-montesinos",
+    "date": "1659",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Real Academia de la Historia",
+    "scope": "Le financier issu de Vila Flor meurt à Anvers le 14 avril 1659.",
+    "limitations": "La date de décès ne fixe ni arrivée en 1657 ni religion vécue.",
+    "claims_supported": [
+      "PT-C40"
+    ]
+  },
+  {
+    "id": "PT-S39",
+    "title": "Stadsarchief Amsterdam, Portuguese Synagogue",
+    "url": "https://www.amsterdam.nl/stadsarchief/1671-ashkenazi-great-synagogue-and-portuguese-synagogue",
+    "date": "1675",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Stadsarchief Amsterdam",
+    "scope": "La synagogue portugaise d’Amsterdam date de 1675.",
+    "limitations": "Édifice collectif, ni début de la communauté ni égalité générale de droits.",
+    "claims_supported": [
+      "PT-C41"
+    ]
+  }
+]

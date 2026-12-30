@@ -1,0 +1,15 @@
+{
+  "id": "PT-C160",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "zoom": "Z4",
+  "type": "question",
+  "confidence": "U",
+  "causal_role": "none",
+  "source_ids": [],
+  "statement": "Quels effets respectifs des dictatures, des guerres et du marché du travail français sur les départs ibériques ?",
+  "claim": "Quels effets respectifs des dictatures, des guerres et du marché du travail français sur les départs ibériques ?",
+  "bounded_by": "Comparer cohortes espagnoles et portugaises à dates et destinations égales.",
+  "run": "PT-R16",
+  "input_note": "04_graph/revue_r16.md"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "PT-C124",
+  "arc": "ARC-04",
+  "hil": "HIL-07",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S116",
+    "PT-S117",
+    "PT-S118",
+    "PT-S136"
+  ],
+  "statement": "Le récit attribue à Manuel Ier l’envoi de quatre navires pour chercher des épices.",
+  "bounded_by": "Plusieurs accès au même journal",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R14-atlantique.md",
+  "claim": "Le récit attribue à Manuel Ier l’envoi de quatre navires pour chercher des épices."
+}

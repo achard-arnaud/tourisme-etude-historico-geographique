@@ -1,0 +1,17 @@
+{
+  "id": "PT-C119",
+  "arc": "ARC-02",
+  "hil": "HIL-08",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S111"
+  ],
+  "statement": "Le musée catalogue le portulan de Vallseca de 1439.",
+  "bounded_by": "Connaissance et souveraineté distinctes",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R14-atlantique.md",
+  "claim": "Le musée catalogue le portulan de Vallseca de 1439."
+}

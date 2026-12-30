@@ -1,0 +1,16 @@
+{
+  "id": "PT-C215",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Après le contrat de 1406, le pouvoir royal devient prépondérant dans la ville.",
+  "claim": "Après le contrat de 1406, le pouvoir royal devient prépondérant dans la ville.",
+  "bounded_by": "Les conflits municipaux persistent.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S183"
+  ]
+}

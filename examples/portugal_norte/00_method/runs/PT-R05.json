@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "run_id": "PT-R05",
+  "status": "draft",
+  "mode": "research",
+  "project_roots": [
+    "examples/portugal_norte"
+  ],
+  "runtime_context_files": [],
+  "state_before": {
+    "research": "24 assertions PT-R01 à PT-R04",
+    "canonical_markdown": "",
+    "reader_export": ""
+  },
+  "dispatched_skills": [],
+  "skipped_skills": [],
+  "validations": [],
+  "state_after": {
+    "research": "34 assertions documentaires. PT-R05 distingue engagement, droits et ferme.",
+    "canonical_markdown": "",
+    "reader_export": ""
+  },
+  "promotion_decision": "hold",
+  "next": [
+    "ANTT Núcleo Antigo 825",
+    "AHPM 8999 f. 81r",
+    "Coimbra 5496"
+  ],
+  "claim_ids": [
+    "PT-C25",
+    "PT-C26",
+    "PT-C27",
+    "PT-C28",
+    "PT-C29",
+    "PT-C30",
+    "PT-C31",
+    "PT-C32",
+    "PT-C33",
+    "PT-C34"
+  ]
+}

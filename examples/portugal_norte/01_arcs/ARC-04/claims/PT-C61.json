@@ -1,0 +1,16 @@
+{
+  "id": "PT-C61",
+  "arc": "ARC-04",
+  "hil": "HIL-02",
+  "zoom": "Z1",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S59"
+  ],
+  "statement": "Des ventes sont documentées dès 1804–1809. Le débouché du XIXe siècle est surtout le marché de Porto.",
+  "bounded_by": "Existence de houille ne signifie pas autonomie énergétique.",
+  "run": "PT-R09",
+  "claim": "Des ventes sont documentées dès 1804–1809. Le débouché du XIXe siècle est surtout le marché de Porto."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C184",
+  "arc": "ARC-02",
+  "hil": "HIL-08",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le guide rattache le nom Portugal à Portus Cale.",
+  "claim": "Le guide rattache le nom Portugal à Portus Cale.",
+  "bounded_by": "Étymologie présentée au conditionnel, pas une date de fondation.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S152"
+  ]
+}

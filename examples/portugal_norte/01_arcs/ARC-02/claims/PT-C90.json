@@ -1,0 +1,17 @@
+{
+  "id": "PT-C90",
+  "arc": "ARC-02",
+  "hil": "HIL-08",
+  "zoom": "Z1",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S82"
+  ],
+  "statement": "L’inventaire renvoie aux fêtes hivernales de Varge et Aveleda.",
+  "bounded_by": "Retrouver le volume IX",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R12-masques.md",
+  "claim": "L’inventaire renvoie aux fêtes hivernales de Varge et Aveleda."
+}

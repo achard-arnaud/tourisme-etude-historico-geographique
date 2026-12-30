@@ -1,0 +1,16 @@
+{
+  "id": "PT-C189",
+  "arc": "ARC-01",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Pyrard cite les galions de Biscaye pour des départs extraordinaires.",
+  "claim": "Pyrard cite les galions de Biscaye pour des départs extraordinaires.",
+  "bounded_by": "Pas de fonction militaire exclusive.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S157"
+  ]
+}

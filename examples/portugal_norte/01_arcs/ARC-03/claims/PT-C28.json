@@ -1,0 +1,16 @@
+{
+  "id": "PT-C28",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "zoom": "Z3",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S28"
+  ],
+  "statement": "Le contrat prévu pour juin 1606 est suivi début 1608 par une reprise en administration royale.",
+  "bounded_by": "Homonymie à contrôler. Ne pas déplacer cette ferme à Freixo.",
+  "run": "PT-R05",
+  "claim": "Le contrat prévu pour juin 1606 est suivi début 1608 par une reprise en administration royale."
+}

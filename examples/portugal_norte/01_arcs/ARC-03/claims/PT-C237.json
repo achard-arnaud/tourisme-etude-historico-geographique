@@ -1,0 +1,16 @@
+{
+  "id": "PT-C237",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Les accords de 1810 facilitent l’accès britannique au marché brésilien.",
+  "claim": "Les accords de 1810 facilitent l’accès britannique au marché brésilien.",
+  "bounded_by": "Avantage distinct de l’ouverture générale.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S56"
+  ]
+}

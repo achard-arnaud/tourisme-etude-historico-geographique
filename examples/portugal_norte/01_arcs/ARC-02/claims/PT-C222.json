@@ -1,0 +1,16 @@
+{
+  "id": "PT-C222",
+  "arc": "ARC-02",
+  "hil": "HIL-05",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le castillan progresse dans la documentation galicienne à la fin du XVe siècle.",
+  "claim": "Le castillan progresse dans la documentation galicienne à la fin du XVe siècle.",
+  "bounded_by": "Les écrits ne mesurent pas la langue parlée.",
+  "run": "PT-R18",
+  "source_ids": [
+    "PT-S190"
+  ]
+}

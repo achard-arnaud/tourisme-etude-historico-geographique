@@ -1,0 +1,17 @@
+{
+  "id": "PT-C136",
+  "arc": "ARC-04",
+  "hil": "HIL-04",
+  "zoom": "Z4",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "source_ids": [
+    "PT-S129"
+  ],
+  "statement": "Le solde migratoire positif compense le déficit naturel municipal en 2021–2025.",
+  "bounded_by": "Ne mesure pas un flux venu de Vinhais",
+  "run": "PT-R16",
+  "input_note": "08_questions/PT-R15-arte.md",
+  "claim": "Le solde migratoire positif compense le déficit naturel municipal en 2021–2025."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "C-LIL-010",
+  "type": "source_fact",
+  "claim": "Les mutations régionales ont été accompagnées de pertes d’emplois industriels et de la fin de l’exploitation charbonnière dans les années 1990.",
+  "confidence": "B",
+  "zoom": "Z2",
+  "causal_role": "context",
+  "arc": "A07_reconversion",
+  "hil": "HIL-04_society-demography",
+  "source_ids": [
+    "INSEE-SOCIAL"
+  ],
+  "bounded_by": "Le périmètre est régional ; ce constat ne suffit pas à attribuer un effet à Euralille.",
+  "notes": "Proposition candidate établie sur synthèse institutionnelle ; compléter les mécanismes et points de vue."
+}

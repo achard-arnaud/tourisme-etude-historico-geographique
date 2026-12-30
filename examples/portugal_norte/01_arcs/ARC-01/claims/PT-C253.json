@@ -1,0 +1,16 @@
+{
+  "id": "PT-C253",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Porto acclame João IV le 8 décembre 1640.",
+  "claim": "Porto acclame João IV le 8 décembre 1640.",
+  "bounded_by": "Ne mesure pas le consensus local.",
+  "run": "PT-R19",
+  "source_ids": [
+    "PT-S212"
+  ]
+}

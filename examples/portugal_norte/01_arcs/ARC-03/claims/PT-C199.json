@@ -1,0 +1,16 @@
+{
+  "id": "PT-C199",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La voie dite verte conserve le poisson sous forte salaison pour le retour.",
+  "claim": "La voie dite verte conserve le poisson sous forte salaison pour le retour.",
+  "bounded_by": "Ne généraliser ni à toute pêche française ni à tous les siècles.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S167"
+  ]
+}

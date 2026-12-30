@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.2",
+  "class": "side_story",
+  "id": "SS-LIL-014",
+  "kind": "dezoom",
+  "status": "promoted",
+  "lineage_quality": "full",
+  "title": "De Lille à Ceylan : comparer sans inventer une route",
+  "arc": "A03_lille_espagnole",
+  "related_arcs": [],
+  "purpose": "Comparer le coût de tenir une place et des circuits entre Europe et océan Indien.",
+  "reason_off_trunk": "Le cas ceylanais éclaire le mécanisme de contrôle et ses limites, sans prouver une liaison commerciale Lille–Ceylan.",
+  "payoff": "Revenir à Lille en distinguant analogie de mécanisme et relation documentaire.",
+  "map_eligible": false,
+  "reader_policy": {
+    "min_age": 10
+  },
+  "lineage": {
+    "claim_ids": [
+      "C-LIL-021"
+    ],
+    "source_ids": [
+      "LIL-CITADELLE-MUSEE",
+      "CEYLAN-COMPAGNIE-TRAVAIL",
+      "CEYLAN-POUVOIR-COTIER"
+    ],
+    "bridge_ids": [],
+    "hil_ids": [
+      "HIL-03_economy-infrastructure",
+      "HIL-06_security-coercion",
+      "HIL-07_regional-global-system"
+    ],
+    "drift_paths": [],
+    "origin_paths": [
+      "../sri_lanka_pre_1948/09_output/run41_cinnamon/bridge_systeme_global_cannelle.md"
+    ]
+  },
+  "placement": {
+    "section_anchor": "Mise en regard — Sri Lanka : un comparateur à vérifier, pas une preuve sur Lille",
+    "return_to": "anchor:D'où vient la richesse, et qui paie la guerre ?"
+  },
+  "zoom_excursion": {
+    "from": "Z1",
+    "to": "Z4",
+    "return_to": "Z1",
+    "mechanism": "Contrôle d’une place et mobilisation de ressources : comparaison bornée.",
+    "local_payoff": "Comprendre le coût et les limites du maintien d’une position lilloise."
+  },
+  "analysis": null,
+  "visual": null,
+  "content": {
+    "takeaway": "Un mécanisme comparable ne prouve pas une connexion commerciale locale.",
+    "body_markdown": "Au XVIIe siècle, les Portugais puis la Compagnie néerlandaise des Indes orientales cherchent à contrôler des places et des circuits de cannelle à Ceylan. Les autorités et les travailleurs locaux ne sont pas de simples figurants : la compagnie doit composer avec les pouvoirs de l’île et avec des formes de travail et d’obligations qu’elle transforme ou contraint. Son contrôle des côtes ne signifie pas une maîtrise uniforme du royaume intérieur de Kandy. À Lille comme à Ceylan, une fortification sert un projet politique et exige des ressources ; les institutions, distances, produits et formes de domination diffèrent. Ce rapprochement compare des mécanismes : il ne démontre pas qu’un marchand lillois ait financé une cargaison de cannelle. [Étude sur les rapports de travail de la VOC](https://www.cambridge.org/core/journals/international-review-of-social-history/article/labouring-transformations-of-amphibious-monsters-exploring-early-modern-globalization-diversity-and-shifting-clusters-of-labour-relations-in-the-context-of-the-dutch-east-india-company-16001800/6D2A9DF44C70C44B1AA6BFB773AFF7E2).",
+    "legacy_titles": []
+  },
+  "render": {
+    "label": "Dézoom",
+    "marker": "[SIDE-STORY:SS-LIL-014]",
+    "required_in_reader": true
+  },
+  "materialization_mode": "existing_fragment"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C179",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Les auteurs situent vers 1694 la découverte d’or alluvionnaire dans le futur Minas Gerais.",
+  "claim": "Les auteurs situent vers 1694 la découverte d’or alluvionnaire dans le futur Minas Gerais.",
+  "bounded_by": "Datation approximative.",
+  "run": "PT-R17",
+  "source_ids": [
+    "PT-S51"
+  ]
+}

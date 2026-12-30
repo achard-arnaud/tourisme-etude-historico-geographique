@@ -1,0 +1,16 @@
+{
+  "id": "PT-C259",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Les exportations de vin de Porto en 1808 atteignent 37 306 pipes.",
+  "claim": "Les exportations de vin de Porto en 1808 atteignent 37 306 pipes.",
+  "bounded_by": "Volume global, toutes causes.",
+  "run": "PT-R19",
+  "source_ids": [
+    "PT-S218"
+  ]
+}
