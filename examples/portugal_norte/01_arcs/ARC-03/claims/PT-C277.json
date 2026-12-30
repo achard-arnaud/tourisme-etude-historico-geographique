@@ -1,0 +1,16 @@
+{
+  "id": "PT-C277",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Martins rapporte sous réserve une estimation des prix à la production autour de 10 000 réis la pipe ou moins en 1756.",
+  "claim": "Martins rapporte sous réserve une estimation des prix à la production autour de 10 000 réis la pipe ou moins en 1756.",
+  "bounded_by": "Estimation discutée, ni série ni prix de détail.",
+  "run": "PT-R21",
+  "source_ids": [
+    "PT-S233"
+  ]
+}

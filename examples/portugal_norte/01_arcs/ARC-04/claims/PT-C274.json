@@ -1,0 +1,16 @@
+{
+  "id": "PT-C274",
+  "arc": "ARC-04",
+  "hil": "HIL-07",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Un bâtiment de Porto transportant du sucre vers les Flandres est signalé attaqué par des corsaires français en 1518.",
+  "claim": "Un bâtiment de Porto transportant du sucre vers les Flandres est signalé attaqué par des corsaires français en 1518.",
+  "bounded_by": "Origine du sucre et identité de l’armateur non établies.",
+  "run": "PT-R21",
+  "source_ids": [
+    "PT-S231"
+  ]
+}

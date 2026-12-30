@@ -3,13 +3,14 @@ import hashlib,json,pathlib
 root=pathlib.Path(__file__).resolve().parents[1]
 def read(p):return json.loads((root/p).read_text())
 def sha(s):return hashlib.sha256(s.encode()).hexdigest()
-fs=read('05_sources/evidence_r19.json')['fragments']
+fs=read('05_sources/evidence_r21.json')['fragments']
 assert fs[:100]==read('05_sources/evidence_r18.json')['fragments']
-assert len({f['id'] for f in fs})==len(fs)==120
+assert len({f['id'] for f in fs})==len(fs)==132
 for f in fs:assert sha(f['excerpt'])==f['sha256']
-for v in [1,2,3]:
- m=read('00_method/paragraphs_r20_v3.json' if v==3 else f'00_method/paragraphs_r19_v{v}.json')
- name='mouture_r19.md' if v==2 else m['file']
+assert fs[:120]==read('05_sources/evidence_r19.json')['fragments']
+for v in [1,2,3,4]:
+ m=read('00_method/paragraphs_r21_v4.json' if v==4 else '00_method/paragraphs_r20_v3.json' if v==3 else f'00_method/paragraphs_r19_v{v}.json')
+ name='mouture_r20.md' if v==3 else 'mouture_r19.md' if v==2 else m['file']
  t=(root/'09_output'/name).read_text()
  assert sha(t)==m['sha256']
  t=t.replace('\n>\n> ', '\n\n')
@@ -19,7 +20,7 @@ for v in [1,2,3]:
   assert len(selected)==len(p['fragment_ids'])
   assert {f['claim_id'] for f in selected}==set(p['claim_ids'])
   assert {f['source_id'] for f in selected}==set(p['source_ids'])
-  if p['side_story'] and v==3:
+  if p['side_story'] and v>=3:
    d=read('09_output/side_stories/'+p['side_story']+'.json')
    assert d['content']['body_markdown']==p['text']
    assert d['lineage']['claim_ids']==p['claim_ids']

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C273",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "João Martins Ferreira a équipé à Porto des navires pour commercer à Madère.",
+  "claim": "João Martins Ferreira a équipé à Porto des navires pour commercer à Madère.",
+  "bounded_by": "Son activité sucrière à Bruges reste hypothétique.",
+  "run": "PT-R21",
+  "source_ids": [
+    "PT-S230"
+  ]
+}

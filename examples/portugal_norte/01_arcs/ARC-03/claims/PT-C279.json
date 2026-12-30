@@ -1,0 +1,16 @@
+{
+  "id": "PT-C279",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Dans le contexte transmontain, l’étude cite la morue parmi les biens venus de Lisbonne et Porto par muletiers.",
+  "claim": "Dans le contexte transmontain, l’étude cite la morue parmi les biens venus de Lisbonne et Porto par muletiers.",
+  "bounded_by": "Contexte des années 1820, destination précise et origine du poisson indéterminées.",
+  "run": "PT-R21",
+  "source_ids": [
+    "PT-S235"
+  ]
+}

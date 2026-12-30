@@ -1,0 +1,16 @@
+{
+  "id": "PT-C275",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La lettre royale du 16 janvier 1588 laisse à la municipalité le choix de permettre la sortie de cent pipes ou d’une partie.",
+  "claim": "La lettre royale du 16 janvier 1588 laisse à la municipalité le choix de permettre la sortie de cent pipes ou d’une partie.",
+  "bounded_by": "Décision effective et volume sorti inconnus.",
+  "run": "PT-R21",
+  "source_ids": [
+    "PT-S232"
+  ]
+}

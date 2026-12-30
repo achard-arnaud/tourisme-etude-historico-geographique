@@ -1,0 +1,154 @@
+[
+  {
+    "id": "PT-S228",
+    "title": "A Cruz, a Espada e a Sociedade Medieval Portuguesa, p.81",
+    "url": "https://www.academia.edu/4433578/A_Cruz_A_Espada_e_a_Sociedade_Medieval_Portuguesa",
+    "date": "1123",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "A Cruz",
+    "scope": "A Cruz, a Espada e a Sociedade Medieval Portuguesa, p.81",
+    "limitations": "Synthèse à collationner avec la copie du foral.",
+    "claims_supported": [
+      "PT-C271"
+    ]
+  },
+  {
+    "id": "PT-S229",
+    "title": "O portugués esquecido, PDF 43",
+    "url": "https://ruc.udc.es/bitstreams/766b9496-5db9-4a90-af80-dfdd1af167b0/download#page=43",
+    "date": "1407",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "O portugués esquecido",
+    "scope": "O portugués esquecido, PDF 43",
+    "limitations": "Le passage cité ne donne pas la langue originale du bail.",
+    "claims_supported": [
+      "PT-C272"
+    ]
+  },
+  {
+    "id": "PT-S230",
+    "title": "João Martins Ferreira, mercador-cavaleiro, PDF 55",
+    "url": "https://ler.letras.up.pt/uploads/ficheiros/19587.pdf#page=55",
+    "date": "1500-1599",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "João Martins Ferreira",
+    "scope": "João Martins Ferreira, mercador-cavaleiro, PDF 55",
+    "limitations": "Son activité sucrière à Bruges reste hypothétique.",
+    "claims_supported": [
+      "PT-C273"
+    ]
+  },
+  {
+    "id": "PT-S231",
+    "title": "FLUP, course maritime, PDF 31",
+    "url": "https://sigarra.up.pt/flup/pt/pub_geral.show_file?pi_doc_id=103011#page=31",
+    "date": "1518",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "FLUP",
+    "scope": "FLUP, course maritime, PDF 31",
+    "limitations": "Origine du sucre et identité de l’armateur non établies.",
+    "claims_supported": [
+      "PT-C274"
+    ]
+  },
+  {
+    "id": "PT-S232",
+    "title": "Douro 17 (2004), transcription du document 4",
+    "url": "https://ler.letras.up.pt/uploads/ficheiros/9676.pdf#page=22",
+    "date": "1588",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Douro 17 (2004)",
+    "scope": "Douro 17 (2004), transcription du document 4",
+    "limitations": "Décision effective et volume sorti inconnus.",
+    "claims_supported": [
+      "PT-C275",
+      "PT-C276"
+    ]
+  },
+  {
+    "id": "PT-S233",
+    "title": "Conceição Martins, thèse I, PDF 76, note 25",
+    "url": "https://dspace.uevora.pt/rdpc/bitstream/10174/21554/1/Maria%20da%20Concei%C3%A7%C3%A3o%20Couto%20de%20Andrade%20Martins%20-%20Tese%20de%20Doutoramento%20-%20Volume%20I%20-%2095742.pdf#page=76",
+    "date": "1756",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Conceição Martins",
+    "scope": "Conceição Martins, thèse I, PDF 76, note 25",
+    "limitations": "Estimation discutée, ni série ni prix de détail.",
+    "claims_supported": [
+      "PT-C277"
+    ]
+  },
+  {
+    "id": "PT-S234",
+    "title": "Costa, Lains et Miranda, An Economic History of Portugal, Continental Blockade",
+    "url": "https://moodle.novasbe.pt/pluginfile.php/663876/mod_folder/content/0/CostaLainsMiranda2016_EconomicHistoryOfPortugal_1143-2010_TheEndOfAnEmpireEconomicConsequencesBrazilianIndependence.pdf?forcedownload=1#page=5",
+    "date": "1808-1811",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Costa",
+    "scope": "Costa, Lains et Miranda, An Economic History of Portugal, Continental Blockade",
+    "limitations": "Ne pas comparer directement aux volumes de vin à Porto.",
+    "claims_supported": [
+      "PT-C278"
+    ]
+  },
+  {
+    "id": "PT-S235",
+    "title": "Atas V Congresso de História Local, Coimbra 2021, PDF 18",
+    "url": "https://novaresearch.unl.pt/files/81447182/Atas_V_Congresso_de_Hist_ria_Local_-_Coimbra_2021.pdf#page=18",
+    "date": "1800-1850",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Atas V Congresso de História Local",
+    "scope": "Atas V Congresso de História Local, Coimbra 2021, PDF 18",
+    "limitations": "Contexte des années 1820, destination précise et origine du poisson indéterminées.",
+    "claims_supported": [
+      "PT-C279"
+    ]
+  },
+  {
+    "id": "PT-S236",
+    "title": "Sara Martins, Plano de Melhoramentos, treize quartiers",
+    "url": "https://recil.ulusofona.pt/bitstreams/f4b5f687-c533-47e5-9733-d2b4b2aea6c0/download#page=30",
+    "date": "1956-1966",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Sara Martins",
+    "scope": "Sara Martins, Plano de Melhoramentos, treize quartiers",
+    "limitations": "Ne chiffre pas les navettes.",
+    "claims_supported": [
+      "PT-C280"
+    ]
+  },
+  {
+    "id": "PT-S237",
+    "title": "Musée national de l’histoire de l’immigration, 1962",
+    "url": "https://www.histoire-immigration.fr/exposition-permanente/1962",
+    "date": "1964",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Musée national de l’histoire de l’immigration",
+    "scope": "Musée national de l’histoire de l’immigration, 1962",
+    "limitations": "Ne concerne pas toutes les entrées.",
+    "claims_supported": [
+      "PT-C281",
+      "PT-C282"
+    ]
+  }
+]

@@ -16,13 +16,13 @@
   "skipped_skills": [],
   "validations": [],
   "state_after": {
-    "research": "270 fiches, 594 arêtes, 120 candidates.",
+    "research": "282 fiches, 616 arêtes, 132 candidates.",
     "canonical_markdown": "09_output/report.md",
     "reader_export": ""
   },
   "promotion_decision": "hold",
   "next": [
-    "04_graph/revue_r19.md"
+    "04_graph/revue_r21.md"
   ],
   "runs": [
     "PT-R01",
@@ -37,6 +37,7 @@
     "PT-R16",
     "PT-R17",
     "PT-R18",
-    "PT-R19"
+    "PT-R19",
+    "PT-R21"
   ]
 }

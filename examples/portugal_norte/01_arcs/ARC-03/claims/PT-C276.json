@@ -1,0 +1,16 @@
+{
+  "id": "PT-C276",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La lettre demande que la licence ne permette pas de sortie supplémentaire au détriment de la population.",
+  "claim": "La lettre demande que la licence ne permette pas de sortie supplémentaire au détriment de la population.",
+  "bounded_by": "Pas de mesure des pénuries.",
+  "run": "PT-R21",
+  "source_ids": [
+    "PT-S232"
+  ]
+}

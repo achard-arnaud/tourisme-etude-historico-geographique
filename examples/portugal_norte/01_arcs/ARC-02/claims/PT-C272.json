@@ -1,0 +1,16 @@
+{
+  "id": "PT-C272",
+  "arc": "ARC-02",
+  "hil": "HIL-05",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Un bail du chapitre de Tui en 1407 nomme Constança Lourença et Gonçalo Peres.",
+  "claim": "Un bail du chapitre de Tui en 1407 nomme Constança Lourença et Gonçalo Peres.",
+  "bounded_by": "Le passage cité ne donne pas la langue originale du bail.",
+  "run": "PT-R21",
+  "source_ids": [
+    "PT-S229"
+  ]
+}
