@@ -87,7 +87,7 @@ En 1810, les Britanniques obtiennent un accès facilité au marché brésilien. 
 
 À la sortie de la guerre, une autre question s’impose : à qui reviendront les biens des institutions religieuses ? La suppression des maisons masculines régulières en mai 1834 ouvre un ensemble de transferts, dont le Palais de la Bourse offre un cas particulier. L’ancien site franciscain est affecté aux institutions du commerce ; en 1842, la Couronne leur accorde une recette douanière extraordinaire pendant dix ans pour financer le bâtiment. Le droit commercial et son tribunal précèdent le palais. Le libéralisme de Porto ne se résume donc pas à la liberté laissée au négociant ; il construit aussi des institutions collectives et leurs moyens matériels. [Chronologie de l’ACP](https://palaciodabolsa.com/historia/) · [Concession et financement](https://palaciodabolsa.com/apresentacao/)
 
-> **[Du cloître à la Bourse — à qui appartient la ville ?](detour-cloitre-bourse.md)** · De Compostelle aux quatre médaillons du patio, et des couvents aux librairie, bourse et gare : suivre les droits, le sol et les flux de financement sans confondre confiscation, vente et réaffectation.
+> **[Du cloître à la Bourse — à qui appartient la ville ?](detour-cloitre-bourse.md)** · Pourquoi les tertiaires de São Francisco ont-ils fini par administrer deux églises alors que le couvent disparaissait ? De la mission confiée à Compostelle aux salles de l’hôpital du Carmo, deux incendies et quatre dates du patio éclairent le partage de l’ancien domaine franciscain.
 
 ## 6. Deux rails, un port et des familles déplacées
 
