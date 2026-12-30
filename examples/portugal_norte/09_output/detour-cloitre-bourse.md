@@ -66,4 +66,6 @@ Au pied de la tour des Clérigos, on rencontre une association de secours née d
 
 De la cathédrale à la Bourse, du Carmo à la librairie, puis jusqu’à la gare, la promenade traverse une redistribution des lieux où se décide l’avenir de Porto. Les services religieux ne s’évanouissent pas : certains perdurent, d’autres changent d’échelle ou d’administration. Les anciennes emprises produisent de nouvelles possibilités de ville. Et si les libéraux détruisent des privilèges, ils créent aussi des institutions collectives et affectent des ressources publiques à de nouveaux usages. Le pouvoir économique ne devient pas soudain individuel : il change de forme.
 
+Dans la maison des tertiaires, une boîte de 1766 indique encore comment adresser une requête au conseil. [De la boîte à pétitions à la caisse de grève](detour-petitions-greve.md) suit cette pratique jusqu’aux ouvriers de Porto qui écrivent au Parlement en 1903.
+
 Retour au récit : [la transformation des infrastructures et des débouchés au chapitre 6](report.md#6-deux-rails-un-port-et-des-familles-déplacées).
