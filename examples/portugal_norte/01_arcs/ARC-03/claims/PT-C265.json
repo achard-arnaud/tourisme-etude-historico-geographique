@@ -1,0 +1,16 @@
+{
+  "id": "PT-C265",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La ligne du Douro rejoint la connexion vers Salamanque en 1887.",
+  "claim": "La ligne du Douro rejoint la connexion vers Salamanque en 1887.",
+  "bounded_by": "Ne passe pas par Bragança.",
+  "run": "PT-R19",
+  "source_ids": [
+    "PT-S222"
+  ]
+}

@@ -1,0 +1,1802 @@
+[
+  {
+    "access": "permitted",
+    "date": "1505",
+    "kind": "primary",
+    "language": "pt",
+    "limits": "Traduction citée. Le journal ne donne pas ici la répartition des pertes.",
+    "period": [
+      1505,
+      1505
+    ],
+    "reproduction": "restricted",
+    "scope": "Rem rapporte un contrat avec le roi pour armer trois navires.",
+    "source_id": "PT-S134",
+    "version": "r17-f001"
+  },
+  {
+    "access": "permitted",
+    "date": "1505",
+    "kind": "scholarship",
+    "language": "pt",
+    "limits": "Même publication que Rem, deux rôles et non deux confirmations.",
+    "period": [
+      1505,
+      1505
+    ],
+    "reproduction": "restricted",
+    "scope": "Pohle rapporte 65 400 cruzados pour trois navires de 1505.",
+    "source_id": "PT-S135",
+    "version": "r17-f002"
+  },
+  {
+    "access": "permitted",
+    "date": "1497",
+    "kind": "primary",
+    "language": "pt",
+    "limits": "La commande ne prouve pas une part de financement.",
+    "period": [
+      1497,
+      1497
+    ],
+    "reproduction": "restricted",
+    "scope": "Le récit attribue à Manuel Ier l’envoi de quatre navires pour chercher des épices.",
+    "source_id": "PT-S136",
+    "version": "r17-f003"
+  },
+  {
+    "access": "permitted",
+    "date": "1497-1499",
+    "kind": "institutional",
+    "language": "en",
+    "limits": "Inventaire du témoin conservé.",
+    "period": [
+      1497,
+      1499
+    ],
+    "reproduction": "restricted",
+    "scope": "Le manuscrit présenté est une copie du journal du premier voyage de Gama aux Indes.",
+    "source_id": "PT-S09",
+    "version": "r17-f004"
+  },
+  {
+    "access": "permitted",
+    "date": "1950",
+    "kind": "primary",
+    "language": "pt",
+    "limits": "Témoignage daté, pratique médiévale inconnue.",
+    "period": [
+      1950,
+      1950
+    ],
+    "reproduction": "restricted",
+    "scope": "Le témoin décrit la perte du pâturage collectif en cas de refus de payer.",
+    "source_id": "PT-S77",
+    "version": "r17-f005"
+  },
+  {
+    "access": "permitted",
+    "date": "1950",
+    "kind": "primary",
+    "language": "pt",
+    "limits": "Même témoignage, pas de tarif général.",
+    "period": [
+      1950,
+      1950
+    ],
+    "reproduction": "restricted",
+    "scope": "Le témoignage publié en 1950 mentionne aussi une sanction monétaire.",
+    "source_id": "PT-S77",
+    "version": "r17-f006"
+  },
+  {
+    "access": "permitted",
+    "date": "1200-1299",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Le socle et les restaurations relèvent de datations distinctes.",
+    "period": [
+      1200,
+      1299
+    ],
+    "reproduction": "restricted",
+    "scope": "L’inventaire propose avec réserve le XIIIe siècle pour le pilori.",
+    "source_id": "PT-S137",
+    "version": "r17-f007"
+  },
+  {
+    "access": "permitted",
+    "date": "1860",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Aucune sentence n’est localisée.",
+    "period": [
+      1860,
+      1860
+    ],
+    "reproduction": "restricted",
+    "scope": "La notice situe le pilori à proximité de la Domus avant le déplacement de 1860.",
+    "source_id": "PT-S137",
+    "version": "r17-f008"
+  },
+  {
+    "access": "permitted",
+    "date": "1708",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Notice, pas exécution ni usage du pilori.",
+    "period": [
+      1708,
+      1708
+    ],
+    "reproduction": "restricted",
+    "scope": "La notice Carrança signale trois années de bannissement hors du royaume.",
+    "source_id": "PT-S05",
+    "version": "r17-f009"
+  },
+  {
+    "access": "permitted",
+    "date": "1703",
+    "kind": "primary",
+    "language": "en",
+    "limits": "Édition anglaise. Ne donne pas les quantités.",
+    "period": [
+      1703,
+      1703
+    ],
+    "reproduction": "restricted",
+    "scope": "Le texte prévoit la réadmission des lainages britanniques au Portugal.",
+    "source_id": "PT-S138",
+    "version": "r17-f010"
+  },
+  {
+    "access": "permitted",
+    "date": "1703",
+    "kind": "primary",
+    "language": "en",
+    "limits": "Condition relative au droit français.",
+    "period": [
+      1703,
+      1703
+    ],
+    "reproduction": "restricted",
+    "scope": "Le droit sur le vin portugais ne doit pas dépasser les deux tiers du droit sur la même quantité de vin français.",
+    "source_id": "PT-S138",
+    "version": "r17-f011"
+  },
+  {
+    "access": "permitted",
+    "date": "1800",
+    "kind": "scholarship",
+    "language": "en",
+    "limits": "Scénario national sans or.",
+    "period": [
+      1800,
+      1800
+    ],
+    "reproduction": "restricted",
+    "scope": "Les auteurs estiment une trajectoire de revenu par habitant plus haute sans choc aurifère.",
+    "source_id": "PT-S139",
+    "version": "r17-f012"
+  },
+  {
+    "access": "permitted",
+    "date": "1500-1800",
+    "kind": "scholarship",
+    "language": "en",
+    "limits": "Retrait du commerce, pas du métal seul.",
+    "period": [
+      1500,
+      1800
+    ],
+    "reproduction": "restricted",
+    "scope": "Supprimer les liens économiques impériaux réduirait selon les auteurs le revenu par tête d’environ un cinquième à leur apogée.",
+    "source_id": "PT-S140",
+    "version": "r17-f013"
+  },
+  {
+    "access": "permitted",
+    "date": "1525",
+    "kind": "institutional",
+    "language": "es",
+    "limits": "Description archivistique sans trajet.",
+    "period": [
+      1525,
+      1525
+    ],
+    "reproduction": "restricted",
+    "scope": "PARES date la confirmation du privilège de la Mesta du 9 novembre 1525.",
+    "source_id": "PT-S07",
+    "version": "r17-f014"
+  },
+  {
+    "access": "permitted",
+    "date": "1517",
+    "kind": "primary",
+    "language": "pt",
+    "limits": "Dette de 900 sur 9000, aucun paiement établi.",
+    "period": [
+      1517,
+      1517
+    ],
+    "reproduction": "restricted",
+    "scope": "Le 28 décembre 1517, deux charges évaluées à 9 000 reais entraînent 900 reais de dízima, soit 10 % sur cette écriture.",
+    "source_id": "PT-S141",
+    "version": "r17-f015"
+  },
+  {
+    "access": "permitted",
+    "date": "1517",
+    "kind": "primary",
+    "language": "pt",
+    "limits": "Lire avec la condition quer os meta quer nom, pas un volume livré.",
+    "period": [
+      1517,
+      1517
+    ],
+    "reproduction": "restricted",
+    "scope": "À Freixo en 1517, la clause prévoit 300 reais par drap sur huit draps même sans entrée effective.",
+    "source_id": "PT-S141",
+    "version": "r17-f016"
+  },
+  {
+    "access": "permitted",
+    "date": "1500-1510",
+    "kind": "scholarship",
+    "language": "en",
+    "limits": "Ni livraison ni recette nette. Conversion du bahar non établie.",
+    "period": [
+      1500,
+      1510
+    ],
+    "reproduction": "restricted",
+    "scope": "La compilation rapporte une offre de 400 bahars de cannelle à Galle.",
+    "source_id": "PT-S142",
+    "version": "r17-f017"
+  },
+  {
+    "access": "permitted",
+    "date": "1439",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Notice de la charte, pas effectif.",
+    "period": [
+      1439,
+      1439
+    ],
+    "reproduction": "restricted",
+    "scope": "Une lettre de 1439 autorise le peuplement de sept îles.",
+    "source_id": "PT-S98",
+    "version": "r17-f018"
+  },
+  {
+    "access": "permitted",
+    "date": "1400-1599",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Aucune proportion déduite.",
+    "period": [
+      1400,
+      1599
+    ],
+    "reproduction": "restricted",
+    "scope": "Madère combine travail libre et travail servile dans le sucre.",
+    "source_id": "PT-S143",
+    "version": "r17-f019"
+  },
+  {
+    "access": "permitted",
+    "date": "1479",
+    "kind": "primary",
+    "language": "en",
+    "limits": "Ne prouve pas la conquête effective des îles.",
+    "period": [
+      1479,
+      1479
+    ],
+    "reproduction": "restricted",
+    "scope": "Alcáçovas réserve les Canaries à la Castille en 1479.",
+    "source_id": "PT-S105",
+    "version": "r17-f020"
+  },
+  {
+    "access": "permitted",
+    "date": "1300-1499",
+    "kind": "scholarship",
+    "language": "en",
+    "limits": "Aucune prise portugaise démontrée.",
+    "period": [
+      1300,
+      1499
+    ],
+    "reproduction": "restricted",
+    "scope": "La synthèse rattache les mines de Bouré au pouvoir des mansas du Mali.",
+    "source_id": "PT-S144",
+    "version": "r17-f021"
+  },
+  {
+    "access": "permitted",
+    "date": "1400-1499",
+    "kind": "scholarship",
+    "language": "en",
+    "limits": "Modèle historiographique, ne pas confondre Bouré et régions akan.",
+    "period": [
+      1400,
+      1499
+    ],
+    "reproduction": "restricted",
+    "scope": "Wilks attribue aux Wangara une position dominante avant l’entrée portugaise dans le commerce akan.",
+    "source_id": "PT-S145",
+    "version": "r17-f022"
+  },
+  {
+    "access": "permitted",
+    "date": "1605",
+    "kind": "scholarship",
+    "language": "en",
+    "limits": "Ne démontre aucune absence générale d’or en Angola.",
+    "period": [
+      1605,
+      1605
+    ],
+    "reproduction": "restricted",
+    "scope": "La déception minière de Cambambe en 1605 concerne l’argent.",
+    "source_id": "PT-S146",
+    "version": "r17-f023"
+  },
+  {
+    "access": "permitted",
+    "date": "1600-1699",
+    "kind": "scholarship",
+    "language": "pt",
+    "limits": "Ne quantifie pas le trafic.",
+    "period": [
+      1600,
+      1699
+    ],
+    "reproduction": "restricted",
+    "scope": "La synthèse associe Massangano à la mise en esclavage au profit de l’économie luso-brésilienne.",
+    "source_id": "PT-S147",
+    "version": "r17-f024"
+  },
+  {
+    "access": "permitted",
+    "date": "1694",
+    "kind": "scholarship",
+    "language": "en",
+    "limits": "Datation approximative.",
+    "period": [
+      1694,
+      1694
+    ],
+    "reproduction": "restricted",
+    "scope": "Les auteurs situent vers 1694 la découverte d’or alluvionnaire dans le futur Minas Gerais.",
+    "source_id": "PT-S51",
+    "version": "r17-f025"
+  },
+  {
+    "access": "permitted",
+    "date": "1700-1799",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Ne pas appliquer 20 % à toute la production ni à toutes les périodes.",
+    "period": [
+      1700,
+      1799
+    ],
+    "reproduction": "restricted",
+    "scope": "La présentation décrit le prélèvement du quinto à la fonte.",
+    "source_id": "PT-S148",
+    "version": "r17-f026"
+  },
+  {
+    "access": "permitted",
+    "date": "1755",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "La date ne quantifie pas les pertes.",
+    "period": [
+      1755,
+      1755
+    ],
+    "reproduction": "restricted",
+    "scope": "Le document catalogué concerne le séisme du 1er novembre 1755.",
+    "source_id": "PT-S149",
+    "version": "r17-f027"
+  },
+  {
+    "access": "permitted",
+    "date": "1755",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Aucun report de trafic mesuré.",
+    "period": [
+      1755,
+      1755
+    ],
+    "reproduction": "restricted",
+    "scope": "Le bâtiment de la douane est détruit sur le front du Tage.",
+    "source_id": "PT-S150",
+    "version": "r17-f028"
+  },
+  {
+    "access": "permitted",
+    "date": "1757",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Distinguer la compagnie créée en 1756. Aucun effet sismique établi.",
+    "period": [
+      1757,
+      1757
+    ],
+    "reproduction": "restricted",
+    "scope": "L’IVDP situe la première délimitation du Douro en 1757.",
+    "source_id": "PT-S151",
+    "version": "r17-f029"
+  },
+  {
+    "access": "permitted",
+    "date": "900-1299",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Étymologie présentée au conditionnel, pas une date de fondation.",
+    "period": [
+      900,
+      1299
+    ],
+    "reproduction": "restricted",
+    "scope": "Le guide rattache le nom Portugal à Portus Cale.",
+    "source_id": "PT-S152",
+    "version": "r17-f030"
+  },
+  {
+    "access": "permitted",
+    "date": "1123",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Pas de montant de recette.",
+    "period": [
+      1123,
+      1123
+    ],
+    "reproduction": "restricted",
+    "scope": "L’historique douanier relie les péages du bourg à la charte de 1123.",
+    "source_id": "PT-S153",
+    "version": "r17-f031"
+  },
+  {
+    "access": "permitted",
+    "date": "1415",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Ni totalité de la flotte ni invention du galion.",
+    "period": [
+      1415,
+      1415
+    ],
+    "reproduction": "restricted",
+    "scope": "Henri commande le contingent naval parti des chantiers du Douro pour Ceuta.",
+    "source_id": "PT-S154",
+    "version": "r17-f032"
+  },
+  {
+    "access": "permitted",
+    "date": "1500-1599",
+    "kind": "scholarship",
+    "language": "pt",
+    "limits": "Instantané, aucune comparaison quantitative avec Porto.",
+    "period": [
+      1500,
+      1599
+    ],
+    "reproduction": "restricted",
+    "scope": "La description citée dénombre 227 charpentiers et 100 calfats à la Ribeira das Naus.",
+    "source_id": "PT-S155",
+    "version": "r17-f033"
+  },
+  {
+    "access": "permitted",
+    "date": "1497",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Liste seule retenue, les notices de la Marine divergent sur le mois.",
+    "period": [
+      1497,
+      1497
+    ],
+    "reproduction": "restricted",
+    "scope": "La flotte de 1497 compte deux naus, une caravelle et un ravitailleur.",
+    "source_id": "PT-S156",
+    "version": "r17-f034"
+  },
+  {
+    "access": "permitted",
+    "date": "1600-1610",
+    "kind": "primary",
+    "language": "en",
+    "limits": "Témoignage situé, pas une statistique exhaustive.",
+    "period": [
+      1600,
+      1610
+    ],
+    "reproduction": "restricted",
+    "scope": "Pyrard décrit les caraques comme bâtiments du service régulier.",
+    "source_id": "PT-S157",
+    "version": "r17-f035"
+  },
+  {
+    "access": "permitted",
+    "date": "1600-1610",
+    "kind": "primary",
+    "language": "en",
+    "limits": "Pas de fonction militaire exclusive.",
+    "period": [
+      1600,
+      1610
+    ],
+    "reproduction": "restricted",
+    "scope": "Pyrard cite les galions de Biscaye pour des départs extraordinaires.",
+    "source_id": "PT-S157",
+    "version": "r17-f036"
+  },
+  {
+    "access": "permitted",
+    "date": "1588",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Départ distinct de la campagne en Manche.",
+    "period": [
+      1588,
+      1588
+    ],
+    "reproduction": "restricted",
+    "scope": "La Marine date le départ de l’Armada de Lisbonne du 27 mai 1588.",
+    "source_id": "PT-S158",
+    "version": "r17-f037"
+  },
+  {
+    "access": "permitted",
+    "date": "1588",
+    "kind": "institutional",
+    "language": "en",
+    "limits": "Un épisode ne prouve pas une supériorité technique permanente.",
+    "period": [
+      1588,
+      1588
+    ],
+    "reproduction": "restricted",
+    "scope": "Greenwich décrit huit brûlots anglais à Calais.",
+    "source_id": "PT-S159",
+    "version": "r17-f038"
+  },
+  {
+    "access": "permitted",
+    "date": "850-1279",
+    "kind": "scholarship",
+    "language": "en",
+    "limits": "Pas de disparition de toute tradition politique tamoule.",
+    "period": [
+      850,
+      1279
+    ],
+    "reproduction": "restricted",
+    "scope": "La chronologie proposée s’achève en 1279 pour la puissance chola.",
+    "source_id": "PT-S160",
+    "version": "r17-f039"
+  },
+  {
+    "access": "permitted",
+    "date": "1510",
+    "kind": "institutional",
+    "language": "en",
+    "limits": "Ne prouve aucun ordre de Vijayanagara.",
+    "period": [
+      1510,
+      1510
+    ],
+    "reproduction": "restricted",
+    "scope": "La notice attribue la conquête aux Portugais aidés par Timayya contre Bijapur.",
+    "source_id": "PT-S161",
+    "version": "r17-f040"
+  },
+  {
+    "access": "permitted",
+    "date": "1500-1535",
+    "kind": "primary",
+    "language": "en",
+    "limits": "Épisode postérieur à la prise, pas une preuve d’instruction en 1510.",
+    "period": [
+      1500,
+      1535
+    ],
+    "reproduction": "restricted",
+    "scope": "Le récit attribue au souverain de Narsinga une demande d’exclusivité sur les chevaux.",
+    "source_id": "PT-S162",
+    "version": "r17-f041"
+  },
+  {
+    "access": "permitted",
+    "date": "1510-1515",
+    "kind": "scholarship",
+    "language": "en",
+    "limits": "Offre conditionnelle, distincte d’un traité exécuté.",
+    "period": [
+      1510,
+      1515
+    ],
+    "reproduction": "restricted",
+    "scope": "Sewell rapporte une offre préférentielle également adressée à Bijapur.",
+    "source_id": "PT-S163",
+    "version": "r17-f042"
+  },
+  {
+    "access": "permitted",
+    "date": "1530",
+    "kind": "institutional",
+    "language": "en",
+    "limits": "Compétence politique, pas monopole des flux.",
+    "period": [
+      1530,
+      1530
+    ],
+    "reproduction": "restricted",
+    "scope": "Goa remplace Cochin comme capitale orientale en 1530.",
+    "source_id": "PT-S164",
+    "version": "r17-f043"
+  },
+  {
+    "access": "permitted",
+    "date": "1500-1599",
+    "kind": "institutional",
+    "language": "en",
+    "limits": "Aucun volume par port.",
+    "period": [
+      1500,
+      1599
+    ],
+    "reproduction": "restricted",
+    "scope": "Des campagnes saisonnières françaises, espagnoles et portugaises existent dès le début du XVIe siècle.",
+    "source_id": "PT-S165",
+    "version": "r17-f044"
+  },
+  {
+    "access": "permitted",
+    "date": "1500-1899",
+    "kind": "scholarship",
+    "language": "pt",
+    "limits": "N’impose aucune espèce particulière.",
+    "period": [
+      1500,
+      1899
+    ],
+    "reproduction": "restricted",
+    "scope": "L’étude cite l’abstinence de viande parmi les facteurs de demande.",
+    "source_id": "PT-S166",
+    "version": "r17-f045"
+  },
+  {
+    "access": "permitted",
+    "date": "1500-1799",
+    "kind": "institutional",
+    "language": "en",
+    "limits": "Ne généraliser ni à toute pêche française ni à tous les siècles.",
+    "period": [
+      1500,
+      1799
+    ],
+    "reproduction": "restricted",
+    "scope": "La voie dite verte conserve le poisson sous forte salaison pour le retour.",
+    "source_id": "PT-S167",
+    "version": "r17-f046"
+  },
+  {
+    "access": "permitted",
+    "date": "1903",
+    "kind": "institutional",
+    "language": "fr",
+    "limits": "Navires, pas tonnage ni équipages.",
+    "period": [
+      1903,
+      1903
+    ],
+    "reproduction": "restricted",
+    "scope": "Le musée recense 73 départs morutiers en mars 1903.",
+    "source_id": "PT-S11",
+    "version": "r17-f047"
+  },
+  {
+    "access": "permitted",
+    "date": "1900-1950",
+    "kind": "institutional",
+    "language": "fr",
+    "limits": "Description technique, pas de rendement.",
+    "period": [
+      1900,
+      1950
+    ],
+    "reproduction": "restricted",
+    "scope": "Le musée décrit le transfert de la pêche du doris au voilier.",
+    "source_id": "PT-S11",
+    "version": "r17-f048"
+  },
+  {
+    "access": "permitted",
+    "date": "2018",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Date du récit municipal, pas de toutes les campagnes.",
+    "period": [
+      2018,
+      2018
+    ],
+    "reproduction": "restricted",
+    "scope": "Le récit d’Ílhavo associe la pêche à la ligne au dóri.",
+    "source_id": "PT-S168",
+    "version": "r17-f049"
+  },
+  {
+    "access": "permitted",
+    "date": "2025",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Ne quantifie pas le travail féminin.",
+    "period": [
+      2025,
+      2025
+    ],
+    "reproduction": "restricted",
+    "scope": "Une exposition d’Ílhavo met en lumière le travail des femmes au séchage.",
+    "source_id": "PT-S169",
+    "version": "r17-f050"
+  },
+  {
+    "access": "permitted",
+    "date": "1934",
+    "kind": "primary",
+    "language": "pt",
+    "limits": "Seul le sommaire officiel est utilisé.",
+    "period": [
+      1934,
+      1934
+    ],
+    "reproduction": "restricted",
+    "scope": "La notice du décret du 5 juin signale la création de la commission de régulation du commerce de la morue.",
+    "source_id": "PT-S170",
+    "version": "r17-f051"
+  },
+  {
+    "access": "permitted",
+    "date": "1992",
+    "kind": "institutional",
+    "language": "en",
+    "limits": "Ne concerne pas tout l’Atlantique.",
+    "period": [
+      1992,
+      1992
+    ],
+    "reproduction": "restricted",
+    "scope": "Le Canada ferme la pêche de la morue du Nord en juillet 1992.",
+    "source_id": "PT-S171",
+    "version": "r17-f052"
+  },
+  {
+    "access": "permitted",
+    "date": "2024",
+    "kind": "primary",
+    "language": "en",
+    "limits": "Ni débarquements ni retour au stock historique.",
+    "period": [
+      2024,
+      2024
+    ],
+    "reproduction": "restricted",
+    "scope": "La réouverture commerciale de 2024 fixe un plafond canadien de 18 000 tonnes.",
+    "source_id": "PT-S172",
+    "version": "r17-f053"
+  },
+  {
+    "access": "permitted",
+    "date": "2025-2026",
+    "kind": "primary",
+    "language": "en",
+    "limits": "Vérifier le périmètre des allocations étrangères séparément.",
+    "period": [
+      2025,
+      2026
+    ],
+    "reproduction": "restricted",
+    "scope": "Le plafond passe à 38 000 tonnes pour 2025–2026.",
+    "source_id": "PT-S173",
+    "version": "r17-f054"
+  },
+  {
+    "access": "permitted",
+    "date": "2026-2027",
+    "kind": "primary",
+    "language": "en",
+    "limits": "Quota fixé, saison non soldée.",
+    "period": [
+      2026,
+      2027
+    ],
+    "reproduction": "restricted",
+    "scope": "La décision 2026–2027 établit un plafond de 59 000 tonnes.",
+    "source_id": "PT-S174",
+    "version": "r17-f055"
+  },
+  {
+    "access": "permitted",
+    "date": "2025",
+    "kind": "primary",
+    "language": "en",
+    "limits": "Dénominateur norvégien, catégorie distincte du clipfish.",
+    "period": [
+      2025,
+      2025
+    ],
+    "reproduction": "restricted",
+    "scope": "Le Portugal reçoit 94 % des exportations norvégiennes de morue salée en 2025.",
+    "source_id": "PT-S175",
+    "version": "r17-f056"
+  },
+  {
+    "access": "permitted",
+    "date": "2024",
+    "kind": "primary",
+    "language": "pt",
+    "limits": "Observation locale, aucun volume national.",
+    "period": [
+      2024,
+      2024
+    ],
+    "reproduction": "restricted",
+    "scope": "JPN visite deux commerces de morue à Porto avant Noël 2024.",
+    "source_id": "PT-S176",
+    "version": "r17-f057"
+  },
+  {
+    "access": "permitted",
+    "date": "1400-1460",
+    "kind": "scholarship",
+    "language": "en",
+    "limits": "Ne pas confondre résistance locale et partage diplomatique.",
+    "period": [
+      1400,
+      1460
+    ],
+    "reproduction": "restricted",
+    "scope": "Disney identifie résistance locale et concurrence castillane.",
+    "source_id": "PT-S99",
+    "version": "r17-f058"
+  },
+  {
+    "access": "permitted",
+    "date": "2019",
+    "kind": "institutional",
+    "language": "en",
+    "limits": "Ne date pas l’origine du rite.",
+    "period": [
+      2019,
+      2019
+    ],
+    "reproduction": "restricted",
+    "scope": "L’UNESCO inscrit les festivités carnavalesques en 2019.",
+    "source_id": "PT-S177",
+    "version": "r17-f059"
+  },
+  {
+    "access": "permitted",
+    "date": "1937",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Deux navires, aucune estimation de tonnage.",
+    "period": [
+      1937,
+      1937
+    ],
+    "reproduction": "restricted",
+    "scope": "La Marine rattache le Creoula et le Santa Maria Manuela à la flotte blanche de Terre-Neuve.",
+    "source_id": "PT-S178",
+    "version": "r17-f060"
+  },
+  {
+    "access": "permitted",
+    "date": "2026",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Spécialité définie, pas toute la consommation.",
+    "period": [
+      2026,
+      2026
+    ],
+    "reproduction": "restricted",
+    "scope": "La cure traditionnelle portugaise prescrit le salage avant séchage.",
+    "source_id": "PT-S179",
+    "version": "r17-f061"
+  },
+  {
+    "access": "permitted",
+    "date": "1500-1530",
+    "kind": "scholarship",
+    "language": "pt",
+    "limits": "Liste partielle incluant aussi la traite, sans proportions.",
+    "period": [
+      1500,
+      1530
+    ],
+    "reproduction": "restricted",
+    "scope": "Sur la Costa da Mina, des textiles marocains et des manilles de cuivre servent à acquérir de l’or.",
+    "source_id": "PT-S180",
+    "version": "r17-f062"
+  },
+  {
+    "access": "permitted",
+    "date": "1903",
+    "kind": "institutional",
+    "language": "fr",
+    "limits": "Configuration décrite pour les voiliers.",
+    "period": [
+      1903,
+      1903
+    ],
+    "reproduction": "restricted",
+    "scope": "Les rances sous la misaine portent les piles de doris.",
+    "source_id": "PT-S181",
+    "version": "r17-f063"
+  },
+  {
+    "access": "permitted",
+    "date": "1123",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Effet démographique à mesurer.",
+    "period": [
+      1123,
+      1123
+    ],
+    "reproduction": "restricted",
+    "scope": "Silva associe les exemptions du foral d’Hugo à l’attraction de résidents.",
+    "source_id": "PT-S182",
+    "version": "r18-f001"
+  },
+  {
+    "access": "permitted",
+    "date": "1406",
+    "kind": "scholarship",
+    "language": "pt",
+    "limits": "Les conflits municipaux persistent.",
+    "period": [
+      1406,
+      1406
+    ],
+    "reproduction": "restricted",
+    "scope": "Après le contrat de 1406, le pouvoir royal devient prépondérant dans la ville.",
+    "source_id": "PT-S183",
+    "version": "r18-f002"
+  },
+  {
+    "access": "permitted",
+    "date": "1732",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Église distincte de la tour.",
+    "period": [
+      1732,
+      1732
+    ],
+    "reproduction": "restricted",
+    "scope": "Le chantier de l’église des Clérigos commence en 1732 sous Nasoni.",
+    "source_id": "PT-S184",
+    "version": "r18-f003"
+  },
+  {
+    "access": "permitted",
+    "date": "1763",
+    "kind": "scholarship",
+    "language": "pt",
+    "limits": "Motif sismique à prouver.",
+    "period": [
+      1763,
+      1763
+    ],
+    "reproduction": "restricted",
+    "scope": "La Junta das Obras Públicas de Porto est créée en 1763.",
+    "source_id": "PT-S185",
+    "version": "r18-f004"
+  },
+  {
+    "access": "permitted",
+    "date": "1753",
+    "kind": "scholarship",
+    "language": "pt",
+    "limits": "Discours médical, sans mesure du prix.",
+    "period": [
+      1753,
+      1753
+    ],
+    "reproduction": "restricted",
+    "scope": "L’étude relève une atteinte à la réputation du vin du Douro dès 1753.",
+    "source_id": "PT-S186",
+    "version": "r18-f005"
+  },
+  {
+    "access": "permitted",
+    "date": "1756",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Ne pas confondre avec la délimitation.",
+    "period": [
+      1756,
+      1756
+    ],
+    "reproduction": "restricted",
+    "scope": "L’IVDP date la création de la Compagnie du Haut-Douro de 1756.",
+    "source_id": "PT-S187",
+    "version": "r18-f006"
+  },
+  {
+    "access": "permitted",
+    "date": "1200-1399",
+    "kind": "institutional",
+    "language": "gl",
+    "limits": "Registre littéraire.",
+    "period": [
+      1200,
+      1399
+    ],
+    "reproduction": "restricted",
+    "scope": "Les cantigas témoignent d’une tradition littéraire galaïco-portugaise partagée.",
+    "source_id": "PT-S188",
+    "version": "r18-f007"
+  },
+  {
+    "access": "permitted",
+    "date": "1200-1599",
+    "kind": "scholarship",
+    "language": "pt",
+    "limits": "Processus de longue durée.",
+    "period": [
+      1200,
+      1599
+    ],
+    "reproduction": "restricted",
+    "scope": "Le centre de prestige culturel portugais se déplace vers Coimbra et Lisbonne.",
+    "source_id": "PT-S189",
+    "version": "r18-f008"
+  },
+  {
+    "access": "permitted",
+    "date": "1470-1500",
+    "kind": "scholarship",
+    "language": "gl",
+    "limits": "Les écrits ne mesurent pas la langue parlée.",
+    "period": [
+      1470,
+      1500
+    ],
+    "reproduction": "restricted",
+    "scope": "Le castillan progresse dans la documentation galicienne à la fin du XVe siècle.",
+    "source_id": "PT-S190",
+    "version": "r18-f009"
+  },
+  {
+    "access": "permitted",
+    "date": "1900-2026",
+    "kind": "scholarship",
+    "language": "pt",
+    "limits": "Aucune identité complète des normes.",
+    "period": [
+      1900,
+      2026
+    ],
+    "reproduction": "restricted",
+    "scope": "L’étude relève des continuités linguistiques des deux côtés de la frontière.",
+    "source_id": "PT-S191",
+    "version": "r18-f010"
+  },
+  {
+    "access": "permitted",
+    "date": "1478-1496",
+    "kind": "institutional",
+    "language": "es",
+    "limits": "Ne pas rétroprojeter sur les seigneuries.",
+    "period": [
+      1478,
+      1496
+    ],
+    "reproduction": "restricted",
+    "scope": "La Castille prend directement en charge la seconde phase de conquête des Canaries.",
+    "source_id": "PT-S192",
+    "version": "r18-f011"
+  },
+  {
+    "access": "permitted",
+    "date": "1400-1699",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Volumes inconnus.",
+    "period": [
+      1400,
+      1699
+    ],
+    "reproduction": "restricted",
+    "scope": "Les marchés du pastel açorien incluent Angleterre et Flandres.",
+    "source_id": "PT-S193",
+    "version": "r18-f012"
+  },
+  {
+    "access": "permitted",
+    "date": "1460-1800",
+    "kind": "institutional",
+    "language": "en",
+    "limits": "Ville et non tout l’archipel.",
+    "period": [
+      1460,
+      1800
+    ],
+    "reproduction": "restricted",
+    "scope": "Ribeira Grande concentre des captifs dans la traite atlantique.",
+    "source_id": "PT-S194",
+    "version": "r18-f013"
+  },
+  {
+    "access": "permitted",
+    "date": "1806",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Injonction distincte de son exécution.",
+    "period": [
+      1806,
+      1806
+    ],
+    "reproduction": "restricted",
+    "scope": "Le blocus exige la fermeture des ports portugais aux navires anglais.",
+    "source_id": "PT-S195",
+    "version": "r18-f014"
+  },
+  {
+    "access": "permitted",
+    "date": "1807",
+    "kind": "institutional",
+    "language": "en",
+    "limits": "Avant le retournement.",
+    "period": [
+      1807,
+      1807
+    ],
+    "reproduction": "restricted",
+    "scope": "Des forces françaises et espagnoles envahissent le Portugal en 1807.",
+    "source_id": "PT-S196",
+    "version": "r18-f015"
+  },
+  {
+    "access": "permitted",
+    "date": "1807",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Pas de flux commerciaux chiffrés.",
+    "period": [
+      1807,
+      1807
+    ],
+    "reproduction": "restricted",
+    "scope": "La marine britannique protège le départ de la famille royale vers le Brésil.",
+    "source_id": "PT-S195",
+    "version": "r18-f016"
+  },
+  {
+    "access": "permitted",
+    "date": "1808",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Notice et non transcription.",
+    "period": [
+      1808,
+      1808
+    ],
+    "reproduction": "restricted",
+    "scope": "La charte autorise l’exportation directe sous droits vers les nations amies, avec exception du bois-brésil.",
+    "source_id": "PT-S197",
+    "version": "r18-f017"
+  },
+  {
+    "access": "permitted",
+    "date": "1808",
+    "kind": "scholarship",
+    "language": "pt",
+    "limits": "Décision régionale.",
+    "period": [
+      1808,
+      1808
+    ],
+    "reproduction": "restricted",
+    "scope": "La Junte de Galice ordonne le retrait des troupes espagnoles de Porto.",
+    "source_id": "PT-S198",
+    "version": "r18-f018"
+  },
+  {
+    "access": "permitted",
+    "date": "1808",
+    "kind": "scholarship",
+    "language": "pt",
+    "limits": "Autorité de crise.",
+    "period": [
+      1808,
+      1808
+    ],
+    "reproduction": "restricted",
+    "scope": "L’évêque préside la junte constituée à Porto en juin 1808.",
+    "source_id": "PT-S198",
+    "version": "r18-f019"
+  },
+  {
+    "access": "permitted",
+    "date": "1808",
+    "kind": "primary",
+    "language": "pt",
+    "limits": "Proclamation sans preuve de contrôle national.",
+    "period": [
+      1808,
+      1808
+    ],
+    "reproduction": "restricted",
+    "scope": "La Junte de Porto proclame le gouvernement français aboli le 19 juin.",
+    "source_id": "PT-S199",
+    "version": "r18-f020"
+  },
+  {
+    "access": "permitted",
+    "date": "1809",
+    "kind": "institutional",
+    "language": "en",
+    "limits": "Récit régimentaire.",
+    "period": [
+      1809,
+      1809
+    ],
+    "reproduction": "restricted",
+    "scope": "Le 12 mai les forces anglo-portugaises reprennent Porto à Soult.",
+    "source_id": "PT-S200",
+    "version": "r18-f021"
+  },
+  {
+    "access": "permitted",
+    "date": "1809",
+    "kind": "institutional",
+    "language": "en",
+    "limits": "Commandement non nécessairement unifié.",
+    "period": [
+      1809,
+      1809
+    ],
+    "reproduction": "restricted",
+    "scope": "Les Britanniques combattent avec des alliés espagnols et portugais en 1809.",
+    "source_id": "PT-S201",
+    "version": "r18-f022"
+  },
+  {
+    "access": "permitted",
+    "date": "1810-1811",
+    "kind": "institutional",
+    "language": "en",
+    "limits": "Ne quantifie pas le ravitaillement.",
+    "period": [
+      1810,
+      1811
+    ],
+    "reproduction": "restricted",
+    "scope": "Les lignes de Torres Vedras protègent la base de Lisbonne.",
+    "source_id": "PT-S196",
+    "version": "r18-f023"
+  },
+  {
+    "access": "permitted",
+    "date": "1810",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Avantage distinct de l’ouverture générale.",
+    "period": [
+      1810,
+      1810
+    ],
+    "reproduction": "restricted",
+    "scope": "Les accords de 1810 facilitent l’accès britannique au marché brésilien.",
+    "source_id": "PT-S56",
+    "version": "r18-f024"
+  },
+  {
+    "access": "permitted",
+    "date": "1808-1820",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Ne mesure pas Porto.",
+    "period": [
+      1808,
+      1820
+    ],
+    "reproduction": "restricted",
+    "scope": "Le Parlement souligne les pertes des intermédiaires surtout lisboètes.",
+    "source_id": "PT-S57",
+    "version": "r18-f025"
+  },
+  {
+    "access": "permitted",
+    "date": "1820",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Motivations plurielles.",
+    "period": [
+      1820,
+      1820
+    ],
+    "reproduction": "restricted",
+    "scope": "Le soulèvement libéral du 24 août part de Porto.",
+    "source_id": "PT-S56",
+    "version": "r18-f026"
+  },
+  {
+    "access": "permitted",
+    "date": "1832-1833",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Guerre civile distincte des invasions.",
+    "period": [
+      1832,
+      1833
+    ],
+    "reproduction": "restricted",
+    "scope": "Le siège de Porto s’étend de juillet 1832 à août 1833.",
+    "source_id": "PT-S154",
+    "version": "r18-f027"
+  },
+  {
+    "access": "permitted",
+    "date": "1932-1968",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Chronologie nationale.",
+    "period": [
+      1932,
+      1968
+    ],
+    "reproduction": "restricted",
+    "scope": "Salazar préside le Conseil de 1932 à 1968.",
+    "source_id": "PT-S202",
+    "version": "r18-f028"
+  },
+  {
+    "access": "permitted",
+    "date": "1968-1974",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Distinguer dirigeant et régime.",
+    "period": [
+      1968,
+      1974
+    ],
+    "reproduction": "restricted",
+    "scope": "Caetano succède à Salazar jusqu’en 1974.",
+    "source_id": "PT-S202",
+    "version": "r18-f029"
+  },
+  {
+    "access": "permitted",
+    "date": "1945-1969",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Période indicative de l’institution.",
+    "period": [
+      1945,
+      1969
+    ],
+    "reproduction": "restricted",
+    "scope": "La rue du Heroísmo abritait siège et prison de la police politique à Porto.",
+    "source_id": "PT-S203",
+    "version": "r18-f030"
+  },
+  {
+    "access": "permitted",
+    "date": "1956-1966",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Objectif et non livraisons.",
+    "period": [
+      1956,
+      1966
+    ],
+    "reproduction": "restricted",
+    "scope": "Le plan fixe un minimum de 6 000 logements en dix ans pour reloger notamment les habitants des ilhas.",
+    "source_id": "PT-S204",
+    "version": "r18-f031"
+  },
+  {
+    "access": "permitted",
+    "date": "1933",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Ne mesure pas le consentement libre.",
+    "period": [
+      1933,
+      1933
+    ],
+    "reproduction": "restricted",
+    "scope": "La Constitution de 1933 est soumise à plébiscite.",
+    "source_id": "PT-S205",
+    "version": "r18-f032"
+  },
+  {
+    "access": "permitted",
+    "date": "1939",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Déclaration initiale.",
+    "period": [
+      1939,
+      1939
+    ],
+    "reproduction": "restricted",
+    "scope": "Salazar proclame la neutralité portugaise en 1939.",
+    "source_id": "PT-S206",
+    "version": "r18-f033"
+  },
+  {
+    "access": "permitted",
+    "date": "1943-1945",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Conditions à examiner dans les accords.",
+    "period": [
+      1943,
+      1945
+    ],
+    "reproduction": "restricted",
+    "scope": "Les Alliés obtiennent l’usage de Lajes en cours de guerre.",
+    "source_id": "PT-S207",
+    "version": "r18-f034"
+  },
+  {
+    "access": "permitted",
+    "date": "1961-1974",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Débuts décalés selon les théâtres.",
+    "period": [
+      1961,
+      1974
+    ],
+    "reproduction": "restricted",
+    "scope": "Les guerres coloniales mobilisent le Portugal sur trois fronts africains.",
+    "source_id": "PT-S208",
+    "version": "r18-f035"
+  },
+  {
+    "access": "permitted",
+    "date": "1895",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Ne date pas le transfert du trafic.",
+    "period": [
+      1895,
+      1895
+    ],
+    "reproduction": "restricted",
+    "scope": "Les travaux du port artificiel d’abri de Leixões s’achèvent en 1895.",
+    "source_id": "PT-S209",
+    "version": "r18-f036"
+  },
+  {
+    "access": "permitted",
+    "date": "1933-1974",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Exécution locale à documenter.",
+    "period": [
+      1933,
+      1974
+    ],
+    "reproduction": "restricted",
+    "scope": "La censure fait partie du dispositif de l’Estado Novo.",
+    "source_id": "PT-S202",
+    "version": "r18-f037"
+  },
+  {
+    "access": "permitted",
+    "date": "1291",
+    "kind": "scholarship",
+    "language": "pt",
+    "limits": "Un registre de chancellerie.",
+    "period": [
+      1291,
+      1291
+    ],
+    "reproduction": "restricted",
+    "scope": "Dans le deuxième registre de Dinis ouvert en 1291, le latin est rare.",
+    "source_id": "PT-S210",
+    "version": "r19-f001"
+  },
+  {
+    "access": "permitted",
+    "date": "1581",
+    "kind": "primary",
+    "language": "pt",
+    "limits": "Texte transmis par une thèse, application à contrôler.",
+    "period": [
+      1581,
+      1581
+    ],
+    "reproduction": "restricted",
+    "scope": "La disposition citée prévoit le portugais pour les dépêches du conseil concerné.",
+    "source_id": "PT-S211",
+    "version": "r19-f002"
+  },
+  {
+    "access": "permitted",
+    "date": "1640",
+    "kind": "scholarship",
+    "language": "pt",
+    "limits": "Ne mesure pas le consensus local.",
+    "period": [
+      1640,
+      1640
+    ],
+    "reproduction": "restricted",
+    "scope": "Porto acclame João IV le 8 décembre 1640.",
+    "source_id": "PT-S212",
+    "version": "r19-f003"
+  },
+  {
+    "access": "permitted",
+    "date": "1450-1460",
+    "kind": "institutional",
+    "language": "en",
+    "limits": "Ne tranche pas les contacts antérieurs.",
+    "period": [
+      1450,
+      1460
+    ],
+    "reproduction": "restricted",
+    "scope": "La synthèse onusienne décrit le Cap-Vert inhabité à l’arrivée portugaise.",
+    "source_id": "PT-S213",
+    "version": "r19-f004"
+  },
+  {
+    "access": "permitted",
+    "date": "1466",
+    "kind": "scholarship",
+    "language": "pt",
+    "limits": "Conditions ultérieures à distinguer.",
+    "period": [
+      1466,
+      1466
+    ],
+    "reproduction": "restricted",
+    "scope": "La charte de 1466 permet aux habitants de commercer sur la côte africaine pour y acquérir des captifs.",
+    "source_id": "PT-S214",
+    "version": "r19-f005"
+  },
+  {
+    "access": "permitted",
+    "date": "1478-1496",
+    "kind": "institutional",
+    "language": "es",
+    "limits": "Chronologies différentes par île.",
+    "period": [
+      1478,
+      1496
+    ],
+    "reproduction": "restricted",
+    "scope": "La conquête castillane rencontre une résistance des populations insulaires.",
+    "source_id": "PT-S215",
+    "version": "r19-f006"
+  },
+  {
+    "access": "permitted",
+    "date": "1754",
+    "kind": "scholarship",
+    "language": "pt",
+    "limits": "Lettre connue par étude.",
+    "period": [
+      1754,
+      1754
+    ],
+    "reproduction": "restricted",
+    "scope": "En septembre 1754 les commissionnaires anglais de Porto écrivent aux producteurs sur la crise du vin.",
+    "source_id": "PT-S216",
+    "version": "r19-f007"
+  },
+  {
+    "access": "permitted",
+    "date": "1770",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Misericórdia distincte du diocèse.",
+    "period": [
+      1770,
+      1770
+    ],
+    "reproduction": "restricted",
+    "scope": "Pose de la première pierre de Santo António le 15 juillet 1770.",
+    "source_id": "PT-S217",
+    "version": "r19-f008"
+  },
+  {
+    "access": "permitted",
+    "date": "1808",
+    "kind": "scholarship",
+    "language": "en",
+    "limits": "Volume global, toutes causes.",
+    "period": [
+      1808,
+      1808
+    ],
+    "reproduction": "restricted",
+    "scope": "Les exportations de vin de Porto en 1808 atteignent 37 306 pipes.",
+    "source_id": "PT-S218",
+    "version": "r19-f009"
+  },
+  {
+    "access": "permitted",
+    "date": "1807-1808",
+    "kind": "scholarship",
+    "language": "en",
+    "limits": "Même série que le total.",
+    "period": [
+      1807,
+      1808
+    ],
+    "reproduction": "restricted",
+    "scope": "Le recul annuel est de 11 552 pipes.",
+    "source_id": "PT-S218",
+    "version": "r19-f010"
+  },
+  {
+    "access": "permitted",
+    "date": "1811",
+    "kind": "scholarship",
+    "language": "en",
+    "limits": "Ne dit rien des prêteurs ou des autres routes.",
+    "period": [
+      1811,
+      1811
+    ],
+    "reproduction": "restricted",
+    "scope": "Aucune firme britannique enregistrée comme destinataire dans le relevé Porto vers Brésil de 1811.",
+    "source_id": "PT-S219",
+    "version": "r19-f011"
+  },
+  {
+    "access": "permitted",
+    "date": "1818-1820",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Une profession ne donne pas une motivation.",
+    "period": [
+      1818,
+      1820
+    ],
+    "reproduction": "restricted",
+    "scope": "Le commerçant João Ferreira Viana participe au Sinédrio.",
+    "source_id": "PT-S220",
+    "version": "r19-f012"
+  },
+  {
+    "access": "permitted",
+    "date": "1820",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Interprétation rétrospective.",
+    "period": [
+      1820,
+      1820
+    ],
+    "reproduction": "restricted",
+    "scope": "Le Parlement propose le précédent constitutionnel espagnol comme condition favorable au printemps 1820.",
+    "source_id": "PT-S220",
+    "version": "r19-f013"
+  },
+  {
+    "access": "permitted",
+    "date": "1773",
+    "kind": "primary",
+    "language": "pt",
+    "limits": "Une maison, origine du poisson inconnue.",
+    "period": [
+      1773,
+      1773
+    ],
+    "reproduction": "restricted",
+    "scope": "La lettre de Mateus du 20 septembre 1773 mentionne la morue à Vila Real.",
+    "source_id": "PT-S221",
+    "version": "r19-f014"
+  },
+  {
+    "access": "permitted",
+    "date": "1887",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Ne passe pas par Bragança.",
+    "period": [
+      1887,
+      1887
+    ],
+    "reproduction": "restricted",
+    "scope": "La ligne du Douro rejoint la connexion vers Salamanque en 1887.",
+    "source_id": "PT-S222",
+    "version": "r19-f015"
+  },
+  {
+    "access": "permitted",
+    "date": "1906",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Ne donne pas de tarif.",
+    "period": [
+      1906,
+      1906
+    ],
+    "reproduction": "restricted",
+    "scope": "La ligne du Tua est inaugurée dans son intégralité en 1906.",
+    "source_id": "PT-S223",
+    "version": "r19-f016"
+  },
+  {
+    "access": "permitted",
+    "date": "1966",
+    "kind": "scholarship",
+    "language": "pt",
+    "limits": "Ni satisfaction ni temps de trajet.",
+    "period": [
+      1966,
+      1966
+    ],
+    "reproduction": "restricted",
+    "scope": "L’étude situe à fin 1966 l’atteinte de la cible de six mille logements.",
+    "source_id": "PT-S224",
+    "version": "r19-f017"
+  },
+  {
+    "access": "permitted",
+    "date": "1959-1969",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Cas individuel.",
+    "period": [
+      1959,
+      1969
+    ],
+    "reproduction": "restricted",
+    "scope": "L’évêque António Ferreira Gomes connaît un exil forcé de 1959 à 1969.",
+    "source_id": "PT-S225",
+    "version": "r19-f018"
+  },
+  {
+    "access": "permitted",
+    "date": "1960-1974",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Récit individuel sans théâtre d’affectation établi.",
+    "period": [
+      1960,
+      1974
+    ],
+    "reproduction": "restricted",
+    "scope": "Luís Rego relie son départ pour la France au refus de la mobilisation.",
+    "source_id": "PT-S226",
+    "version": "r19-f019"
+  },
+  {
+    "access": "permitted",
+    "date": "1986",
+    "kind": "institutional",
+    "language": "pt",
+    "limits": "Aucun montant local prouvé.",
+    "period": [
+      1986,
+      1986
+    ],
+    "reproduction": "restricted",
+    "scope": "L’adhésion ouvre l’accès aux instruments financiers communautaires en 1986.",
+    "source_id": "PT-S227",
+    "version": "r19-f020"
+  }
+]

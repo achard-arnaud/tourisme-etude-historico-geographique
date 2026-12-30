@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.2",
+  "class": "side_story",
+  "id": "PT-SS03",
+  "kind": "object_focus",
+  "status": "candidate",
+  "lineage_quality": "full",
+  "title": "Les 11 552 pipes manquantes",
+  "arc": "ARC-03",
+  "related_arcs": [],
+  "purpose": "Distinguer volume exporté et contrôle du financement.",
+  "reason_off_trunk": "Changement de focale vers un cas circonscrit. Distinguer volume exporté et contrôle du financement.",
+  "payoff": "Distinguer volume exporté et contrôle du financement.",
+  "map_eligible": false,
+  "reader_policy": {
+    "min_age": 14
+  },
+  "lineage": {
+    "claim_ids": [
+      "PT-C259",
+      "PT-C260",
+      "PT-C261"
+    ],
+    "source_ids": [
+      "PT-S218",
+      "PT-S219"
+    ],
+    "bridge_ids": [],
+    "hil_ids": [
+      "HIL-03"
+    ],
+    "drift_paths": [],
+    "origin_paths": []
+  },
+  "placement": {
+    "section_anchor": "5. Quand le roi prend la mer",
+    "return_to": "anchor:En 1810, les Britanniques"
+  },
+  "zoom_excursion": null,
+  "analysis": null,
+  "visual": null,
+  "content": {
+    "takeaway": "Distinguer volume exporté et contrôle du financement.",
+    "body_markdown": "Une pipe est ici une mesure de vin. Porto en exporte 37 306 en 1808, soit 11 552 de moins qu’en 1807. Le total de départ reconstitué est donc de 48 858. Le recul atteint 23,6 %. Quelle part attribuer au blocus, aux combats, aux risques de navigation ou à la demande ? Ces deux millésimes ne permettent pas de la calculer. Sur une autre route, en 1811, aucune maison britannique ne figure parmi les destinataires enregistrés des marchandises envoyées de Porto vers le Brésil. Les deux relevés posent des questions différentes. Le premier mesure un recul. Le second laisse dans l’ombre ceux qui ont prêté, assuré ou affrété.",
+    "legacy_titles": []
+  },
+  "render": {
+    "label": "Objet / terrain",
+    "marker": "[SIDE-STORY:PT-SS03]",
+    "required_in_reader": false
+  }
+}

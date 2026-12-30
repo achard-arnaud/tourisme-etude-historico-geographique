@@ -1,0 +1,26 @@
+"""Contrôle du récit et des fragments cumulés, depuis toute copie du projet."""
+import hashlib,json,pathlib
+root=pathlib.Path(__file__).resolve().parents[1]
+def read(p):return json.loads((root/p).read_text())
+def sha(s):return hashlib.sha256(s.encode()).hexdigest()
+fs=read('05_sources/evidence_r19.json')['fragments']
+assert fs[:100]==read('05_sources/evidence_r18.json')['fragments']
+assert len({f['id'] for f in fs})==len(fs)==120
+for f in fs:assert sha(f['excerpt'])==f['sha256']
+for v in [1,2]:
+ m=read(f'00_method/paragraphs_r19_v{v}.json')
+ t=(root/'09_output'/m['file']).read_text()
+ assert sha(t)==m['sha256']
+ for p in m['paragraphs']:
+  assert p['text'] in t and sha(p['text'])==p['sha256']
+  selected=[f for f in fs if f['id'] in p['fragment_ids']]
+  assert len(selected)==len(p['fragment_ids'])
+  assert {f['claim_id'] for f in selected}==set(p['claim_ids'])
+  assert {f['source_id'] for f in selected}==set(p['source_ids'])
+  if p['side_story']:
+   d=read('09_output/side_stories/'+p['side_story']+'.json')
+   assert d['content']['body_markdown']==p['text']
+   assert d['lineage']['claim_ids']==p['claim_ids']
+   assert d['render']['marker'] in t
+   assert d['placement']['return_to'][7:] in t.split(p['text'])[1]
+ print(v,len(m['paragraphs']),'paragraphes contrôlés')

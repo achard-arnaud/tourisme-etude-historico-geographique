@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.2",
+  "class": "side_story",
+  "id": "PT-SS04",
+  "kind": "comparator",
+  "status": "candidate",
+  "lineage_quality": "full",
+  "title": "Ce que le voilier ne rapporte pas",
+  "arc": "ARC-03",
+  "related_arcs": [],
+  "purpose": "Rendre visible le travail à terre.",
+  "reason_off_trunk": "Changement de focale vers un cas circonscrit. Rendre visible le travail à terre.",
+  "payoff": "Rendre visible le travail à terre.",
+  "map_eligible": false,
+  "reader_policy": {
+    "min_age": 14
+  },
+  "lineage": {
+    "claim_ids": [
+      "PT-C200",
+      "PT-C201",
+      "PT-C202",
+      "PT-C203",
+      "PT-C213"
+    ],
+    "source_ids": [
+      "PT-S11",
+      "PT-S168",
+      "PT-S169",
+      "PT-S181"
+    ],
+    "bridge_ids": [],
+    "hil_ids": [
+      "HIL-03",
+      "HIL-04"
+    ],
+    "drift_paths": [],
+    "origin_paths": []
+  },
+  "placement": {
+    "section_anchor": "6. Deux rails, un port et des familles déplacées",
+    "return_to": "anchor:Salazar prend la présidence"
+  },
+  "zoom_excursion": null,
+  "analysis": null,
+  "visual": null,
+  "content": {
+    "takeaway": "Rendre visible le travail à terre.",
+    "body_markdown": "À Fécamp, les doris s’empilent sous le mât de misaine avant que les pêcheurs se dispersent et rapportent leurs prises au voilier. À Ílhavo, on retrouve la ligne et le dóri. À terre, les femmes participent au séchage. Comparer les flottes en comptant les hommes embarqués laisse une partie de la production sur le quai, hors du calcul.",
+    "legacy_titles": []
+  },
+  "render": {
+    "label": "Comparaison",
+    "marker": "[SIDE-STORY:PT-SS04]",
+    "required_in_reader": false
+  }
+}

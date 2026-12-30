@@ -1,0 +1,16 @@
+{
+  "id": "PT-C251",
+  "arc": "ARC-02",
+  "hil": "HIL-05",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Dans le deuxième registre de Dinis ouvert en 1291, le latin est rare.",
+  "claim": "Dans le deuxième registre de Dinis ouvert en 1291, le latin est rare.",
+  "bounded_by": "Un registre de chancellerie.",
+  "run": "PT-R19",
+  "source_ids": [
+    "PT-S210"
+  ]
+}

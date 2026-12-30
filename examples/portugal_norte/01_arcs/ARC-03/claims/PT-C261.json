@@ -1,0 +1,16 @@
+{
+  "id": "PT-C261",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Aucune firme britannique enregistrée comme destinataire dans le relevé Porto vers Brésil de 1811.",
+  "claim": "Aucune firme britannique enregistrée comme destinataire dans le relevé Porto vers Brésil de 1811.",
+  "bounded_by": "Ne dit rien des prêteurs ou des autres routes.",
+  "run": "PT-R19",
+  "source_ids": [
+    "PT-S219"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C262",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le commerçant João Ferreira Viana participe au Sinédrio.",
+  "claim": "Le commerçant João Ferreira Viana participe au Sinédrio.",
+  "bounded_by": "Une profession ne donne pas une motivation.",
+  "run": "PT-R19",
+  "source_ids": [
+    "PT-S220"
+  ]
+}

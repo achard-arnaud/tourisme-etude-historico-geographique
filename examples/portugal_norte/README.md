@@ -40,3 +40,5 @@ Chaque HIL traverse les périodes. Les arcs regroupent les observations selon le
 [PT-R17 • Enquête maritime et comparaison des pêches](01_arcs/enquete_r17.md) · [Revue](04_graph/revue_r17.md)
 
 [PT-R18 • Porto, pouvoirs et crises](01_arcs/enquete_r18.md) · [Revue et priorités](04_graph/revue_r18.md)
+
+[PT-R19 • Lire le récit](09_output/report.md) · [V1](09_output/premiere_mouture.md) · [Revue des neuf questions](04_graph/revue_r19.md)

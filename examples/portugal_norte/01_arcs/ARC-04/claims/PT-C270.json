@@ -1,0 +1,16 @@
+{
+  "id": "PT-C270",
+  "arc": "ARC-04",
+  "hil": "HIL-07",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "L’adhésion ouvre l’accès aux instruments financiers communautaires en 1986.",
+  "claim": "L’adhésion ouvre l’accès aux instruments financiers communautaires en 1986.",
+  "bounded_by": "Aucun montant local prouvé.",
+  "run": "PT-R19",
+  "source_ids": [
+    "PT-S227"
+  ]
+}

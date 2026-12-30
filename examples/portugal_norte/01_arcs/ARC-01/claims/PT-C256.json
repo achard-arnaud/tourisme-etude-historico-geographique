@@ -1,0 +1,16 @@
+{
+  "id": "PT-C256",
+  "arc": "ARC-01",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La conquête castillane rencontre une résistance des populations insulaires.",
+  "claim": "La conquête castillane rencontre une résistance des populations insulaires.",
+  "bounded_by": "Chronologies différentes par île.",
+  "run": "PT-R19",
+  "source_ids": [
+    "PT-S215"
+  ]
+}

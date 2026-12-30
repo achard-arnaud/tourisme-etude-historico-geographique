@@ -1,0 +1,16 @@
+{
+  "id": "PT-C264",
+  "arc": "ARC-04",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La lettre de Mateus du 20 septembre 1773 mentionne la morue à Vila Real.",
+  "claim": "La lettre de Mateus du 20 septembre 1773 mentionne la morue à Vila Real.",
+  "bounded_by": "Une maison, origine du poisson inconnue.",
+  "run": "PT-R19",
+  "source_ids": [
+    "PT-S221"
+  ]
+}

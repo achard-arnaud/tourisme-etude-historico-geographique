@@ -1,0 +1,16 @@
+{
+  "id": "PT-C263",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le Parlement propose le précédent constitutionnel espagnol comme condition favorable au printemps 1820.",
+  "claim": "Le Parlement propose le précédent constitutionnel espagnol comme condition favorable au printemps 1820.",
+  "bounded_by": "Interprétation rétrospective.",
+  "run": "PT-R19",
+  "source_ids": [
+    "PT-S220"
+  ]
+}

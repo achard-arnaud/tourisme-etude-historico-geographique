@@ -1,0 +1,16 @@
+{
+  "id": "PT-C268",
+  "arc": "ARC-02",
+  "hil": "HIL-05",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "L’évêque António Ferreira Gomes connaît un exil forcé de 1959 à 1969.",
+  "claim": "L’évêque António Ferreira Gomes connaît un exil forcé de 1959 à 1969.",
+  "bounded_by": "Cas individuel.",
+  "run": "PT-R19",
+  "source_ids": [
+    "PT-S225"
+  ]
+}
