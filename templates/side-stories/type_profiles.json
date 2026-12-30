@@ -3,10 +3,9 @@
   "derived_from": "repository examples through Run40 plus Run41 repaired stories",
   "principle": "Type describes narrative job, not evidence strength. Reader-facing prose must preserve the richest safe fragment; metadata alone is not content conservation.",
   "length_policy": {
-    "hard_min_meaning": "Below this visible-word count a new sourced story fails unless reader_policy.compact_allowed is explicitly justified.",
-    "target_range_meaning": "Normal editorial range: long enough to complete the type-specific mini-arc, short enough to remain subordinate to the trunk.",
-    "soft_upper_meaning": "Crossing this number triggers editorial review for splitting, promotion into the core story, or an analytical-focus conversion. It never authorizes truncation or loss of sourced matter.",
-    "advanced_reader_rule": "There is no global maximum manuscript length; these limits control the internal shape of an excursion, not total corpus conservation."
+    "mode": "advisory",
+    "target_range_meaning": "Flexible editorial guides. Follow the evidence and the pace of the host passage. Never pad, truncate or block on length.",
+    "long_form": {"target_pages": 2, "unit": "rendered pages in the selected reader layout", "selection": "reader_policy.long_form or analytical_focus by default"}
   },
   "profiles": {
     "detour": {
@@ -18,9 +17,7 @@
       "content_loss_risk": "high when reduced to title + takeaway; the secondary scene and mechanism disappear",
       "good_examples": ["SS-R34-MUDRA-DETOUR-001"],
       "degraded_examples": ["SS-R40-ARAB-ENVOY-001 before Run41 repair"],
-      "hard_min_visible_words": 100,
-      "target_visible_words": [120, 200],
-      "soft_upper_visible_words": 260
+      "target_visible_words": [180, 300]
     },
     "dezoom": {
       "narrative_job": "Change scale from the observed/local event to a regional or global system and return with a changed interpretation of the local case.",
@@ -31,9 +28,7 @@
       "content_loss_risk": "very high when zoom_excursion metadata replaces prose; from/to/mechanism fields do not themselves tell the story",
       "good_examples": ["SS-R23-KDY-SIAM-DEZOOM-001 after body repair", "SS-R40-SOUTHINDIA-TRADE-001"],
       "degraded_examples": ["SS-R17-KDY-DEZOOM-PASS-001"],
-      "hard_min_visible_words": 110,
-      "target_visible_words": [140, 230],
-      "soft_upper_visible_words": 300
+      "target_visible_words": [210, 345]
     },
     "also": {
       "narrative_job": "Add one adjacent dimension that materially corrects an oversimplified reading without opening a full second chapter.",
@@ -44,9 +39,7 @@
       "content_loss_risk": "medium; one-sentence takeaways often state the correction but lose the evidence and causal contrast",
       "good_examples": ["SS-R17-KDY-ALSO-DISPOSSESSIONS-001 after body repair", "SS-R40-MING-KOTTE-001 after Run41 repair"],
       "degraded_examples": ["SS-R17-KDY-ALSO-DISPOSSESSIONS-001 before body repair"],
-      "hard_min_visible_words": 85,
-      "target_visible_words": [100, 150],
-      "soft_upper_visible_words": 190
+      "target_visible_words": [150, 225]
     },
     "method": {
       "narrative_job": "Teach a reusable source-critical reading rule exactly where the reader risks overinterpreting an object, label, statistic or category.",
@@ -57,9 +50,7 @@
       "content_loss_risk": "medium; abstract methodological prose detached from a concrete object becomes production commentary",
       "good_examples": ["SS-R34-BUDDHIST-ICONOGRAPHY-METHOD-001", "SS-R13-NAGA-METHOD-001"],
       "degraded_examples": [],
-      "hard_min_visible_words": 80,
-      "target_visible_words": [95, 160],
-      "soft_upper_visible_words": 200
+      "target_visible_words": [142, 240]
     },
     "false_lead": {
       "narrative_job": "Start from a plausible or memorable explanation, test it, show where it fails, and replace it with the strongest bounded mechanism available.",
@@ -70,9 +61,7 @@
       "content_loss_risk": "very high if only the verdict survives; reader loses why the false lead was plausible and how it was tested",
       "good_examples": ["SS-R30-ANGAMPORA-FALSE-LEAD-001"],
       "degraded_examples": ["SS-PRE-001"],
-      "hard_min_visible_words": 120,
-      "target_visible_words": [150, 260],
-      "soft_upper_visible_words": 330
+      "target_visible_words": [225, 390]
     },
     "portrait": {
       "narrative_job": "Use a person's constrained trajectory to expose a larger mechanism; never substitute biography for system explanation.",
@@ -83,9 +72,7 @@
       "content_loss_risk": "high when a person record contains only a thesis-like takeaway; agency, constraints and chronology disappear",
       "good_examples": ["SS-R23-KDY-DOYLY-PORTRAIT-001 after Run41 repair", "SS-R16-MIH-PORTRAIT-MAHINDA-001"],
       "degraded_examples": ["SS-R23-KDY-DONA-CATHERINA-PORTRAIT-001 before Run41 repair"],
-      "hard_min_visible_words": 110,
-      "target_visible_words": [130, 220],
-      "soft_upper_visible_words": 280
+      "target_visible_words": [195, 330]
     },
     "object_focus": {
       "narrative_job": "Begin with a visible/handled object or terrain feature, identify it cautiously, then use its function to reveal a larger institution or system and return to what is visible.",
@@ -96,9 +83,7 @@
       "content_loss_risk": "high when object description is replaced by iconographic metadata or a general takeaway",
       "good_examples": ["SS-R40-SCALPEL-OBJECT-001 after Run41 repair", "SS-R13-GLASS-OBJECT-001"],
       "degraded_examples": ["SS-R28-MUDRA-OBJECT-001"],
-      "hard_min_visible_words": 100,
-      "target_visible_words": [120, 200],
-      "soft_upper_visible_words": 260
+      "target_visible_words": [180, 300]
     },
     "comparator": {
       "narrative_job": "Compare two cases only on a specified axis to sharpen a mechanism without transporting outcomes or identities wholesale.",
@@ -109,9 +94,7 @@
       "content_loss_risk": "high when the comparison axis/confounder is kept in metadata but prose collapses to analogy",
       "good_examples": ["SS-R40-VIJAYANAGARA-COMP-001 after Run41 repair"],
       "degraded_examples": [],
-      "hard_min_visible_words": 120,
-      "target_visible_words": [150, 260],
-      "soft_upper_visible_words": 330
+      "target_visible_words": [225, 390]
     },
     "callback": {
       "narrative_job": "Reactivate an earlier side story because a later event changes, confirms or limits its meaning.",
@@ -122,9 +105,7 @@
       "content_loss_risk": "low if concise; main risk is repetition rather than loss",
       "good_examples": [],
       "degraded_examples": [],
-      "hard_min_visible_words": 55,
-      "target_visible_words": [60, 100],
-      "soft_upper_visible_words": 130
+      "target_visible_words": [90, 150]
     },
     "analytical_focus": {
       "narrative_job": "Pause the chronology for a structured contested question requiring explicit rival readings, mechanisms and evidence states.",
@@ -135,9 +116,7 @@
       "content_loss_risk": "very high when structured analysis exists backstage but no reader body/visual is materialized",
       "good_examples": ["SS-PRE-JETAVANA-001", "SS-R37-ANURADHAPURA-PLURAL-001"],
       "degraded_examples": ["SS-R28-MOBILE-CENTRES-ANALYTICAL-001 when not materialized"],
-      "hard_min_visible_words": 180,
-      "target_visible_words": [230, 450],
-      "soft_upper_visible_words": 600
+      "target_visible_words": [345, 675]
     }
   },
   "placement_contract": {

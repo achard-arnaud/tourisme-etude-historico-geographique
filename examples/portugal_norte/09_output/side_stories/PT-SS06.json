@@ -13,7 +13,8 @@
   "payoff": "Refermer le trajet du littoral à la frontière en retrouvant le coût d’un accès perdu.",
   "map_eligible": false,
   "reader_policy": {
-    "min_age": 14
+    "min_age": 14,
+    "long_form": false
   },
   "lineage": {
     "claim_ids": [
@@ -40,7 +41,7 @@
   "visual": null,
   "content": {
     "takeaway": "Refermer le trajet du littoral à la frontière en retrouvant le coût d’un accès perdu.",
-    "body_markdown": "À Rio de Onor, un témoin de 1950 mentionne une sanction de dix escudos. Si le propriétaire refuse de payer, il risque de ne plus pouvoir faire paître son bétail avec celui du village. Le plus coûteux est peut-être ce que le registre monétaire ne chiffre pas, l’accès perdu au pâturage commun.",
+    "body_markdown": "À Rio de Onor, un témoin de 1950 mentionne une sanction de dix escudos. Si le propriétaire refuse de payer, il risque de ne plus pouvoir faire paître son bétail avec celui du village. Pour le propriétaire, le calcul se fait alors peut-être en journées de garde supplémentaires, en fourrage à trouver et en prés à chercher ailleurs. Le plus coûteux est peut-être ce que le registre monétaire ne chiffre pas, l’accès perdu au pâturage commun.",
     "legacy_titles": []
   },
   "render": {

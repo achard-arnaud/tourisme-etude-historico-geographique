@@ -17,14 +17,24 @@ class Run41InlineSideStoryContractTest(unittest.TestCase):
         expected={'detour','dezoom','also','method','false_lead','portrait','object_focus','comparator','callback','analytical_focus'}
         self.assertEqual(expected,set(self.profiles['profiles']))
         for kind,p in self.profiles['profiles'].items():
-            self.assertGreater(p['hard_min_visible_words'],0,kind)
             lo,hi=p['target_visible_words']
-            self.assertLessEqual(p['hard_min_visible_words'],lo,kind)
             self.assertLess(lo,hi,kind)
-            self.assertLessEqual(hi,p['soft_upper_visible_words'],kind)
             self.assertTrue(p['required_beats'],kind)
             self.assertTrue(p['storytelling_rules'],kind)
             self.assertTrue(p['default_placement'].startswith('embedded_in_host_paragraph'),kind)
+
+    def test_lengths_are_guidance_only(self):
+        from materialize_side_stories import validate_narrative_depth
+        policy = self.profiles["length_policy"]
+        self.assertEqual(policy["mode"], "advisory")
+        self.assertEqual(policy["long_form"]["target_pages"], 2)
+        self.assertEqual(self.profiles["profiles"]["object_focus"]["target_visible_words"], [180, 300])
+        for kind in self.profiles["profiles"]:
+            item = {"kind": kind, "lineage_quality": "full"}
+            validate_narrative_depth(item, "Une phrase.")
+            validate_narrative_depth(item, "Un récit. " * 1200)
+            with self.assertRaises(RuntimeError):
+                validate_narrative_depth(item, " ")
 
     def test_global_density_contract_is_explicit(self):
         c=self.profiles['placement_contract']

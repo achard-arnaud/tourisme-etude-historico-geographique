@@ -13,7 +13,8 @@
   "payoff": "Rendre visible le travail à terre.",
   "map_eligible": false,
   "reader_policy": {
-    "min_age": 14
+    "min_age": 14,
+    "long_form": true
   },
   "lineage": {
     "claim_ids": [
@@ -21,13 +22,19 @@
       "PT-C201",
       "PT-C202",
       "PT-C203",
-      "PT-C213"
+      "PT-C213",
+      "PT-C199",
+      "PT-C211",
+      "PT-C264"
     ],
     "source_ids": [
       "PT-S11",
       "PT-S168",
       "PT-S169",
-      "PT-S181"
+      "PT-S181",
+      "PT-S167",
+      "PT-S179",
+      "PT-S221"
     ],
     "bridge_ids": [],
     "hil_ids": [
@@ -46,7 +53,7 @@
   "visual": null,
   "content": {
     "takeaway": "Rendre visible le travail à terre.",
-    "body_markdown": "À Fécamp, les doris s’empilent sous le mât de misaine avant que les pêcheurs se dispersent et rapportent leurs prises au voilier. À Ílhavo, on retrouve la ligne et le dóri. À terre, les femmes participent au séchage. Comparer les flottes en comptant les hommes embarqués laisse une partie de la production sur le quai, hors du calcul.",
+    "body_markdown": "Pour reconnaître un terre-neuvier de Fécamp, le regard peut commencer tout en haut du pont, sous le mât de misaine. De chaque côté, sur des chevalets appelés rances, des embarcations s’emboîtent les unes dans les autres. Ce sont les doris. Le grand voilier transporte donc, en plus de ses hommes et de ses provisions, une petite flotte démontable.\n\nAu moment de la pêche, cette flotte change la géographie du travail. Le voilier a permis de traverser l’Atlantique. Les doris permettent de se disperser sur le banc. À bord de ces petites embarcations, les pêcheurs travaillent à la ligne, puis rapportent leurs prises au voilier. Le poisson fait ainsi son premier voyage bien avant de prendre la direction de l’Europe.\n\nLe musée de Fécamp recense 73 départs de morutiers pour le seul mois de mars 1903. Que faudrait-il compter pour se représenter une journée de travail sur les bancs ? D’abord les grands bâtiments, puis les doris qu’ils emportent, puis les hommes qui y prennent place. Il manquerait encore la durée de chaque sortie et ce que chacun remonte. Le chiffre de 73 donne la mesure du mouvement dans le port au printemps. Il ne donne pas celle de la pêche.\n\nÀ Ílhavo, au sud de Porto, le mot change à peine. On dit dóri. On retrouve la ligne, la petite embarcation, la nécessité de rejoindre le bâtiment qui recueille les prises. Cette ressemblance invite à placer côte à côte deux photographies de ponts de voiliers. Pour comprendre pourquoi la morue a pris une telle place dans la vie portugaise, il faudrait y ajouter une troisième image, prise à terre.\n\nOn y verrait le poisson ouvert, étendu pour sécher. Une exposition d’Ílhavo a remis en lumière les femmes qui travaillaient à cette étape. En suivant leurs gestes, on découvre que le retour du navire et la fin de la fabrication sont deux dates différentes. La cale peut déjà être vide alors qu’une partie du travail nécessaire pour vendre le poisson reste à faire.\n\nLa distinction se lit dans le vocabulaire du commerce. La morue dite verte peut voyager sous une forte salaison. Dans la préparation traditionnelle portugaise, la salaison précède le séchage. Le sel fait sortir une partie de l’eau. La saumure s’écoule. Le séchage poursuit la déshydratation. Entre le poisson débarqué et celui que l’on emporte du marché, le poids lui-même a changé.\n\nSupposons que deux livres de comptes indiquent chacun une tonne de morue. L’un est tenu à l’arrivée du bateau, l’autre à la sortie du séchoir. Si l’on rapproche les prix sans vérifier sous quelle forme le poisson a été pesé, on risque de prendre de l’eau perdue pour une marge gagnée. Il faudrait connaître le rendement du séchage avant même de calculer la rémunération du travail.\n\nRevenons à la jeune fille de Vila Real qui se lassait de manger de la morue en 1773. Nous ignorons qui avait pêché la sienne. Nous savons désormais combien de métiers différents peuvent se cacher derrière un seul mot dans une lettre de famille. Au marché de Matosinhos, la première question à poser devant un morceau de poisson serait de savoir où il a été pêché. La deuxième, tout aussi éclairante pour l’histoire du littoral portugais, serait de demander où il a séché.",
     "legacy_titles": []
   },
   "render": {
