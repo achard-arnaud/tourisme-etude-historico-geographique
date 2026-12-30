@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "run_id": "PT-R21",
+  "status": "draft",
+  "mode": "research",
+  "project_roots": [
+    "examples/portugal_norte"
+  ],
+  "runtime_context_files": [],
+  "state_before": {
+    "research": "270 fiches, 594 arêtes, 120 candidates.",
+    "canonical_markdown": "09_output/report.md",
+    "reader_export": ""
+  },
+  "dispatched_skills": [
+    "dc-atomize-evidence",
+    "dc-review-knowledge-graph",
+    "dc-revise-iteratively"
+  ],
+  "skipped_skills": [],
+  "validations": [],
+  "state_after": {
+    "research": "282 fiches, 616 arêtes, 132 candidates.",
+    "canonical_markdown": "09_output/report.md",
+    "reader_export": ""
+  },
+  "promotion_decision": "hold",
+  "next": [
+    "04_graph/revue_r21.md"
+  ],
+  "claim_ids": [
+    "PT-C271",
+    "PT-C272",
+    "PT-C273",
+    "PT-C274",
+    "PT-C275",
+    "PT-C276",
+    "PT-C277",
+    "PT-C278",
+    "PT-C279",
+    "PT-C280",
+    "PT-C281",
+    "PT-C282"
+  ],
+  "scope": "Porto • reprise des neuf questions et révision V4"
+}

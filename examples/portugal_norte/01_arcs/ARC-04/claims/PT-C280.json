@@ -1,0 +1,16 @@
+{
+  "id": "PT-C280",
+  "arc": "ARC-04",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le plan de Porto organise des possibilités de relogement en périphérie.",
+  "claim": "Le plan de Porto organise des possibilités de relogement en périphérie.",
+  "bounded_by": "Ne chiffre pas les navettes.",
+  "run": "PT-R21",
+  "source_ids": [
+    "PT-S236"
+  ]
+}

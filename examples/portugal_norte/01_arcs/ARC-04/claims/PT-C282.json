@@ -1,0 +1,16 @@
+{
+  "id": "PT-C282",
+  "arc": "ARC-04",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le musée estime que la population portugaise en France passe de 20 000 à 750 000 entre la fin des années 1950 et le milieu des années 1970.",
+  "claim": "Le musée estime que la population portugaise en France passe de 20 000 à 750 000 entre la fin des années 1950 et le milieu des années 1970.",
+  "bounded_by": "Stocks approximatifs, pas un décompte de déserteurs.",
+  "run": "PT-R21",
+  "source_ids": [
+    "PT-S237"
+  ]
+}

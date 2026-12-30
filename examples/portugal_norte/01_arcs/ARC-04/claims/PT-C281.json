@@ -1,0 +1,16 @@
+{
+  "id": "PT-C281",
+  "arc": "ARC-04",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le musée décrit dès 1964 un dispositif français de régularisation à l’arrivée à Hendaye.",
+  "claim": "Le musée décrit dès 1964 un dispositif français de régularisation à l’arrivée à Hendaye.",
+  "bounded_by": "Ne concerne pas toutes les entrées.",
+  "run": "PT-R21",
+  "source_ids": [
+    "PT-S237"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C278",
+  "arc": "ARC-03",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Les sorties de navires de Lisbonne augmentent entre 1808 et 1811.",
+  "claim": "Les sorties de navires de Lisbonne augmentent entre 1808 et 1811.",
+  "bounded_by": "Ne pas comparer directement aux volumes de vin à Porto.",
+  "run": "PT-R21",
+  "source_ids": [
+    "PT-S234"
+  ]
+}

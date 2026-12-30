@@ -1,0 +1,16 @@
+{
+  "id": "PT-C271",
+  "arc": "ARC-01",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Une lecture du foral donne une redevance foncière d’un soldo le jeudi saint.",
+  "claim": "Une lecture du foral donne une redevance foncière d’un soldo le jeudi saint.",
+  "bounded_by": "Synthèse à collationner avec la copie du foral.",
+  "run": "PT-R21",
+  "source_ids": [
+    "PT-S228"
+  ]
+}
