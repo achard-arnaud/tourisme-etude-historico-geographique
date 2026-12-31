@@ -1,0 +1,177 @@
+{
+  "pillar": 3,
+  "decision": "Commencer par le calendrier d’une foire. Relier équipement naval, fabrication et négoce, puis comparer la concurrence du drap et la protection du vin. Transférer les preuves de 1822 et du siège aux phrases déplacées.",
+  "edits": {
+    "C4-01": [
+      [
+        "Le souverain de Vijayanagara",
+        "En 1530, Goa remplacera Cochin comme capitale de l’Asie portugaise. Pour l’heure, le souverain de Vijayanagara"
+      ]
+    ]
+  },
+  "add": [
+    {
+      "id": "M01",
+      "after": "A4-02",
+      "question": "PT-Q01",
+      "echo": "C2-03",
+      "mechanism": "Espacer les foires pour rendre le circuit rentable.",
+      "text": "En avril 1315, à Valença, sur le Minho, le problème des voyageurs occupe jusqu’à la chancellerie de Dinis. Un jour de foire par mois, certes, mais lequel ? Il faut que le jour diffère de celui des foires voisines et que l’intervalle laisse aux gens le temps de se rendre de l’une à l’autre. Défense de saisir les bêtes de ceux qui viennent vendre ou acheter. Le premier avril, le roi donne ces instructions. Le quatre, il confirme le choix du mercredi. Une bête de somme est lente. En décalant deux dates, le roi vient d’élargir le marché où son maître pourra offrir le contenu des bâts.",
+      "refs": [],
+      "atoms": [
+        {
+          "id": "PT-XM011",
+          "source_id": "PT-SX8b7bb499",
+          "url": "https://monographs.uc.pt/iuc/catalog/view/52/137/379-1#page=95",
+          "locator": "Chancelaria de D. Dinis, III/II, actes 474–475, p. 93–94",
+          "excerpt": "que possan beem hir os que quiserem d’hũa feira aa outra",
+          "sha256": "a6f29247796b941eb769cc077076256112872d0dda45b9e41e91b6f2ef9ebba4",
+          "scope": "Ordonnance et confirmation du jour de foire.",
+          "limit": "Ne mesure ni la fréquentation ni les profits.",
+          "claim_id": "PT-CXM011",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "after": "C2-04",
+      "question": "PT-Q07",
+      "echo": "C4-01",
+      "mechanism": "Distinguer armer une flotte et entretenir une liaison.",
+      "text": "À la dépense d’un départ s’ajoute celle des métiers qu’il faut garder sur place entre deux armements. Le calfateur ferme les joints de la coque. Sans lui, le travail du charpentier ne suffira pas à mettre le navire à l’eau. La concentration de ces hommes à Lisbonne donne au roi une possibilité dont ne dispose guère un marchand isolé du Douro, celle d’entretenir ensemble des bâtiments de fonctions très différentes. En 1497, pour partir à la recherche des épices, Vasco de Gama emmène avec deux grandes nefs une caravelle et un navire de ravitaillement. L’un des quatre part pour que les autres puissent aller plus loin.",
+      "refs": [
+        "PT-F003",
+        "PT-F033",
+        "PT-F034"
+      ],
+      "atoms": []
+    },
+    {
+      "id": "M03",
+      "after": "C2-02",
+      "question": "PT-Q08",
+      "echo": "C2-03",
+      "mechanism": "Acheter la laine, financer les métiers et vendre le drap sont trois opérations distinctes.",
+      "text": "Des négociants portugais, on a surtout suivi jusqu’ici les voyages. Les contrats laissent parfois le marchand à Madrid et déplacent autour de lui ceux qui le représentent. Entre 1638 et 1653, Manuel Cortizos est le premier acheteur de laine exportable de Ségovie et de sa région, selon Carmen Sanz Ayán. Pour une vente, un habitant de Ségovie représente un homme de la Mesta, le groupement des éleveurs. On peut ainsi remonter d’une signature à l’organisation de l’élevage. On perd la laine avant le port. Le drap taxé un siècle plus tôt à Freixo ne nous la rendra pas.",
+      "refs": [],
+      "atoms": [
+        {
+          "id": "PT-XM031",
+          "source_id": "PT-SX70639ff9",
+          "url": "https://media.timtul.com/media/web_aehe/_wp-content_uploads_2001_10_sanzayan.pdf#page=18",
+          "locator": "Sanz Ayán, p. 18, n. 53, AHPM 8999, f. 81r",
+          "excerpt": "principal comprador de lana exportable",
+          "sha256": "e3e789152eb7ee729433e0cea995dd420cf1ddb49a86bb09eb4b4120a934e0fd",
+          "scope": "Cortizos et l’achat de laine à Ségovie.",
+          "limit": "Destination inconnue.",
+          "claim_id": "PT-CXM031",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "M04",
+      "after": "M03",
+      "question": "PT-Q10",
+      "echo": "D1-05",
+      "mechanism": "Limiter les achats de draps suppose d’importer des savoir-faire.",
+      "text": "Pour que la laine laisse davantage d’argent dans le royaume, il faudrait y vendre du drap fabriqué sur place. À la fin du XVIIᵉ siècle, le comte d’Ericeira se heurte à un paradoxe. Pour se passer du drap anglais, il lui faut des Anglais. Des ouvriers et des métiers arrivent à Covilhã et Manteigas, dans la Serra da Estrela. Un groupe où dominent des nouveaux-chrétiens obtient un monopole. À Torre de Moncorvo, dans le Nord-Est, c’est la soie que l’on veut relever face aux arrivages d’Asie. Des conseillers viennent de France et des métiers d’Angleterre. Dans ces bourgs, la concurrence étrangère a le visage de l’homme dont on attend la leçon.",
+      "refs": [],
+      "atoms": [
+        {
+          "id": "PT-XM041",
+          "source_id": "PT-SXD",
+          "url": "https://fenix.iseg.ulisboa.pt/downloadFile/1126033050836544/A.%20R.%20Disney%20-%20A%20History%20of%20Portugal%20and%20the%20Portuguese%20Empire_%20From%20Beginnings%20to%201807%20%28Volume%201%29%20%282009%29.pdf#page=278",
+          "locator": "Disney, A History of Portugal, I, 2009, PDF p. 278",
+          "excerpt": "English workers and looms",
+          "sha256": "19cc73f39ca401800dcb4dfb0431216018ee816dd2e2e3596acb6de69549be96",
+          "scope": "Relance des lainages de Covilhã et Manteigas.",
+          "limit": "Pas une mesure de la production du Nord.",
+          "claim_id": "PT-CXM041",
+          "read": true
+        },
+        {
+          "id": "PT-XM042",
+          "source_id": "PT-SXD",
+          "url": "https://fenix.iseg.ulisboa.pt/downloadFile/1126033050836544/A.%20R.%20Disney%20-%20A%20History%20of%20Portugal%20and%20the%20Portuguese%20Empire_%20From%20Beginnings%20to%201807%20%28Volume%201%29%20%282009%29.pdf#page=278",
+          "locator": "Disney, A History of Portugal, I, 2009, PDF p. 278",
+          "excerpt": "expert advisers from France",
+          "sha256": "85a06d9f1957f21f1cf902cddf9c08839d96ac5247f53093b9b8643413602014",
+          "scope": "Intervention à Moncorvo.",
+          "limit": "Ne pas confondre avec la filature de Chacim.",
+          "claim_id": "PT-CXM042",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "M05",
+      "after": "C4-04",
+      "question": "PT-Q10",
+      "echo": "D1-05",
+      "mechanism": "Une préférence de tarif devient avantage local par le financement du vignoble.",
+      "text": "À Porto, on mesure autrement ce que vaut un drap anglais. En 1703, par le traité de Methuen, le Portugal accepte à nouveau les lainages britanniques. En retour, pour la même quantité de vin, la douane anglaise exigera du portugais au plus les deux tiers du droit frappant le français. Un négociant pouvait fort bien profiter du tarif en achetant à Viana do Castelo. Ceux qui choisissent le Haut-Douro encouragent les plantations et organisent le transport. D’après les estimations reprises par Disney, vers 1715, sur trois parts de vin portugais expédiées en Grande-Bretagne, deux sortent par Porto. Dans les terres où l’on tisse et dans celles où l’on plante, le même traité suscite des espérances fort différentes.",
+      "refs": [
+        "PT-F010",
+        "PT-F011",
+        "PT-F277"
+      ],
+      "atoms": [
+        {
+          "id": "PT-XM051",
+          "source_id": "PT-SXD",
+          "url": "https://fenix.iseg.ulisboa.pt/downloadFile/1126033050836544/A.%20R.%20Disney%20-%20A%20History%20of%20Portugal%20and%20the%20Portuguese%20Empire_%20From%20Beginnings%20to%201807%20%28Volume%201%29%20%282009%29.pdf#page=293",
+          "locator": "Disney, A History of Portugal, I, 2009, PDF p. 293",
+          "excerpt": "Two-thirds of Portuguese wine exported to Britain",
+          "sha256": "8ebf21e4085d0e079d7bb88f23abb5dada01271cb5f87868e4d511ac938e970b",
+          "scope": "Part des exportations vers la Grande-Bretagne passant par Porto.",
+          "limit": "Pas une part du marché britannique.",
+          "claim_id": "PT-CXM051",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "M06",
+      "after": "D3-03",
+      "question": "PT-Q08",
+      "echo": "G05",
+      "mechanism": "Le coût du combustible détermine en partie les gestes de la soierie.",
+      "text": "Revenons un instant vers Bragança, à Chacim. En 1788, les Arnaud s’y installent pour enseigner à dévider la soie à la manière du Piémont. On peut suivre côte à côte l’ancienne méthode et la nouvelle. Chez elles, des femmes ont réchauffé contre leur corps les œufs des vers à soie enveloppés de lin. À la bassine, la difficulté est encore de régler la chaleur. Trop chaude, l’eau dissout la gomme du cocon. Trop froide, elle empêche les brins de se lier. Un petit foyer muni d’une cheminée aide à garder la chaleur et à ménager le bois. Avant de devenir la grande affaire des machines, l’économie d’énergie tient déjà à la façon dont on conduit le feu.",
+      "refs": [],
+      "atoms": [
+        {
+          "id": "PT-XM061",
+          "source_id": "PT-SX81259953",
+          "url": "https://museudamemoriarural.pt/revistamemoriarural/index.php/revista/article/download/228/153#page=2",
+          "locator": "Claudino, Revista Memória Rural 8, 2025, p. 246–248",
+          "excerpt": "conservar melhor o calor e reduzir o consumo de lenha",
+          "sha256": "551e19451671ceb99a6ac3d8e499a7fe593d1eab74871a1b5e633d6704bbf1e6",
+          "scope": "Travail domestique, ateliers à Chacim et amélioration du foyer.",
+          "limit": "Aucun tonnage ni débouché à Porto déduit.",
+          "claim_id": "PT-CXM061",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "moves": [
+    [
+      "D3-08",
+      "C4-06",
+      [
+        "PT-F212"
+      ]
+    ],
+    [
+      "D3-08",
+      "D3-09",
+      [
+        "PT-F156",
+        "PT-F169",
+        "PT-F213"
+      ]
+    ]
+  ]
+}

@@ -84,6 +84,10 @@ Pourquoi ce détour par Bragança ? Du Minho à Trás-os-Montes, la montagne cha
 
 Le 16 février 1307, sous le porche de São Domingos, les cordonniers s’étaient vu donner l’hôpital des Palmeiros. Il existait déjà. Il était si pauvre qu’il n’avait pas de quoi se soutenir. Les artisans devaient le faire vivre, y recevoir les pèlerins pauvres qui allaient à Saint-Jacques ou qui en revenaient, et prier dans l’église pour les fondateurs et leurs proches. La confrérie, qui se réunissait jusque-là chez les religieux, y gagnait un toit pour ses propres assemblées. Quelle place restait aux voyageurs ? Pour cette maison, l’historien Geraldo Dias compte deux lits en 1307 et dix en 1521. Nous pouvons compter les lits. Nous ignorons combien de nuits ils ont été occupés.
 
+<a id="M01"></a>
+
+En avril 1315, à Valença, sur le Minho, le problème des voyageurs occupe jusqu’à la chancellerie de Dinis. Un jour de foire par mois, certes, mais lequel ? Il faut que le jour diffère de celui des foires voisines et que l’intervalle laisse aux gens le temps de se rendre de l’une à l’autre. Défense de saisir les bêtes de ceux qui viennent vendre ou acheter. Le premier avril, le roi donne ces instructions. Le quatre, il confirme le choix du mercredi. Une bête de somme est lente. En décalant deux dates, le roi vient d’élargir le marché où son maître pourra offrir le contenu des bâts.
+
 <a id="A2-05"></a>
 
 Deux siècles après les campagnes d’Afonso, sur une petite pièce de La Corogne frappée au nom d’un autre roi du Portugal, Fernando, on reconnaît la tour d’Hercule et trois lettres, CRU. En 1369, l’offensive d’Henri II de Trastamare oblige Fernando à rembarquer. Son autorité se maintient quelque temps encore à La Corogne et à Tui. Pour nourrir La Corogne, il a fallu ordonner de charger à Lisbonne du blé, de l’orge et du vin. L’expansion sur le continent prenait déjà la mer. Entre la valeur du port et le coût de sa défense, on cherche encore dans cette affaire la part qui aurait décidé un roi à se battre pour les revenus des pèlerins.
@@ -122,6 +126,10 @@ Dans le deuxième registre de la chancellerie de Dinis, ouvert en 1291, il faut 
 
 Revenons en bas de la pente, à l’ancienne douane et à la monnaie de Porto. Après le passage de la ville sous la seigneurie du roi en 1406, on rassemble sur le Douro une partie de la flotte destinée à Ceuta. En 1415, l’infant Henri conduit les navires partis d’ici. On raconte aux visiteurs que les habitants avaient cédé aux équipages les bons morceaux de viande et gardé les tripes. La légende des *tripeiros* pose à sa manière une question que le compte des victoires laisse de côté. Qu’a-t-on dû prendre en ville pour qu’une flotte puisse partir ?
 
+<a id="M02"></a>
+
+À la dépense d’un départ s’ajoute celle des métiers qu’il faut garder sur place entre deux armements. Le calfateur ferme les joints de la coque. Sans lui, le travail du charpentier ne suffira pas à mettre le navire à l’eau. La concentration de ces hommes à Lisbonne donne au roi une possibilité dont ne dispose guère un marchand isolé du Douro, celle d’entretenir ensemble des bâtiments de fonctions très différentes. En 1497, pour partir à la recherche des épices, Vasco de Gama emmène avec deux grandes nefs une caravelle et un navire de ravitaillement. L’un des quatre part pour que les autres puissent aller plus loin.
+
 <a id="C2-07"></a>
 
 Sur une carte des routes, les archipels sont de commodes points d’appui. À hauteur d’habitant, les différences sont considérables. Aux Canaries, il faut compter avec la résistance des insulaires et les ambitions castillanes. En 1479, les deux couronnes s’entendent à Alcáçovas pour laisser ces îles à la Castille. Au Cap-Vert, inhabité à l’arrivée des Portugais, le privilège de 1466 permet aux colons d’aller acheter des captifs sur la côte d’Afrique. À Ribeira Grande, on les rassemble avant de les déporter. La possibilité même de mener ces opérations entre dans la valeur du privilège. Aux Canaries, la Couronne de Castille prend elle-même en main une seconde phase de la conquête. Sur la carte des souverains, le partage est réglé. Sur les îles habitées, il faut encore imposer cette décision.
@@ -154,7 +162,7 @@ Le petit indice d’un voyage véritable nous vient d’une attaque. En 1518 des
 
 <a id="C4-01"></a>
 
-Pendant que le sucre gagne les Flandres, une autre route s’ouvre. Vu d’Anvers, le poivre fait l’intérêt du voyage. Vu du plateau du Deccan, Goa vaut aussi pour les chevaux qu’on peut y débarquer. Plus de deux siècles séparent la fin de la puissance chola, en 1279, de la prise de Goa à Bijapur par les Portugais en 1510. Leur allié sur place s’appelle Timayya. Savoir qui l’avait mandaté est une autre affaire. Le souverain de Vijayanagara voudrait que les chevaux qui arrivent au port lui soient réservés. Le récit de Sewell évoque aussi une offre de priorité faite à son rival de Bijapur.
+Pendant que le sucre gagne les Flandres, une autre route s’ouvre. Vu d’Anvers, le poivre fait l’intérêt du voyage. Vu du plateau du Deccan, Goa vaut aussi pour les chevaux qu’on peut y débarquer. Plus de deux siècles séparent la fin de la puissance chola, en 1279, de la prise de Goa à Bijapur par les Portugais en 1510. Leur allié sur place s’appelle Timayya. Savoir qui l’avait mandaté est une autre affaire. En 1530, Goa remplacera Cochin comme capitale de l’Asie portugaise. Pour l’heure, le souverain de Vijayanagara voudrait que les chevaux qui arrivent au port lui soient réservés. Le récit de Sewell évoque aussi une offre de priorité faite à son rival de Bijapur.
 
 <a id="C4-02"></a>
 
@@ -202,6 +210,14 @@ En repensant à Lille, on se demande qui trouvait refuge en Flandre. Le dossier 
 
 À Amsterdam, les archives montrent une synagogue portugaise en 1675. Dans les documents du XVIIe siècle dépouillés par une chercheuse, on retrouve dix-sept personnes venues de Porto. Avec un acte de décès, une liste et un édifice, on répond à trois questions différentes. Où un homme a-t-il fini ses jours ? D’où venaient certains membres d’un groupe ? Où ce groupe pouvait-il bâtir un lieu de prière ? Pour reconstituer le trajet d’une seule famille de Bragança, il faut résister à l’envie de prendre une réponse pour les trois.
 
+<a id="M03"></a>
+
+Des négociants portugais, on a surtout suivi jusqu’ici les voyages. Les contrats laissent parfois le marchand à Madrid et déplacent autour de lui ceux qui le représentent. Entre 1638 et 1653, Manuel Cortizos est le premier acheteur de laine exportable de Ségovie et de sa région, selon Carmen Sanz Ayán. Pour une vente, un habitant de Ségovie représente un homme de la Mesta, le groupement des éleveurs. On peut ainsi remonter d’une signature à l’organisation de l’élevage. On perd la laine avant le port. Le drap taxé un siècle plus tôt à Freixo ne nous la rendra pas.
+
+<a id="M04"></a>
+
+Pour que la laine laisse davantage d’argent dans le royaume, il faudrait y vendre du drap fabriqué sur place. À la fin du XVIIᵉ siècle, le comte d’Ericeira se heurte à un paradoxe. Pour se passer du drap anglais, il lui faut des Anglais. Des ouvriers et des métiers arrivent à Covilhã et Manteigas, dans la Serra da Estrela. Un groupe où dominent des nouveaux-chrétiens obtient un monopole. À Torre de Moncorvo, dans le Nord-Est, c’est la soie que l’on veut relever face aux arrivages d’Asie. Des conseillers viennent de France et des métiers d’Angleterre. Dans ces bourgs, la concurrence étrangère a le visage de l’homme dont on attend la leçon.
+
 <a id="B1-08"></a>
 
 Dans la citadelle de Bragança, on pourrait croire que la pierre au moins est restée en place. Le pilori, que l’inventaire attribue avec prudence au XIIIe siècle, a quitté en 1860 le voisinage de la Domus Municipalis. Dans la salle à arcades au-dessus de la citerne, la présence du conseil est attestée à partir de 1503. Quant au bannissement pour trois ans de Francisco de Sá Carrança, en 1708, il relève de l’Inquisition de Coimbra. Rien ne place cet homme au pilori. La salle de réunion, la peine publique et la sentence religieuse se laissent trop aisément réunir sur une seule place.
@@ -233,6 +249,10 @@ Dans ce coin de Porto, que reste-t-il à qui perd son bâtiment ? En 1734, les f
 <a id="C4-04"></a>
 
 Tandis que les confrères cherchent à financer les soins, la Couronne dispose d’une ressource nouvelle. Au Brésil, l’or alluvionnaire du Minas Gerais donne prise à une opération fiscale, le *quinto*. Sur cent unités assujetties, vingt reviennent au roi. Le prélèvement, la marge du négociant et le revenu d’un habitant de Porto sont trois sommes différentes. On peut trouver un effet favorable des échanges impériaux sur le revenu et conclure, par un autre calcul, qu’en l’absence de la manne aurifère le pays aurait mieux développé certaines activités. Dans le premier calcul on retranche des marchés. Dans le second on retranche de l’or.
+
+<a id="M05"></a>
+
+À Porto, on mesure autrement ce que vaut un drap anglais. En 1703, par le traité de Methuen, le Portugal accepte à nouveau les lainages britanniques. En retour, pour la même quantité de vin, la douane anglaise exigera du portugais au plus les deux tiers du droit frappant le français. Un négociant pouvait fort bien profiter du tarif en achetant à Viana do Castelo. Ceux qui choisissent le Haut-Douro encouragent les plantations et organisent le transport. D’après les estimations reprises par Disney, vers 1715, sur trois parts de vin portugais expédiées en Grande-Bretagne, deux sortent par Porto. Dans les terres où l’on tisse et dans celles où l’on plante, le même traité suscite des espérances fort différentes.
 
 <a id="D1-01"></a>
 
@@ -277,6 +297,10 @@ Entre la maison des négociants et le clocher des Clercs, comment suivre l’arg
 <a id="D3-03"></a>
 
 Pour trouver l’argent du bâtiment où l’on enseignera aux pilotes à naviguer, il faut pousser la porte d’une taverne. En 1803, on a prévu pour l’Académie royale de marine et de commerce un réal par quartilho, une petite mesure de vin vendu à Porto et dans le district réservé à la Compagnie. On prélèvera la somme de juin à novembre, pendant dix ans. En 1825, le droit existe toujours. On décide même de le percevoir douze mois sur douze.
+
+<a id="M06"></a>
+
+Revenons un instant vers Bragança, à Chacim. En 1788, les Arnaud s’y installent pour enseigner à dévider la soie à la manière du Piémont. On peut suivre côte à côte l’ancienne méthode et la nouvelle. Chez elles, des femmes ont réchauffé contre leur corps les œufs des vers à soie enveloppés de lin. À la bassine, la difficulté est encore de régler la chaleur. Trop chaude, l’eau dissout la gomme du cocon. Trop froide, elle empêche les brins de se lier. Un petit foyer muni d’une cheminée aide à garder la chaleur et à ménager le bois. Avant de devenir la grande affaire des machines, l’économie d’énergie tient déjà à la façon dont on conduit le feu.
 
 ## 9 · Quand la cour traverse l’Atlantique
 

@@ -218,5 +218,71 @@
     "echo": "E4-04",
     "scope": "Ordre de grandeur de la production hydraulique nationale vers 1990.",
     "limit": "Ne pas confondre énergie totale et électricité, ni Portugal et Douro."
+  },
+  {
+    "source": "PT-SX8b7bb499",
+    "fragment": "PT-XM011",
+    "assertion": "PT-CXM011",
+    "pillar": "HIL-03",
+    "mechanism": "Espacer les foires pour rendre le circuit rentable.",
+    "passage": "M01",
+    "echo": "C2-03",
+    "scope": "Ordonnance et confirmation du jour de foire.",
+    "limit": "Ne mesure ni la fréquentation ni les profits."
+  },
+  {
+    "source": "PT-SX70639ff9",
+    "fragment": "PT-XM031",
+    "assertion": "PT-CXM031",
+    "pillar": "HIL-03",
+    "mechanism": "Acheter la laine, financer les métiers et vendre le drap sont trois opérations distinctes.",
+    "passage": "M03",
+    "echo": "C2-03",
+    "scope": "Cortizos et l’achat de laine à Ségovie.",
+    "limit": "Destination inconnue."
+  },
+  {
+    "source": "PT-SXD",
+    "fragment": "PT-XM041",
+    "assertion": "PT-CXM041",
+    "pillar": "HIL-03",
+    "mechanism": "Limiter les achats de draps suppose d’importer des savoir-faire.",
+    "passage": "M04",
+    "echo": "D1-05",
+    "scope": "Relance des lainages de Covilhã et Manteigas.",
+    "limit": "Pas une mesure de la production du Nord."
+  },
+  {
+    "source": "PT-SXD",
+    "fragment": "PT-XM042",
+    "assertion": "PT-CXM042",
+    "pillar": "HIL-03",
+    "mechanism": "Limiter les achats de draps suppose d’importer des savoir-faire.",
+    "passage": "M04",
+    "echo": "D1-05",
+    "scope": "Intervention à Moncorvo.",
+    "limit": "Ne pas confondre avec la filature de Chacim."
+  },
+  {
+    "source": "PT-SXD",
+    "fragment": "PT-XM051",
+    "assertion": "PT-CXM051",
+    "pillar": "HIL-03",
+    "mechanism": "Une préférence de tarif devient avantage local par le financement du vignoble.",
+    "passage": "M05",
+    "echo": "D1-05",
+    "scope": "Part des exportations vers la Grande-Bretagne passant par Porto.",
+    "limit": "Pas une part du marché britannique."
+  },
+  {
+    "source": "PT-SX81259953",
+    "fragment": "PT-XM061",
+    "assertion": "PT-CXM061",
+    "pillar": "HIL-03",
+    "mechanism": "Le coût du combustible détermine en partie les gestes de la soierie.",
+    "passage": "M06",
+    "echo": "G05",
+    "scope": "Travail domestique, ateliers à Chacim et amélioration du foyer.",
+    "limit": "Aucun tonnage ni débouché à Porto déduit."
   }
 ]
