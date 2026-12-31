@@ -185,5 +185,38 @@
     "echo": "E4-05",
     "scope": "Entrée en vigueur de la Constitution.",
     "limit": "Distincte de son adoption."
+  },
+  {
+    "source": "PT-SXL",
+    "fragment": "PT-XG011",
+    "assertion": "PT-CXG011",
+    "pillar": "HIL-02",
+    "mechanism": "Le coût de la traversée varie avec la direction du voyage.",
+    "passage": "G01",
+    "echo": "D1-02",
+    "scope": "Le Douro traverse le Portugal depuis la frontière espagnole.",
+    "limit": "La navigation décrite à la fin du XXe siècle ne vaut pas pour Rome."
+  },
+  {
+    "source": "PT-SXL",
+    "fragment": "PT-XG021",
+    "assertion": "PT-CXG021",
+    "pillar": "HIL-02",
+    "mechanism": "Les cols et les vallées donnent aux villes du Nord des voisinages différents.",
+    "passage": "G02",
+    "echo": "C2-03",
+    "scope": "Contraste climatique Minho et Trás-os-Montes.",
+    "limit": "Les contrastes régionaux masquent des vallées humides à l’est."
+  },
+  {
+    "source": "PT-SXL",
+    "fragment": "PT-XG051",
+    "assertion": "PT-CXG051",
+    "pillar": "HIL-02",
+    "mechanism": "Comparer les usages de l’eau à deux échelles distinctes.",
+    "passage": "G05",
+    "echo": "E4-04",
+    "scope": "Ordre de grandeur de la production hydraulique nationale vers 1990.",
+    "limit": "Ne pas confondre énergie totale et électricité, ni Portugal et Douro."
   }
 ]

@@ -8,6 +8,10 @@
 
 À Porto, essayons de faire le chemin d’un voyageur qui remonte du sud. De l’autre côté du Douro, les maisons grimpent si haut que la question de l’endroit où s’arrêter pourrait attendre. Celle de la traversée se pose tout de suite. Dans un répertoire de routes romaines, l’Itinéraire d’Antonin, la dernière étape avant Braga, en venant de Lisbonne, s’appelle Calem. De quel côté nous faut-il la chercher ?
 
+<a id="G01"></a>
+
+Plaçons-nous au bord de l’eau, dos à l’océan. Devant nous, le Douro vient d’Espagne. Sur la gauche, la rive de Porto monte vite, de la Ribeira à la Sé. À droite, sur la pente de Gaia, on est encore du côté de Lisbonne. Pour le voyageur qui gagne Braga, le courant coupe le chemin. Pour celui qui vient des vignobles de l’intérieur, il le trace. Le premier a intérêt à trouver les deux rives aussi proches que possible. Le second aimerait assez d’eau sous sa coque et une berge où poser le pied. Au même endroit, un rocher peut faire le bonheur du bâtisseur de ponts et le malheur du batelier.
+
 <a id="A1-03"></a>
 
 En haut, autour de la cathédrale, la Sé, on a retrouvé deux maisons rondes au bord d’une voie empierrée et plus de dix tronçons de défenses de dates différentes. Les tessons les plus anciens ont fait espérer une occupation dès l’âge du Bronze. Il leur manque un sol de cet âge où on les aurait retrouvés en place. En bas, sous la future douane, une maison romaine avait des sols en mosaïque. Tout cela fait déjà beaucoup de ville sur la rive nord. Il reste pourtant de la place pour Gaia dans l’histoire du nom du Portugal. L’archéologue Jorge de Alarcão envisage qu’en face de Cale, à Porto, le débarcadère de Gaia ait porté le nom de la ville qu’il desservait. On aurait pu être à Portus Cale en ayant encore le fleuve à passer.
@@ -60,7 +64,7 @@ Quelle date de naissance inscrire à côté du nom de Portugal ? À São Mamede,
 
 <a id="B2-02"></a>
 
-Hugo avait sollicité Compostelle pour étendre ses droits au sud du Douro. Un peu plus d’un siècle après lui, les rôles s’inversent. Le prélat de Saint-Jacques reçoit mission de se rendre à Porto, de bénir la première pierre et de défendre les frères contre l’hostilité de l’Église locale. La lettre suffit pour suivre la plainte jusqu’à Rome et le mandat jusqu’en Galice. Il nous manque le récit du voyage du prélat. Au retour de la route des pèlerins, voilà une autre raison de regarder au-delà du Minho. Même en tenant la ville, l’évêque de Porto ne dispose pas du dernier mot sur les communautés qui peuvent y bâtir.
+Hugo avait sollicité Compostelle pour étendre ses droits au sud du Douro. Un peu plus d’un siècle après lui, les rôles s’inversent. Le prélat de Saint-Jacques reçoit mission de se rendre à Porto, de bénir la première pierre et de défendre les frères contre l’hostilité de l’Église locale. La lettre suffit pour suivre la plainte jusqu’à Rome et le mandat jusqu’en Galice. Il nous manque le récit du voyage du prélat. Même en tenant la ville, l’évêque de Porto ne dispose pas du dernier mot sur les communautés qui peuvent y bâtir.
 
 <a id="P04"></a>
 
@@ -71,6 +75,10 @@ Hugo avait sollicité Compostelle pour étendre ses droits au sud du Douro. Un p
 <a id="A1-01"></a>
 
 À Bragança, la flèche a perdu presque tout son jaune. Il en reste un peu à la queue et à la pointe. À côté, les rayons de la coquille Saint-Jacques se lisent encore très bien dans la pierre. Si nous tournons à droite, combien de ceux qui suivent la flèche retrouverons-nous à Porto ? Pour ceux qui se dirigent vers Compostelle par la branche portugaise de la Via de la Plata, passer par Porto serait un fameux détour. Entrés à Quintanilha, ils peuvent traverser le territoire de Vinhais et gagner Segirei, près de Chaves. Le premier chemin portugais que nous avons rencontré se passe très bien de la ville qui nous occupe.
+
+<a id="G02"></a>
+
+Pourquoi ce détour par Bragança ? Du Minho à Trás-os-Montes, la montagne change de visage. L’ouest reçoit les pluies de l’Atlantique. Au-delà des reliefs, vers la frontière orientale, le pays est plus sec. Pour les gens qui vivent derrière ces montagnes, rejoindre la Galice peut avoir plus de sens que descendre vers un port. Il faut une raison précise pour faire de Porto le centre de leur carte. Les cordonniers de la ville nous en donnent une, à condition d’avoir déjà choisi le chemin du littoral.
 
 <a id="A4-02"></a>
 
@@ -112,7 +120,7 @@ Dans le deuxième registre de la chancellerie de Dinis, ouvert en 1291, il faut 
 
 <a id="C2-04"></a>
 
-Revenons en bas de la pente, à l’ancienne douane et à la monnaie de Porto. Au temps où la ville vient de passer sous la seigneurie du roi, on rassemble sur le Douro une partie de la flotte destinée à Ceuta. En 1415, l’infant Henri conduit les navires partis d’ici. On raconte aux visiteurs que les habitants avaient cédé aux équipages les bons morceaux de viande et gardé les tripes. La légende des *tripeiros* pose à sa manière une question que le compte des victoires laisse de côté. Qu’a-t-on dû prendre en ville pour qu’une flotte puisse partir ?
+Revenons en bas de la pente, à l’ancienne douane et à la monnaie de Porto. Après le passage de la ville sous la seigneurie du roi en 1406, on rassemble sur le Douro une partie de la flotte destinée à Ceuta. En 1415, l’infant Henri conduit les navires partis d’ici. On raconte aux visiteurs que les habitants avaient cédé aux équipages les bons morceaux de viande et gardé les tripes. La légende des *tripeiros* pose à sa manière une question que le compte des victoires laisse de côté. Qu’a-t-on dû prendre en ville pour qu’une flotte puisse partir ?
 
 <a id="C2-07"></a>
 
@@ -166,7 +174,7 @@ Pour suivre l’or, il faut remonter le temps et s’éloigner du rivage. Aux de
 
 <a id="C4-05"></a>
 
-Au Brésil, les hommes du Douro ont investi dans le sucre bien avant la grande ruée vers l’or du Minas Gerais. Il invite à chercher ailleurs les premiers capitaux des plantations. Pour voir une fortune de l’Inde changer de destination, il faudrait tenir les deux bouts de la même affaire, la liquidation d’une participation à la flotte et l’avance à un moulin à sucre brésilien. Ce que nous avons pu saisir à Porto est déjà considérable. Un même milieu arme des bateaux, investit dans la production et organise le transport forcé de travailleurs.
+Au Brésil, les hommes du Douro ont investi dans le sucre bien avant la grande ruée vers l’or du Minas Gerais. Ce décalage invite à chercher ailleurs les premiers capitaux des plantations. Pour voir une fortune de l’Inde changer de destination, il faudrait tenir les deux bouts de la même affaire, la liquidation d’une participation à la flotte et l’avance à un moulin à sucre brésilien. Ce que nous avons pu saisir à Porto est déjà considérable. Un même milieu arme des bateaux, investit dans la production et organise le transport forcé de travailleurs.
 
 ## 6 · Deux couronnes, plusieurs exils
 
@@ -176,7 +184,7 @@ Au musée de Bragança, la famille Lopes Teles occupe quelques lignes. Elles obl
 
 <a id="C2-05"></a>
 
-Une lettre beaucoup plus tardive laisse surprendre une négociation. En janvier 1588 le roi autorise la sortie de cent pipes de vin, ou de la fraction que les édiles jugeront raisonnable. Il faut empêcher que l’on en tire davantage au préjudice des habitants. L’Armada part de Lisbonne en mai et les brûlots anglais s’approchent au large de Calais. On aurait là une magnifique histoire à raconter sur le vin de Porto embarqué contre les Anglais. La lettre s’arrête à la licence. Qui a vu les fûts monter à bord ?
+Une lettre du temps de l’Union laisse surprendre une négociation entre le roi et Porto. En janvier 1588 le roi autorise la sortie de cent pipes de vin, ou de la fraction que les édiles jugeront raisonnable. Il faut empêcher que l’on en tire davantage au préjudice des habitants. L’Armada part de Lisbonne en mai et les brûlots anglais s’approchent au large de Calais. On aurait là une magnifique histoire à raconter sur le vin de Porto embarqué contre les Anglais. La lettre s’arrête à la licence. Qui a vu les fûts monter à bord ?
 
 <a id="C1-07"></a>
 
@@ -196,7 +204,7 @@ En repensant à Lille, on se demande qui trouvait refuge en Flandre. Le dossier 
 
 <a id="B1-08"></a>
 
-Dans la citadelle de Bragança, la pierre semble plus sûre que le bois. Elle aussi a bougé. Le pilori, que l’inventaire attribue avec prudence au XIIIe siècle, a quitté en 1860 le voisinage de la Domus Municipalis. Dans la salle à arcades au-dessus de la citerne, la présence du conseil est attestée à partir de 1503. Quant au bannissement pour trois ans de Francisco de Sá Carrança, en 1708, il relève de l’Inquisition de Coimbra. Rien ne place cet homme au pilori. La salle de réunion, la peine publique et la sentence religieuse se laissent trop aisément réunir sur une seule place.
+Dans la citadelle de Bragança, on pourrait croire que la pierre au moins est restée en place. Le pilori, que l’inventaire attribue avec prudence au XIIIe siècle, a quitté en 1860 le voisinage de la Domus Municipalis. Dans la salle à arcades au-dessus de la citerne, la présence du conseil est attestée à partir de 1503. Quant au bannissement pour trois ans de Francisco de Sá Carrança, en 1708, il relève de l’Inquisition de Coimbra. Rien ne place cet homme au pilori. La salle de réunion, la peine publique et la sentence religieuse se laissent trop aisément réunir sur une seule place.
 
 ## 7 · Les comptes de la charité
 
@@ -238,9 +246,13 @@ Suivons l’un de ces grands fûts à contre-courant. À la descente, le patron 
 
 À Barqueiros, la mémoire du village conserve une autre raison de s’arrêter. Les femmes venaient sur le sable du Piar ou au vieux quai du Bernardo attendre leurs frères et leurs maris. On y chantait, on dansait. Bernardino Vieira de Oliveira rapproche ces retrouvailles du règlement royal. Il ne dit pas combien de patrons ont payé pour une quatrième heure à terre. Pour la famille, l’homme qui arrive a fini son voyage. Pour ceux qui, plus haut, attendent de quoi charger le prochain vin, le voyage continue.
 
+<a id="G03"></a>
+
+Sur le quai de Gaia, tournons-nous maintenant vers la mer. Le vin est descendu. Il lui reste à sortir du fleuve. À quelques kilomètres du magasin, la barre de sable et de roche peut interdire l’entrée au navire qui devait le prendre. Un fût disponible, un client prêt à payer, un équipage au large, tout peut être réuni et la vente rester en suspens. Quand le marchand de Porto avance au producteur le prix de la récolte, le temps perdu entre la vigne et le large devient aussi le sien.
+
 <a id="D1-04"></a>
 
-Le Piar pose aux gens de Porto une autre difficulté. En 1753, des médecins britanniques vont jusqu’à déconseiller le vin du Douro, qu’ils disent vénéneux. La même année, 21 107 pipes partent pourtant pour l’Angleterre. Le doute sur la qualité peut gagner le marché sans que les commandes s’effondrent aussitôt.
+Et si, dans l’intervalle, le client se ravisait ? En 1753, des médecins britanniques vont jusqu’à déconseiller le vin du Douro, qu’ils disent vénéneux. La même année, 21 107 pipes partent pourtant pour l’Angleterre. Le doute sur la qualité peut gagner le marché sans que les commandes s’effondrent aussitôt.
 
 <a id="D1-05"></a>
 
@@ -342,6 +354,10 @@ En gagnant vers le nord la côte de Matosinhos, on trouve, à quelque cinq kilom
 
 L’un des dessins les plus révélateurs de cette hésitation date de 1879. George H. Hastings y figure un canal. Les navires entreraient à Leixões, puis gagneraient le Douro par l’intérieur des terres. On aurait ainsi gardé à la fois la sécurité de l’abri et le voisinage de la Bourse, des magasins et de la douane. Le canal reste sur le papier. Quand le chantier de Leixões est mis au concours en 1883, on prévoit d’abord un refuge où les bâtiments pourront attendre que la barre du Douro soit franchissable. Le port d’abri est achevé en 1895.
 
+<a id="G04"></a>
+
+Les cartes où l’on remplace le point de Porto par celui de Leixões font disparaître le choix le plus difficile. Où va-t-on décharger ? Tant que le capitaine se contente d’attendre à l’abri des rochers pour entrer dans le Douro, les portefaix et les magasins de la Ribeira restent sur son chemin. Qu’il débarque sa cargaison à Matosinhos et il faut chercher des voitures, des voies, de nouveaux terrains. À l’ancienne question de la profondeur d’eau s’en ajoute une autre, celle du prix du dernier trajet à terre.
+
 <a id="D4-04"></a>
 
 Entre-temps, trois ponts ont répondu à trois façons de traverser le Douro. Le pont suspendu Pênsil est en service dès 1843. En 1877, le pont Maria Pia donne au train une liaison entre le nord et le sud du pays. L’ouvrage de Théophile Seyrig donne à Porto et à Gaia deux hauteurs où se rejoindre. Mais si l’on vient à l’inauguration de 1886, il vaut mieux habiter en haut. Le tablier inférieur ne sera achevé qu’en 1888. Entre les deux, en 1887, la ligne du Douro a atteint la liaison avec Salamanque. À Leixões en revanche, après des décennies de projets qui auraient ramené le train vers la douane au fil du littoral, c’est par l’intérieur que la ligne de ceinture rejoindra Contumil. L’inauguration officielle attend septembre 1938.
@@ -378,7 +394,7 @@ Le 3 octobre 1909, les orfèvres travaillant l’argent se déclarent en séance
 
 <a id="P09"></a>
 
-Un an après le conflit des orfèvres, le 5 octobre 1910, la République est proclamée. À Lisbonne, des navires de guerre ont tiré sur le palais royal. À Porto, la ville va donner à cette journée une seconde vie. Chaque voyageur qui lève les yeux en arrivant de l’intérieur du pays peut voir la place que les bâtisseurs de la République ont laissée aux rois.
+Un an après le conflit des orfèvres, le 5 octobre 1910, la République est proclamée. À Lisbonne, des navires de guerre ont tiré sur le palais royal. À Porto, la ville va donner à cette journée une seconde vie. Elle va en faire une date à retenir dans l’histoire du chemin de fer.
 
 <a id="E2-01"></a>
 
@@ -412,7 +428,7 @@ En 1968, Marcelo Caetano succède à Salazar. Il reste à la tête du gouverneme
 
 <a id="B1-01"></a>
 
-Nous avions laissé à Porto des cordonniers la confrérie mettait à l’amende celui qui manquait une cérémonie. Comment retrouver la maison du voisin qui manque à la moisson ? À Rio de Onor, près de Bragança, elle tient entre deux coups de couteau. Prenez une branche de peuplier d’à peu près un mètre. Sur cette longueur, découpez des intervalles égaux. À chaque maison du village, dans l’ordre où vous les rencontrez, il en revient un. Faites une entaille plus profonde. Vous venez de traverser la rivière.
+Nous avions laissé à Porto des cordonniers dont la confrérie mettait à l’amende celui qui manquait une cérémonie. Comment retrouver la maison du voisin qui manque à la moisson ? À Rio de Onor, près de Bragança, elle tient entre deux coups de couteau. Prenez une branche de peuplier d’à peu près un mètre. Sur cette longueur, découpez des intervalles égaux. À chaque maison du village, dans l’ordre où vous les rencontrez, il en revient un. Faites une entaille plus profonde. Vous venez de traverser la rivière.
 
 <a id="B1-02"></a>
 
@@ -442,7 +458,7 @@ D’où venait ce vin ? Au départ du sentier de Rio de Onor, on tient presque u
 
 <a id="E4-01"></a>
 
-Reprenons à Porto l’autorisation précaire donnée aux familles relogées. Entre les deux, les habitants de Porto ont voulu conquérir un droit bien plus précis que celui d’obtenir un logement décent. Celui de ne pas perdre leur rue en échange d’une salle de bains. Au lendemain du 25 avril 1974, le renversement de la dictature de Marcelo Caetano ouvre le chantier. Les brigades du Serviço de Apoio Ambulatório Local, le SAAL, travaillent avec les habitants. Beaucoup viennent des ilhas. De là une décision géographique décisive pour Porto. On travaillera au centre même de la ville.
+Reprenons à Porto l’autorisation précaire donnée aux familles relogées. Les habitants des ilhas ont voulu conquérir un droit bien plus précis que celui d’obtenir un logement décent. Celui de ne pas perdre leur rue en échange d’une salle de bains. Au lendemain du 25 avril 1974, le renversement de la dictature de Marcelo Caetano ouvre le chantier. Les brigades du Serviço de Apoio Ambulatório Local, le SAAL, travaillent avec les habitants. Beaucoup viennent des ilhas. De là une décision géographique décisive pour Porto. On travaillera au centre même de la ville.
 
 <a id="E4-02"></a>
 
@@ -454,11 +470,15 @@ Trois fois le 25 avril. En 1974, les militaires renversent la dictature. En 1975
 
 <a id="D4-05"></a>
 
-Il subsiste une autre façon d’obliger le vin à faire halte sur l’une des deux rives. En 1926, pour en garantir l’origine, l’État regroupe les exportateurs de porto dans un périmètre réservé à Gaia. En 1978, il crée à titre expérimental un entrepôt à Régua, près des vignes. La société qui devait l’exploiter ne voit jamais le jour. En 1986 enfin, des producteurs peuvent expédier leur vin en bouteilles depuis la région délimitée. Il faut normalement garder au moins 150 000 litres de porto en stock. Une phrase du décret dispense de ce minimum le propriétaire qui n’exporte en bouteilles que le vin tiré de ses propres raisins. Le droit de vendre au loin vient de changer pour celui qui possède bien des vignes, mais peu de réserves.
+À quelques minutes de la Bouça, de l’autre côté du Douro, les négociants de Gaia voient eux aussi changer les règles qui les attachaient à un lieu. En 1926, pour en garantir l’origine, l’État regroupe les exportateurs de porto dans un périmètre réservé à Gaia. En 1978, il crée à titre expérimental un entrepôt à Régua, près des vignes. La société qui devait l’exploiter ne voit jamais le jour. En 1986 enfin, des producteurs peuvent expédier leur vin en bouteilles depuis la région délimitée. Il faut normalement garder au moins 150 000 litres de porto en stock. Une phrase du décret dispense de ce minimum le propriétaire qui n’exporte en bouteilles que le vin tiré de ses propres raisins. Le droit de vendre au loin vient de changer pour celui qui possède bien des vignes, mais peu de réserves.
 
 <a id="D4-06"></a>
 
 Dans les salles de l’Institut des vins du Douro et de Porto, à côté du texte qui a donné naissance à la Compagnie, on peut parcourir du regard une suite de récoltes mémorables. Choisissons une année. Quand pourra-t-on en vendre le vin en bouteilles ? Il faudrait encore lire l’étiquette. Un Late Bottled Vintage, le LBV, vient d’une seule récolte et passe plus de temps à attendre sa mise en bouteilles qu’un Vintage. Même à vendange identique, l’un des négociants devra trouver de quoi payer plus longtemps la place dans le chai.
+
+<a id="G05"></a>
+
+À la fin du XXᵉ siècle, on peut aussi regarder la pente des rivières portugaises avec les yeux de ceux qui alimentent les usines en électricité. Au début des années 1990, l’étude dirigée par Eric Solsten attribue à l’hydraulique près de la moitié de la fourniture électrique du pays. C’est une proportion nationale. Elle ne dit ni quelle part descend du Douro ni ce que consomme un chai de Gaia. Mais voilà ce qui a changé depuis les hommes de Barqueiros. Une dénivellation qu’ils payaient en heures de halage peut se compter, pour le réseau, en énergie disponible.
 
 <a id="E4-03"></a>
 
@@ -470,7 +490,7 @@ Pendant ce temps, la ville donne de nouvelles raisons de venir. Le Portugal a ac
 
 <a id="B4-02"></a>
 
-Près de la façade d’azulejos du Carmo, une autre adresse donne à la question une suite inattendue. Le tiers-ordre du lieu inaugure en 1801 un hôpital destiné à ses membres pauvres. Pendant les invasions, dit-il, on y soigne des soldats français et portugais. L’ordre décide de le fermer en 2012. Il invoque des années de pertes et la concurrence des grands groupes privés. Les comptes d’une institution qui survit à son hôpital méritent une visite.
+À quoi sert l’argent des visiteurs ? Au Carmo, derrière la façade d’azulejos, les comptes permettent de poser la question à l’échelle d’une seule maison. Le tiers-ordre du lieu inaugure en 1801 un hôpital destiné à ses membres pauvres. Pendant les invasions, dit-il, on y soigne des soldats français et portugais. L’ordre décide de le fermer en 2012. Il invoque des années de pertes et la concurrence des grands groupes privés. Les comptes d’une institution qui survit à son hôpital méritent une visite.
 
 <a id="B4-03"></a>
 

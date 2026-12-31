@@ -1,0 +1,172 @@
+{
+  "pillar": 2,
+  "decision": "Suivre les deux axes indépendants du fleuve, puis le dédoublement de la ville et du port. Garder la frontière du Minho distincte de l’amont espagnol du Douro. Borner la comparaison énergétique aux années de l’enquête.",
+  "edits": {
+    "B2-02": [
+      [
+        "Au retour de la route des pèlerins, voilà une autre raison de regarder au-delà du Minho. ",
+        ""
+      ]
+    ],
+    "C2-04": [
+      [
+        "Au temps où la ville vient de passer sous la seigneurie du roi",
+        "Après le passage de la ville sous la seigneurie du roi en 1406"
+      ]
+    ],
+    "C4-05": [
+      [
+        "Il invite",
+        "Ce décalage invite"
+      ]
+    ],
+    "C2-05": [
+      [
+        "Une lettre beaucoup plus tardive laisse surprendre une négociation.",
+        "Une lettre du temps de l’Union laisse surprendre une négociation entre le roi et Porto."
+      ]
+    ],
+    "B1-08": [
+      [
+        "la pierre semble plus sûre que le bois. Elle aussi a bougé.",
+        "on pourrait croire que la pierre au moins est restée en place."
+      ]
+    ],
+    "D1-04": [
+      [
+        "Le Piar pose aux gens de Porto une autre difficulté.",
+        "Et si, dans l’intervalle, le client se ravisait ?"
+      ]
+    ],
+    "B1-01": [
+      [
+        "cordonniers la confrérie",
+        "cordonniers dont la confrérie"
+      ]
+    ],
+    "E4-01": [
+      [
+        "Entre les deux, les habitants de Porto",
+        "Les habitants des ilhas"
+      ]
+    ],
+    "D4-05": [
+      [
+        "Il subsiste une autre façon d’obliger le vin à faire halte sur l’une des deux rives.",
+        "À quelques minutes de la Bouça, de l’autre côté du Douro, les négociants de Gaia voient eux aussi changer les règles qui les attachaient à un lieu."
+      ]
+    ],
+    "B4-02": [
+      [
+        "Près de la façade d’azulejos du Carmo, une autre adresse donne à la question une suite inattendue.",
+        "À quoi sert l’argent des visiteurs ? Au Carmo, derrière la façade d’azulejos, les comptes permettent de poser la question à l’échelle d’une seule maison."
+      ]
+    ],
+    "P09": [
+      [
+        "Chaque voyageur qui lève les yeux en arrivant de l’intérieur du pays peut voir la place que les bâtisseurs de la République ont laissée aux rois.",
+        "Elle va en faire une date à retenir dans l’histoire du chemin de fer."
+      ]
+    ]
+  },
+  "add": [
+    {
+      "id": "G01",
+      "after": "A1-02",
+      "question": "PT-Q02",
+      "echo": "D1-02",
+      "mechanism": "Le coût de la traversée varie avec la direction du voyage.",
+      "text": "Plaçons-nous au bord de l’eau, dos à l’océan. Devant nous, le Douro vient d’Espagne. Sur la gauche, la rive de Porto monte vite, de la Ribeira à la Sé. À droite, sur la pente de Gaia, on est encore du côté de Lisbonne. Pour le voyageur qui gagne Braga, le courant coupe le chemin. Pour celui qui vient des vignobles de l’intérieur, il le trace. Le premier a intérêt à trouver les deux rives aussi proches que possible. Le second aimerait assez d’eau sous sa coque et une berge où poser le pied. Au même endroit, un rocher peut faire le bonheur du bâtisseur de ponts et le malheur du batelier.",
+      "refs": [
+        "PT-F137",
+        "PT-F271"
+      ],
+      "atoms": [
+        {
+          "id": "PT-XG011",
+          "source_id": "PT-SXL",
+          "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/po/portugalcountrys00sols_0/portugalcountrys00sols_0.pdf#page=111",
+          "locator": "Solsten (dir.), Portugal, 1994, PDF p. 111",
+          "excerpt": "It also originates in Spain",
+          "sha256": "c58aaabe617c1f9b8a38dab829e6da8ff15efc804beaece01b9a108c8c183d9e",
+          "scope": "Le Douro traverse le Portugal depuis la frontière espagnole.",
+          "limit": "La navigation décrite à la fin du XXe siècle ne vaut pas pour Rome.",
+          "claim_id": "PT-CXG011",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "G02",
+      "after": "A1-01",
+      "question": "PT-Q01",
+      "echo": "C2-03",
+      "mechanism": "Les cols et les vallées donnent aux villes du Nord des voisinages différents.",
+      "text": "Pourquoi ce détour par Bragança ? Du Minho à Trás-os-Montes, la montagne change de visage. L’ouest reçoit les pluies de l’Atlantique. Au-delà des reliefs, vers la frontière orientale, le pays est plus sec. Pour les gens qui vivent derrière ces montagnes, rejoindre la Galice peut avoir plus de sens que descendre vers un port. Il faut une raison précise pour faire de Porto le centre de leur carte. Les cordonniers de la ville nous en donnent une, à condition d’avoir déjà choisi le chemin du littoral.",
+      "refs": [],
+      "atoms": [
+        {
+          "id": "PT-XG021",
+          "source_id": "PT-SXL",
+          "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/po/portugalcountrys00sols_0/portugalcountrys00sols_0.pdf#page=111",
+          "locator": "Solsten (dir.), Portugal, 1994, PDF p. 111",
+          "excerpt": "the former is green with abundant rainfall",
+          "sha256": "a5f09f08570ff331d383b4e4c3f32396b30178e1744bda7686449910e10424df",
+          "scope": "Contraste climatique Minho et Trás-os-Montes.",
+          "limit": "Les contrastes régionaux masquent des vallées humides à l’est.",
+          "claim_id": "PT-CXG021",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "G03",
+      "after": "D1-03",
+      "question": "PT-Q09",
+      "echo": "D4-01",
+      "mechanism": "Distinguer deux contraintes successives du commerce fluvial.",
+      "text": "Sur le quai de Gaia, tournons-nous maintenant vers la mer. Le vin est descendu. Il lui reste à sortir du fleuve. À quelques kilomètres du magasin, la barre de sable et de roche peut interdire l’entrée au navire qui devait le prendre. Un fût disponible, un client prêt à payer, un équipage au large, tout peut être réuni et la vente rester en suspens. Quand le marchand de Porto avance au producteur le prix de la récolte, le temps perdu entre la vigne et le large devient aussi le sien.",
+      "refs": [
+        "PT-F271",
+        "PT-F282"
+      ],
+      "atoms": []
+    },
+    {
+      "id": "G04",
+      "after": "D4-03",
+      "question": "PT-Q09",
+      "echo": "D4-05",
+      "mechanism": "La séparation du port et de la place commerciale modifie la rente de situation.",
+      "text": "Les cartes où l’on remplace le point de Porto par celui de Leixões font disparaître le choix le plus difficile. Où va-t-on décharger ? Tant que le capitaine se contente d’attendre à l’abri des rochers pour entrer dans le Douro, les portefaix et les magasins de la Ribeira restent sur son chemin. Qu’il débarque sa cargaison à Matosinhos et il faut chercher des voitures, des voies, de nouveaux terrains. À l’ancienne question de la profondeur d’eau s’en ajoute une autre, celle du prix du dernier trajet à terre.",
+      "refs": [
+        "PT-F099",
+        "PT-F283"
+      ],
+      "atoms": []
+    },
+    {
+      "id": "G05",
+      "after": "D4-06",
+      "question": "PT-Q09",
+      "echo": "E4-04",
+      "mechanism": "Comparer les usages de l’eau à deux échelles distinctes.",
+      "text": "À la fin du XXᵉ siècle, on peut aussi regarder la pente des rivières portugaises avec les yeux de ceux qui alimentent les usines en électricité. Au début des années 1990, l’étude dirigée par Eric Solsten attribue à l’hydraulique près de la moitié de la fourniture électrique du pays. C’est une proportion nationale. Elle ne dit ni quelle part descend du Douro ni ce que consomme un chai de Gaia. Mais voilà ce qui a changé depuis les hommes de Barqueiros. Une dénivellation qu’ils payaient en heures de halage peut se compter, pour le réseau, en énergie disponible.",
+      "refs": [],
+      "atoms": [
+        {
+          "id": "PT-XG051",
+          "source_id": "PT-SXL",
+          "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/po/portugalcountrys00sols_0/portugalcountrys00sols_0.pdf#page=193",
+          "locator": "Solsten (dir.), Portugal, 1994, PDF p. 193",
+          "excerpt": "nearly half",
+          "sha256": "11600488808192602f5cd45261b411a09da0d95b6cca1cdaf8c517a9e57ebb4f",
+          "scope": "Ordre de grandeur de la production hydraulique nationale vers 1990.",
+          "limit": "Ne pas confondre énergie totale et électricité, ni Portugal et Douro.",
+          "claim_id": "PT-CXG051",
+          "read": true
+        }
+      ]
+    }
+  ]
+}
