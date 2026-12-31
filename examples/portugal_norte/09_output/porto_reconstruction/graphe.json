@@ -1,0 +1,189 @@
+[
+  {
+    "source": "PT-SXL",
+    "fragment": "PT-XP011",
+    "assertion": "PT-CXP011",
+    "pillar": "HIL-01",
+    "mechanism": "La concession du territoire laisse au comte le choix de ses relais.",
+    "passage": "P01",
+    "echo": "A2-02",
+    "scope": "Henri s’appuie sur les barons locaux pour gouverner comme vassal.",
+    "limit": "Aucune indépendance acquise par la nomination."
+  },
+  {
+    "source": "PT-SXL",
+    "fragment": "PT-XP012",
+    "assertion": "PT-CXP012",
+    "pillar": "HIL-01",
+    "mechanism": "La concession du territoire laisse au comte le choix de ses relais.",
+    "passage": "P01",
+    "echo": "A2-02",
+    "scope": "Thérèse succède à Henri.",
+    "limit": "Ne précise pas les pouvoirs de chaque officier."
+  },
+  {
+    "source": "PT-SXD",
+    "fragment": "PT-XP021",
+    "assertion": "PT-CXP021",
+    "pillar": "HIL-01",
+    "mechanism": "Changer d’alliance sans abandonner la seigneurie.",
+    "passage": "P02",
+    "echo": "B2-02",
+    "scope": "Défection des évêques dans la coalition contre Thérèse.",
+    "limit": "Leur intérêt personnel reste une interprétation."
+  },
+  {
+    "source": "PT-SXD",
+    "fragment": "PT-XP031",
+    "assertion": "PT-CXP031",
+    "pillar": "HIL-01",
+    "mechanism": "Dissocier dignité royale et dépendance féodale.",
+    "passage": "P03",
+    "echo": "B2-01",
+    "scope": "Disney infère un consentement au titre royal à Zamora.",
+    "limit": "L’acte perdu ne permet pas de fixer les concessions."
+  },
+  {
+    "source": "PT-SXD",
+    "fragment": "PT-XP041",
+    "assertion": "PT-CXP041",
+    "pillar": "HIL-01",
+    "mechanism": "Faire siéger les mandataires des villes auprès du roi.",
+    "passage": "P04",
+    "echo": "C1-04",
+    "scope": "Des délégués urbains participent aux Cortes.",
+    "limit": "La composition ne garantit aucune égalité du suffrage."
+  },
+  {
+    "source": "PT-SXL",
+    "fragment": "PT-XP051",
+    "assertion": "PT-CXP051",
+    "pillar": "HIL-01",
+    "mechanism": "La succession contestée rend décisif le ralliement des villes.",
+    "passage": "P05",
+    "echo": "C1-03",
+    "scope": "Mariage de Béatrice et régence.",
+    "limit": "Distinguer mariage et prise de contrôle."
+  },
+  {
+    "source": "PT-SXD",
+    "fragment": "PT-XP052",
+    "assertion": "PT-CXP052",
+    "pillar": "HIL-01",
+    "mechanism": "La succession contestée rend décisif le ralliement des villes.",
+    "passage": "P05",
+    "echo": "C1-03",
+    "scope": "Le siège de Porto échoue.",
+    "limit": "Pas d’unanimité régionale."
+  },
+  {
+    "source": "PT-SXD",
+    "fragment": "PT-XP061",
+    "assertion": "PT-CXP061",
+    "pillar": "HIL-01",
+    "mechanism": "La coalition militaire obtient des droits réciproques de commerce.",
+    "passage": "P06",
+    "echo": "C2-04",
+    "scope": "Argument de vacance et proclamation de Jean.",
+    "limit": "Argument des vainqueurs."
+  },
+  {
+    "source": "PT-SXD",
+    "fragment": "PT-XP062",
+    "assertion": "PT-CXP062",
+    "pillar": "HIL-01",
+    "mechanism": "La coalition militaire obtient des droits réciproques de commerce.",
+    "passage": "P06",
+    "echo": "C2-04",
+    "scope": "Windsor associe aide et réciprocité commerciale.",
+    "limit": "Ne garantit aucun débouché."
+  },
+  {
+    "source": "PT-SXL",
+    "fragment": "PT-XP063",
+    "assertion": "PT-CXP063",
+    "pillar": "HIL-01",
+    "mechanism": "La coalition militaire obtient des droits réciproques de commerce.",
+    "passage": "P06",
+    "echo": "C2-04",
+    "scope": "Victoire sur la Castille.",
+    "limit": "La guerre n’est pas close."
+  },
+  {
+    "source": "PT-SXD",
+    "fragment": "PT-XP071",
+    "assertion": "PT-CXP071",
+    "pillar": "HIL-01",
+    "mechanism": "La convocation des Cortes oblige les pouvoirs locaux à se prononcer.",
+    "passage": "P07",
+    "echo": "B2-04",
+    "scope": "Participation des conseils et serment royal.",
+    "limit": "Aucun plébiscite."
+  },
+  {
+    "source": "PT-SXL",
+    "fragment": "PT-XP081",
+    "assertion": "PT-CXP081",
+    "pillar": "HIL-01",
+    "mechanism": "La succession transporte le conflit constitutionnel sur le terrain militaire.",
+    "passage": "P08",
+    "echo": "D3-09",
+    "scope": "Charte et solution dynastique de 1826.",
+    "limit": "Projet distinct de sa mise en œuvre."
+  },
+  {
+    "source": "PT-SX837410ee",
+    "fragment": "PT-XP082",
+    "assertion": "PT-CXP082",
+    "pillar": "HIL-01",
+    "mechanism": "La succession transporte le conflit constitutionnel sur le terrain militaire.",
+    "passage": "P08",
+    "echo": "D3-09",
+    "scope": "Des exilés demandent la régence.",
+    "limit": "Notice, pas décompte des exilés."
+  },
+  {
+    "source": "PT-SXL",
+    "fragment": "PT-XP091",
+    "assertion": "PT-CXP091",
+    "pillar": "HIL-01",
+    "mechanism": "Changer de régime donne une nouvelle date au calendrier civique.",
+    "passage": "P09",
+    "echo": "E2-02",
+    "scope": "Bombardement du palais à Lisbonne.",
+    "limit": "Le soulèvement ne renseigne pas sur chaque quartier de Porto."
+  },
+  {
+    "source": "PT-SXacf53df1",
+    "fragment": "PT-XP101",
+    "assertion": "PT-CXP101",
+    "pillar": "HIL-01",
+    "mechanism": "Passer de la revendication locale au principe constitutionnel.",
+    "passage": "P10",
+    "echo": "E4-05",
+    "scope": "Date des élections constituantes.",
+    "limit": "Aucune conclusion sur un quartier."
+  },
+  {
+    "source": "PT-SX934dd03a",
+    "fragment": "PT-XP102",
+    "assertion": "PT-CXP102",
+    "pillar": "HIL-01",
+    "mechanism": "Passer de la revendication locale au principe constitutionnel.",
+    "passage": "P10",
+    "echo": "E4-05",
+    "scope": "Soutenir les initiatives locales et prévoir les équipements.",
+    "limit": "Ne prouve pas l’exécution."
+  },
+  {
+    "source": "PT-SX934dd03a",
+    "fragment": "PT-XP103",
+    "assertion": "PT-CXP103",
+    "pillar": "HIL-01",
+    "mechanism": "Passer de la revendication locale au principe constitutionnel.",
+    "passage": "P10",
+    "echo": "E4-05",
+    "scope": "Entrée en vigueur de la Constitution.",
+    "limit": "Distincte de son adoption."
+  }
+]
