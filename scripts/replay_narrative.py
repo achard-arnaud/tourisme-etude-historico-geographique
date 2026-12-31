@@ -67,6 +67,13 @@ def replay(out, until=8, core=False):
                 text = pieces[key]["text"]
                 check(text.count(before) == 1 and before != after, "stale edit " + key)
                 pieces[key]["text"] = text.replace(before, after)
+        for fid, source in patch.get("restore", {}).items():
+            check(fid in reserve and fid not in read(project / "00_method/reprise.json")["exceptions"],
+                  "unreviewed reinstatement")
+            atom = evidence[fid]
+            check(source["id"] == atom["source_id"] and source["reason"].strip(), "wrong source")
+            lookup[fid] = dict(url=source["url"], limite=source["limit"], assertion=atom["claim_id"])
+            del reserve[fid]
         for source, target, refs in patch.get("moves", []):
             check(source in used and target in used, "bad reference transfer")
             for fid in refs:
