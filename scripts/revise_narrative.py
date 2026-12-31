@@ -43,6 +43,28 @@ def table(rows):
     return stream.getvalue()
 
 
+def verify_dossier(out, patch, n):
+    def records(filename):
+        with (out / filename).open(encoding="utf-8") as handle:
+            return [r for r in csv.DictReader(handle) if str(n) in r["piliers"].split(",")]
+    sources = records("sources.csv")
+    fragments = records("collation.csv")
+    packet = patch["dossier"]
+    check(sorted(r["source"] for r in sources) == packet["sources"], "incomplete sources")
+    check(sorted(r["fragment"] for r in fragments) == packet["fragments"], "incomplete fragments")
+    claims = {r["assertion"] for r in fragments}
+    for path in (out.parents[1] / "01_arcs").glob("*/claims/*.json"):
+        claim = read(path)
+        if claim["hil"] == f"HIL-{n:02}":
+            claims.add(claim["id"])
+    check(sorted(claims) == packet["assertions"], "incomplete claims")
+    accessible = {r["source"] for r in sources if r["sha256"] and r["accès"] in ("pdf", "web")}
+    for item in patch["preuves"]:
+        check(item["source"] in accessible, "unverified source")
+        check(any(r["source"] == item["source"] and r["url"] == item["url"].split("#")[0]
+                  for r in sources), "unmatched URL")
+
+
 def assemble(out, until=8, *, final=False):
     project = out.parents[1]
     pin = read(project / "00_method/review_r37.json")
@@ -56,6 +78,7 @@ def assemble(out, until=8, *, final=False):
     history = []
     for n in range(1, until + 1):
         patch = read(out / f"passes/{n:02}.json")
+        verify_dossier(out, patch, n)
         text = revise(text, patch, n)
         history.append(dict(run=f"PT-R{38+n}", hil=n, avant=patch["avant"], apres=patch["apres"],
                             passages=list(patch["textes"]), bilan=patch["bilan"]))
