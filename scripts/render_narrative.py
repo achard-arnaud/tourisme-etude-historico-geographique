@@ -9,6 +9,9 @@ import argparse
 from pathlib import Path
 import re
 from xml.sax.saxutils import escape
+from xml.etree import ElementTree
+
+from reportlab.graphics.shapes import Circle, Drawing, Polygon, PolyLine, Rect, String
 
 from reportlab.lib.colors import HexColor
 from reportlab.lib.styles import ParagraphStyle
@@ -77,6 +80,52 @@ def grid(lines):
         ("BOTTOMPADDING", (0, 0), (-1, -1), 6),
     ]))
     return table
+
+
+def diagram(path, label):
+    """Draw the flat, self-contained diagram subset. Reject unsupported SVG."""
+    svg = ElementTree.parse(path).getroot()
+    x, y, w, h = map(float, svg.attrib["viewBox"].split())
+    if (x, y, w) != (0, 0, WIDTH) or not 0 < h < H - 105:
+        raise ValueError(f"Bad diagram dimensions: {path}")
+    if svg.findtext("{http://www.w3.org/2000/svg}title") != label:
+        raise ValueError(f"Unexpected diagram title: {path}")
+    figure = Drawing(w, h + 17)
+    figure.translate(0, 13)
+    for node in svg:
+        tag = node.tag.split("}")[-1]
+        a = node.attrib
+        if tag in {"title", "desc"}:
+            continue
+        if len(node) or "transform" in a or "style" in a:
+            raise ValueError(f"Unsupported SVG formatting in {path}")
+        fill = None if a["fill"] == "none" else HexColor(a["fill"])
+        if tag == "text":
+            font = "SansBold" if a.get("font-weight") == "bold" else "Sans"
+            item = String(float(a["x"]), h - float(a["y"]), node.text, fontName=font,
+                          fontSize=float(a["font-size"]), textAnchor=a.get("text-anchor", "start"),
+                          fillColor=fill)
+        elif tag == "rect":
+            height = float(a["height"])
+            item = Rect(float(a["x"]), h - float(a["y"]) - height, float(a["width"]),
+                        height, fillColor=fill, strokeColor=None)
+        elif tag == "circle":
+            item = Circle(float(a["cx"]), h - float(a["cy"]), float(a["r"]),
+                          fillColor=fill, strokeColor=None)
+        elif tag in {"polygon", "polyline"}:
+            points = []
+            for point in a["points"].split():
+                px, py = map(float, point.split(","))
+                points.extend([px, h - py])
+            if tag == "polygon":
+                item = Polygon(points, fillColor=fill, strokeColor=None)
+            else:
+                item = PolyLine(points, strokeColor=HexColor(a["stroke"]),
+                                strokeWidth=float(a["stroke-width"]))
+        else:
+            raise ValueError(f"Unsupported SVG element: {tag}")
+        figure.add(item)
+    return figure
 
 
 def cover(canvas, title):
@@ -164,7 +213,7 @@ def parse(markdown):
             pending.append(line)
 
 
-def render(markdown, output):
+def render(markdown, output, folder=Path(".")):
     fonts()
     blocks = list(parse(markdown))
     if not blocks or not blocks[0][0].startswith("# "):
@@ -184,7 +233,12 @@ def render(markdown, output):
     chapter = False
     for i, block in enumerate(blocks):
         line = block[0]
-        if table_line(line):
+        if line.startswith("!["):
+            match = re.fullmatch(r"!\[([^\]]+)\]\((figures/[a-z0-9_-]+\.svg)\)", line)
+            if not match or len(block) != 1:
+                raise ValueError(f"Invalid standalone illustration: {line}")
+            story.append(diagram(folder / match[2], match[1]))
+        elif table_line(line):
             story.append(grid(block))
         elif line.startswith(("## ", "### ")):
             main = line.startswith("## ")
@@ -210,4 +264,4 @@ if __name__ == "__main__":
     args = cli.parse_args()
     if args.input.resolve() == args.output.resolve():
         cli.error("Input and output must differ")
-    render(args.input.read_text(encoding="utf-8"), args.output)
+    render(args.input.read_text(encoding="utf-8"), args.output, args.input.parent)
