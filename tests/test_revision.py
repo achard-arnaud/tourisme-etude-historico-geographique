@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from revise_narrative import assemble, paragraphs, read, revise, verify_dossier
+from revise_narrative import assemble, paragraphs, read, revise, verify_dossier, source_packet
 
 BOOK = ROOT / "examples/portugal_norte/09_output/porto_passages"
 
@@ -69,3 +69,13 @@ class RevisionTests(unittest.TestCase):
         departure = next(x for x in final if x["fragment"] == "PT-F169")
         self.assertNotIn("hôpital", departure["apport"])
         self.assertIn("quittent", departure["apport"])
+
+    def test_complete_local_sources(self):
+        fragments = set()
+        sources = set()
+        for n in range(1, 9):
+            packet = source_packet(BOOK, n)
+            fragments.update(f["id"] for f in packet["fragments"])
+            sources.update(r["source"] for r in packet["accès"])
+        self.assertEqual(len(fragments), 367)
+        self.assertEqual(len(sources), 407)

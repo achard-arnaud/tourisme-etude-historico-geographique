@@ -50,7 +50,7 @@ class RecoveryTests(unittest.TestCase):
         self.addCleanup(temp.cleanup)
         self.root = Path(temp.name)
         self.project = self.root / P.name
-        shutil.copytree(P, self.project, ignore=shutil.ignore_patterns("porto_reconstruction"))
+        shutil.copytree(P, self.project)
         self.questions = self.project / "08_questions"
         self.spec = self.project / "00_method/reprise.json"
 

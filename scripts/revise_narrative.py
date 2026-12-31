@@ -72,6 +72,37 @@ def verify_dossier(out, patch, n):
                   for r in sources), "unmatched URL")
 
 
+def source_packet(out, n):
+    """Expose the complete local records for a pass, including unused claims."""
+    project = out.parents[1]
+    packet = read(out / f"passes/{n:02}.json")["dossier"]
+    registry = {}
+    for path in sorted((project / "05_sources").glob("source_register*.json")):
+        registry.update({r["id"]: r for r in read(path)})
+    claims = {path.stem: read(path) for path in (project / "01_arcs").glob("*/claims/*.json")}
+    base = project / read(project / "00_method/review_r37.json")["directory"]
+    atoms = read(project / read(base / "edition.json")["evidence"])["fragments"]
+    for path in [*sorted((base / "passes").glob("*.json")), base / "revue.json"]:
+        for passage in read(path)["add"]:
+            atoms.extend(passage["atoms"])
+    for story in read(base / "montage.json")["sides"].values():
+        atoms.extend(story.get("evidence", {}).values())
+    by_id = {a["id"]: a for a in atoms}
+    selected = [by_id[key] for key in packet["fragments"]]
+    with (out / "collation.csv").open(encoding="utf-8") as file:
+        ledger = {r["fragment"]: r for r in csv.DictReader(file)}
+    for a in selected:
+        row = ledger[a["id"]]
+        check(a["source_id"] == row["source"] and a["claim_id"] == row["assertion"]
+              and digest(a["excerpt"]) == row["extrait_sha256"], "changed fragment " + a["id"])
+    with (out / "sources.csv").open(encoding="utf-8") as file:
+        access = [r for r in csv.DictReader(file) if r["source"] in packet["sources"]]
+    return {"accès": access,
+            "notices": [registry[k] for k in packet["sources"] if k in registry],
+            "assertions": [claims[k] for k in packet["assertions"] if k in claims],
+            "fragments": selected}
+
+
 def contextualize(project, rows, objections):
     """Preserve inherited source notes separately from claim and passage boundaries."""
     registry = {}
@@ -170,10 +201,16 @@ def assemble(out, until=8, *, final=False):
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("edition", type=Path)
+    cli.add_argument("--dossier", type=int, choices=range(1, 9), help="print the local source packet")
     cli.add_argument("--until", type=int, choices=range(1, 9))
     cli.add_argument("--export", type=Path, help="new directory only")
     args = cli.parse_args()
     edition = args.edition.resolve()
+    if args.dossier:
+        if args.until or args.export:
+            cli.error("--dossier is a separate read-only operation")
+        print(encode(source_packet(edition, args.dossier)), end="")
+        raise SystemExit(0)
     outputs = assemble(edition, args.until or 8, final=args.until is None)
     if args.until is None:
         project = edition.parents[1]
