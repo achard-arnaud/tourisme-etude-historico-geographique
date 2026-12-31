@@ -1,0 +1,16 @@
+{
+  "id": "PT-C427",
+  "arc": "ARC-12",
+  "hil": "HIL-02",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z3",
+  "statement": "Les auteurs situent à Viana do Castelo une part prédominante des premiers achats britanniques avant l’essor du corridor du Douro.",
+  "claim": "Les auteurs situent à Viana do Castelo une part prédominante des premiers achats britanniques avant l’essor du corridor du Douro.",
+  "bounded_by": "Une synthèse ne permet pas de dater à l’année près une substitution entre deux ports.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S365"
+  ]
+}

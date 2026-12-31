@@ -1,0 +1,20 @@
+{
+  "id": "PT-B7",
+  "from_claim": "PT-C386",
+  "to_claim": "PT-C393",
+  "source_ids": [
+    "PT-S324",
+    "PT-S331"
+  ],
+  "result": "U",
+  "comparative": true,
+  "home_claim": "PT-C386",
+  "comparator_claim": "PT-C393",
+  "bounded_by": "Comparaison de mécanismes, aucune survivance médiévale présumée.",
+  "transmission_channel": "La participation au travail collectif est soutenue par une sanction pour absence.",
+  "time_lag": "1398–1624 → 1900–1959",
+  "scale": "Z3 → Z3",
+  "confounders": "Comparaison de mécanismes, aucune survivance médiévale présumée.",
+  "transportability": "Comparaison bornée au mécanisme décrit",
+  "integration_action": "Examiner avec la limite indiquée, sans promotion causale"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C410",
+  "arc": "ARC-11",
+  "hil": "HIL-07",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z1",
+  "statement": "Montesinos, né à Vila Flor en 1588, meurt à Anvers en 1659.",
+  "claim": "Montesinos, né à Vila Flor en 1588, meurt à Anvers en 1659.",
+  "bounded_by": "Ni date d’arrivée ni confession pratiquée ni motif du déplacement ne dérivent de ces bornes.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S348"
+  ]
+}

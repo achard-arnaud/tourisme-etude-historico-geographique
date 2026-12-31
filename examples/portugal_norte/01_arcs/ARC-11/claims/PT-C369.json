@@ -1,0 +1,16 @@
+{
+  "id": "PT-C369",
+  "arc": "ARC-11",
+  "hil": "HIL-08",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le musée situe le départ de Montesinos pour Anvers en 1657 et le relie aux poursuites inquisitoriales.",
+  "claim": "Le musée situe le départ de Montesinos pour Anvers en 1657 et le relie aux poursuites inquisitoriales.",
+  "bounded_by": "Source directe sur le récit muséal, hypothèse sur le mobile. Ne pas confondre condamnation, enquête et déplacement.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S307"
+  ]
+}

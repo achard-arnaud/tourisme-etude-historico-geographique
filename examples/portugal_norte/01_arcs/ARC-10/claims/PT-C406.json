@@ -1,0 +1,16 @@
+{
+  "id": "PT-C406",
+  "arc": "ARC-10",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Le pouvoir royal autorise le 15 octobre 1834 l’utilisation des ruines franciscaines pour les institutions du commerce.",
+  "claim": "Le pouvoir royal autorise le 15 octobre 1834 l’utilisation des ruines franciscaines pour les institutions du commerce.",
+  "bounded_by": "La chronologie du palais distingue l’autorisation et la première pierre. Elle ne tient pas lieu de dossier foncier.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S344"
+  ]
+}

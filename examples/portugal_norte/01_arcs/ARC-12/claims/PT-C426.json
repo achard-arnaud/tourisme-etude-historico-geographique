@@ -1,0 +1,16 @@
+{
+  "id": "PT-C426",
+  "arc": "ARC-12",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "La part portugaise des vins importés en Grande-Bretagne passe de 1 % en 1677 à 37 % en 1713 dans le tableau des auteurs.",
+  "claim": "La part portugaise des vins importés en Grande-Bretagne passe de 1 % en 1677 à 37 % en 1713 dans le tableau des auteurs.",
+  "bounded_by": "Les parts sont arrondies. Les dates encadrent à la fois les guerres et les variations de tarifs. Elles ne mesurent pas le seul effet de Methuen.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S364"
+  ]
+}

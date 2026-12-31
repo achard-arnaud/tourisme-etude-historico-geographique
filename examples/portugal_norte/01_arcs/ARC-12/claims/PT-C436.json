@@ -1,0 +1,16 @@
+{
+  "id": "PT-C436",
+  "arc": "ARC-12",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "La contribution sur le vin vendu à Porto et dans le district réservé finance l’Académie royale de marine et de commerce.",
+  "claim": "La contribution sur le vin vendu à Porto et dans le district réservé finance l’Académie royale de marine et de commerce.",
+  "bounded_by": "La destination budgétaire n’établit ni le coût total du bâtiment ni un pourcentage du financement des cours.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S374"
+  ]
+}

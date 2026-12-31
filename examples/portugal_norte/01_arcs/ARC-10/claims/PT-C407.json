@@ -1,0 +1,16 @@
+{
+  "id": "PT-C407",
+  "arc": "ARC-10",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "La concession de 1842 s’accompagne d’une recette décennale assise sur les produits passant par la douane de Porto.",
+  "claim": "La concession de 1842 s’accompagne d’une recette décennale assise sur les produits passant par la douane de Porto.",
+  "bounded_by": "Présentation du palais. Les comptes de perception et la loi elle-même restent à confronter. Même institution que la chronologie.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S345"
+  ]
+}

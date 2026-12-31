@@ -1,0 +1,16 @@
+{
+  "id": "PT-C408",
+  "arc": "ARC-10",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Lusa rapporte que les statuts du conseil transfrontalier créé en août 2005 prévoient des amendes en vin ou en produits locaux.",
+  "claim": "Lusa rapporte que les statuts du conseil transfrontalier créé en août 2005 prévoient des amendes en vin ou en produits locaux.",
+  "bounded_by": "Témoignage de presse contemporain. Le texte des statuts reste à obtenir. La mise en pratique de la clause ne peut se déduire de son annonce.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S346"
+  ]
+}

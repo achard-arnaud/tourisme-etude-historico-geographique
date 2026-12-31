@@ -70,7 +70,9 @@ def build_scaffold(project:Path)->dict:
     edges = list(_graph_edges(project))
     stories=[x for _,x in load_side_stories(project)];recaps=[x for _,x in load_arc_recaps(project)]
     maps=[x for _,x in load_map_assets(project)];illustrations=[x for _,x in load_illustrations(project)]
-    questions=_records(project,"08_questions/question_register.json")
+    questions=_records(project,"08_questions/question_register*.json")
+    from reader_recovery import scaffold_gaps
+    recovery=scaffold_gaps(project,questions)
     by_arc_claims=defaultdict(list);by_arc_questions=defaultdict(list);by_arc_stories=defaultdict(list);by_arc_recaps=defaultdict(list);by_arc_illustrations=defaultdict(list)
     for claim in claims:by_arc_claims[claim.get("arc","")].append(claim)
     for question in questions:by_arc_questions[question.get("arc","")].append(question)
@@ -92,7 +94,7 @@ def build_scaffold(project:Path)->dict:
         all_linked.update((edge.get("from"), edge.get("to")))
         all_linked.update(edge.get("claim_ids", []))
     unresolved_illustrations=[x["id"] for x in illustrations if (x.get("placement") or {}).get("target_status")!="resolved"]
-    return {"schema_version":SCHEMA_VERSION,"class":"story_scaffold","project":project.name,"strategy":"global topology -> arc-local retrieval packs -> cross-arc stitch -> illustration pass -> coverage reconciliation","token_policy":{"global_pass":"IDs, counts, headings and topology only","draft_pass":"hydrate only one arc plus adjacent bridges","final_pass":"hydrate unresolved coverage items, not the full corpus"},"coverage":{"claims":len(claims),"bridges":len(bridges),"graph_edges":len(edges),"side_stories":len(stories),"arc_recaps":len(recaps),"maps":len(maps),"illustrations":len(illustrations),"open_questions":sum(1 for q in questions if q.get("status") in {"open","bounded","pending_external"})},"diagnostics":{"graph_components":_components(edges),"graph_orphan_claim_ids":sorted(c["id"] for c in claims if c["id"] not in all_linked),"illustration_missing_target_ids":sorted(unresolved_illustrations)},"arcs":arcs}
+    return {**({"recovery":recovery} if recovery else {}),"schema_version":SCHEMA_VERSION,"class":"story_scaffold","project":project.name,"strategy":"global topology -> arc-local retrieval packs -> cross-arc stitch -> illustration pass -> coverage reconciliation","token_policy":{"global_pass":"IDs, counts, headings and topology only","draft_pass":"hydrate only one arc plus adjacent bridges","final_pass":"hydrate unresolved coverage items, not the full corpus"},"coverage":{"claims":len(claims),"bridges":len(bridges),"graph_edges":len(edges),"side_stories":len(stories),"arc_recaps":len(recaps),"maps":len(maps),"illustrations":len(illustrations),"open_questions":sum(1 for q in questions if q.get("status") in {"open","bounded","pending_external"})},"diagnostics":{"graph_components":_components(edges),"graph_orphan_claim_ids":sorted(c["id"] for c in claims if c["id"] not in all_linked),"illustration_missing_target_ids":sorted(unresolved_illustrations)},"arcs":arcs}
 
 def render_mermaid(data:dict,project:Path)->str:
     edges = list(_graph_edges(project))

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C399",
+  "arc": "ARC-10",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Les secours statutaires de Noël et de Pâques sont prélevés sur les paiements mensuels des membres.",
+  "claim": "Les secours statutaires de Noël et de Pâques sont prélevés sur les paiements mensuels des membres.",
+  "bounded_by": "Règlement rapporté par l’historienne. Le passage ne donne ni montant annuel réparti ni comptes de versements individuels.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S337"
+  ]
+}

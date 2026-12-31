@@ -1,0 +1,16 @@
+{
+  "id": "PT-C430",
+  "arc": "ARC-12",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "La British Historical Society of Portugal évoque des barques à vin pour le franchissement du Douro vers le séminaire en mai 1809.",
+  "claim": "La British Historical Society of Portugal évoque des barques à vin pour le franchissement du Douro vers le séminaire en mai 1809.",
+  "bounded_by": "Récit de médiation d’une société historique. Ne pas en déduire le type exact de chaque embarcation ni isoler une cause unique de la victoire.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S368"
+  ]
+}

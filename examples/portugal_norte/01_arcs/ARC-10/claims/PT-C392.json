@@ -1,0 +1,16 @@
+{
+  "id": "PT-C392",
+  "arc": "ARC-10",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Les entailles du bois ordonnent les maisons des deux rives de Rio de Onor.",
+  "claim": "Les entailles du bois ordonnent les maisons des deux rives de Rio de Onor.",
+  "bounded_by": "Plusieurs séries de bâtons et deux périodes d’enquêtes. Ne pas confondre le registre avec le bâton de convocation.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S330"
+  ]
+}

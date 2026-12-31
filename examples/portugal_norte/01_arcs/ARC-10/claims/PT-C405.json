@@ -1,0 +1,16 @@
+{
+  "id": "PT-C405",
+  "arc": "ARC-10",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Le tiers-ordre reçoit l’administration de l’église conventuelle après la destruction du couvent et l’extinction des ordres réguliers.",
+  "claim": "Le tiers-ordre reçoit l’administration de l’église conventuelle après la destruction du couvent et l’extinction des ordres réguliers.",
+  "bounded_by": "La mention d’une acquisition en 1841 ne tranche pas la nature du droit. Administration, concession et propriété se distinguent.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S343"
+  ]
+}

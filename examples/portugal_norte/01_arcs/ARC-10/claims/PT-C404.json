@@ -1,0 +1,16 @@
+{
+  "id": "PT-C404",
+  "arc": "ARC-10",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "En 2021, le chiffre d’affaires du circuit du Carmo atteint presque deux fois la prévision budgétaire.",
+  "claim": "En 2021, le chiffre d’affaires du circuit du Carmo atteint presque deux fois la prévision budgétaire.",
+  "bounded_by": "Le comparateur est le budget. La résidence est comparée à 2020. Aucune preuve d’un versement entre les activités.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S342"
+  ]
+}

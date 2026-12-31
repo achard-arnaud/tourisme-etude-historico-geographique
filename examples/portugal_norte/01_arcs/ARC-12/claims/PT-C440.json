@@ -1,0 +1,16 @@
+{
+  "id": "PT-C440",
+  "arc": "ARC-12",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Silva relève vers 1811 l’utilisation de noms de firmes portugaises par des Britanniques servant leurs acheteurs habituels en Angleterre.",
+  "claim": "Silva relève vers 1811 l’utilisation de noms de firmes portugaises par des Britanniques servant leurs acheteurs habituels en Angleterre.",
+  "bounded_by": "Ce sont des indices pour le marché anglais. Aucune réattribution systématique des envois au Brésil ou des comptes de 1808.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S378"
+  ]
+}

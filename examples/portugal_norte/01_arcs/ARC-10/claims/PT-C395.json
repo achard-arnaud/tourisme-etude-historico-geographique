@@ -1,0 +1,16 @@
+{
+  "id": "PT-C395",
+  "arc": "ARC-10",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Le récit fixe l’amende à dix escudos par pied de chou pour un vol de treize pieds.",
+  "claim": "Le récit fixe l’amende à dix escudos par pied de chou pour un vol de treize pieds.",
+  "bounded_by": "Même témoignage que PT-F005–006. Il idéalise l’entente du village. Montant exigé et paiement effectif sont deux faits différents.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S333"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C431",
+  "arc": "ARC-12",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "La fermeture incomplète de l’embouchure permet à Porto assiégée de recevoir des renforts le 1er juin 1833.",
+  "claim": "La fermeture incomplète de l’embouchure permet à Porto assiégée de recevoir des renforts le 1er juin 1833.",
+  "bounded_by": "L’auteur défend la portée stratégique de la mobilité navale. Son récit ne permet pas de reconstituer les rations des habitants.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S369"
+  ]
+}

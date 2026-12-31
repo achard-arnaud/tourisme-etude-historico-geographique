@@ -1,0 +1,16 @@
+{
+  "id": "PT-C378",
+  "arc": "ARC-09",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "La vente entre habitants prévue dans la charte passe par l’audience et l’autorisation de l’évêque ou de son officier.",
+  "claim": "La vente entre habitants prévue dans la charte passe par l’audience et l’autorisation de l’évêque ou de son officier.",
+  "bounded_by": "La clause de préférence suit le cas du départ contraint. Ne pas en faire un droit général à prix libre.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S316"
+  ]
+}

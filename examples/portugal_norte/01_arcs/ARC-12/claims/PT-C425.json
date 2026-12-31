@@ -1,0 +1,16 @@
+{
+  "id": "PT-C425",
+  "arc": "ARC-12",
+  "hil": "HIL-07",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z1",
+  "statement": "Les comptes étudiés montrent la reprise du commerce Bristol–Bordeaux dès les années 1460 parallèlement aux échanges avec le Portugal.",
+  "claim": "Les comptes étudiés montrent la reprise du commerce Bristol–Bordeaux dès les années 1460 parallèlement aux échanges avec le Portugal.",
+  "bounded_by": "Série douanière discontinue, exprimée en valeur. Bordeaux est ici une place de commerce, pas un pays ni une mesure du vin seul.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S363"
+  ]
+}

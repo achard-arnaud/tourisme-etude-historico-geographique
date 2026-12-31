@@ -1,0 +1,16 @@
+{
+  "id": "PT-C397",
+  "arc": "ARC-10",
+  "hil": "HIL-05",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "En 1244, Innocent IV charge le prélat de Compostelle de protéger les franciscains à Porto et de bénir la première pierre.",
+  "claim": "En 1244, Innocent IV charge le prélat de Compostelle de protéger les franciscains à Porto et de bénir la première pierre.",
+  "bounded_by": "Analyse de l’acte, sans vérification directe de son exécution. Le chantier actuel ne se date pas à partir de cette seule mission.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S335"
+  ]
+}

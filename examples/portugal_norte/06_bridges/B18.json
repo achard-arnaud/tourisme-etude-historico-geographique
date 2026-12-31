@@ -1,0 +1,20 @@
+{
+  "id": "PT-B18",
+  "from_claim": "PT-C274",
+  "to_claim": "PT-C417",
+  "source_ids": [
+    "PT-S231",
+    "PT-S355"
+  ],
+  "result": "U",
+  "comparative": true,
+  "home_claim": "PT-C274",
+  "comparator_claim": "PT-C417",
+  "bounded_by": "Distinguer lieux de production et chronologies.",
+  "transmission_channel": "Des voies vers le Nord servent à commercialiser les sucres de plusieurs origines.",
+  "time_lag": "1518–1518 → 1570–1599",
+  "scale": "Z4 → Z1",
+  "confounders": "Distinguer lieux de production et chronologies.",
+  "transportability": "Comparaison bornée au mécanisme décrit",
+  "integration_action": "Examiner avec la limite indiquée, sans promotion causale"
+}

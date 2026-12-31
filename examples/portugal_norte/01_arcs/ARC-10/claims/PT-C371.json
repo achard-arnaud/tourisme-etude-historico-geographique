@@ -1,0 +1,16 @@
+{
+  "id": "PT-C371",
+  "arc": "ARC-10",
+  "hil": "HIL-02",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le panneau décrit un pressoir communautaire à Guadramil, à l’extrémité de l’étape partie de Rio de Onor.",
+  "claim": "Le panneau décrit un pressoir communautaire à Guadramil, à l’extrémité de l’étape partie de Rio de Onor.",
+  "bounded_by": "Le texte ne localise pas ce pressoir à Rio de Onor et ne lui rattache aucune amende.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S309"
+  ]
+}

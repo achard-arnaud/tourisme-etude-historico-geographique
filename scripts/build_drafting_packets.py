@@ -284,7 +284,7 @@ def build_packet(project: Path, arc_dir: Path, shared: dict, ledger: ReadLedger,
     stories = [x for x in shared["side_stories"] if _story_matches(x, claim_ids, arc_id)]
     questions = [x for x in shared["questions"] if _question_matches(x, claim_ids, arc_id)]
 
-    refs=set()
+    refs=set(shared.get("routing", {}).get(arc_id, ()))
     for item in [*claims,*bridges,*stories]:
         refs |= fragment_refs(item)
     linked_fragments=[shared["fragments"][fid] for fid in sorted(refs) if fid in shared["fragments"]]
@@ -303,6 +303,8 @@ def build_packet(project: Path, arc_dir: Path, shared: dict, ledger: ReadLedger,
             hils.setdefault(str(hil),{"claim_ids":[],"side_story_ids":[]})["side_story_ids"].append(str(s.get("id")))
 
     sids=_source_ids(claims,bridges,stories)
+    if "routing" in shared:
+        sids.update(x["source_id"] for x in fragments if x.get("source_id"))
     sources=[shared["sources"][sid] for sid in sorted(sids) if sid in shared["sources"]]
 
     evidence_payload={
@@ -320,6 +322,10 @@ def build_packet(project: Path, arc_dir: Path, shared: dict, ledger: ReadLedger,
         "reader_scaffold":shared["reader_scaffold"],
         "story_scaffold":shared["story_scaffold"],
     }
+    if "routing" in shared:
+        evidence_payload["recovery"] = [q for q in shared["routes"] if q["arc"] == arc_id]
+        other = sorted({x["claim_id"] for x in fragments if x.get("claim_id")} - claim_ids)
+        evidence_payload["cross_arc_claims"] = [shared["source_claims"][k] for k in other]
     bootstrap = _iterative_bootstrap(project, ledger, journal) if mode=="iterative" else _from_scratch_bootstrap()
     return {
         "schema_version":"2.0",
@@ -367,6 +373,8 @@ def build_packets(project: Path, output: Path, mode: str="iterative", journal: P
     }
 
     all_claims=_records(project,ledger,"01_arcs/*/claims/*.json")
+    from reader_recovery import join_evidence
+    join_evidence(project, ledger, shared, all_claims)
     known_claim_ids={str(c.get("id")) for c in all_claims if c.get("id")}
     claimed_fragment_ids=set()
     for claim in all_claims:

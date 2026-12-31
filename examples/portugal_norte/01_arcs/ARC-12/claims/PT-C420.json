@@ -1,0 +1,16 @@
+{
+  "id": "PT-C420",
+  "arc": "ARC-12",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "L’IVDP distingue le LBV, d’une seule récolte, embouteillé plus tard que le Vintage.",
+  "claim": "L’IVDP distingue le LBV, d’une seule récolte, embouteillé plus tard que le Vintage.",
+  "bounded_by": "Définition contemporaine, ne pas la reporter sur le vin du XVIIIe siècle.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S358"
+  ]
+}

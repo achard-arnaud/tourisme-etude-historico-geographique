@@ -1,0 +1,1337 @@
+[
+  {
+    "id": "PT-S305",
+    "title": "Porto, musée de São Francisco, cartel du coffre",
+    "url": "urn:field:porto:1798654762862",
+    "date": "30 décembre 2026",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Porto, musée de São Francisco, cartel du coffre",
+    "scope": "Le cartel attribue à 1766 un coffre en bois polychrome destiné aux requêtes et pétitions soumises pour approbation.",
+    "limitations": "Le cartel est une source directe de la présentation de l’objet. Aucune liste de pétitionnaires.",
+    "claims_supported": [
+      "PT-C367"
+    ]
+  },
+  {
+    "id": "PT-S306",
+    "title": "Porto, São Francisco, inscription du coffre et emblème",
+    "url": "urn:field:porto:1798654768947",
+    "date": "30 décembre 2026",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Porto, São Francisco, inscription du coffre et emblème",
+    "scope": "On lit un renvoi au secrétariat sur le panneau du coffre sous l’emblème.",
+    "limitations": "Lecture partielle, la serrure masque plusieurs lettres. Les bras croisés ne prouvent pas la parenté des donateurs.",
+    "claims_supported": [
+      "PT-C368"
+    ]
+  },
+  {
+    "id": "PT-S307",
+    "title": "Bragança, centre d’interprétation, cartel Lopes Teles et Montesinos",
+    "url": "urn:field:braganca:montesinos",
+    "date": "29 décembre 2026",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Bragança, centre d’interprétation, cartel Lopes Teles et Montesinos",
+    "scope": "Le musée situe le départ de Montesinos pour Anvers en 1657 et le relie aux poursuites inquisitoriales.",
+    "limitations": "Source directe sur le récit muséal, hypothèse sur le mobile. Ne pas confondre condamnation, enquête et déplacement.",
+    "claims_supported": [
+      "PT-C369"
+    ]
+  },
+  {
+    "id": "PT-S308",
+    "title": "Bragança, centre d’interprétation, cartel des muletiers",
+    "url": "urn:field:braganca:almocreve",
+    "date": "29 décembre 2026",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Bragança, centre d’interprétation, cartel des muletiers",
+    "scope": "Le panneau décrit le passage du transport pour autrui à la vente de ses propres marchandises.",
+    "limitations": "Ni fréquence du changement, ni origine de chaque poisson, ni identité religieuse déduites du métier.",
+    "claims_supported": [
+      "PT-C370"
+    ]
+  },
+  {
+    "id": "PT-S309",
+    "title": "Rio de Onor, panneau GR 298",
+    "url": "urn:field:rio:gr298",
+    "date": "29 décembre 2026",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Rio de Onor, panneau GR 298",
+    "scope": "Le panneau décrit un pressoir communautaire à Guadramil, à l’extrémité de l’étape partie de Rio de Onor.",
+    "limitations": "Le texte ne localise pas ce pressoir à Rio de Onor et ne lui rattache aucune amende.",
+    "claims_supported": [
+      "PT-C371"
+    ]
+  },
+  {
+    "id": "PT-S310",
+    "title": "Porto, Pátio das Nações, quatre vues des angles",
+    "url": "urn:field:porto:1798645235490",
+    "date": "30 décembre 2026",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Porto, Pátio das Nações, quatre vues des angles",
+    "scope": "Les quatre angles peints font lire des dates entre septembre 1833 et octobre 1842.",
+    "limitations": "Les dates peintes ne datent pas la réalisation des peintures. La notice de l’association explicite leur signification.",
+    "claims_supported": [
+      "PT-C372"
+    ]
+  },
+  {
+    "id": "PT-S311",
+    "title": "Porto, IVDP, panneau de délimitation et frise",
+    "url": "urn:field:porto:1798648762783",
+    "date": "30 décembre 2026",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Porto, IVDP, panneau de délimitation et frise",
+    "scope": "Le cartel de l’IVDP relie la région délimitée à la charte du 10 septembre 1756.",
+    "limitations": "Le panneau présente une généalogie de la régulation. Ni priorité mondiale, ni date d’achèvement des bornages.",
+    "claims_supported": [
+      "PT-C373"
+    ]
+  },
+  {
+    "id": "PT-S312",
+    "title": "Diocese de Bragança-Miranda, Apresentação do livro Bom Caminho para Santiago em Bragança",
+    "url": "https://www.diocesebm.pt/node/4668",
+    "date": "2022",
+    "tier": "T2",
+    "anchor_role": "specialist institutional anchor",
+    "provenance": "direct",
+    "author_or_institution": "Diocese de Bragança-Miranda, Apresentação do livro Bom Caminho para Santiago em Bragança",
+    "scope": "Le diocèse décrit une variante de la Via da Prata par Quintanilha, Vinhais et Segirei.",
+    "limitations": "Un itinéraire publié en 2022 ne date ni la plaque photographiée ni le premier passage des pèlerins.",
+    "claims_supported": [
+      "PT-C374"
+    ]
+  },
+  {
+    "id": "PT-S313",
+    "title": "António Manuel S. P. Silva, Ocupação da época romana na cidade do Porto",
+    "url": "https://dialnet.unirioja.es/descarga/articulo/3282795.pdf#page=3",
+    "date": "2010",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "António Manuel S. P. Silva, Ocupação da época romana na cidade do Porto",
+    "scope": "Silva lit Calem comme la dernière station avant Bracara sur l’itinéraire d’Olisipo à Bracara.",
+    "limitations": "Datation de compilation envisagée. Le passage ne donne aucune coordonnée du débarcadère.",
+    "claims_supported": [
+      "PT-C375"
+    ]
+  },
+  {
+    "id": "PT-S314",
+    "title": "A. M. S. P. Silva et M. L. Real, Arqueologia e história da cidade do Porto no período tardo-antigo e alti-medieval",
+    "url": "https://www.museuarqueologicodocarmo.pt/publicacoes/arqueologia_historia/serie_13/Vol_73/P1_art01_AH_Vol73_web.pdf#page=10",
+    "date": "2022",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "A. M. S. P. Silva et M. L. Real, Arqueologia e história da cidade do Porto no período tardo-antigo e alti-medieval",
+    "scope": "Le Memorial latin anonyme cité par les auteurs place en 716 la prise de Portucale, que la chronologie en annexe envisage dès la campagne de 713–714.",
+    "limitations": "Les datations sont de nature différente. L’annexe raisonne sur une extension régionale.",
+    "claims_supported": [
+      "PT-C376"
+    ]
+  },
+  {
+    "id": "PT-S315",
+    "title": "Salvador Fernando Ferreira da Silva, Os votos de S. Tiago no terceiro caminho da comarca da Feira",
+    "url": "https://www.caminodesantiago.gal/osdam/filestore/1/9/6/4/2_83b570066c74c2a/19642_b91190ec7839da4.pdf#page=31",
+    "date": "1996",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Salvador Fernando Ferreira da Silva, Os votos de S. Tiago no terceiro caminho da comarca da Feira",
+    "scope": "Hugo, ancien chanoine de Compostelle, sollicite en 1114 l’intervention de Diego Gelmírez dans sa dispute avec Coimbra pour les églises de la Terra de Santa Maria.",
+    "limitations": "Démarche d’un évêque, sans preuve de dépendance politique du bourg envers Compostelle.",
+    "claims_supported": [
+      "PT-C377"
+    ]
+  },
+  {
+    "id": "PT-S316",
+    "title": "Foral dado por D. Hugo, bispo do Porto, traduction portugaise d’une charte de 1123",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Foral_dado_ao_Porto_por_D._Hugo_e_doa%C3%A7%C3%B5es_que_lhe_fez_a_S%C3%B1ra._D._Tereza_e_seu_filho_o_S%C3%B1r._D._Affonso_Henriques_e_tambem_a_carta_do_couto_da_Igreja_de_Cedofeita_%28IA_foraldadoaoporto00hugo%29.pdf#page=19",
+    "date": "s.d.",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Foral dado por D. Hugo, bispo do Porto, traduction portugaise d’une charte de 1123",
+    "scope": "La vente entre habitants prévue dans la charte passe par l’audience et l’autorisation de l’évêque ou de son officier.",
+    "limitations": "La clause de préférence suit le cas du départ contraint. Ne pas en faire un droit général à prix libre.",
+    "claims_supported": [
+      "PT-C378"
+    ]
+  },
+  {
+    "id": "PT-S317",
+    "title": "Xunta de Galicia, Enciclopedia Galega Universal, Afonso I Henriques de Portugal",
+    "url": "https://egu.xunta.gal/gl/termo/69207",
+    "date": "s.d.",
+    "tier": "T2",
+    "anchor_role": "specialist institutional anchor",
+    "provenance": "direct",
+    "author_or_institution": "Xunta de Galicia, Enciclopedia Galega Universal, Afonso I Henriques de Portugal",
+    "scope": "La conquête de Lisbonne et Santarém en 1147 est suivie d’une nouvelle campagne en Galice puis de la défaite face à Ferdinand II à Badajoz en 1169.",
+    "limitations": "La notice donne une interprétation des intentions qu’il faut distinguer du simple ordre des événements.",
+    "claims_supported": [
+      "PT-C379"
+    ]
+  },
+  {
+    "id": "PT-S318",
+    "title": "Amélia Aguiar Andrade, A Estratégia Afonsina na Fronteira Noroeste",
+    "url": "https://chi.guimaraes.pt/actas/2CH/vol2/2ch-vol2-006.pdf#page=7",
+    "date": "s.d.",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Amélia Aguiar Andrade, A Estratégia Afonsina na Fronteira Noroeste",
+    "scope": "Andrade identifie le siège épiscopal de Tui comme un enjeu de contrôle territorial au nord de Braga et Guimarães. La dernière occupation d’Afonso Henriques s’achève en 1169.",
+    "limitations": "Il s’agit des campagnes de ce roi, sans préjuger des interventions ultérieures.",
+    "claims_supported": [
+      "PT-C380"
+    ]
+  },
+  {
+    "id": "PT-S319",
+    "title": "Amélia Aguiar Andrade, A Estratégia Afonsina na Fronteira Noroeste",
+    "url": "https://chi.guimaraes.pt/actas/2CH/vol2/2ch-vol2-006.pdf#page=9",
+    "date": "s.d.",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Amélia Aguiar Andrade, A Estratégia Afonsina na Fronteira Noroeste",
+    "scope": "Au printemps 1141, Afonso Henriques récompense les vivres et l’argent du monastère de Paderne lors de la campagne de Castro Laboreiro par une charte de privilèges.",
+    "limitations": "L’aide déjà rendue est distinguée de l’espérance de futurs services.",
+    "claims_supported": [
+      "PT-C381"
+    ]
+  },
+  {
+    "id": "PT-S320",
+    "title": "Anselmo López Carreira, Inés de Castro e Pedro Madruga, Limite 11.2",
+    "url": "https://www.lingua.gal/documents/204205/217694/Revista-Limite-monografico.pdf?version=1.0#page=24",
+    "date": "2017",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Anselmo López Carreira, Inés de Castro e Pedro Madruga, Limite 11.2",
+    "scope": "Pendant la brève intervention de Fernando Ier en Galice, la monarchie portugaise fait approvisionner La Corogne par mer et émet de la monnaie dans la région.",
+    "limitations": "L’identification d’un type monétaire est attribuée à l’auteur. Elle ne démontre ni contrôle permanent ni calcul de recettes du pèlerinage.",
+    "claims_supported": [
+      "PT-C382"
+    ]
+  },
+  {
+    "id": "PT-S321",
+    "title": "Luís Miguel Duarte et Amândio Jorge Morais Barros, Corações aflitos. Navegação e travessia do Douro na Idade Média e no início da Idade Moderna",
+    "url": "https://ler.letras.up.pt/uploads/ficheiros/9365.pdf#page=28",
+    "date": "1997",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Luís Miguel Duarte et Amândio Jorge Morais Barros, Corações aflitos. Navegação e travessia do Douro na Idade Média e no início da Idade Moderna",
+    "scope": "Le bac et le gîte de Moledo sont dotés de terres pour assurer la gratuité. En 1352, les gens de Lamego font échec au prélèvement demandé sur cette traversée du Douro.",
+    "limitations": "Moledo est en amont de Porto. L’enquête de 1476 rapportée en note porte sur la fermeture du gîte, sans démontrer celle du bac.",
+    "claims_supported": [
+      "PT-C383"
+    ]
+  },
+  {
+    "id": "PT-S322",
+    "title": "Hidria, Estudo do Traçado do Caminho Português, dans Caminho de Santiago. Estudos dos traçados no Norte de Portugal",
+    "url": "https://www.aej.pt/wp-content/uploads/2022/10/Estudos_Tracados_Caminho_Santiago_no_Norte_de_Portugal_web_1-1.pdf#page=7",
+    "date": "s.d.",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Hidria, Estudo do Traçado do Caminho Português, dans Caminho de Santiago. Estudos dos traçados no Norte de Portugal",
+    "scope": "En 1522 le récit du retour d’Örtel mentionne des dépenses par étape puis l’absence à Porto du bateau souhaité pour Lisbonne. Münzer témoigne d’un passage dans l’autre sens en 1494.",
+    "limitations": "Le voyageur note ses dépenses, sans les attribuer à un impôt ni en donner une ventilation constante. Ne pas additionner des monnaies ambiguës.",
+    "claims_supported": [
+      "PT-C384"
+    ]
+  },
+  {
+    "id": "PT-S323",
+    "title": "Geraldo J. A. Coelho Dias, A Irmandade de S. Crispim e S. Crispiniano. Uma relíquia da Idade Média no Porto moderno",
+    "url": "https://ler.letras.up.pt/uploads/ficheiros/4852.pdf#page=11",
+    "date": "s.d.",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Geraldo J. A. Coelho Dias, A Irmandade de S. Crispim e S. Crispiniano. Uma relíquia da Idade Média no Porto moderno",
+    "scope": "Le 16 février 1307 les cordonniers de Porto reçoivent par donation l’hôpital des Palmeiros destiné à accueillir les pèlerins pauvres de Saint-Jacques, à l’aller comme au retour.",
+    "limitations": "Le document institue une prise en charge. La date de fondation de la maison ne s’en déduit pas.",
+    "claims_supported": [
+      "PT-C385"
+    ]
+  },
+  {
+    "id": "PT-S324",
+    "title": "Geraldo J. A. Coelho Dias, A Irmandade de S. Crispim e S. Crispiniano. Uma relíquia da Idade Média no Porto moderno",
+    "url": "https://ler.letras.up.pt/uploads/ficheiros/4852.pdf#page=11",
+    "date": "s.d.",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Geraldo J. A. Coelho Dias, A Irmandade de S. Crispim e S. Crispiniano. Uma relíquia da Idade Média no Porto moderno",
+    "scope": "Dias repère dans l’administration des Palmeiros les conflits d’usage dès 1398 puis les legs immobiliers, cotisations, amendes et émoluments d’examen des cordonniers.",
+    "limitations": "Les règlements et financements de différentes époques ne peuvent être projetés ensemble en 1307. Les recettes annuelles et l’effectivité des prescriptions ne sont pas établies.",
+    "claims_supported": [
+      "PT-C386"
+    ]
+  },
+  {
+    "id": "PT-S325",
+    "title": "António Cruz, Tempos e caminhos. Estudos de história",
+    "url": "https://ler.letras.up.pt/uploads/ficheiros/13600.pdf#page=76",
+    "date": "1973",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "António Cruz, Tempos e caminhos. Estudos de história",
+    "scope": "Selon Cruz, le stockage de sel et de cuirs par des marchands gênait l’accueil des pèlerins dans une maison des cordonniers dont l’usage fut rétabli en 1398.",
+    "limitations": "Les denrées sont celles rapportées par l’historien. Ne pas les présenter comme le texte de la lettre royale ni compter deux événements.",
+    "claims_supported": [
+      "PT-C387"
+    ]
+  },
+  {
+    "id": "PT-S326",
+    "title": "Fernando de Sousa, As Cortes Liberais Portuguesas e a Reforma do Clero Secular (1821–1822)",
+    "url": "https://scielo.pt/scielo.php?pid=S2184-52632022000200051&script=sci_arttext",
+    "date": "2022",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Fernando de Sousa, As Cortes Liberais Portuguesas e a Reforma do Clero Secular (1821–1822)",
+    "scope": "Le Voto de Santiago, supprimé par décret du 23 juillet 1822, pesait sur les détenteurs d’attelages de bœufs. L’auteur en indique les parts dans les revenus de deux institutions du Nord vers 1820.",
+    "limitations": "Les deux pourcentages portent sur des institutions et des bases différentes. Ils ne mesurent ni le trafic pèlerin ni un transfert à Compostelle.",
+    "claims_supported": [
+      "PT-C388"
+    ]
+  },
+  {
+    "id": "PT-S327",
+    "title": "Constance Mary Storrs, Jacobean Pilgrims from England to St. James of Compostela, Xunta de Galicia",
+    "url": "https://www.caminodesantiago.gal/osdam/filestore/1/9/3/1/6_1762f7b598335c6/19316_6720f7abef2c1d0.pdf#page=117",
+    "date": "1998",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Constance Mary Storrs, Jacobean Pilgrims from England to St. James of Compostela, Xunta de Galicia",
+    "scope": "La série anglaise compte 61 licences en 1434, pour environ 2 990 places si toutes sont utilisées, puis 15 licences en 1451.",
+    "limitations": "Autorisations potentielles sur un axe maritime anglais, sans valeur de fréquentation réelle pour le chemin portugais.",
+    "claims_supported": [
+      "PT-C389"
+    ]
+  },
+  {
+    "id": "PT-S328",
+    "title": "Geraldo J. A. Coelho Dias, A Irmandade de S. Crispim e S. Crispiniano. Uma relíquia da Idade Média no Porto moderno",
+    "url": "https://ler.letras.up.pt/uploads/ficheiros/4852.pdf#page=12",
+    "date": "s.d.",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Geraldo J. A. Coelho Dias, A Irmandade de S. Crispim e S. Crispiniano. Uma relíquia da Idade Média no Porto moderno",
+    "scope": "Dias donne deux lits pour l’hôpital des Palmeiros en 1307 et dix en 1521.",
+    "limitations": "Capacités publiées pour deux années, sans taux d’occupation ni attribution exclusive aux pèlerins. Les indications monétaires voisines sont ambiguës.",
+    "claims_supported": [
+      "PT-C390"
+    ]
+  },
+  {
+    "id": "PT-S329",
+    "title": "Satoko Nakajima, Advenedizos en Santiago de Compostela en el siglo XVII, Ad Limina, 3",
+    "url": "https://www.caminodesantiago.gal/osdam/filestore/8/1/9/5/8_858c1a915f5593d/81958_aca33425a83f225.pdf#page=153",
+    "date": "2012",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Satoko Nakajima, Advenedizos en Santiago de Compostela en el siglo XVII, Ad Limina, 3",
+    "scope": "Nakajima cite le durcissement de la surveillance inquisitoriale des frontières parmi les obstacles aux pèlerinages étrangers dès le XVIe siècle.",
+    "limitations": "Synthèse de travaux antérieurs et pluralité des facteurs. Ne mesure ni le recul à Porto, ni la voie anglaise du siècle précédent.",
+    "claims_supported": [
+      "PT-C391"
+    ]
+  },
+  {
+    "id": "PT-S330",
+    "title": "Museu Nacional de Etnologia, A tala de Rio de Onor",
+    "url": "https://museudeetnologia.pt/exposicao_permanente/6-exposicao-permanente-a-tala-de-rio-de-onor/",
+    "date": "s.d.",
+    "tier": "T2",
+    "anchor_role": "specialist institutional anchor",
+    "provenance": "index_cache",
+    "author_or_institution": "Museu Nacional de Etnologia, A tala de Rio de Onor",
+    "scope": "Les entailles du bois ordonnent les maisons des deux rives de Rio de Onor.",
+    "limitations": "Plusieurs séries de bâtons et deux périodes d’enquêtes. Ne pas confondre le registre avec le bâton de convocation.",
+    "claims_supported": [
+      "PT-C392"
+    ]
+  },
+  {
+    "id": "PT-S331",
+    "title": "Museu Nacional de Etnologia, A tala de Rio de Onor",
+    "url": "https://museudeetnologia.pt/exposicao_permanente/6-exposicao-permanente-a-tala-de-rio-de-onor/",
+    "date": "s.d.",
+    "tier": "T2",
+    "anchor_role": "specialist institutional anchor",
+    "provenance": "index_cache",
+    "author_or_institution": "Museu Nacional de Etnologia, A tala de Rio de Onor",
+    "scope": "Les absences injustifiées aux travaux des cultures collectives donnent ordinairement lieu à une amende en vin.",
+    "limitations": "Le musée distingue le déclin des cultures communes des années 1940 et la fin des amendes en vin dans les années 1950. Ni prix fixe ni universalité.",
+    "claims_supported": [
+      "PT-C393"
+    ]
+  },
+  {
+    "id": "PT-S332",
+    "title": "Museu Nacional de Etnologia, A tala de Rio de Onor",
+    "url": "https://museudeetnologia.pt/exposicao_permanente/6-exposicao-permanente-a-tala-de-rio-de-onor/",
+    "date": "s.d.",
+    "tier": "T2",
+    "anchor_role": "specialist institutional anchor",
+    "provenance": "index_cache",
+    "author_or_institution": "Museu Nacional de Etnologia, A tala de Rio de Onor",
+    "scope": "Le 1er janvier 1976, deux émigrés revenus au village arrivent en tête du vote des responsables.",
+    "limitations": "Observation pour une élection. Le nombre de maisons membres ne dénombre ni les habitants ni toutes les maisons du village.",
+    "claims_supported": [
+      "PT-C394"
+    ]
+  },
+  {
+    "id": "PT-S333",
+    "title": "CP, Boletim nº 257, récit sur Rio de Onor",
+    "url": "https://www.cp.pt/info/documents/d/cp/boletim-257-1950?download=true#page=16",
+    "date": "1950",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "CP, Boletim nº 257, récit sur Rio de Onor",
+    "scope": "Le récit fixe l’amende à dix escudos par pied de chou pour un vol de treize pieds.",
+    "limitations": "Même témoignage que PT-F005–006. Il idéalise l’entente du village. Montant exigé et paiement effectif sont deux faits différents.",
+    "claims_supported": [
+      "PT-C395"
+    ]
+  },
+  {
+    "id": "PT-S334",
+    "title": "Património Cultural, Domus Municipalis de Bragança",
+    "url": "https://imovel.patrimoniocultural.gov.pt/detalhes.php?code=71127",
+    "date": "s.d.",
+    "tier": "T2",
+    "anchor_role": "specialist institutional anchor",
+    "provenance": "index_cache",
+    "author_or_institution": "Património Cultural, Domus Municipalis de Bragança",
+    "scope": "La notice fait remonter à 1503 l’installation du conseil dans le bâtiment élevé au-dessus de la citerne.",
+    "limitations": "Cette datation concerne l’utilisation municipale. Les hypothèses sur la vocation initiale de l’édifice restent ouvertes.",
+    "claims_supported": [
+      "PT-C396"
+    ]
+  },
+  {
+    "id": "PT-S335",
+    "title": "Lúcia Maria Cardoso Rosas, O Convento de São Francisco do Porto na Idade Média",
+    "url": "https://sigarra.up.pt/cdup/pt/pub_geral.show_file?pi_doc_id=13698#page=3",
+    "date": "s.d.",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Lúcia Maria Cardoso Rosas, O Convento de São Francisco do Porto na Idade Média",
+    "scope": "En 1244, Innocent IV charge le prélat de Compostelle de protéger les franciscains à Porto et de bénir la première pierre.",
+    "limitations": "Analyse de l’acte, sans vérification directe de son exécution. Le chantier actuel ne se date pas à partir de cette seule mission.",
+    "claims_supported": [
+      "PT-C397"
+    ]
+  },
+  {
+    "id": "PT-S336",
+    "title": "Arquivo da Venerável Ordem Terceira de São Francisco do Porto, AVOTSFP",
+    "url": "https://arquivo.ordemsaofrancisco.pt/index.php/arquivo-da-veneravel-ordem-terceira-de-sao-francisco-do-porto",
+    "date": "s.d.",
+    "tier": "T2",
+    "anchor_role": "specialist institutional anchor",
+    "provenance": "index_cache",
+    "author_or_institution": "Arquivo da Venerável Ordem Terceira de São Francisco do Porto, AVOTSFP",
+    "scope": "Les statuts de 1660 associent l’admission au tiers-ordre laïc de Porto à une enquête de pureté de sang.",
+    "limitations": "La notice ne mesure pas le nombre de candidats refusés et ne donne pas les motifs individuels des postulants.",
+    "claims_supported": [
+      "PT-C398"
+    ]
+  },
+  {
+    "id": "PT-S337",
+    "title": "Elisabete de Jesus, As Manteladas, um espaço feminino de religiosidade dos Terceiros Franciscanos do Porto",
+    "url": "https://ler.letras.up.pt/uploads/ficheiros/8078.pdf",
+    "date": "s.d.",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Elisabete de Jesus, As Manteladas, um espaço feminino de religiosidade dos Terceiros Franciscanos do Porto",
+    "scope": "Les secours statutaires de Noël et de Pâques sont prélevés sur les paiements mensuels des membres.",
+    "limitations": "Règlement rapporté par l’historienne. Le passage ne donne ni montant annuel réparti ni comptes de versements individuels.",
+    "claims_supported": [
+      "PT-C399"
+    ]
+  },
+  {
+    "id": "PT-S338",
+    "title": "Livre de fondation de Santa Isabel, transcription par Elisabete de Jesus, annexe à As Manteladas",
+    "url": "https://ler.letras.up.pt/uploads/ficheiros/8078.pdf#page=17",
+    "date": "1686",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Livre de fondation de Santa Isabel, transcription par Elisabete de Jesus, annexe à As Manteladas",
+    "scope": "Le registre attribue le coût de 250 000 réis du refuge à neuf fondatrices, dont cinq veuves.",
+    "limitations": "Transcription publiée. Le registre dit les parts égales sans préciser ici la ventilation comptable du dernier réal.",
+    "claims_supported": [
+      "PT-C400"
+    ]
+  },
+  {
+    "id": "PT-S339",
+    "title": "Eiras, A obra assistencial dos terceiros franciscanos do Porto, Revista de História",
+    "url": "https://ler.letras.up.pt/uploads/ficheiros/6514.pdf",
+    "date": "s.d.",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Eiras, A obra assistencial dos terceiros franciscanos do Porto, Revista de História",
+    "scope": "L’étude indique 25 555 réis par fondatrice, montant incompatible avec le total de 250 000 réis si l’on multiplie par neuf.",
+    "limitations": "Écart critique interne de 20 005 réis, sans preuve de déficit historique. Vérifier la page imprimée et les pièces de caisse.",
+    "claims_supported": [
+      "PT-C401"
+    ]
+  },
+  {
+    "id": "PT-S340",
+    "title": "Eiras, A obra assistencial dos terceiros franciscanos do Porto, Revista de História",
+    "url": "https://ler.letras.up.pt/uploads/ficheiros/6514.pdf",
+    "date": "s.d.",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Eiras, A obra assistencial dos terceiros franciscanos do Porto, Revista de História",
+    "scope": "En 1731, l’assistance médicale à domicile suppose appartenance, résidence dans les murs et preuve de pauvreté.",
+    "limitations": "L’épuisement des recettes et des exclusions médicales restreignent ce droit. Aucun taux de refus observé.",
+    "claims_supported": [
+      "PT-C402"
+    ]
+  },
+  {
+    "id": "PT-S341",
+    "title": "Ordem do Carmo do Porto, Relatório e Contas 2021",
+    "url": "https://ordemdocarmo.pt/docs/Relatorio_Contas_Ordem_do_Carmo_2021.pdf",
+    "date": "2021",
+    "tier": "T2",
+    "anchor_role": "specialist institutional anchor",
+    "provenance": "index_cache",
+    "author_or_institution": "Ordem do Carmo do Porto, Relatório e Contas 2021",
+    "scope": "Le Carmo rapporte que son hôpital de 1801 accueillit des soldats des deux camps pendant les invasions françaises.",
+    "limitations": "Histoire rétrospective de l’ordre. Le récit ne dénombre pas les soldats accueillis et ne suffit pas à isoler les causes de la fermeture.",
+    "claims_supported": [
+      "PT-C403"
+    ]
+  },
+  {
+    "id": "PT-S342",
+    "title": "Ordem do Carmo do Porto, Relatório e Contas 2021",
+    "url": "https://ordemdocarmo.pt/docs/Relatorio_Contas_Ordem_do_Carmo_2021.pdf",
+    "date": "2021",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Ordem do Carmo do Porto, Relatório e Contas 2021",
+    "scope": "En 2021, le chiffre d’affaires du circuit du Carmo atteint presque deux fois la prévision budgétaire.",
+    "limitations": "Le comparateur est le budget. La résidence est comparée à 2020. Aucune preuve d’un versement entre les activités.",
+    "claims_supported": [
+      "PT-C404"
+    ]
+  },
+  {
+    "id": "PT-S343",
+    "title": "Arquivo da Venerável Ordem Terceira de São Francisco do Porto, AVOTSFP",
+    "url": "https://arquivo.ordemsaofrancisco.pt/index.php/arquivo-da-veneravel-ordem-terceira-de-sao-francisco-do-porto",
+    "date": "s.d.",
+    "tier": "T2",
+    "anchor_role": "specialist institutional anchor",
+    "provenance": "index_cache",
+    "author_or_institution": "Arquivo da Venerável Ordem Terceira de São Francisco do Porto, AVOTSFP",
+    "scope": "Le tiers-ordre reçoit l’administration de l’église conventuelle après la destruction du couvent et l’extinction des ordres réguliers.",
+    "limitations": "La mention d’une acquisition en 1841 ne tranche pas la nature du droit. Administration, concession et propriété se distinguent.",
+    "claims_supported": [
+      "PT-C405"
+    ]
+  },
+  {
+    "id": "PT-S344",
+    "title": "Palácio da Bolsa, História",
+    "url": "https://palaciodabolsa.com/historia/",
+    "date": "s.d.",
+    "tier": "T2",
+    "anchor_role": "specialist institutional anchor",
+    "provenance": "index_cache",
+    "author_or_institution": "Palácio da Bolsa, História",
+    "scope": "Le pouvoir royal autorise le 15 octobre 1834 l’utilisation des ruines franciscaines pour les institutions du commerce.",
+    "limitations": "La chronologie du palais distingue l’autorisation et la première pierre. Elle ne tient pas lieu de dossier foncier.",
+    "claims_supported": [
+      "PT-C406"
+    ]
+  },
+  {
+    "id": "PT-S345",
+    "title": "Palácio da Bolsa, Apresentação institucional",
+    "url": "https://palaciodabolsa.com/apresentacao/",
+    "date": "s.d.",
+    "tier": "T2",
+    "anchor_role": "specialist institutional anchor",
+    "provenance": "index_cache",
+    "author_or_institution": "Palácio da Bolsa, Apresentação institucional",
+    "scope": "La concession de 1842 s’accompagne d’une recette décennale assise sur les produits passant par la douane de Porto.",
+    "limitations": "Présentation du palais. Les comptes de perception et la loi elle-même restent à confronter. Même institution que la chronologie.",
+    "claims_supported": [
+      "PT-C407"
+    ]
+  },
+  {
+    "id": "PT-S346",
+    "title": "Lusa, Bragança, Duas aldeias separadas pela raia, que viveram sempre sem fronteiras, reprise par Agroportal",
+    "url": "https://www.agroportal.pt/bragan%EF%BF%BDa-duas-aldeias-separadas-pela-raia-que-viveram-sempre-sem-fronteiras/",
+    "date": "2005",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Lusa, Bragança, Duas aldeias separadas pela raia, que viveram sempre sem fronteiras, reprise par Agroportal",
+    "scope": "Lusa rapporte que les statuts du conseil transfrontalier créé en août 2005 prévoient des amendes en vin ou en produits locaux.",
+    "limitations": "Témoignage de presse contemporain. Le texte des statuts reste à obtenir. La mise en pratique de la clause ne peut se déduire de son annonce.",
+    "claims_supported": [
+      "PT-C408"
+    ]
+  },
+  {
+    "id": "PT-S347",
+    "title": "Association commerciale de Porto, peintures du patio",
+    "url": "https://cciporto.com/2020/06/",
+    "date": "juin 2020",
+    "tier": "T2",
+    "anchor_role": "specialist institutional anchor",
+    "provenance": "index_cache",
+    "author_or_institution": "Association commerciale de Porto, peintures du patio",
+    "scope": "Les quatre dates commémorent le Code commercial, le tribunal, l’association et le chantier.",
+    "limitations": "L’organisation qui célèbre sa propre histoire choisit les jalons. Les dates ne mesurent ni l’accès ni les bénéficiaires.",
+    "claims_supported": [
+      "PT-C409"
+    ]
+  },
+  {
+    "id": "PT-S348",
+    "title": "Real Academia de la Historia, Fernando Montesinos",
+    "url": "https://historia-hispanica.rah.es/biografias/31041-fernando-montesinos",
+    "date": "s.d.",
+    "tier": "T2",
+    "anchor_role": "specialist institutional anchor",
+    "provenance": "index_cache",
+    "author_or_institution": "Real Academia de la Historia, Fernando Montesinos",
+    "scope": "Montesinos, né à Vila Flor en 1588, meurt à Anvers en 1659.",
+    "limitations": "Ni date d’arrivée ni confession pratiquée ni motif du déplacement ne dérivent de ces bornes.",
+    "claims_supported": [
+      "PT-C410"
+    ]
+  },
+  {
+    "id": "PT-S349",
+    "title": "Trade in Tolerance, The Portuguese New Christians of Antwerp, 1530–50, Cambridge",
+    "url": "https://www.cambridge.org/core/books/abs/religious-diaspora-in-early-modern-europe/trade-in-tolerance-the-portuguese-new-christians-of-antwerp-153050/148102DCA50A2F9A22973BFAC82FA9F6",
+    "date": "s.d.",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Trade in Tolerance, The Portuguese New Christians of Antwerp, 1530–50, Cambridge",
+    "scope": "Le résumé signale la participation de nouveaux-chrétiens portugais à la charité chrétienne et aux processions à Anvers.",
+    "limitations": "L’observation s’arrête au milieu du XVIe siècle. Les pratiques publiques ne révèlent pas les consciences.",
+    "claims_supported": [
+      "PT-C411"
+    ]
+  },
+  {
+    "id": "PT-S350",
+    "title": "Stadsarchief Amsterdam, Maarten Luther",
+    "url": "https://www.amsterdam.nl/stadsarchief/maarten-luther",
+    "date": "s.d.",
+    "tier": "T2",
+    "anchor_role": "specialist institutional anchor",
+    "provenance": "direct",
+    "author_or_institution": "Stadsarchief Amsterdam, Maarten Luther",
+    "scope": "Des luthériens anversois se réfugient à Amsterdam après 1585.",
+    "limitations": "La notice indique aussi une répression plus légère à Amsterdam. Aucun itinéraire individuel depuis Lille.",
+    "claims_supported": [
+      "PT-C412"
+    ]
+  },
+  {
+    "id": "PT-S351",
+    "title": "Stadsarchief Amsterdam, 1671 Ashkenazi Great Synagogue and Portuguese Synagogue",
+    "url": "https://www.amsterdam.nl/stadsarchief/1671-ashkenazi-great-synagogue-and-portuguese-synagogue",
+    "date": "s.d.",
+    "tier": "T2",
+    "anchor_role": "specialist institutional anchor",
+    "provenance": "direct",
+    "author_or_institution": "Stadsarchief Amsterdam, 1671 Ashkenazi Great Synagogue and Portuguese Synagogue",
+    "scope": "Les archives datent la synagogue portugaise d’Amsterdam de 1675.",
+    "limitations": "L’édifice ne date ni la première présence ni l’égalité des droits.",
+    "claims_supported": [
+      "PT-C413"
+    ]
+  },
+  {
+    "id": "PT-S352",
+    "title": "Enciclopédia Virtual da Expansão Portuguesa, Casa comercial dos Höchstetter",
+    "url": "https://eve.fcsh.unl.pt/pt/temas-e-factos/casa-comercial-dos-hochstetter",
+    "date": "s.d.",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Enciclopédia Virtual da Expansão Portuguesa, Casa comercial dos Höchstetter",
+    "scope": "La maison d’Augsbourg vend du cuivre et du laiton et achète des épices à Anvers en 1504. Elle participe aussi au financement de 1505.",
+    "limitations": "Pas de compte unique de troc ni de bilan de l’empire.",
+    "claims_supported": [
+      "PT-C414"
+    ]
+  },
+  {
+    "id": "PT-S353",
+    "title": "Rui Fernandes de Almada à Manuel Ier, 16 novembre 1519, extrait reproduit dans la notice Höchstetter",
+    "url": "https://eve.fcsh.unl.pt/pt/temas-e-factos/casa-comercial-dos-hochstetter",
+    "date": "1519",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Rui Fernandes de Almada à Manuel Ier, 16 novembre 1519, extrait reproduit dans la notice Höchstetter",
+    "scope": "L’envoyé du roi plaide pour conclure le contrat afin de retenir la compagnie dans ses royaumes.",
+    "limitations": "Extrait en transcription indirecte, même publication que C6. Ne donne pas les prix.",
+    "claims_supported": [
+      "PT-C415"
+    ]
+  },
+  {
+    "id": "PT-S354",
+    "title": "Torre do Tombo, Alguns documentos relativos ao rei D. Manuel I",
+    "url": "https://antt.dglab.gov.pt/wp-content/uploads/sites/17/2021/12/Doc-D-Manuel-I-v1.pdf#page=150",
+    "date": "2021",
+    "tier": "T2",
+    "anchor_role": "specialist institutional anchor",
+    "provenance": "direct",
+    "author_or_institution": "Torre do Tombo, Alguns documentos relativos ao rei D. Manuel I",
+    "scope": "L’inventaire d’un reçu mentionne une cargaison de cuivre confiée en Flandres par Francisco Pessoa à João Bonita, pour Lisbonne.",
+    "limitations": "Notice archivistique. Pas de preuve de livraison à Lisbonne, de fournisseur nominatif en amont ni d’usage militaire.",
+    "claims_supported": [
+      "PT-C416"
+    ]
+  },
+  {
+    "id": "PT-S355",
+    "title": "Amândio Jorge Morais Barros, O Porto e o trato de escravos no século XVI",
+    "url": "https://ojs.letras.up.pt/index.php/AfricanaStudia/article/download/7152/6571/23625#page=14",
+    "date": "s.d.",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Amândio Jorge Morais Barros, O Porto e o trato de escravos no século XVI",
+    "scope": "Des marchands de Porto possèdent des sucreries au Brésil. Des navires du Nord attendent le sucre dans le Douro.",
+    "limitations": "Les exemples ne donnent pas la part de Porto dans le commerce colonial.",
+    "claims_supported": [
+      "PT-C417"
+    ]
+  },
+  {
+    "id": "PT-S356",
+    "title": "A. J. M. Barros, O Porto e o trato de escravos no século XVI, contrats",
+    "url": "https://ojs.letras.up.pt/index.php/AfricanaStudia/article/download/7152/6571/23625#page=16",
+    "date": "s.d.",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "A. J. M. Barros, O Porto e o trato de escravos no século XVI, contrats",
+    "scope": "Barros décrit le partage du risque entre navires dans la traite et donne l’exemple de Simão Vaz.",
+    "limitations": "Exemple d’une pratique dans la même étude que C9. Les unités comptables ne restituent pas la vie des captifs.",
+    "claims_supported": [
+      "PT-C418"
+    ]
+  },
+  {
+    "id": "PT-S357",
+    "title": "Fototeca Municipal de Lagos, Núcleo Rota da Escravatura",
+    "url": "https://fototeca.cm-lagos.pt/equipamentos-e-instalacoes/nucleo-rota-da-escravatura",
+    "date": "s.d.",
+    "tier": "T2",
+    "anchor_role": "specialist institutional anchor",
+    "provenance": "index_cache",
+    "author_or_institution": "Fototeca Municipal de Lagos, Núcleo Rota da Escravatura",
+    "scope": "La ville de Lagos rappelle la vente de personnes capturées en Afrique en 1444.",
+    "limitations": "Le site commémoratif est proche de la place. L’édifice actuel est plus tardif.",
+    "claims_supported": [
+      "PT-C419"
+    ]
+  },
+  {
+    "id": "PT-S358",
+    "title": "IVDP, Categorias especiais",
+    "url": "https://ivdp.pt/pt/vinhos/vinhos-do-porto/categorias-especiais/",
+    "date": "s.d.",
+    "tier": "T2",
+    "anchor_role": "specialist institutional anchor",
+    "provenance": "index_cache",
+    "author_or_institution": "IVDP, Categorias especiais",
+    "scope": "L’IVDP distingue le LBV, d’une seule récolte, embouteillé plus tard que le Vintage.",
+    "limitations": "Définition contemporaine, ne pas la reporter sur le vin du XVIIIe siècle.",
+    "claims_supported": [
+      "PT-C420"
+    ]
+  },
+  {
+    "id": "PT-S359",
+    "title": "Bernardino Vieira de Oliveira, Barqueiros – Pórtico do Douro Vinhateiro, Douro – Estudos & Documentos III, 6",
+    "url": "https://ler.letras.up.pt/uploads/ficheiros/9440.pdf",
+    "date": "1998",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Bernardino Vieira de Oliveira, Barqueiros – Pórtico do Douro Vinhateiro, Douro – Estudos & Documentos III, 6",
+    "scope": "Le lexique de Barqueiros appelle garito l’entaille que la roche fait au câble de halage du rabelo.",
+    "limitations": "Le lexique recueilli à la fin du XXe siècle ne date ni l’apparition du mot ni celle du bateau.",
+    "claims_supported": [
+      "PT-C421"
+    ]
+  },
+  {
+    "id": "PT-S360",
+    "title": "Bernardino Vieira de Oliveira, Barqueiros – Pórtico do Douro Vinhateiro, Douro – Estudos & Documentos III, 6",
+    "url": "https://ler.letras.up.pt/uploads/ficheiros/9440.pdf",
+    "date": "1998",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Bernardino Vieira de Oliveira, Barqueiros – Pórtico do Douro Vinhateiro, Douro – Estudos & Documentos III, 6",
+    "scope": "Au retour de Porto avec les pipes vides, une halte volontaire en route ne doit pas dépasser trois heures consécutives.",
+    "limitations": "Édit lu en transcription indirecte. La règle ne fixe ni la durée du voyage, ni celle des arrêts forcés.",
+    "claims_supported": [
+      "PT-C422"
+    ]
+  },
+  {
+    "id": "PT-S361",
+    "title": "Bernardino Vieira de Oliveira, Barqueiros – Pórtico do Douro Vinhateiro, Douro – Estudos & Documentos III, 6",
+    "url": "https://ler.letras.up.pt/uploads/ficheiros/9440.pdf",
+    "date": "1998",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Bernardino Vieira de Oliveira, Barqueiros – Pórtico do Douro Vinhateiro, Douro – Estudos & Documentos III, 6",
+    "scope": "La Junta recommande de réintégrer la quinta de Piar à la délimitation de feitoria après son exclusion de 1758.",
+    "limitations": "Une consultation au roi ne fournit ni décision royale définitive ni preuve d’un embarquement effectif.",
+    "claims_supported": [
+      "PT-C423"
+    ]
+  },
+  {
+    "id": "PT-S362",
+    "title": "Bernardino Vieira de Oliveira, Barqueiros – Pórtico do Douro Vinhateiro, Douro – Estudos & Documentos III, 6",
+    "url": "https://ler.letras.up.pt/uploads/ficheiros/9440.pdf",
+    "date": "1998",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Bernardino Vieira de Oliveira, Barqueiros – Pórtico do Douro Vinhateiro, Douro – Estudos & Documentos III, 6",
+    "scope": "La mémoire locale de Barqueiros décrit l’accueil festif du train Andorinha à la station du Bernardo en juillet 1879.",
+    "limitations": "Oliveira interprète les pertes d’emploi ultérieures. Le témoignage ne mesure ni les effectifs ni la vitesse du recul des rabelos.",
+    "claims_supported": [
+      "PT-C424"
+    ]
+  },
+  {
+    "id": "PT-S363",
+    "title": "Flávio Miranda et Hilario Casado Alonso, Comércio entre o porto de Bristol e Portugal no final da Idade Média, 1461-1504, Anais de História de Além-Mar XIX",
+    "url": "https://revistas.rcaap.pt/aham/article/download/35196/25191/162348",
+    "date": "2018",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Flávio Miranda et Hilario Casado Alonso, Comércio entre o porto de Bristol e Portugal no final da Idade Média, 1461-1504, Anais de História de Além-Mar XIX",
+    "scope": "Les comptes étudiés montrent la reprise du commerce Bristol–Bordeaux dès les années 1460 parallèlement aux échanges avec le Portugal.",
+    "limitations": "Série douanière discontinue, exprimée en valeur. Bordeaux est ici une place de commerce, pas un pays ni une mesure du vin seul.",
+    "claims_supported": [
+      "PT-C425"
+    ]
+  },
+  {
+    "id": "PT-S364",
+    "title": "Giulia Meloni et Johan Swinnen, Trade and Terroir. The Political Economy of the World’s First Geographical Indications",
+    "url": "https://respect.eui.eu/wp-content/uploads/sites/6/2020/02/TradeandTerroir__August-2018.pdf",
+    "date": "2018",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Giulia Meloni et Johan Swinnen, Trade and Terroir. The Political Economy of the World’s First Geographical Indications",
+    "scope": "La part portugaise des vins importés en Grande-Bretagne passe de 1 % en 1677 à 37 % en 1713 dans le tableau des auteurs.",
+    "limitations": "Les parts sont arrondies. Les dates encadrent à la fois les guerres et les variations de tarifs. Elles ne mesurent pas le seul effet de Methuen.",
+    "claims_supported": [
+      "PT-C426"
+    ]
+  },
+  {
+    "id": "PT-S365",
+    "title": "Giulia Meloni et Johan Swinnen, Trade and Terroir. The Political Economy of the World’s First Geographical Indications",
+    "url": "https://respect.eui.eu/wp-content/uploads/sites/6/2020/02/TradeandTerroir__August-2018.pdf",
+    "date": "2018",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Giulia Meloni et Johan Swinnen, Trade and Terroir. The Political Economy of the World’s First Geographical Indications",
+    "scope": "Les auteurs situent à Viana do Castelo une part prédominante des premiers achats britanniques avant l’essor du corridor du Douro.",
+    "limitations": "Une synthèse ne permet pas de dater à l’année près une substitution entre deux ports.",
+    "claims_supported": [
+      "PT-C427"
+    ]
+  },
+  {
+    "id": "PT-S366",
+    "title": "David Ricardo, On the Principles of Political Economy and Taxation, chap. VII, On Foreign Trade",
+    "url": "https://www.marxists.org/reference/subject/economics/ricardo/tax/ch07.htm",
+    "date": "1817",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "David Ricardo, On the Principles of Political Economy and Taxation, chap. VII, On Foreign Trade",
+    "scope": "Ricardo raisonne avec quatre besoins annuels hypothétiques en travail pour deux produits échangés entre Angleterre et Portugal.",
+    "limitations": "L’année désigne la première publication de l’ouvrage. Le passage est lu en transcription et ne fournit aucune série portuaire.",
+    "claims_supported": [
+      "PT-C428"
+    ]
+  },
+  {
+    "id": "PT-S367",
+    "title": "Domingos Oliveira Silva, The Apogee and Decline of British Hegemony in Portugal. 1807–1820, université de Southampton",
+    "url": "https://eprints.soton.ac.uk/461423/1/356160.pdf#page=61",
+    "date": "1985",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Domingos Oliveira Silva, The Apogee and Decline of British Hegemony in Portugal. 1807–1820, université de Southampton",
+    "scope": "En 1808, les maisons britanniques encore actives à Porto expédient 1 817 pipes de vin sur les 37 306 recensées.",
+    "limitations": "Les données portent sur la maison qui expédie depuis Porto et non sur la nationalité du client final. Même étude que PT-F109 et PT-F110.",
+    "claims_supported": [
+      "PT-C429"
+    ]
+  },
+  {
+    "id": "PT-S368",
+    "title": "British Historical Society of Portugal, The Crossing of the Douro, Oporto",
+    "url": "https://www.bhsportugal.org/battlefield-tours/battlefields-e-itineraries/oporto",
+    "date": "s.d.",
+    "tier": "T2",
+    "anchor_role": "specialist institutional anchor",
+    "provenance": "direct",
+    "author_or_institution": "British Historical Society of Portugal, The Crossing of the Douro, Oporto",
+    "scope": "La British Historical Society of Portugal évoque des barques à vin pour le franchissement du Douro vers le séminaire en mai 1809.",
+    "limitations": "Récit de médiation d’une société historique. Ne pas en déduire le type exact de chaque embarcation ni isoler une cause unique de la victoire.",
+    "claims_supported": [
+      "PT-C430"
+    ]
+  },
+  {
+    "id": "PT-S369",
+    "title": "Jorge Fonseca de Almeida, As armadas rivais na guerra da sucessão portuguesa (1828-1834), 2ª parte, Revista da Armada 553",
+    "url": "https://www.marinha.pt/conteudos_externos/Revista_Armada/PDF/2020/RA553.pdf#page=24",
+    "date": "2020",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Jorge Fonseca de Almeida, As armadas rivais na guerra da sucessão portuguesa (1828-1834), 2ª parte, Revista da Armada 553",
+    "scope": "La fermeture incomplète de l’embouchure permet à Porto assiégée de recevoir des renforts le 1er juin 1833.",
+    "limitations": "L’auteur défend la portée stratégique de la mobilité navale. Son récit ne permet pas de reconstituer les rations des habitants.",
+    "claims_supported": [
+      "PT-C431"
+    ]
+  },
+  {
+    "id": "PT-S370",
+    "title": "Administração dos Portos do Douro, Leixões e Viana do Castelo, A História",
+    "url": "https://leixoes.apdl.pt/o-porto/a-historia/",
+    "date": "s.d.",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Administração dos Portos do Douro, Leixões e Viana do Castelo, A História",
+    "scope": "Rennie rapporte qu’une attente à la barre pouvait durer autant qu’un aller-retour au Brésil.",
+    "limitations": "Témoignage lu dans la citation portugaise de l’APDL. Il décrit une extrémité et ne donne ni navires identifiables ni moyenne.",
+    "claims_supported": [
+      "PT-C432"
+    ]
+  },
+  {
+    "id": "PT-S371",
+    "title": "Administração dos Portos do Douro, Leixões e Viana do Castelo, A História",
+    "url": "https://leixoes.apdl.pt/o-porto/a-historia/",
+    "date": "s.d.",
+    "tier": "T2",
+    "anchor_role": "specialist institutional anchor",
+    "provenance": "direct",
+    "author_or_institution": "Administração dos Portos do Douro, Leixões e Viana do Castelo, A História",
+    "scope": "L’APDL reproduit un projet de canal entre Leixões et le Douro pour conserver l’accès aux quais en contournant la barre.",
+    "limitations": "Le canal est resté à l’état de projet. Le jugement très partisan de l’administration sur les négociants ne permet pas de leur prêter un motif unanime.",
+    "claims_supported": [
+      "PT-C433"
+    ]
+  },
+  {
+    "id": "PT-S372",
+    "title": "Portugal, Decreto-Lei n.º 86/86, de 7 de maio, Diário da República, série I, 104",
+    "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-1986-227450",
+    "date": "1986",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Portugal, Decreto-Lei n.º 86/86, de 7 de maio, Diário da República, série I, 104",
+    "scope": "En 1986 le décret exempte de la réserve minimale de 150 000 litres les propriétaires exportant du vin embouteillé issu exclusivement de leurs vignes.",
+    "limitations": "Texte abrogé, pertinent pour 1986. L’exemption porte sur le minimum de stock, sans supprimer les autres contrôles.",
+    "claims_supported": [
+      "PT-C434"
+    ]
+  },
+  {
+    "id": "PT-S373",
+    "title": "Infraestruturas de Portugal, Ponte Luiz I",
+    "url": "https://servicos.infraestruturasdeportugal.pt/a-descobrir/obras-de-arte/ponte-luiz-i",
+    "date": "s.d.",
+    "tier": "T2",
+    "anchor_role": "specialist institutional anchor",
+    "provenance": "direct",
+    "author_or_institution": "Infraestruturas de Portugal, Ponte Luiz I",
+    "scope": "Le tablier inférieur du pont Luiz I est achevé en 1888, deux ans après l’inauguration du tablier supérieur.",
+    "limitations": "Les deux notices viennent du même gestionnaire. Achèvement et ouverture au trafic ne sont pas synonymes.",
+    "claims_supported": [
+      "PT-C435"
+    ]
+  },
+  {
+    "id": "PT-S374",
+    "title": "Fernando de Sousa, Francisco Vieira et Joana Dias, A cobrança de impostos régios pela Companhia Geral da Agricultura das Vinhas do Alto Douro (1772–1832), Faculdade de Letras da Universidade do Porto",
+    "url": "https://ler.letras.up.pt/uploads/ficheiros/5034.pdf",
+    "date": "2004",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Fernando de Sousa, Francisco Vieira et Joana Dias, A cobrança de impostos régios pela Companhia Geral da Agricultura das Vinhas do Alto Douro (1772–1832), Faculdade de Letras da Universidade do Porto",
+    "scope": "La contribution sur le vin vendu à Porto et dans le district réservé finance l’Académie royale de marine et de commerce.",
+    "limitations": "La destination budgétaire n’établit ni le coût total du bâtiment ni un pourcentage du financement des cours.",
+    "claims_supported": [
+      "PT-C436"
+    ]
+  },
+  {
+    "id": "PT-S375",
+    "title": "Fernando de Sousa, Francisco Vieira et Joana Dias, A cobrança de impostos régios pela Companhia Geral da Agricultura das Vinhas do Alto Douro (1772–1832), Faculdade de Letras da Universidade do Porto",
+    "url": "https://ler.letras.up.pt/uploads/ficheiros/5034.pdf",
+    "date": "2004",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Fernando de Sousa, Francisco Vieira et Joana Dias, A cobrança de impostos régios pela Companhia Geral da Agricultura das Vinhas do Alto Douro (1772–1832), Faculdade de Letras da Universidade do Porto",
+    "scope": "Le marquis d’Abrantes, l’évêque et le chapitre de Porto bénéficient de la canadagem perçue sur certains bateaux de vin.",
+    "limitations": "Le tarif de 1 300 réis par bateau concerne le vinho de ramo ou separado, sans restitution de la part de chaque bénéficiaire.",
+    "claims_supported": [
+      "PT-C437"
+    ]
+  },
+  {
+    "id": "PT-S376",
+    "title": "Fernando de Sousa, Francisco Vieira et Joana Dias, A cobrança de impostos régios pela Companhia Geral da Agricultura das Vinhas do Alto Douro (1772–1832), Faculdade de Letras da Universidade do Porto",
+    "url": "https://ler.letras.up.pt/uploads/ficheiros/5034.pdf",
+    "date": "2004",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Fernando de Sousa, Francisco Vieira et Joana Dias, A cobrança de impostos régios pela Companhia Geral da Agricultura das Vinhas do Alto Douro (1772–1832), Faculdade de Letras da Universidade do Porto",
+    "scope": "Deux contributions distinctes de 480 réis par pipe vendue sont affectées à la barre et aux travaux publics de Porto.",
+    "limitations": "Même montant et même type d’assiette ne donnent pas la charge totale d’une cargaison identifiable.",
+    "claims_supported": [
+      "PT-C438"
+    ]
+  },
+  {
+    "id": "PT-S377",
+    "title": "Fernando de Sousa, Francisco Vieira et Joana Dias, A cobrança de impostos régios pela Companhia Geral da Agricultura das Vinhas do Alto Douro (1772–1832), Faculdade de Letras da Universidade do Porto",
+    "url": "https://ler.letras.up.pt/uploads/ficheiros/5034.pdf",
+    "date": "2004",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Fernando de Sousa, Francisco Vieira et Joana Dias, A cobrança de impostos régios pela Companhia Geral da Agricultura das Vinhas do Alto Douro (1772–1832), Faculdade de Letras da Universidade do Porto",
+    "scope": "Avec l’occupation de Porto par les libéraux en 1832, la Compagnie perd une partie de sa capacité de perception.",
+    "limitations": "L’arrêt effectif de la collecte et l’extinction juridique de nombreux droits en 1834 sont distincts.",
+    "claims_supported": [
+      "PT-C439"
+    ]
+  },
+  {
+    "id": "PT-S378",
+    "title": "Domingos Oliveira Silva, The Apogee and Decline of British Hegemony in Portugal. 1807–1820, université de Southampton",
+    "url": "https://eprints.soton.ac.uk/461423/1/356160.pdf#page=85",
+    "date": "1985",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Domingos Oliveira Silva, The Apogee and Decline of British Hegemony in Portugal. 1807–1820, université de Southampton",
+    "scope": "Silva relève vers 1811 l’utilisation de noms de firmes portugaises par des Britanniques servant leurs acheteurs habituels en Angleterre.",
+    "limitations": "Ce sont des indices pour le marché anglais. Aucune réattribution systématique des envois au Brésil ou des comptes de 1808.",
+    "claims_supported": [
+      "PT-C440"
+    ]
+  },
+  {
+    "id": "PT-S379",
+    "title": "Francisco Ribeiro da Silva, Do Douro ao Porto. O protagonismo do vinho na Época Moderna, Douro, Estudos & Documentos, nº 2",
+    "url": "https://ojs.letras.up.pt/index.php/dou/article/download/12365/11247/43340#page=19",
+    "date": "1996",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Francisco Ribeiro da Silva, Do Douro ao Porto. O protagonismo do vinho na Época Moderna, Douro, Estudos & Documentos, nº 2",
+    "scope": "L’année même où circule l’accusation de nocivité, l’auteur relève 21 107 pipes envoyées en Angleterre.",
+    "limitations": "Le chiffre annuel nuance la tendance de moyen terme. Ni toxicité établie, ni estimation causale de la campagne de dénigrement.",
+    "claims_supported": [
+      "PT-C441"
+    ]
+  },
+  {
+    "id": "PT-S380",
+    "title": "Conceição Andrade Martins, Vinha, vinho e política vinícola em Portugal. Do Pombalismo à Regeneração, I, université d’Évora",
+    "url": "https://dspace.uevora.pt/rdpc/bitstream/10174/21554/1/Maria%20da%20Concei%C3%A7%C3%A3o%20Couto%20de%20Andrade%20Martins%20-%20Tese%20de%20Doutoramento%20-%20Volume%20I%20-%2095742.pdf#page=96",
+    "date": "1998",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Conceição Andrade Martins, Vinha, vinho e política vinícola em Portugal. Do Pombalismo à Regeneração, I, université d’Évora",
+    "scope": "En 1754, des commissionnaires anglais menacent de subordonner leurs achats aux commandes reçues de l’étranger.",
+    "limitations": "Menace documentée, pas de preuve de sa généralisation. La thèse rapporte deux positions antagonistes et ne permet pas de trancher la responsabilité individuelle des mélanges.",
+    "claims_supported": [
+      "PT-C442"
+    ]
+  },
+  {
+    "id": "PT-S381",
+    "title": "Visit Porto, Estação de São Bento",
+    "url": "https://visitporto.travel/pt-PT/poi/5cd04b4ef979e00001fe480a",
+    "date": "s.d.",
+    "tier": "T2",
+    "anchor_role": "specialist institutional anchor",
+    "provenance": "index_cache",
+    "author_or_institution": "Visit Porto, Estação de São Bento",
+    "scope": "La gare occupe l’emplacement du couvent de São Bento de Avé-Maria.",
+    "limitations": "La notice situe les bâtiments sans décrire les conditions du transfert de propriété.",
+    "claims_supported": [
+      "PT-C443"
+    ]
+  },
+  {
+    "id": "PT-S382",
+    "title": "Le Monde, reportage de Matosinhos, traduction UOL, A crise não matou a sardinha portuguesa",
+    "url": "https://noticias.uol.com.br/midiaglobal/lemonde/2014/04/11/a-crise-nao-matou-a-sardinha-portuguesa.htm",
+    "date": "11 avril 2014",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Le Monde, reportage de Matosinhos, traduction UOL, A crise não matou a sardinha portuguesa",
+    "scope": "En 2014 le reportage chez Pinhais à Matosinhos présente les tables de marbre et 80 employées qui travaillent le poisson à la main.",
+    "limitations": "Instantané journalistique, aucune permanence de l’effectif ni de l’organisation n’en découle.",
+    "claims_supported": [
+      "PT-C444"
+    ]
+  },
+  {
+    "id": "PT-S383",
+    "title": "Pinhais, Informação dos bilhetes",
+    "url": "https://visitar.conservaspinhais.com/",
+    "date": "s.d.",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Pinhais, Informação dos bilhetes",
+    "scope": "Pinhais avertit que les limites de capture de sardines peuvent affecter ce que voit le visiteur.",
+    "limitations": "Conditions de visite, aucun tonnage ni constat de visite le 31 décembre.",
+    "claims_supported": [
+      "PT-C445"
+    ]
+  },
+  {
+    "id": "PT-S384",
+    "title": "FAUP, EAAE Porto, Guided Tours",
+    "url": "https://eaae2018porto.arq.up.pt/eaae-website/wp-content/uploads/2018/03/EAAE_2018_FAUP_GuidedTours-2.pdf#page=4",
+    "date": "2018",
+    "tier": "T2",
+    "anchor_role": "specialist institutional anchor",
+    "provenance": "direct",
+    "author_or_institution": "FAUP, EAAE Porto, Guided Tours",
+    "scope": "Après le 25 avril 1974, le SAAL associe brigades techniques et habitants. Siza intervient à São Victor et à Bouça.",
+    "limitations": "Programme de visite universitaire rétrospectif, pas de mesure des réinstallations.",
+    "claims_supported": [
+      "PT-C446"
+    ]
+  },
+  {
+    "id": "PT-S385",
+    "title": "Jorge Fernandes Alves, O «brasileiro» oitocentista e o seu papel social, Revista de História XII",
+    "url": "https://ler.letras.up.pt/uploads/ficheiros/6391.pdf#page=18",
+    "date": "1993",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Jorge Fernandes Alves, O «brasileiro» oitocentista e o seu papel social, Revista de História XII",
+    "scope": "Carlos, négociant passé par le Pará, est le frère du cardinal Américo. Leur père dirigea l’Association commerciale de Porto.",
+    "limitations": "La parenté ne documente ni don au Cercle ni appartenance à un tiers-ordre.",
+    "claims_supported": [
+      "PT-C447"
+    ]
+  },
+  {
+    "id": "PT-S386",
+    "title": "Eduardo Cordeiro Gonçalves, Mutualismo ou tentativa de sindicalismo católico?",
+    "url": "https://ojs.letras.up.pt/index.php/historia/article/download/3744/3499/10866#page=5",
+    "date": "2007",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Eduardo Cordeiro Gonçalves, Mutualismo ou tentativa de sindicalismo católico?",
+    "scope": "Le cardinal Américo patronne le Cercle catholique des ouvriers de Porto, actif au 192 de la Rua dos Mártires da Liberdade à compter du 28 juillet 1898.",
+    "limitations": "Le patronage de l’évêque diffère des tâches de direction.",
+    "claims_supported": [
+      "PT-C448"
+    ]
+  },
+  {
+    "id": "PT-S387",
+    "title": "Eduardo Cordeiro Gonçalves, Mutualismo ou tentativa de sindicalismo católico?",
+    "url": "https://ojs.letras.up.pt/index.php/historia/article/download/3744/3499/10866#page=9",
+    "date": "2007",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Eduardo Cordeiro Gonçalves, Mutualismo ou tentativa de sindicalismo católico?",
+    "scope": "Les ouvriers catholiques défendent le repos dominical par voie parlementaire. En 1905 Viana devient premier secrétaire de la direction du Cercle.",
+    "limitations": "Une nomination au bureau ne mesure pas l’autonomie réelle des membres.",
+    "claims_supported": [
+      "PT-C449"
+    ]
+  },
+  {
+    "id": "PT-S388",
+    "title": "Eduardo Peixoto Zenhas, O movimento operário portuense no final da Monarquia Constitucional (1909-1910), Universidade do Porto",
+    "url": "https://sigarra.up.pt/flup/pt/pub_geral.show_file?pi_doc_id=37242#page=56",
+    "date": "2015",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Eduardo Peixoto Zenhas, O movimento operário portuense no final da Monarquia Constitucional (1909-1910), Universidade do Porto",
+    "scope": "L’association professionnelle des orfèvres réserve 30 % de ses recettes à une caisse d’assistance.",
+    "limitations": "Le règlement ne prouve aucun versement aux grévistes de Correia.",
+    "claims_supported": [
+      "PT-C450"
+    ]
+  },
+  {
+    "id": "PT-S389",
+    "title": "Tribunal dos Conflitos, arrêt 026/13",
+    "url": "https://diariodarepublica.pt/dr/detalhe/acordao/026-2013-76993675",
+    "date": "26 septembre 2013",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Tribunal dos Conflitos, arrêt 026/13",
+    "scope": "L’attribution d’un logement du plan de 1956 passe par une autorisation municipale à titre précaire.",
+    "limitations": "L’arrêt statue sur la compétence du juge. Le droit applicable à d’autres programmes et l’issue du litige restent hors champ.",
+    "claims_supported": [
+      "PT-C451"
+    ]
+  },
+  {
+    "id": "PT-S390",
+    "title": "Sara Lia dos Santos Vieira Brysch, Existenzminimum. A questão da Habitação Mínima entre o Moderno e o Contemporâneo, FAUP",
+    "url": "https://sigarra.up.pt/faup/pt/pub_geral.show_file?pi_doc_id=407398#page=87",
+    "date": "2010–2011",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Sara Lia dos Santos Vieira Brysch, Existenzminimum. A questão da Habitação Mínima entre o Moderno e o Contemporâneo, FAUP",
+    "scope": "Les associations d’habitants doivent choisir la nouvelle implantation quand le relogement sur place est impraticable.",
+    "limitations": "Principe du SAAL, distinct des attributions et retours effectivement réalisés.",
+    "claims_supported": [
+      "PT-C452"
+    ]
+  },
+  {
+    "id": "PT-S391",
+    "title": "Município do Porto, Regulamento n.º 1462/2024",
+    "url": "https://diariodarepublica.pt/dr/detalhe/regulamento/1462-2024-900687683",
+    "date": "19 décembre 2024",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Município do Porto, Regulamento n.º 1462/2024",
+    "scope": "Le seuil de restriction des nouveaux enregistrements se mesure à partir de 15 établissements pour 100 logements permanents ou de longue durée identifiés par compteur.",
+    "limitations": "Les exceptions du texte interdisent de conclure à l’interdiction universelle des locations.",
+    "claims_supported": [
+      "PT-C453"
+    ]
+  },
+  {
+    "id": "PT-S392",
+    "title": "Município do Porto, Regulamento n.º 1462/2024",
+    "url": "https://diariodarepublica.pt/dr/detalhe/regulamento/1462-2024-900687683",
+    "date": "19 décembre 2024",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "direct",
+    "author_or_institution": "Município do Porto, Regulamento n.º 1462/2024",
+    "scope": "Le rapport va de 21,8 à 60,5 établissements pour 100 logements dans les quatre anciennes paroisses, contre 7 à Porto.",
+    "limitations": "Photographie de 2022, distincte de l’évolution démographique 1981–2001 et du nombre de lits réellement occupés.",
+    "claims_supported": [
+      "PT-C454"
+    ]
+  },
+  {
+    "id": "PT-S393",
+    "title": "Município do Porto, Taxa Municipal Turística do Porto",
+    "url": "https://atividadeseconomicas.cm-porto.pt/alojamento-local/taxa-municipal-turistica-do-porto",
+    "date": "s.d.",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Município do Porto, Taxa Municipal Turística do Porto",
+    "scope": "Le tarif municipal passe à trois euros par nuitée imposable à partir de décembre 2024.",
+    "limitations": "Les exemptions et la date d’effet excluent une multiplication par toutes les nuitées de 2024.",
+    "claims_supported": [
+      "PT-C455"
+    ]
+  }
+]

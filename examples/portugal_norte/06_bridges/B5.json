@@ -1,0 +1,20 @@
+{
+  "id": "PT-B5",
+  "from_claim": "PT-C297",
+  "to_claim": "PT-C377",
+  "source_ids": [
+    "PT-S246",
+    "PT-S315"
+  ],
+  "result": "U",
+  "comparative": true,
+  "home_claim": "PT-C297",
+  "comparator_claim": "PT-C377",
+  "bounded_by": "Une nomination ne déplace pas la frontière.",
+  "transmission_channel": "L’évêché situe dans Porto une carrière commencée à Compostelle.",
+  "time_lag": "1120–1120 → 1112–1115",
+  "scale": "Z4 → Z3",
+  "confounders": "Une nomination ne déplace pas la frontière.",
+  "transportability": "Comparaison bornée au mécanisme décrit",
+  "integration_action": "Examiner avec la limite indiquée, sans promotion causale"
+}

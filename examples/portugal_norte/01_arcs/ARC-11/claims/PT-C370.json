@@ -1,0 +1,16 @@
+{
+  "id": "PT-C370",
+  "arc": "ARC-11",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z4",
+  "statement": "Le panneau décrit le passage du transport pour autrui à la vente de ses propres marchandises.",
+  "claim": "Le panneau décrit le passage du transport pour autrui à la vente de ses propres marchandises.",
+  "bounded_by": "Ni fréquence du changement, ni origine de chaque poisson, ni identité religieuse déduites du métier.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S308"
+  ]
+}

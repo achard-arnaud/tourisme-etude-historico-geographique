@@ -1,0 +1,16 @@
+{
+  "id": "PT-C412",
+  "arc": "ARC-11",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Des luthériens anversois se réfugient à Amsterdam après 1585.",
+  "claim": "Des luthériens anversois se réfugient à Amsterdam après 1585.",
+  "bounded_by": "La notice indique aussi une répression plus légère à Amsterdam. Aucun itinéraire individuel depuis Lille.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S350"
+  ]
+}

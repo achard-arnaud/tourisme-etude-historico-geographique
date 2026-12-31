@@ -1,0 +1,16 @@
+{
+  "id": "PT-C421",
+  "arc": "ARC-12",
+  "hil": "HIL-02",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z3",
+  "statement": "Le lexique de Barqueiros appelle garito l’entaille que la roche fait au câble de halage du rabelo.",
+  "claim": "Le lexique de Barqueiros appelle garito l’entaille que la roche fait au câble de halage du rabelo.",
+  "bounded_by": "Le lexique recueilli à la fin du XXe siècle ne date ni l’apparition du mot ni celle du bateau.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S359"
+  ]
+}

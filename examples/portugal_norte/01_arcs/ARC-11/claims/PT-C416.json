@@ -1,0 +1,16 @@
+{
+  "id": "PT-C416",
+  "arc": "ARC-11",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "L’inventaire d’un reçu mentionne une cargaison de cuivre confiée en Flandres par Francisco Pessoa à João Bonita, pour Lisbonne.",
+  "claim": "L’inventaire d’un reçu mentionne une cargaison de cuivre confiée en Flandres par Francisco Pessoa à João Bonita, pour Lisbonne.",
+  "bounded_by": "Notice archivistique. Pas de preuve de livraison à Lisbonne, de fournisseur nominatif en amont ni d’usage militaire.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S354"
+  ]
+}

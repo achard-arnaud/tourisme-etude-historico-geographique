@@ -1,4 +1,180 @@
 {
+  "recovery": {
+    "edition": "porto_traversees",
+    "routes": [
+      {
+        "id": "PT-Q01",
+        "act": "A",
+        "insert": "De la coquille au lit",
+        "mechanism": "Passage → charge foncière → bénéficiaire",
+        "echo": "B",
+        "inputs": [
+          "PT-R13-compostelle.md",
+          "terrain-carmo-compostelle.md"
+        ],
+        "arc": "ARC-09",
+        "hil": "HIL-05"
+      },
+      {
+        "id": "PT-Q02",
+        "act": "A",
+        "insert": "Une nomination et une frontière",
+        "mechanism": "Hugo, charte, juridiction et concurrence entre sièges",
+        "echo": "B",
+        "inputs": [
+          "PT-R14-atlantique.md"
+        ],
+        "arc": "ARC-09",
+        "hil": "HIL-01"
+      },
+      {
+        "id": "PT-Q03",
+        "act": "B",
+        "insert": "La taille et le verre",
+        "mechanism": "Comptes, tour de garde et accès au collectif",
+        "echo": "E",
+        "inputs": [
+          "PT-R10-portail-braganca.md",
+          "PT-R11-justice-pluralisme.md",
+          "PT-R11-pluralisme-juridique.md",
+          "PT-R12-masques.md"
+        ],
+        "arc": "ARC-10",
+        "hil": "HIL-04"
+      },
+      {
+        "id": "PT-Q04",
+        "act": "B",
+        "insert": "Entrer dans l’entraide",
+        "mechanism": "Admission, trésorerie et rationnement du secours",
+        "echo": "E",
+        "inputs": [
+          "source-casa-escondida.md",
+          "terrain-2026-12-30-carmo.md",
+          "terrain-carmo-sources-institutionnelles.md"
+        ],
+        "arc": "ARC-10",
+        "hil": "HIL-05"
+      },
+      {
+        "id": "PT-Q05",
+        "act": "B",
+        "insert": "Du cloître au palais",
+        "mechanism": "Sinistre, acte de concession et capacité de lever des fonds",
+        "echo": "C",
+        "inputs": [
+          "terrain-2026-12-30-bolsa-patrimoine.md"
+        ],
+        "arc": "ARC-10",
+        "hil": "HIL-01"
+      },
+      {
+        "id": "PT-Q06",
+        "act": "C",
+        "insert": "Les portes de l’Olival",
+        "mechanism": "Statuts juridiques, conversion forcée et migration",
+        "echo": "B",
+        "inputs": [
+          "croisements_r05.md"
+        ],
+        "arc": "ARC-11",
+        "hil": "HIL-06"
+      },
+      {
+        "id": "PT-Q07",
+        "act": "C",
+        "insert": "Le contrat et la cargaison",
+        "mechanism": "Demande asiatique, consortium, crédit et revente",
+        "echo": "D",
+        "inputs": [
+          "collecte.md",
+          "lisbonne.md"
+        ],
+        "arc": "ARC-11",
+        "hil": "HIL-07"
+      },
+      {
+        "id": "PT-Q08",
+        "act": "C",
+        "insert": "Le sucre et le risque",
+        "mechanism": "Armement, esclavage et débouchés du sucre",
+        "echo": "D",
+        "inputs": [
+          "PT-R15-arte.md"
+        ],
+        "arc": "ARC-11",
+        "hil": "HIL-03"
+      },
+      {
+        "id": "PT-Q09",
+        "act": "D",
+        "insert": "Le fleuve à rebours",
+        "mechanism": "Retour des fûts et barre du fleuve",
+        "echo": "E",
+        "inputs": [
+          "ivdp-menu-pt.csv",
+          "ivdp-route-adherents.csv"
+        ],
+        "arc": "ARC-12",
+        "hil": "HIL-02"
+      },
+      {
+        "id": "PT-Q10",
+        "act": "D",
+        "insert": "Une préférence n’est pas une origine",
+        "mechanism": "Bristol, fiscalité, réputation et délimitation",
+        "echo": "C",
+        "inputs": [
+          "terrain-ivdp-millesimes.md",
+          "terrain-ivdp-route.md"
+        ],
+        "arc": "ARC-12",
+        "hil": "HIL-08"
+      },
+      {
+        "id": "PT-Q11",
+        "act": "D",
+        "insert": "Tenir une rive",
+        "mechanism": "Traversée, siège et ravitaillement par la mer",
+        "echo": "B",
+        "inputs": [],
+        "arc": "ARC-12",
+        "hil": "HIL-06"
+      },
+      {
+        "id": "PT-Q12",
+        "act": "E",
+        "insert": "De la boîte à la grève",
+        "mechanism": "Comptes, requêtes, atelier et capacité de coalition",
+        "echo": "B",
+        "inputs": [
+          "terrain-porto-petitions.md"
+        ],
+        "arc": "ARC-13",
+        "hil": "HIL-04"
+      },
+      {
+        "id": "PT-Q13",
+        "act": "E",
+        "insert": "Changer de poisson",
+        "mechanism": "Pêche, séchage, conserverie et famille",
+        "echo": "C",
+        "inputs": [],
+        "arc": "ARC-13",
+        "hil": "HIL-03"
+      },
+      {
+        "id": "PT-Q14",
+        "act": "E",
+        "insert": "Vivre à l’adresse",
+        "mechanism": "Îles ouvrières, relogement, SAAL et séjours de courte durée",
+        "echo": "A",
+        "inputs": [],
+        "arc": "ARC-13",
+        "hil": "HIL-02"
+      }
+    ]
+  },
   "schema_version": "1.0",
   "class": "story_scaffold",
   "project": "portugal_norte",
@@ -9,14 +185,14 @@
     "final_pass": "hydrate unresolved coverage items, not the full corpus"
   },
   "coverage": {
-    "claims": 366,
-    "bridges": 4,
-    "graph_edges": 791,
+    "claims": 455,
+    "bridges": 26,
+    "graph_edges": 902,
     "side_stories": 13,
     "arc_recaps": 4,
     "maps": 0,
-    "illustrations": 0,
-    "open_questions": 0
+    "illustrations": 18,
+    "open_questions": 14
   },
   "diagnostics": {
     "graph_components": [
@@ -324,15 +500,104 @@
         "PT-C364",
         "PT-C365",
         "PT-C366",
+        "PT-C367",
+        "PT-C368",
+        "PT-C369",
         "PT-C37",
+        "PT-C370",
+        "PT-C371",
+        "PT-C372",
+        "PT-C373",
+        "PT-C374",
+        "PT-C375",
+        "PT-C376",
+        "PT-C377",
+        "PT-C378",
+        "PT-C379",
         "PT-C38",
+        "PT-C380",
+        "PT-C381",
+        "PT-C382",
+        "PT-C383",
+        "PT-C384",
+        "PT-C385",
+        "PT-C386",
+        "PT-C387",
+        "PT-C388",
+        "PT-C389",
         "PT-C39",
+        "PT-C390",
+        "PT-C391",
+        "PT-C392",
+        "PT-C393",
+        "PT-C394",
+        "PT-C395",
+        "PT-C396",
+        "PT-C397",
+        "PT-C398",
+        "PT-C399",
         "PT-C40",
+        "PT-C400",
+        "PT-C401",
+        "PT-C402",
+        "PT-C403",
+        "PT-C404",
+        "PT-C405",
+        "PT-C406",
+        "PT-C407",
+        "PT-C408",
+        "PT-C409",
         "PT-C41",
+        "PT-C410",
+        "PT-C411",
+        "PT-C412",
+        "PT-C413",
+        "PT-C414",
+        "PT-C415",
+        "PT-C416",
+        "PT-C417",
+        "PT-C418",
+        "PT-C419",
         "PT-C42",
+        "PT-C420",
+        "PT-C421",
+        "PT-C422",
+        "PT-C423",
+        "PT-C424",
+        "PT-C425",
+        "PT-C426",
+        "PT-C427",
+        "PT-C428",
+        "PT-C429",
         "PT-C43",
+        "PT-C430",
+        "PT-C431",
+        "PT-C432",
+        "PT-C433",
+        "PT-C434",
+        "PT-C435",
+        "PT-C436",
+        "PT-C437",
+        "PT-C438",
+        "PT-C439",
         "PT-C44",
+        "PT-C440",
+        "PT-C441",
+        "PT-C442",
+        "PT-C443",
+        "PT-C444",
+        "PT-C445",
+        "PT-C446",
+        "PT-C447",
+        "PT-C448",
+        "PT-C449",
         "PT-C45",
+        "PT-C450",
+        "PT-C451",
+        "PT-C452",
+        "PT-C453",
+        "PT-C454",
+        "PT-C455",
         "PT-C46",
         "PT-C47",
         "PT-C48",
@@ -577,7 +842,12 @@
         "PT-T044",
         "PT-T045",
         "PT-T046",
-        "PT-T047"
+        "PT-T047",
+        "PT24-A",
+        "PT24-B",
+        "PT24-C",
+        "PT24-D",
+        "PT24-E"
       ]
     ],
     "graph_orphan_claim_ids": [],
@@ -655,7 +925,9 @@
       "causal_roles": {
         "context": 13
       },
-      "bridge_ids": [],
+      "bridge_ids": [
+        "PT-B5"
+      ],
       "side_story_ids": [],
       "candidate_side_story_ids": [
         "PT-SS07"
@@ -725,7 +997,9 @@
       "causal_roles": {
         "context": 28
       },
-      "bridge_ids": [],
+      "bridge_ids": [
+        "PT-B20"
+      ],
       "side_story_ids": [],
       "candidate_side_story_ids": [
         "PT-SS08",
@@ -736,7 +1010,9 @@
       ],
       "arc_recap_ids": [],
       "illustration_ids": [],
-      "illustration_review_queue_ids": [],
+      "illustration_review_queue_ids": [
+        "PT-IM03"
+      ],
       "open_question_ids": []
     },
     {
@@ -800,7 +1076,9 @@
       "causal_roles": {
         "context": 37
       },
-      "bridge_ids": [],
+      "bridge_ids": [
+        "PT-B24"
+      ],
       "side_story_ids": [],
       "candidate_side_story_ids": [
         "PT-SS11"
@@ -809,6 +1087,326 @@
       "illustration_ids": [],
       "illustration_review_queue_ids": [],
       "open_question_ids": []
+    },
+    {
+      "arc": "ARC-09",
+      "title": "Le prix du passage",
+      "subsections": [
+        {
+          "level": 2,
+          "title": "Qui paie pour que le pèlerin passe gratuitement ?"
+        },
+        {
+          "level": 2,
+          "title": "Fallait-il annexer la Galice pour profiter de Compostelle ?"
+        }
+      ],
+      "evidence_status": "researched",
+      "spine_claim_ids": [
+        "PT-C376",
+        "PT-C377",
+        "PT-C378",
+        "PT-C379",
+        "PT-C380",
+        "PT-C381",
+        "PT-C382",
+        "PT-C383",
+        "PT-C385",
+        "PT-C386",
+        "PT-C387",
+        "PT-C388",
+        "PT-C389",
+        "PT-C390",
+        "PT-C391",
+        "PT-C374",
+        "PT-C375",
+        "PT-C384"
+      ],
+      "claim_count": 18,
+      "causal_roles": {
+        "context": 3,
+        "mechanism": 15
+      },
+      "bridge_ids": [
+        "PT-B26",
+        "PT-B5",
+        "PT-B6",
+        "PT-B7"
+      ],
+      "side_story_ids": [],
+      "candidate_side_story_ids": [],
+      "arc_recap_ids": [],
+      "illustration_ids": [],
+      "illustration_review_queue_ids": [],
+      "open_question_ids": [
+        "PT-Q01",
+        "PT-Q02"
+      ]
+    },
+    {
+      "arc": "ARC-10",
+      "title": "Qui a droit à une place ?",
+      "subsections": [
+        {
+          "level": 2,
+          "title": "Que perd celui qui refuse l’amende au village ?"
+        },
+        {
+          "level": 2,
+          "title": "Qui cotise, décide et reçoit une aide ?"
+        },
+        {
+          "level": 2,
+          "title": "Comment la place du marchand devient-elle institutionnelle ?"
+        }
+      ],
+      "evidence_status": "researched",
+      "spine_claim_ids": [
+        "PT-C367",
+        "PT-C368",
+        "PT-C392",
+        "PT-C393",
+        "PT-C394",
+        "PT-C395",
+        "PT-C396",
+        "PT-C397",
+        "PT-C398",
+        "PT-C399",
+        "PT-C400",
+        "PT-C402",
+        "PT-C403",
+        "PT-C404",
+        "PT-C405",
+        "PT-C406",
+        "PT-C407",
+        "PT-C408",
+        "PT-C371",
+        "PT-C401"
+      ],
+      "claim_count": 20,
+      "causal_roles": {
+        "context": 2,
+        "mechanism": 18
+      },
+      "bridge_ids": [
+        "PT-B10",
+        "PT-B11",
+        "PT-B12",
+        "PT-B13",
+        "PT-B21",
+        "PT-B24",
+        "PT-B7",
+        "PT-B8",
+        "PT-B9"
+      ],
+      "side_story_ids": [],
+      "candidate_side_story_ids": [],
+      "arc_recap_ids": [],
+      "illustration_ids": [],
+      "illustration_review_queue_ids": [
+        "PT-IM01",
+        "PT-IM02",
+        "PT-IM09",
+        "PT-IM10",
+        "PT-IM11"
+      ],
+      "open_question_ids": [
+        "PT-Q03",
+        "PT-Q04",
+        "PT-Q05"
+      ]
+    },
+    {
+      "arc": "ARC-11",
+      "title": "Les quatre dates et les absents",
+      "subsections": [
+        {
+          "level": 2,
+          "title": "Peut-on déduire une appartenance religieuse d’une route marchande ?"
+        },
+        {
+          "level": 2,
+          "title": "Qui garde la marge entre Goa et Anvers ?"
+        },
+        {
+          "level": 2,
+          "title": "Où se retrouve Porto dans la fabrique de l’empire ?"
+        }
+      ],
+      "evidence_status": "researched",
+      "spine_claim_ids": [
+        "PT-C370",
+        "PT-C372",
+        "PT-C409",
+        "PT-C410",
+        "PT-C411",
+        "PT-C412",
+        "PT-C413",
+        "PT-C414",
+        "PT-C415",
+        "PT-C416",
+        "PT-C417",
+        "PT-C418",
+        "PT-C419",
+        "PT-C369"
+      ],
+      "claim_count": 14,
+      "causal_roles": {
+        "context": 1,
+        "mechanism": 13
+      },
+      "bridge_ids": [
+        "PT-B13",
+        "PT-B14",
+        "PT-B15",
+        "PT-B16",
+        "PT-B17",
+        "PT-B18",
+        "PT-B19"
+      ],
+      "side_story_ids": [],
+      "candidate_side_story_ids": [],
+      "arc_recap_ids": [],
+      "illustration_ids": [],
+      "illustration_review_queue_ids": [
+        "PT-IM12",
+        "PT-IM13",
+        "PT-IM14",
+        "PT-IM18"
+      ],
+      "open_question_ids": [
+        "PT-Q06",
+        "PT-Q07",
+        "PT-Q08"
+      ]
+    },
+    {
+      "arc": "ARC-12",
+      "title": "Le Douro à contre-courant",
+      "subsections": [
+        {
+          "level": 2,
+          "title": "Pourquoi la descente ne suffit-elle pas à faire un port ?"
+        },
+        {
+          "level": 2,
+          "title": "Le Portugal remplit-il une place laissée libre par la Guyenne ?"
+        },
+        {
+          "level": 2,
+          "title": "Quand le Douro défend-il Porto et quand l’affame-t-il ?"
+        }
+      ],
+      "evidence_status": "researched",
+      "spine_claim_ids": [
+        "PT-C420",
+        "PT-C422",
+        "PT-C423",
+        "PT-C424",
+        "PT-C425",
+        "PT-C426",
+        "PT-C429",
+        "PT-C430",
+        "PT-C431",
+        "PT-C434",
+        "PT-C435",
+        "PT-C436",
+        "PT-C437",
+        "PT-C438",
+        "PT-C439",
+        "PT-C440",
+        "PT-C441",
+        "PT-C442",
+        "PT-C373",
+        "PT-C421",
+        "PT-C427",
+        "PT-C428",
+        "PT-C432",
+        "PT-C433"
+      ],
+      "claim_count": 24,
+      "causal_roles": {
+        "context": 6,
+        "mechanism": 18
+      },
+      "bridge_ids": [
+        "PT-B19",
+        "PT-B20",
+        "PT-B21",
+        "PT-B22"
+      ],
+      "side_story_ids": [],
+      "candidate_side_story_ids": [],
+      "arc_recap_ids": [],
+      "illustration_ids": [],
+      "illustration_review_queue_ids": [
+        "PT-IM04",
+        "PT-IM05",
+        "PT-IM06",
+        "PT-IM07",
+        "PT-IM08",
+        "PT-IM15",
+        "PT-IM16",
+        "PT-IM17"
+      ],
+      "open_question_ids": [
+        "PT-Q09",
+        "PT-Q10",
+        "PT-Q11"
+      ]
+    },
+    {
+      "arc": "ARC-13",
+      "title": "Ceux qui restent derrière la porte",
+      "subsections": [
+        {
+          "level": 2,
+          "title": "Le secours confère-t-il le pouvoir de refuser une heure de plus ?"
+        },
+        {
+          "level": 2,
+          "title": "Quel travail disparaît derrière le nom d’un port ?"
+        },
+        {
+          "level": 2,
+          "title": "Quand la hausse des passages devient-elle une perte de logements ?"
+        }
+      ],
+      "evidence_status": "researched",
+      "spine_claim_ids": [
+        "PT-C443",
+        "PT-C444",
+        "PT-C445",
+        "PT-C446",
+        "PT-C447",
+        "PT-C448",
+        "PT-C449",
+        "PT-C450",
+        "PT-C451",
+        "PT-C452",
+        "PT-C453",
+        "PT-C454",
+        "PT-C455"
+      ],
+      "claim_count": 13,
+      "causal_roles": {
+        "mechanism": 13
+      },
+      "bridge_ids": [
+        "PT-B23",
+        "PT-B25",
+        "PT-B26"
+      ],
+      "side_story_ids": [],
+      "candidate_side_story_ids": [],
+      "arc_recap_ids": [],
+      "illustration_ids": [],
+      "illustration_review_queue_ids": [],
+      "open_question_ids": [
+        "PT-Q12",
+        "PT-Q13",
+        "PT-Q14"
+      ]
     }
   ]
 }

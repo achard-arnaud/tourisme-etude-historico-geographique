@@ -1,0 +1,20 @@
+{
+  "id": "PT-B10",
+  "from_claim": "PT-C398",
+  "to_claim": "PT-C402",
+  "source_ids": [
+    "PT-S336",
+    "PT-S340"
+  ],
+  "result": "U",
+  "comparative": true,
+  "home_claim": "PT-C398",
+  "comparator_claim": "PT-C402",
+  "bounded_by": "D’autres conditions interviennent.",
+  "transmission_channel": "La qualité de membre devient un critère d’accès aux soins.",
+  "time_lag": "1606–1660 → 1714–1731",
+  "scale": "Z3 → Z3",
+  "confounders": "D’autres conditions interviennent.",
+  "transportability": "Comparaison bornée au mécanisme décrit",
+  "integration_action": "Examiner avec la limite indiquée, sans promotion causale"
+}

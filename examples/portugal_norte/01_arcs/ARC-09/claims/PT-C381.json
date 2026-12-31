@@ -1,0 +1,16 @@
+{
+  "id": "PT-C381",
+  "arc": "ARC-09",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Au printemps 1141, Afonso Henriques récompense les vivres et l’argent du monastère de Paderne lors de la campagne de Castro Laboreiro par une charte de privilèges.",
+  "claim": "Au printemps 1141, Afonso Henriques récompense les vivres et l’argent du monastère de Paderne lors de la campagne de Castro Laboreiro par une charte de privilèges.",
+  "bounded_by": "L’aide déjà rendue est distinguée de l’espérance de futurs services.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S319"
+  ]
+}

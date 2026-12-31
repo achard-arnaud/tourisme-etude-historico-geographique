@@ -1,0 +1,16 @@
+{
+  "id": "PT-C373",
+  "arc": "ARC-12",
+  "hil": "HIL-08",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le cartel de l’IVDP relie la région délimitée à la charte du 10 septembre 1756.",
+  "claim": "Le cartel de l’IVDP relie la région délimitée à la charte du 10 septembre 1756.",
+  "bounded_by": "Le panneau présente une généalogie de la régulation. Ni priorité mondiale, ni date d’achèvement des bornages.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S311"
+  ]
+}

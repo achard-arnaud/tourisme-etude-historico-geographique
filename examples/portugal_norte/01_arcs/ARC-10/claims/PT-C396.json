@@ -1,0 +1,16 @@
+{
+  "id": "PT-C396",
+  "arc": "ARC-10",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "La notice fait remonter à 1503 l’installation du conseil dans le bâtiment élevé au-dessus de la citerne.",
+  "claim": "La notice fait remonter à 1503 l’installation du conseil dans le bâtiment élevé au-dessus de la citerne.",
+  "bounded_by": "Cette datation concerne l’utilisation municipale. Les hypothèses sur la vocation initiale de l’édifice restent ouvertes.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S334"
+  ]
+}

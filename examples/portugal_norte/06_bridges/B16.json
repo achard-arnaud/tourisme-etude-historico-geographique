@@ -1,0 +1,20 @@
+{
+  "id": "PT-B16",
+  "from_claim": "PT-C414",
+  "to_claim": "PT-C415",
+  "source_ids": [
+    "PT-S352",
+    "PT-S353"
+  ],
+  "result": "U",
+  "comparative": true,
+  "home_claim": "PT-C414",
+  "comparator_claim": "PT-C415",
+  "bounded_by": "Deux passages du même auteur.",
+  "transmission_channel": "Le contrat sur les métaux sert aussi à négocier la présence d’un intermédiaire.",
+  "time_lag": "1504–1505 → 1519–1520",
+  "scale": "Z3 → Z1",
+  "confounders": "Deux passages du même auteur.",
+  "transportability": "Comparaison bornée au mécanisme décrit",
+  "integration_action": "Examiner avec la limite indiquée, sans promotion causale"
+}

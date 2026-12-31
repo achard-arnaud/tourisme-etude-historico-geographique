@@ -1,0 +1,16 @@
+{
+  "id": "PT-C415",
+  "arc": "ARC-11",
+  "hil": "HIL-07",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z1",
+  "statement": "L’envoyé du roi plaide pour conclure le contrat afin de retenir la compagnie dans ses royaumes.",
+  "claim": "L’envoyé du roi plaide pour conclure le contrat afin de retenir la compagnie dans ses royaumes.",
+  "bounded_by": "Extrait en transcription indirecte, même publication que C6. Ne donne pas les prix.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S353"
+  ]
+}

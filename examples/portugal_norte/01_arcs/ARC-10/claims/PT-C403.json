@@ -1,0 +1,16 @@
+{
+  "id": "PT-C403",
+  "arc": "ARC-10",
+  "hil": "HIL-05",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Le Carmo rapporte que son hôpital de 1801 accueillit des soldats des deux camps pendant les invasions françaises.",
+  "claim": "Le Carmo rapporte que son hôpital de 1801 accueillit des soldats des deux camps pendant les invasions françaises.",
+  "bounded_by": "Histoire rétrospective de l’ordre. Le récit ne dénombre pas les soldats accueillis et ne suffit pas à isoler les causes de la fermeture.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S341"
+  ]
+}

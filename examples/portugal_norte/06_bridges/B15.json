@@ -1,0 +1,20 @@
+{
+  "id": "PT-B15",
+  "from_claim": "PT-C411",
+  "to_claim": "PT-C412",
+  "source_ids": [
+    "PT-S349",
+    "PT-S350"
+  ],
+  "result": "U",
+  "comparative": true,
+  "home_claim": "PT-C411",
+  "comparator_claim": "PT-C412",
+  "bounded_by": "Villes, groupes et dates distincts.",
+  "transmission_channel": "Les départs luthériens interrogent la notion de refuge.",
+  "time_lag": "1530–1550 → 1585–1650",
+  "scale": "Z3 → Z3",
+  "confounders": "Villes, groupes et dates distincts.",
+  "transportability": "Comparaison bornée au mécanisme décrit",
+  "integration_action": "Examiner avec la limite indiquée, sans promotion causale"
+}

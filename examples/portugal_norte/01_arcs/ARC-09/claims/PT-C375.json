@@ -1,0 +1,16 @@
+{
+  "id": "PT-C375",
+  "arc": "ARC-09",
+  "hil": "HIL-08",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z3",
+  "statement": "Silva lit Calem comme la dernière station avant Bracara sur l’itinéraire d’Olisipo à Bracara.",
+  "claim": "Silva lit Calem comme la dernière station avant Bracara sur l’itinéraire d’Olisipo à Bracara.",
+  "bounded_by": "Datation de compilation envisagée. Le passage ne donne aucune coordonnée du débarcadère.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S313"
+  ]
+}

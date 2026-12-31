@@ -1,0 +1,16 @@
+{
+  "id": "PT-C383",
+  "arc": "ARC-09",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Le bac et le gîte de Moledo sont dotés de terres pour assurer la gratuité. En 1352, les gens de Lamego font échec au prélèvement demandé sur cette traversée du Douro.",
+  "claim": "Le bac et le gîte de Moledo sont dotés de terres pour assurer la gratuité. En 1352, les gens de Lamego font échec au prélèvement demandé sur cette traversée du Douro.",
+  "bounded_by": "Moledo est en amont de Porto. L’enquête de 1476 rapportée en note porte sur la fermeture du gîte, sans démontrer celle du bac.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S321"
+  ]
+}

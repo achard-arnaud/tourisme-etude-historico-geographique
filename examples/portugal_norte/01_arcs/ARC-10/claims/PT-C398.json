@@ -1,0 +1,16 @@
+{
+  "id": "PT-C398",
+  "arc": "ARC-10",
+  "hil": "HIL-05",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Les statuts de 1660 associent l’admission au tiers-ordre laïc de Porto à une enquête de pureté de sang.",
+  "claim": "Les statuts de 1660 associent l’admission au tiers-ordre laïc de Porto à une enquête de pureté de sang.",
+  "bounded_by": "La notice ne mesure pas le nombre de candidats refusés et ne donne pas les motifs individuels des postulants.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S336"
+  ]
+}

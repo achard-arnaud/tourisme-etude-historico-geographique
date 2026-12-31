@@ -1,0 +1,20 @@
+{
+  "id": "PT-B13",
+  "from_claim": "PT-C407",
+  "to_claim": "PT-C409",
+  "source_ids": [
+    "PT-S345",
+    "PT-S347"
+  ],
+  "result": "U",
+  "comparative": true,
+  "home_claim": "PT-C407",
+  "comparator_claim": "PT-C409",
+  "bounded_by": "La décoration ne documente pas toute la chaîne des revenus.",
+  "transmission_channel": "Le programme commémoratif du patio sélectionne les étapes de la fondation marchande.",
+  "time_lag": "1842–1842 → 1833–1842",
+  "scale": "Z3 → Z3",
+  "confounders": "La décoration ne documente pas toute la chaîne des revenus.",
+  "transportability": "Comparaison bornée au mécanisme décrit",
+  "integration_action": "Examiner avec la limite indiquée, sans promotion causale"
+}

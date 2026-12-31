@@ -1,0 +1,16 @@
+{
+  "id": "PT-C428",
+  "arc": "ARC-12",
+  "hil": "HIL-08",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z3",
+  "statement": "Ricardo raisonne avec quatre besoins annuels hypothétiques en travail pour deux produits échangés entre Angleterre et Portugal.",
+  "claim": "Ricardo raisonne avec quatre besoins annuels hypothétiques en travail pour deux produits échangés entre Angleterre et Portugal.",
+  "bounded_by": "L’année désigne la première publication de l’ouvrage. Le passage est lu en transcription et ne fournit aucune série portuaire.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S366"
+  ]
+}

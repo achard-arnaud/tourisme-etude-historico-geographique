@@ -1,0 +1,16 @@
+{
+  "id": "PT-C452",
+  "arc": "ARC-13",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Les associations d’habitants doivent choisir la nouvelle implantation quand le relogement sur place est impraticable.",
+  "claim": "Les associations d’habitants doivent choisir la nouvelle implantation quand le relogement sur place est impraticable.",
+  "bounded_by": "Principe du SAAL, distinct des attributions et retours effectivement réalisés.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S390"
+  ]
+}

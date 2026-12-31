@@ -1,0 +1,16 @@
+{
+  "id": "PT-C409",
+  "arc": "ARC-11",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Les quatre dates commémorent le Code commercial, le tribunal, l’association et le chantier.",
+  "claim": "Les quatre dates commémorent le Code commercial, le tribunal, l’association et le chantier.",
+  "bounded_by": "L’organisation qui célèbre sa propre histoire choisit les jalons. Les dates ne mesurent ni l’accès ni les bénéficiaires.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S347"
+  ]
+}

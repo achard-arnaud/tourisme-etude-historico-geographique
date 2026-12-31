@@ -1,0 +1,16 @@
+{
+  "id": "PT-C417",
+  "arc": "ARC-11",
+  "hil": "HIL-07",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z1",
+  "statement": "Des marchands de Porto possèdent des sucreries au Brésil. Des navires du Nord attendent le sucre dans le Douro.",
+  "claim": "Des marchands de Porto possèdent des sucreries au Brésil. Des navires du Nord attendent le sucre dans le Douro.",
+  "bounded_by": "Les exemples ne donnent pas la part de Porto dans le commerce colonial.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S355"
+  ]
+}

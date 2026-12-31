@@ -1,0 +1,16 @@
+{
+  "id": "PT-C424",
+  "arc": "ARC-12",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "La mémoire locale de Barqueiros décrit l’accueil festif du train Andorinha à la station du Bernardo en juillet 1879.",
+  "claim": "La mémoire locale de Barqueiros décrit l’accueil festif du train Andorinha à la station du Bernardo en juillet 1879.",
+  "bounded_by": "Oliveira interprète les pertes d’emploi ultérieures. Le témoignage ne mesure ni les effectifs ni la vitesse du recul des rabelos.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S362"
+  ]
+}

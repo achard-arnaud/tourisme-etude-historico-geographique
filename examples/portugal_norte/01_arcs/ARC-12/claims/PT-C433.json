@@ -1,0 +1,16 @@
+{
+  "id": "PT-C433",
+  "arc": "ARC-12",
+  "hil": "HIL-02",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z3",
+  "statement": "L’APDL reproduit un projet de canal entre Leixões et le Douro pour conserver l’accès aux quais en contournant la barre.",
+  "claim": "L’APDL reproduit un projet de canal entre Leixões et le Douro pour conserver l’accès aux quais en contournant la barre.",
+  "bounded_by": "Le canal est resté à l’état de projet. Le jugement très partisan de l’administration sur les négociants ne permet pas de leur prêter un motif unanime.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S371"
+  ]
+}

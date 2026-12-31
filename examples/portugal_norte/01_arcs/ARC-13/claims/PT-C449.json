@@ -1,0 +1,16 @@
+{
+  "id": "PT-C449",
+  "arc": "ARC-13",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Les ouvriers catholiques défendent le repos dominical par voie parlementaire. En 1905 Viana devient premier secrétaire de la direction du Cercle.",
+  "claim": "Les ouvriers catholiques défendent le repos dominical par voie parlementaire. En 1905 Viana devient premier secrétaire de la direction du Cercle.",
+  "bounded_by": "Une nomination au bureau ne mesure pas l’autonomie réelle des membres.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S387"
+  ]
+}

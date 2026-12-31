@@ -1,0 +1,16 @@
+{
+  "id": "PT-C442",
+  "arc": "ARC-12",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "En 1754, des commissionnaires anglais menacent de subordonner leurs achats aux commandes reçues de l’étranger.",
+  "claim": "En 1754, des commissionnaires anglais menacent de subordonner leurs achats aux commandes reçues de l’étranger.",
+  "bounded_by": "Menace documentée, pas de preuve de sa généralisation. La thèse rapporte deux positions antagonistes et ne permet pas de trancher la responsabilité individuelle des mélanges.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S380"
+  ]
+}

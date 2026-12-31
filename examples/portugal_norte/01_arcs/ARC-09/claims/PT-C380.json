@@ -1,0 +1,16 @@
+{
+  "id": "PT-C380",
+  "arc": "ARC-09",
+  "hil": "HIL-05",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Andrade identifie le siège épiscopal de Tui comme un enjeu de contrôle territorial au nord de Braga et Guimarães. La dernière occupation d’Afonso Henriques s’achève en 1169.",
+  "claim": "Andrade identifie le siège épiscopal de Tui comme un enjeu de contrôle territorial au nord de Braga et Guimarães. La dernière occupation d’Afonso Henriques s’achève en 1169.",
+  "bounded_by": "Il s’agit des campagnes de ce roi, sans préjuger des interventions ultérieures.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S318"
+  ]
+}

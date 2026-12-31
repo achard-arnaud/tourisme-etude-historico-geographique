@@ -1,0 +1,16 @@
+{
+  "id": "PT-C444",
+  "arc": "ARC-13",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "En 2014 le reportage chez Pinhais à Matosinhos présente les tables de marbre et 80 employées qui travaillent le poisson à la main.",
+  "claim": "En 2014 le reportage chez Pinhais à Matosinhos présente les tables de marbre et 80 employées qui travaillent le poisson à la main.",
+  "bounded_by": "Instantané journalistique, aucune permanence de l’effectif ni de l’organisation n’en découle.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S382"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "PT-B14",
+  "from_claim": "PT-C369",
+  "to_claim": "PT-C410",
+  "source_ids": [
+    "PT-S307",
+    "PT-S348"
+  ],
+  "result": "U",
+  "comparative": true,
+  "home_claim": "PT-C369",
+  "comparator_claim": "PT-C410",
+  "bounded_by": "Date du départ et motif non établis.",
+  "transmission_channel": "Destination anversoise recoupée par le décès.",
+  "time_lag": "1657–2026 → 1588–1659",
+  "scale": "Z4 → Z1",
+  "confounders": "Date du départ et motif non établis.",
+  "transportability": "Comparaison bornée au mécanisme décrit",
+  "integration_action": "Examiner avec la limite indiquée, sans promotion causale"
+}

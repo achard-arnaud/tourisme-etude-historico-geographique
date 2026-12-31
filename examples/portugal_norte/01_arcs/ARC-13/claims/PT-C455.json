@@ -1,0 +1,16 @@
+{
+  "id": "PT-C455",
+  "arc": "ARC-13",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Le tarif municipal passe à trois euros par nuitée imposable à partir de décembre 2024.",
+  "claim": "Le tarif municipal passe à trois euros par nuitée imposable à partir de décembre 2024.",
+  "bounded_by": "Les exemptions et la date d’effet excluent une multiplication par toutes les nuitées de 2024.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S393"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "PT-B24",
+  "from_claim": "PT-C368",
+  "to_claim": "PT-C345",
+  "source_ids": [
+    "PT-S306",
+    "PT-S288"
+  ],
+  "result": "U",
+  "comparative": true,
+  "home_claim": "PT-C368",
+  "comparator_claim": "PT-C345",
+  "bounded_by": "Comparaison sans filiation d’institutions.",
+  "transmission_channel": "L’existence d’un recours laisse ouverte la question du pouvoir de décision.",
+  "time_lag": "1766–2026 → 1903–1903",
+  "scale": "Z4 → Z4",
+  "confounders": "Comparaison sans filiation d’institutions.",
+  "transportability": "Comparaison bornée au mécanisme décrit",
+  "integration_action": "Examiner avec la limite indiquée, sans promotion causale"
+}

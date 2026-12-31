@@ -1,0 +1,16 @@
+{
+  "id": "PT-C441",
+  "arc": "ARC-12",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "L’année même où circule l’accusation de nocivité, l’auteur relève 21 107 pipes envoyées en Angleterre.",
+  "claim": "L’année même où circule l’accusation de nocivité, l’auteur relève 21 107 pipes envoyées en Angleterre.",
+  "bounded_by": "Le chiffre annuel nuance la tendance de moyen terme. Ni toxicité établie, ni estimation causale de la campagne de dénigrement.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S379"
+  ]
+}

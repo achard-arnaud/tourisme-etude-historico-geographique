@@ -1,0 +1,794 @@
+[
+  {
+    "schema_version": "1.0",
+    "class": "illustration",
+    "id": "PT-IM01",
+    "status": "candidate",
+    "source": {
+      "asset_ref": "image-1798562854590.webp",
+      "binary_status": "external_only",
+      "sha256_status": "verified_at_intake",
+      "sha256": "55041cc52cbc7b5540617cce575a6ec5cf7d08ae024de134d8f253351bc184f7"
+    },
+    "input_refs": [
+      {
+        "type": "claim",
+        "id": "PT-C169"
+      }
+    ],
+    "depiction": {
+      "evidence_status": "observed_caption",
+      "textual_layer": "unresolved"
+    },
+    "human_review": {
+      "status": "pending"
+    },
+    "vision_review": {
+      "status": "reviewed",
+      "confidence": "medium"
+    },
+    "fragment": {
+      "caption": "Pilori, cartel local",
+      "what_it_shows": "Pilori, cartel local",
+      "why_here": "Pointer la pièce de terrain, vérifier le fil visuel au retour.",
+      "limits": "Localisation ou lecture du cartel, pas une preuve indépendante. Vue conservée en privé."
+    },
+    "placement": {
+      "arc_ref": "ARC-10",
+      "section_anchor": "ARC-10",
+      "target_status": "resolved"
+    },
+    "render": {
+      "marker": "[ILLUSTRATION:PT-IM01]",
+      "required_in_reader": false
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "class": "illustration",
+    "id": "PT-IM02",
+    "status": "candidate",
+    "source": {
+      "asset_ref": "image-1798565200440.webp",
+      "binary_status": "external_only",
+      "sha256_status": "verified_at_intake",
+      "sha256": "db059aec20fba69d96fded0d4582ae8f1089e556811d395be004b2ef182bf706"
+    },
+    "input_refs": [
+      {
+        "type": "arc",
+        "id": "ARC-10"
+      }
+    ],
+    "depiction": {
+      "evidence_status": "observed_caption",
+      "textual_layer": "unresolved"
+    },
+    "human_review": {
+      "status": "pending"
+    },
+    "vision_review": {
+      "status": "reviewed",
+      "confidence": "medium"
+    },
+    "fragment": {
+      "caption": "Musée du masque, piste conservée à part",
+      "what_it_shows": "Musée du masque, piste conservée à part",
+      "why_here": "Pointer la pièce de terrain, vérifier le fil visuel au retour.",
+      "limits": "Localisation ou lecture du cartel, pas une preuve indépendante. Vue conservée en privé."
+    },
+    "placement": {
+      "arc_ref": "ARC-10",
+      "section_anchor": "ARC-10",
+      "target_status": "resolved"
+    },
+    "render": {
+      "marker": "[ILLUSTRATION:PT-IM02]",
+      "required_in_reader": false
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "class": "illustration",
+    "id": "PT-IM03",
+    "status": "candidate",
+    "source": {
+      "asset_ref": "image-1798642036578.webp",
+      "binary_status": "external_only",
+      "sha256_status": "verified_at_intake",
+      "sha256": "784c20a47f9f6ec082f03d876b727ee6c9ee1abdc7d8c11975e66ccec82e8542"
+    },
+    "input_refs": [
+      {
+        "type": "claim",
+        "id": "PT-C315"
+      }
+    ],
+    "depiction": {
+      "evidence_status": "observed_caption",
+      "textual_layer": "unresolved"
+    },
+    "human_review": {
+      "status": "pending"
+    },
+    "vision_review": {
+      "status": "reviewed",
+      "confidence": "medium"
+    },
+    "fragment": {
+      "caption": "Clérigos, indication d’accès",
+      "what_it_shows": "Clérigos, indication d’accès",
+      "why_here": "Pointer la pièce de terrain, vérifier le fil visuel au retour.",
+      "limits": "Localisation ou lecture du cartel, pas une preuve indépendante. Vue conservée en privé."
+    },
+    "placement": {
+      "arc_ref": "ARC-07",
+      "section_anchor": "ARC-07",
+      "target_status": "resolved"
+    },
+    "render": {
+      "marker": "[ILLUSTRATION:PT-IM03]",
+      "required_in_reader": false
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "class": "illustration",
+    "id": "PT-IM04",
+    "status": "candidate",
+    "source": {
+      "asset_ref": "image-1798649185142.webp",
+      "binary_status": "external_only",
+      "sha256_status": "verified_at_intake",
+      "sha256": "be43b073692e52d1b75fa0c40e9d777d83e40ef27e295b4b0522d1f406c1050d"
+    },
+    "input_refs": [
+      {
+        "type": "claim",
+        "id": "PT-C373"
+      }
+    ],
+    "depiction": {
+      "evidence_status": "observed_caption",
+      "textual_layer": "unresolved"
+    },
+    "human_review": {
+      "status": "pending"
+    },
+    "vision_review": {
+      "status": "reviewed",
+      "confidence": "medium"
+    },
+    "fragment": {
+      "caption": "Frise des récoltes, 1756 et 1765",
+      "what_it_shows": "Frise des récoltes, 1756 et 1765",
+      "why_here": "Pointer la pièce de terrain, vérifier le fil visuel au retour.",
+      "limits": "Localisation ou lecture du cartel, pas une preuve indépendante. Vue conservée en privé."
+    },
+    "placement": {
+      "arc_ref": "ARC-12",
+      "section_anchor": "ARC-12",
+      "target_status": "resolved"
+    },
+    "render": {
+      "marker": "[ILLUSTRATION:PT-IM04]",
+      "required_in_reader": false
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "class": "illustration",
+    "id": "PT-IM05",
+    "status": "candidate",
+    "source": {
+      "asset_ref": "image-1798649191754.webp",
+      "binary_status": "external_only",
+      "sha256_status": "verified_at_intake",
+      "sha256": "24f63842a6609a79b3176d3a7674d93dec9793b64db1ad29756705287a0a3cb3"
+    },
+    "input_refs": [
+      {
+        "type": "claim",
+        "id": "PT-C373"
+      }
+    ],
+    "depiction": {
+      "evidence_status": "observed_caption",
+      "textual_layer": "unresolved"
+    },
+    "human_review": {
+      "status": "pending"
+    },
+    "vision_review": {
+      "status": "reviewed",
+      "confidence": "medium"
+    },
+    "fragment": {
+      "caption": "Frise, 1815–1834",
+      "what_it_shows": "Frise, 1815–1834",
+      "why_here": "Pointer la pièce de terrain, vérifier le fil visuel au retour.",
+      "limits": "Localisation ou lecture du cartel, pas une preuve indépendante. Vue conservée en privé."
+    },
+    "placement": {
+      "arc_ref": "ARC-12",
+      "section_anchor": "ARC-12",
+      "target_status": "resolved"
+    },
+    "render": {
+      "marker": "[ILLUSTRATION:PT-IM05]",
+      "required_in_reader": false
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "class": "illustration",
+    "id": "PT-IM06",
+    "status": "candidate",
+    "source": {
+      "asset_ref": "image-1798649198548.webp",
+      "binary_status": "external_only",
+      "sha256_status": "verified_at_intake",
+      "sha256": "9a530f99d5e7f63661ba028da488276a981898a72682367be39ed9627036a643"
+    },
+    "input_refs": [
+      {
+        "type": "claim",
+        "id": "PT-C373"
+      }
+    ],
+    "depiction": {
+      "evidence_status": "observed_caption",
+      "textual_layer": "unresolved"
+    },
+    "human_review": {
+      "status": "pending"
+    },
+    "vision_review": {
+      "status": "reviewed",
+      "confidence": "medium"
+    },
+    "fragment": {
+      "caption": "Frise, 1863–1927",
+      "what_it_shows": "Frise, 1863–1927",
+      "why_here": "Pointer la pièce de terrain, vérifier le fil visuel au retour.",
+      "limits": "Localisation ou lecture du cartel, pas une preuve indépendante. Vue conservée en privé."
+    },
+    "placement": {
+      "arc_ref": "ARC-12",
+      "section_anchor": "ARC-12",
+      "target_status": "resolved"
+    },
+    "render": {
+      "marker": "[ILLUSTRATION:PT-IM06]",
+      "required_in_reader": false
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "class": "illustration",
+    "id": "PT-IM07",
+    "status": "candidate",
+    "source": {
+      "asset_ref": "image-1798649209288.webp",
+      "binary_status": "external_only",
+      "sha256_status": "verified_at_intake",
+      "sha256": "bb8bbf566ceaa9986151913fa8474e5d4ba7cb8a69e69e11d6a6b2b39a84e5a0"
+    },
+    "input_refs": [
+      {
+        "type": "claim",
+        "id": "PT-C373"
+      }
+    ],
+    "depiction": {
+      "evidence_status": "observed_caption",
+      "textual_layer": "unresolved"
+    },
+    "human_review": {
+      "status": "pending"
+    },
+    "vision_review": {
+      "status": "reviewed",
+      "confidence": "medium"
+    },
+    "fragment": {
+      "caption": "Frise, 1931–1955",
+      "what_it_shows": "Frise, 1931–1955",
+      "why_here": "Pointer la pièce de terrain, vérifier le fil visuel au retour.",
+      "limits": "Localisation ou lecture du cartel, pas une preuve indépendante. Vue conservée en privé."
+    },
+    "placement": {
+      "arc_ref": "ARC-12",
+      "section_anchor": "ARC-12",
+      "target_status": "resolved"
+    },
+    "render": {
+      "marker": "[ILLUSTRATION:PT-IM07]",
+      "required_in_reader": false
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "class": "illustration",
+    "id": "PT-IM08",
+    "status": "candidate",
+    "source": {
+      "asset_ref": "image-1798649215626.webp",
+      "binary_status": "external_only",
+      "sha256_status": "verified_at_intake",
+      "sha256": "a70f9684d67ae890002ab283f6781ad1cb145977007d50750f98eaebf6e9085c"
+    },
+    "input_refs": [
+      {
+        "type": "claim",
+        "id": "PT-C373"
+      }
+    ],
+    "depiction": {
+      "evidence_status": "observed_caption",
+      "textual_layer": "unresolved"
+    },
+    "human_review": {
+      "status": "pending"
+    },
+    "vision_review": {
+      "status": "reviewed",
+      "confidence": "medium"
+    },
+    "fragment": {
+      "caption": "Frise, 1963–2007",
+      "what_it_shows": "Frise, 1963–2007",
+      "why_here": "Pointer la pièce de terrain, vérifier le fil visuel au retour.",
+      "limits": "Localisation ou lecture du cartel, pas une preuve indépendante. Vue conservée en privé."
+    },
+    "placement": {
+      "arc_ref": "ARC-12",
+      "section_anchor": "ARC-12",
+      "target_status": "resolved"
+    },
+    "render": {
+      "marker": "[ILLUSTRATION:PT-IM08]",
+      "required_in_reader": false
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "class": "illustration",
+    "id": "PT-IM09",
+    "status": "candidate",
+    "source": {
+      "asset_ref": "image-1798654762862.webp",
+      "binary_status": "external_only",
+      "sha256_status": "verified_at_intake",
+      "sha256": "1ea78e9439ea26b3450763e01e3f0c67c12405926b403c33ee0f9bcddfa5caba"
+    },
+    "input_refs": [
+      {
+        "type": "claim",
+        "id": "PT-C367"
+      }
+    ],
+    "depiction": {
+      "evidence_status": "observed_caption",
+      "textual_layer": "unresolved"
+    },
+    "human_review": {
+      "status": "pending"
+    },
+    "vision_review": {
+      "status": "reviewed",
+      "confidence": "medium"
+    },
+    "fragment": {
+      "caption": "Requêtes, cartel",
+      "what_it_shows": "Requêtes, cartel",
+      "why_here": "Pointer la pièce de terrain, vérifier le fil visuel au retour.",
+      "limits": "Localisation ou lecture du cartel, pas une preuve indépendante. Vue conservée en privé."
+    },
+    "placement": {
+      "arc_ref": "ARC-10",
+      "section_anchor": "ARC-10",
+      "target_status": "resolved"
+    },
+    "render": {
+      "marker": "[ILLUSTRATION:PT-IM09]",
+      "required_in_reader": false
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "class": "illustration",
+    "id": "PT-IM10",
+    "status": "candidate",
+    "source": {
+      "asset_ref": "image-1798654768947.webp",
+      "binary_status": "external_only",
+      "sha256_status": "verified_at_intake",
+      "sha256": "6f15ec15ac44425d7d6f59a7e01100977439c736e84edf61f8617b6df14d48fd"
+    },
+    "input_refs": [
+      {
+        "type": "claim",
+        "id": "PT-C368"
+      }
+    ],
+    "depiction": {
+      "evidence_status": "observed_caption",
+      "textual_layer": "unresolved"
+    },
+    "human_review": {
+      "status": "pending"
+    },
+    "vision_review": {
+      "status": "reviewed",
+      "confidence": "medium"
+    },
+    "fragment": {
+      "caption": "Coffre à requêtes",
+      "what_it_shows": "Coffre à requêtes",
+      "why_here": "Pointer la pièce de terrain, vérifier le fil visuel au retour.",
+      "limits": "Localisation ou lecture du cartel, pas une preuve indépendante. Vue conservée en privé."
+    },
+    "placement": {
+      "arc_ref": "ARC-10",
+      "section_anchor": "ARC-10",
+      "target_status": "resolved"
+    },
+    "render": {
+      "marker": "[ILLUSTRATION:PT-IM10]",
+      "required_in_reader": false
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "class": "illustration",
+    "id": "PT-IM11",
+    "status": "candidate",
+    "source": {
+      "asset_ref": "image-1798654849686.webp",
+      "binary_status": "external_only",
+      "sha256_status": "verified_at_intake",
+      "sha256": "d9d07d402d5a42b6f8b46e65c722d33b3482e983bb86aed392c68db7790da45b"
+    },
+    "input_refs": [
+      {
+        "type": "claim",
+        "id": "PT-C368"
+      }
+    ],
+    "depiction": {
+      "evidence_status": "observed_caption",
+      "textual_layer": "unresolved"
+    },
+    "human_review": {
+      "status": "pending"
+    },
+    "vision_review": {
+      "status": "reviewed",
+      "confidence": "medium"
+    },
+    "fragment": {
+      "caption": "Bras croisés, emblème isolé",
+      "what_it_shows": "Bras croisés, emblème isolé",
+      "why_here": "Pointer la pièce de terrain, vérifier le fil visuel au retour.",
+      "limits": "Localisation ou lecture du cartel, pas une preuve indépendante. Vue conservée en privé."
+    },
+    "placement": {
+      "arc_ref": "ARC-10",
+      "section_anchor": "ARC-10",
+      "target_status": "resolved"
+    },
+    "render": {
+      "marker": "[ILLUSTRATION:PT-IM11]",
+      "required_in_reader": false
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "class": "illustration",
+    "id": "PT-IM12",
+    "status": "candidate",
+    "source": {
+      "asset_ref": "image-1798645243687.webp",
+      "binary_status": "external_only",
+      "sha256_status": "verified_at_intake",
+      "sha256": "629c02e7befbef56d696259c9e0cea038ba08d328c6473b7005b76b179d75f7f"
+    },
+    "input_refs": [
+      {
+        "type": "claim",
+        "id": "PT-C372"
+      }
+    ],
+    "depiction": {
+      "evidence_status": "observed_caption",
+      "textual_layer": "unresolved"
+    },
+    "human_review": {
+      "status": "pending"
+    },
+    "vision_review": {
+      "status": "reviewed",
+      "confidence": "medium"
+    },
+    "fragment": {
+      "caption": "Code de commerce",
+      "what_it_shows": "Code de commerce",
+      "why_here": "Pointer la pièce de terrain, vérifier le fil visuel au retour.",
+      "limits": "Localisation ou lecture du cartel, pas une preuve indépendante. Vue conservée en privé."
+    },
+    "placement": {
+      "arc_ref": "ARC-11",
+      "section_anchor": "ARC-11",
+      "target_status": "resolved"
+    },
+    "render": {
+      "marker": "[ILLUSTRATION:PT-IM12]",
+      "required_in_reader": false
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "class": "illustration",
+    "id": "PT-IM13",
+    "status": "candidate",
+    "source": {
+      "asset_ref": "image-1798645254636.webp",
+      "binary_status": "external_only",
+      "sha256_status": "verified_at_intake",
+      "sha256": "d671e28cdb5dc0ad01550462e5694920fd57e021c010980c08d2293e894e3cad"
+    },
+    "input_refs": [
+      {
+        "type": "claim",
+        "id": "PT-C372"
+      }
+    ],
+    "depiction": {
+      "evidence_status": "observed_caption",
+      "textual_layer": "unresolved"
+    },
+    "human_review": {
+      "status": "pending"
+    },
+    "vision_review": {
+      "status": "reviewed",
+      "confidence": "medium"
+    },
+    "fragment": {
+      "caption": "Tribunal commercial",
+      "what_it_shows": "Tribunal commercial",
+      "why_here": "Pointer la pièce de terrain, vérifier le fil visuel au retour.",
+      "limits": "Localisation ou lecture du cartel, pas une preuve indépendante. Vue conservée en privé."
+    },
+    "placement": {
+      "arc_ref": "ARC-11",
+      "section_anchor": "ARC-11",
+      "target_status": "resolved"
+    },
+    "render": {
+      "marker": "[ILLUSTRATION:PT-IM13]",
+      "required_in_reader": false
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "class": "illustration",
+    "id": "PT-IM14",
+    "status": "candidate",
+    "source": {
+      "asset_ref": "image-1798645267666.webp",
+      "binary_status": "external_only",
+      "sha256_status": "verified_at_intake",
+      "sha256": "342a103dba8e63684bb790b197427d23498501889cd5cf2a26b0c3a883290dac"
+    },
+    "input_refs": [
+      {
+        "type": "claim",
+        "id": "PT-C372"
+      }
+    ],
+    "depiction": {
+      "evidence_status": "observed_caption",
+      "textual_layer": "unresolved"
+    },
+    "human_review": {
+      "status": "pending"
+    },
+    "vision_review": {
+      "status": "reviewed",
+      "confidence": "medium"
+    },
+    "fragment": {
+      "caption": "Association commerciale",
+      "what_it_shows": "Association commerciale",
+      "why_here": "Pointer la pièce de terrain, vérifier le fil visuel au retour.",
+      "limits": "Localisation ou lecture du cartel, pas une preuve indépendante. Vue conservée en privé."
+    },
+    "placement": {
+      "arc_ref": "ARC-11",
+      "section_anchor": "ARC-11",
+      "target_status": "resolved"
+    },
+    "render": {
+      "marker": "[ILLUSTRATION:PT-IM14]",
+      "required_in_reader": false
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "class": "illustration",
+    "id": "PT-IM15",
+    "status": "candidate",
+    "source": {
+      "asset_ref": "image-1798648552818.webp",
+      "binary_status": "external_only",
+      "sha256_status": "verified_at_intake",
+      "sha256": "6943ce37185d18235ce6251a63363c545d6f71346b310b0290c6ce87b5f8e96b"
+    },
+    "input_refs": [
+      {
+        "type": "claim",
+        "id": "PT-C373"
+      }
+    ],
+    "depiction": {
+      "evidence_status": "observed_caption",
+      "textual_layer": "unresolved"
+    },
+    "human_review": {
+      "status": "pending"
+    },
+    "vision_review": {
+      "status": "reviewed",
+      "confidence": "medium"
+    },
+    "fragment": {
+      "caption": "Cépages du Douro",
+      "what_it_shows": "Cépages du Douro",
+      "why_here": "Pointer la pièce de terrain, vérifier le fil visuel au retour.",
+      "limits": "Localisation ou lecture du cartel, pas une preuve indépendante. Vue conservée en privé."
+    },
+    "placement": {
+      "arc_ref": "ARC-12",
+      "section_anchor": "ARC-12",
+      "target_status": "resolved"
+    },
+    "render": {
+      "marker": "[ILLUSTRATION:PT-IM15]",
+      "required_in_reader": false
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "class": "illustration",
+    "id": "PT-IM16",
+    "status": "candidate",
+    "source": {
+      "asset_ref": "image-1798648752562.webp",
+      "binary_status": "external_only",
+      "sha256_status": "verified_at_intake",
+      "sha256": "0a49ca7cb2202f564a1f6de30631f72205162e3e8846e400e181df4aba3499fc"
+    },
+    "input_refs": [
+      {
+        "type": "claim",
+        "id": "PT-C373"
+      }
+    ],
+    "depiction": {
+      "evidence_status": "observed_caption",
+      "textual_layer": "unresolved"
+    },
+    "human_review": {
+      "status": "pending"
+    },
+    "vision_review": {
+      "status": "reviewed",
+      "confidence": "medium"
+    },
+    "fragment": {
+      "caption": "IVDP, panneau de délimitation",
+      "what_it_shows": "IVDP, panneau de délimitation",
+      "why_here": "Pointer la pièce de terrain, vérifier le fil visuel au retour.",
+      "limits": "Localisation ou lecture du cartel, pas une preuve indépendante. Vue conservée en privé."
+    },
+    "placement": {
+      "arc_ref": "ARC-12",
+      "section_anchor": "ARC-12",
+      "target_status": "resolved"
+    },
+    "render": {
+      "marker": "[ILLUSTRATION:PT-IM16]",
+      "required_in_reader": false
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "class": "illustration",
+    "id": "PT-IM17",
+    "status": "candidate",
+    "source": {
+      "asset_ref": "image-1798648762783.webp",
+      "binary_status": "external_only",
+      "sha256_status": "verified_at_intake",
+      "sha256": "e72e4d75b35411f8944dabc85aae5ac6e0ff3bbf0c73c6aa914c18d3d07c2956"
+    },
+    "input_refs": [
+      {
+        "type": "claim",
+        "id": "PT-C373"
+      }
+    ],
+    "depiction": {
+      "evidence_status": "observed_caption",
+      "textual_layer": "unresolved"
+    },
+    "human_review": {
+      "status": "pending"
+    },
+    "vision_review": {
+      "status": "reviewed",
+      "confidence": "medium"
+    },
+    "fragment": {
+      "caption": "IVDP, détail du même panneau",
+      "what_it_shows": "IVDP, détail du même panneau",
+      "why_here": "Pointer la pièce de terrain, vérifier le fil visuel au retour.",
+      "limits": "Localisation ou lecture du cartel, pas une preuve indépendante. Vue conservée en privé."
+    },
+    "placement": {
+      "arc_ref": "ARC-12",
+      "section_anchor": "ARC-12",
+      "target_status": "resolved"
+    },
+    "render": {
+      "marker": "[ILLUSTRATION:PT-IM17]",
+      "required_in_reader": false
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "class": "illustration",
+    "id": "PT-IM18",
+    "status": "candidate",
+    "source": {
+      "asset_ref": "image-1798645235490.webp",
+      "binary_status": "external_only",
+      "sha256_status": "verified_at_intake",
+      "sha256": "f7a8bd3204c7c2b90bd8c47af32ce9ead8d09ba00ac7d92ca08fefa1504eb3ad"
+    },
+    "input_refs": [
+      {
+        "type": "claim",
+        "id": "PT-C372"
+      }
+    ],
+    "depiction": {
+      "evidence_status": "observed_caption",
+      "textual_layer": "unresolved"
+    },
+    "human_review": {
+      "status": "pending"
+    },
+    "vision_review": {
+      "status": "reviewed",
+      "confidence": "medium"
+    },
+    "fragment": {
+      "caption": "Première pierre du palais",
+      "what_it_shows": "Première pierre du palais",
+      "why_here": "Pointer la pièce de terrain, vérifier le fil visuel au retour.",
+      "limits": "Localisation ou lecture du cartel, pas une preuve indépendante. Vue conservée en privé."
+    },
+    "placement": {
+      "arc_ref": "ARC-11",
+      "section_anchor": "ARC-11",
+      "target_status": "resolved"
+    },
+    "render": {
+      "marker": "[ILLUSTRATION:PT-IM18]",
+      "required_in_reader": false
+    }
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C423",
+  "arc": "ARC-12",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "La Junta recommande de réintégrer la quinta de Piar à la délimitation de feitoria après son exclusion de 1758.",
+  "claim": "La Junta recommande de réintégrer la quinta de Piar à la délimitation de feitoria après son exclusion de 1758.",
+  "bounded_by": "Une consultation au roi ne fournit ni décision royale définitive ni preuve d’un embarquement effectif.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S361"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C393",
+  "arc": "ARC-10",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Les absences injustifiées aux travaux des cultures collectives donnent ordinairement lieu à une amende en vin.",
+  "claim": "Les absences injustifiées aux travaux des cultures collectives donnent ordinairement lieu à une amende en vin.",
+  "bounded_by": "Le musée distingue le déclin des cultures communes des années 1940 et la fin des amendes en vin dans les années 1950. Ni prix fixe ni universalité.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S331"
+  ]
+}
