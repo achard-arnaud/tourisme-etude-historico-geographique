@@ -1,0 +1,154 @@
+{
+  "pillar": 5,
+  "decision": "Revenir de la juridiction épiscopale au droit de la ville, puis de la langue de la chancellerie à la contrainte des baptêmes. Séparer services d’assistance, sélection des bénéficiaires et croyance. Montrer le risque de confondre deux sources sur les expulsions.",
+  "edits": {
+    "B4-04": [
+      [
+        "la suppression des ordres réguliers",
+        "la suppression des maisons masculines des ordres réguliers"
+      ]
+    ]
+  },
+  "add": [
+    {
+      "id": "R01",
+      "after": "A2-07",
+      "question": "PT-Q02",
+      "echo": "D3-02",
+      "mechanism": "La langue de gouvernement circule plus loin que l’autorité du seigneur.",
+      "text": "En quelle langue écrire au roi pour se plaindre de l’évêque ? Le galaïco-portugais de la péninsule du Nord-Ouest a fourni une grande partie de son vocabulaire à la langue des actes royaux. Elle a aussi accueilli, à mesure que le royaume s’étendait, des mots d’origine arabe passés par les parlers des chrétiens du Sud. Cette langue d’écriture commune rend d’autant plus frappante la diversité des droits qu’on y défend. À Porto, les bourgeois en conflit avec le prélat cherchent à plusieurs reprises un appui auprès du roi. Tous n’ont pas les mêmes intérêts. On négocie, on s’accorde, on se querelle de nouveau. En 1406, un contrat fait passer la prépondérance dans la ville à la Couronne. Le roi vient de gagner à l’embouchure du fleuve ce qu’aucune campagne victorieuse à la frontière ne pouvait lui donner.",
+      "refs": [
+        "PT-F150",
+        "PT-F065",
+        "PT-F101"
+      ],
+      "atoms": [
+        {
+          "id": "PT-XR011",
+          "source_id": "PT-SXD",
+          "url": "https://fenix.iseg.ulisboa.pt/downloadFile/1126033050836544/A.%20R.%20Disney%20-%20A%20History%20of%20Portugal%20and%20the%20Portuguese%20Empire_%20From%20Beginnings%20to%201807%20%28Volume%201%29%20%282009%29.pdf#page=127",
+          "locator": "Disney, A History of Portugal, I, 2009, PDF p. 127",
+          "excerpt": "from the Galician-Portuguese",
+          "sha256": "02fe4adc15bba5be1280d41a3d891ed6d96e72ea41cf54ce1ec3482d6dfc2fa0",
+          "scope": "Héritage linguistique du Nord-Ouest et apports du Sud.",
+          "limit": "Ne dit pas quelle langue employait chaque plaignant.",
+          "claim_id": "PT-CXR011",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "R02",
+      "after": "C2-03",
+      "question": "PT-Q06",
+      "echo": "B2-04",
+      "mechanism": "Changer le statut religieux sans laisser partir les familles.",
+      "text": "La douane de Freixo pouvait mettre un prix au franchissement de la frontière. Pour les familles juives de l’Olival, à la fin du siècle précédent, la question avait été de savoir si on les laisserait partir. Manuel Ier veut épouser Isabelle, la fille des Rois Catholiques. Selon l’historien A. R. Disney, l’exigence des parents de la princesse pèse lourd dans la décision d’expulser les Juifs. Mais le départ des familles inquiète le pouvoir. On oblige des enfants à recevoir le baptême, on entrave les départs, on impose aussi le baptême à des adultes. Des voisins qui auraient dû quitter le royaume y demeurent, désormais appelés nouveaux-chrétiens. Ce que le souverain exige d’eux a changé jusque dans leur maison.",
+      "refs": [
+        "PT-F160",
+        "PT-F199"
+      ],
+      "atoms": [
+        {
+          "id": "PT-XR021",
+          "source_id": "PT-SXD",
+          "url": "https://fenix.iseg.ulisboa.pt/downloadFile/1126033050836544/A.%20R.%20Disney%20-%20A%20History%20of%20Portugal%20and%20the%20Portuguese%20Empire_%20From%20Beginnings%20to%201807%20%28Volume%201%29%20%282009%29.pdf#page=185",
+          "locator": "Disney, A History of Portugal, I, 2009, PDF p. 185",
+          "excerpt": "before they would allow him to marry",
+          "sha256": "f70c2b40384712a659c2d830397160d9de33d7a02bbb8638203121061eefcf01",
+          "scope": "Disney met l’accent sur la négociation du mariage.",
+          "limit": "Interprétation des motivations. Sa chronologie de l’édit diverge de l’étude de l’Olival, dont on conserve la date.",
+          "claim_id": "PT-CXR021",
+          "read": true
+        },
+        {
+          "id": "PT-XR022",
+          "source_id": "PT-SXD",
+          "url": "https://fenix.iseg.ulisboa.pt/downloadFile/1126033050836544/A.%20R.%20Disney%20-%20A%20History%20of%20Portugal%20and%20the%20Portuguese%20Empire_%20From%20Beginnings%20to%201807%20%28Volume%201%29%20%282009%29.pdf#page=185",
+          "locator": "Disney, A History of Portugal, I, 2009, PDF p. 185",
+          "excerpt": "forcibly baptised",
+          "sha256": "e69a396935044a02a3b1d8a2835b8fc19e8cc12cd8dee482b08c2dd29a0dd94f",
+          "scope": "Baptêmes et départs entravés.",
+          "limit": "Le parcours de chaque famille reste inconnu.",
+          "claim_id": "PT-CXR022",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "R03",
+      "after": "R02",
+      "question": "PT-Q06",
+      "echo": "C1-05",
+      "mechanism": "Distinguer massacre et juridiction inquisitoriale.",
+      "text": "À Lisbonne en avril 1506, des frères dominicains excitent contre les nouveaux-chrétiens une foule qui en massacre un grand nombre au Rossio. Trente ans séparent cette tuerie de l’autorisation donnée par Rome, en 1536, à une Inquisition portugaise aux pouvoirs d’abord restreints. Des nouveaux-chrétiens avaient tenté d’en empêcher la création en intervenant eux aussi à Rome. Avec le tribunal apparaît un danger durable. Puisque le baptême a fait d’eux des chrétiens, on peut examiner leur manière de vivre en chrétiens et les poursuivre si on les soupçonne de judaïser.",
+      "refs": [],
+      "atoms": [
+        {
+          "id": "PT-XR031",
+          "source_id": "PT-SXD",
+          "url": "https://fenix.iseg.ulisboa.pt/downloadFile/1126033050836544/A.%20R.%20Disney%20-%20A%20History%20of%20Portugal%20and%20the%20Portuguese%20Empire_%20From%20Beginnings%20to%201807%20%28Volume%201%29%20%282009%29.pdf#page=186",
+          "locator": "Disney, A History of Portugal, I, 2009, PDF p. 186",
+          "excerpt": "egged on by Dominican friars",
+          "sha256": "e8bf2ea4439cb40f5a121eba98da089034be67592f62166735008cc7e22c43bf",
+          "scope": "Massacre de Lisbonne en 1506.",
+          "limit": "Ne pas transposer les actes de ces religieux à tout l’ordre.",
+          "claim_id": "PT-CXR031",
+          "read": true
+        },
+        {
+          "id": "PT-XR032",
+          "source_id": "PT-SXD",
+          "url": "https://fenix.iseg.ulisboa.pt/downloadFile/1126033050836544/A.%20R.%20Disney%20-%20A%20History%20of%20Portugal%20and%20the%20Portuguese%20Empire_%20From%20Beginnings%20to%201807%20%28Volume%201%29%20%282009%29.pdf#page=213",
+          "locator": "Disney, A History of Portugal, I, 2009, PDF p. 213",
+          "excerpt": "papal sanction in 1536",
+          "sha256": "06d8ada05d6bb907d546ad05369f9eb013a94a757ca61ea98bd9306775cde71c",
+          "scope": "Autorisation initialement limitée.",
+          "limit": "Les compétences évoluent.",
+          "claim_id": "PT-CXR032",
+          "read": true
+        },
+        {
+          "id": "PT-XR033",
+          "source_id": "PT-SXD",
+          "url": "https://fenix.iseg.ulisboa.pt/downloadFile/1126033050836544/A.%20R.%20Disney%20-%20A%20History%20of%20Portugal%20and%20the%20Portuguese%20Empire_%20From%20Beginnings%20to%201807%20%28Volume%201%29%20%282009%29.pdf#page=213",
+          "locator": "Disney, A History of Portugal, I, 2009, PDF p. 213",
+          "excerpt": "lobbying by these New Christians",
+          "sha256": "3e6c308523831888aea8792f24a50805bdd30da7fcb3800a0fc779784a821cc8",
+          "scope": "Interventions à Rome.",
+          "limit": "Poids relatif incertain.",
+          "claim_id": "PT-CXR033",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "R04",
+      "after": "B2-06",
+      "question": "PT-Q04",
+      "echo": "E1-02",
+      "mechanism": "Le périmètre des secours sépare les habitants selon leur appartenance.",
+      "text": "Sur le chemin de Saint-Jacques, la qualité d’étranger pauvre pouvait valoir un lit. Au seuil de l’infirmerie des tertiaires, elle aurait joué contre le malade. Il fallait avoir fait ses preuves, au sens le plus littéral du terme, dès l’entrée dans l’ordre. Le malade du dehors et le confrère du dedans pouvaient prier dans la même église et compter sur des secours bien différents. La muraille de Porto, depuis longtemps débordée par la vie du port, retrouvait ainsi une fonction très précise à l’heure de porter le dîner.",
+      "refs": [
+        "PT-F235",
+        "PT-F248",
+        "PT-F252"
+      ],
+      "atoms": []
+    }
+  ],
+  "restore": {
+    "PT-F150": {
+      "id": "PT-S248",
+      "url": "https://research.unl.pt/ws/portalfiles/portal/175835199/2026_Mem_rias.pdf",
+      "reason": "Identifier trois acteurs rivaux en signalant que les bourgeois ne forment pas un bloc.",
+      "limit": "1123 marque le cadre ancien du foral. Les conflits sont discontinus et ponctués d’accords. Les acteurs ne se répartissent pas mécaniquement entre ville haute et basse."
+    },
+    "PT-F065": {
+      "id": "PT-S183",
+      "url": "https://ojs.letras.up.pt/index.php/historia/article/download/10610/9699/35837#page=5",
+      "reason": "Placer le contrat au lieu de la rupture puis rappeler les revenus maintenus.",
+      "limit": "Les conflits municipaux persistent."
+    }
+  }
+}

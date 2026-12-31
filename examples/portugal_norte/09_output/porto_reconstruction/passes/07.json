@@ -1,0 +1,202 @@
+{
+  "pillar": 7,
+  "decision": "Tester les liaisons par une opération identifiable. Séparer métiers génois et concurrence vénitienne, géographie des refuges et appartenance religieuse, volumes de navigation et bénéfices. Réintroduire les ateliers de Porto dans le récit du port.",
+  "edits": {
+    "C4-01": [
+      [
+        "Pendant que le sucre gagne les Flandres, une autre route s’ouvre. ",
+        ""
+      ]
+    ],
+    "C2-01": [
+      [
+        "En repensant à Lille, on se demande qui trouvait refuge en Flandre.",
+        "À Lille, notre enquête sur le sort des bannis s’était arrêtée à la sortie de la ville. Devant le panneau de Bragança, la même difficulté revient en sens inverse. Nous avons une ville d’arrivée. Était-elle un refuge ?"
+      ]
+    ],
+    "C4-06": [
+      [
+        "La cour portugaise, réfugiée au Brésil devant l’invasion franco-espagnole, y autorise l’exportation directe vers les nations amies, moyennant des droits et avec une exception pour le bois-brésil. En 1810, les Britanniques obtiennent un accès encore plus facile à ce marché.",
+        "En protégeant la traversée de la cour, les Britanniques avaient aidé la monarchie à échapper aux armées de Napoléon. Réfugiée à Rio, elle pouvait désormais régler les échanges sans passer par Lisbonne. Les accords de 1810 ont facilité l’accès des Britanniques au marché brésilien, au grand dam des intermédiaires de Lisbonne. La cour avait pourtant pris soin, en ouvrant les ports, de réserver le sort du bois-brésil. Un prince pouvait proclamer l’indépendance en un jour. Une partie du travail de séparation s’était faite à la douane."
+      ]
+    ]
+  },
+  "add": [
+    {
+      "id": "N01",
+      "after": "S01",
+      "question": "PT-Q07",
+      "echo": "K02",
+      "mechanism": "Le roi attire des compétences de navigation comme du crédit commercial.",
+      "text": "Deux ans après le choix du mercredi à Valença, Dinis passe contrat avec un Génois, Manuel Pessagno, pour établir à Lisbonne une flotte permanente de galères. Les Génois savent aussi prêter aux souverains et faire crédit aux marchands. En 1338, Alphonse IV leur accorde une charte de libertés. Pour le roi qui attend de la douane une part du prix des échanges, attirer celui qui sait faire venir des cargaisons peut rapporter davantage que lui faire payer au plus cher le droit de s’établir. À Porto même, la douane et la monnaie ont laissé leur adresse en bas de la ville, dans le bâtiment que l’on visite aujourd’hui sous le nom de Casa do Infante.",
+      "refs": [
+        "PT-F151"
+      ],
+      "atoms": [
+        {
+          "id": "PT-XN011",
+          "source_id": "PT-SXD",
+          "url": "https://fenix.iseg.ulisboa.pt/downloadFile/1126033050836544/A.%20R.%20Disney%20-%20A%20History%20of%20Portugal%20and%20the%20Portuguese%20Empire_%20From%20Beginnings%20to%201807%20%28Volume%201%29%20%282009%29.pdf#page=173",
+          "locator": "Disney, A History of Portugal, I, 2009, PDF p. 173",
+          "excerpt": "contracted with the Genoese Manuel Pessagno",
+          "sha256": "79583fa566645125ec0e6e216a3b58127a846ac474ef2ac5ea1686eb5c73799b",
+          "scope": "Accord de Dinis en 1317.",
+          "limit": "Base à Lisbonne, aucune installation locale démontrée.",
+          "claim_id": "PT-CXN011",
+          "read": true
+        },
+        {
+          "id": "PT-XN012",
+          "source_id": "PT-SXD",
+          "url": "https://fenix.iseg.ulisboa.pt/downloadFile/1126033050836544/A.%20R.%20Disney%20-%20A%20History%20of%20Portugal%20and%20the%20Portuguese%20Empire_%20From%20Beginnings%20to%201807%20%28Volume%201%29%20%282009%29.pdf#page=133",
+          "locator": "Disney, A History of Portugal, I, 2009, PDF p. 133",
+          "excerpt": "supplying credit and banking services",
+          "sha256": "f97bbf9c6b3a4aa93ed898c86fd46ca667cb9fea79ed812f569858c76948cc1c",
+          "scope": "Crédit et privilèges génois.",
+          "limit": "Aucun prêt local attribuable à Pessagno.",
+          "claim_id": "PT-CXN012",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "N02",
+      "after": "C2-06",
+      "question": "PT-Q07",
+      "echo": "K03",
+      "mechanism": "Les mêmes comptoirs servent à écouler les épices et à obtenir les métaux.",
+      "text": "L’acheteur des sucres de Madère a vu arriver autre chose sur son marché. En 1499, le comptoir portugais des Flandres s’est déplacé de Bruges à Anvers. On y vend du poivre venu par le cap de Bonne-Espérance. Venise perd une partie du commerce qu’elle alimentait depuis la Méditerranée. Pour Lisbonne, l’intérêt d’Anvers tient aussi à ce qu’on peut y acheter, en particulier le cuivre et l’argent du centre de l’Europe dont on a besoin pour commercer en Asie. Dans ce circuit, la vente du poivre à une maison allemande peut préparer l’achat de la cargaison suivante. Reste à négocier, en Asie même, avec des souverains dont les priorités sont tout autres.",
+      "refs": [
+        "PT-F264"
+      ],
+      "atoms": [
+        {
+          "id": "PT-XN021",
+          "source_id": "PT-SXD",
+          "url": "https://fenix.iseg.ulisboa.pt/downloadFile/1126033050836544/A.%20R.%20Disney%20-%20A%20History%20of%20Portugal%20and%20the%20Portuguese%20Empire_%20From%20Beginnings%20to%201807%20%28Volume%201%29%20%282009%29.pdf#page=179",
+          "locator": "Disney, A History of Portugal, I, 2009, PDF p. 179",
+          "excerpt": "shifted from Bruges to Antwerp",
+          "sha256": "8fb602beb387303a03b9a6f314c84927b1f36de2fe110d15a66bb6cb9d5c8c80",
+          "scope": "Déplacement du comptoir et concurrence avec Venise.",
+          "limit": "L’ampleur exacte de la perte vénitienne reste à vérifier.",
+          "claim_id": "PT-CXN021",
+          "read": true
+        },
+        {
+          "id": "PT-XN022",
+          "source_id": "PT-SXD",
+          "url": "https://fenix.iseg.ulisboa.pt/downloadFile/1126033050836544/A.%20R.%20Disney%20-%20A%20History%20of%20Portugal%20and%20the%20Portuguese%20Empire_%20From%20Beginnings%20to%201807%20%28Volume%201%29%20%282009%29.pdf#page=179",
+          "locator": "Disney, A History of Portugal, I, 2009, PDF p. 179",
+          "excerpt": "access to central European silver",
+          "sha256": "855ad656b7b50f9790ca2299dcebf741539c8c1d9ba0c86b07dbbfd4f875c93b",
+          "scope": "Liaisons avec les marchés métalliques.",
+          "limit": "Ne suit pas un lot individuel.",
+          "claim_id": "PT-CXN022",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "N03",
+      "after": "C1-06",
+      "question": "PT-Q06",
+      "echo": "A2-07",
+      "mechanism": "Préserver la langue des dépêches dans une monarchie composite.",
+      "text": "À quoi le reconnaîtrait-on dans le sac d’un courrier ? L’une des dispositions de Tomar prévoit que les dépêches du conseil concerné seront faites en langue portugaise. Le souverain a changé. La chancellerie de Dinis nous avait appris à guetter, dans le registre, le passage du latin au portugais. Trois siècles après, le maintien de la langue fait partie de ce que le nouveau souverain doit garantir. Il faudrait ouvrir les plis, cette fois, pour vérifier comment ses officiers s’en acquittent.",
+      "refs": [
+        "PT-F102",
+        "PT-F202"
+      ],
+      "atoms": []
+    },
+    {
+      "id": "N04",
+      "after": "C2-02",
+      "question": "PT-Q06",
+      "echo": "M03",
+      "mechanism": "Séparer résidence marchande, choix religieux et protection juridique.",
+      "text": "Sur notre carte des réseaux sépharades, il faudra donc deux crayons. Avec le premier, on pourra inscrire les lieux où des communautés juives issues de la péninsule Ibérique ont constitué des institutions. Avec le second, les places où les négociants d’origine portugaise ont noué des affaires. À Amsterdam, des noms pourront se retrouver sur les deux cartes. Il serait imprudent de compléter l’une par l’autre à Anvers ou à Madrid. Une maison qui a du crédit auprès d’un banquier peut fort bien être suspecte au tribunal de la foi.",
+      "refs": [
+        "PT-F260",
+        "PT-F261",
+        "PT-F219",
+        "PT-F263"
+      ],
+      "atoms": []
+    },
+    {
+      "id": "N05",
+      "after": "D3-07",
+      "question": "PT-Q08",
+      "echo": "C4-06",
+      "mechanism": "La concurrence enlève une commission sans immobiliser la flotte.",
+      "text": "Entre 1808 et 1811, à Lisbonne, le nombre des navires qui sortent du port augmente. Comment perdre un commerce quand on voit davantage de voiles ? Imaginons une balle de coton. Tant que l’acheteur doit passer par un correspondant portugais, il y a dans le prix du voyage de quoi payer la commission de celui-ci. Si le client traite directement avec le vendeur, cette ligne peut disparaître du compte sans que personne ait renoncé à un seul ballot. Il faudrait savoir ce que portent les autres bateaux pour tirer du spectacle de la rade une conclusion sur les bénéfices de la place.",
+      "refs": [
+        "PT-F128",
+        "PT-F080",
+        "PT-F290"
+      ],
+      "atoms": []
+    },
+    {
+      "id": "N06",
+      "after": "D4-04",
+      "question": "PT-Q12",
+      "echo": "E1-06",
+      "mechanism": "Distinguer ce que le port transporte de ce que les ateliers transforment.",
+      "text": "Remontons du quai vers les ateliers. Dans la géographie d’Élisée Reclus publiée en anglais en 1883, on trouve à Porto des filatures et des manufactures de coton, de lin, de soie et de laine, des fonderies et des raffineries de sucre. Les étoffes que nous avions vues compter par pièces à la frontière et le sucre qu’attendaient les navires flamands reparaissent dans une ville où l’on travaille la matière. Pour l’entrepreneur qui fait tourner les machines, l’avantage d’un bon accès à la ville vaut dans les deux sens. Il faut faire entrer les matières premières avant de pouvoir expédier les produits. Tous les matins, il faut aussi que les ouvriers puissent venir à l’heure.",
+      "refs": [],
+      "atoms": [
+        {
+          "id": "PT-XN061",
+          "source_id": "PT-SX24ff8f75",
+          "url": "https://www.gutenberg.org/files/54760/54760-h/54760-h.htm#p478",
+          "locator": "Élisée Reclus, The Earth and Its Inhabitants, Europe I, 1883, p. 478",
+          "excerpt": "Oporto has cotton, linen, silk, and woollen mills",
+          "sha256": "093cff0c0e27b41e5551d98b5b7be8cb5b069f04f9ad83a012c51b74ad972cc2",
+          "scope": "Inventaire des industries citées vers 1883.",
+          "limit": "Ni masse salariale ni part du capital étranger.",
+          "claim_id": "PT-CXN061",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "N07",
+      "after": "K06",
+      "question": "PT-Q11",
+      "echo": "B4-01",
+      "mechanism": "La mémoire de la guerre rejoint un établissement charitable devenu lieu d’exposition.",
+      "text": "Pour retrouver à Porto une trace de ces campagnes, retournons à Santo António, l’hôpital dont la Misericórdia avait posé la première pierre. Un siècle après les combats, on y a reconstitué pour une exposition jusqu’à la salle où l’on opérait en guerre. Les chercheurs qui ont préparé cette histoire des blessés ont prolongé l’enquête jusqu’en 1960. Le calendrier du soldat qui rentre chez lui blessé peut être plus long que celui de la République qui l’a envoyé au front.",
+      "refs": [],
+      "atoms": [
+        {
+          "id": "PT-XN071",
+          "source_id": "PT-SX4ee46d0b",
+          "url": "https://www.porto.pt/pt/noticia/hospital-de-santo-antonio-homenageia-em-exposicao-as-feridas-invisiveis-dos-herois-da-grande-guerra/",
+          "locator": "Porto, exposition à Santo António, §2 et §5",
+          "excerpt": "até mostra como era uma sala de cirurgia de guerra",
+          "sha256": "2fdfaa86554d432be115b20f5d11900c3b942cf0600cf5c2042ea642571bbf97",
+          "scope": "Scénographie et période de recherche.",
+          "limit": "Aucun décompte d’admissions déduit.",
+          "claim_id": "PT-CXN071",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "restore": {
+    "PT-F128": {
+      "id": "PT-S234",
+      "url": "https://moodle.novasbe.pt/pluginfile.php/663876/mod_folder/content/0/CostaLainsMiranda2016_EconomicHistoryOfPortugal_1143-2010_TheEndOfAnEmpireEconomicConsequencesBrazilianIndependence.pdf?forcedownload=1#page=5",
+      "reason": "Les départs de Lisbonne servent de contre-épreuve à une explication par l’effondrement général du trafic.",
+      "limit": "Ne pas comparer directement aux volumes de vin à Porto."
+    },
+    "PT-F102": {
+      "id": "PT-S211",
+      "url": "https://gredos.usal.es/bitstream/handle/10366/145288/Brandao%20Ramalho%20de%20Brito%2C%20Sylvia%20%28vr%29.pdf?isAllowed=y&sequence=1#page=172",
+      "reason": "Les dépêches en portugais donnent une limite précise à la centralisation.",
+      "limit": "Texte transmis par une thèse, application à contrôler."
+    }
+  }
+}

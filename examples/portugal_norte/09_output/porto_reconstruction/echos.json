@@ -1,0 +1,422 @@
+{
+  "A1-02": {
+    "echo": "A1-03",
+    "mechanism": "Le nom de l’étape romaine peut désigner la destination depuis l’autre rive."
+  },
+  "A1-03": {
+    "echo": "E4-03",
+    "mechanism": "À la Sé, les vestiges localisent des maisons et les recensements mesurent le recul du peuplement."
+  },
+  "A1-04": {
+    "echo": "A2-01",
+    "mechanism": "Identifier un siège épiscopal laisse ouverte la question des terres que l’évêque administre."
+  },
+  "A1-05": {
+    "echo": "A2-01",
+    "mechanism": "La reconquête de Coimbra déplace le conflit du front militaire aux ressorts des évêques."
+  },
+  "A1-06": {
+    "echo": "D3-06",
+    "mechanism": "Les bateaux du Douro portent tour à tour une armée en marche et des habitants en fuite."
+  },
+  "A2-01": {
+    "echo": "B2-02",
+    "mechanism": "Hugo cherche à Compostelle un appui que Rome y trouvera ensuite contre l’évêché de Porto."
+  },
+  "A2-02": {
+    "echo": "P02",
+    "mechanism": "Après la défaite de Thérèse, l’évêque conserve son droit de regard sur les ventes de maisons."
+  },
+  "A2-03": {
+    "echo": "A2-05",
+    "mechanism": "Les vivres fournis par Paderne et les chargements pour La Corogne révèlent ce que coûte une conquête."
+  },
+  "A2-04": {
+    "echo": "P03",
+    "mechanism": "La négociation à Zamora et la reconnaissance de Rome donnent au titre royal des garanties différentes."
+  },
+  "A2-05": {
+    "echo": "D3-09",
+    "mechanism": "Une place difficile à tenir par terre peut encore recevoir par mer des vivres ou des renforts."
+  },
+  "B2-01": {
+    "echo": "B2-02",
+    "mechanism": "La résistance locale aux franciscains conduit Rome à charger un prélat galicien d’intervenir."
+  },
+  "B2-02": {
+    "echo": "B2-03",
+    "mechanism": "Après la contestation de leur installation, les franciscains exercent à leur tour une tutelle sur les tertiaires."
+  },
+  "A1-01": {
+    "echo": "A4-03",
+    "mechanism": "Par la frontière ou par bateau, les pèlerins ont plusieurs moyens de gagner la Galice sans passer par Porto."
+  },
+  "A4-02": {
+    "echo": "A4-06",
+    "mechanism": "La charge de recevoir des pèlerins sert aux cordonniers à défendre la gestion de l’hôpital."
+  },
+  "C1-03": {
+    "echo": "C1-04",
+    "mechanism": "La procuration confiée à Ananias permet à la communauté de négocier le bail du quartier."
+  },
+  "C1-04": {
+    "echo": "C1-05",
+    "mechanism": "Le terrain donné à bail accueille ensuite les cérémonies publiques du tribunal inquisitorial."
+  },
+  "A4-01": {
+    "echo": "E4-07",
+    "mechanism": "Le lit pris par les marchandises rappelle ce qu’un usage de passage peut ôter à un autre occupant."
+  },
+  "A2-06": {
+    "echo": "A2-07",
+    "mechanism": "La parenté des noms à Tui masque la divergence des pratiques écrites de part et d’autre du Minho."
+  },
+  "A2-07": {
+    "echo": "M01",
+    "mechanism": "Les actes de Dinis rendent le choix de langue concret jusque dans le calendrier des foires."
+  },
+  "C2-04": {
+    "echo": "M02",
+    "mechanism": "Équiper une flotte demande des vivres à terre et des métiers capables de maintenir les coques à flot."
+  },
+  "C2-07": {
+    "echo": "C2-09",
+    "mechanism": "Le privilège de traite et les contrats de transport donnent deux prises sur la déportation des captifs."
+  },
+  "A4-03": {
+    "echo": "A4-04",
+    "mechanism": "Une place autorisée sur un navire ne garantit au voyageur ni départ effectif ni correspondance."
+  },
+  "A4-04": {
+    "echo": "A4-05",
+    "mechanism": "Les dépenses d’étape et le prélèvement sur les attelages alimentent des caisses différentes."
+  },
+  "A4-06": {
+    "echo": "B1-01",
+    "mechanism": "L’absence à une obligation collective expose à l’amende chez les cordonniers comme chez les voisins de Rio de Onor."
+  },
+  "C2-03": {
+    "echo": "M03",
+    "mechanism": "À Freixo comme à Ségovie, identifier le débiteur ou l’acheteur laisse le trajet de la marchandise incertain."
+  },
+  "C1-05": {
+    "echo": "B2-04",
+    "mechanism": "Après les baptêmes forcés, l’enquête sur l’ascendance peut encore exclure des catholiques des secours."
+  },
+  "C2-06": {
+    "echo": "C2-08",
+    "mechanism": "Les navires de Porto gagnent le marché du Nord avec du sucre dont les lieux de production se diversifient."
+  },
+  "C4-01": {
+    "echo": "C4-02",
+    "mechanism": "Le contrôle des arrivées de chevaux à Goa permet de négocier avec deux puissances rivales."
+  },
+  "C4-02": {
+    "echo": "C2-05",
+    "mechanism": "L’offre de cannelle à Galle et la licence de vin à Porto laissent toutes deux à vérifier le chargement effectif."
+  },
+  "C2-08": {
+    "echo": "C4-05",
+    "mechanism": "L’investissement des marchands du Douro dans le sucre brésilien précède la ruée vers l’or."
+  },
+  "C2-09": {
+    "echo": "C4-03",
+    "mechanism": "Les contrats de Vaz et les captures à Massangano éclairent la violence de la traite à deux échelles distinctes."
+  },
+  "C4-03": {
+    "echo": "C4-04",
+    "mechanism": "Acheter du métal sur la côte africaine et prélever une part de l’or au Brésil supposent des pouvoirs distincts."
+  },
+  "C4-05": {
+    "echo": "C2-09",
+    "mechanism": "Les contrats de Simão Vaz montrent comment un marchand répartit entre les navires les personnes qu’il fait déporter."
+  },
+  "C1-06": {
+    "echo": "C2-05",
+    "mechanism": "Le maintien des institutions du royaume laisse à la ville une marge pour préserver ses provisions de vin."
+  },
+  "C2-05": {
+    "echo": "D3-04",
+    "mechanism": "La licence des cent pipes prend son sens en regard d’un relevé des expéditions réellement effectuées."
+  },
+  "C1-07": {
+    "echo": "P07",
+    "mechanism": "Acclamer Jean IV à Porto puis envoyer des députés aux Cortes donne au changement de souverain deux formes publiques."
+  },
+  "C2-01": {
+    "echo": "C2-02",
+    "mechanism": "Le départ des luthériens d’Anvers et la présence juive à Amsterdam dessinent des refuges différents selon les confessions."
+  },
+  "C2-02": {
+    "echo": "C1-07",
+    "mechanism": "Les listes d’Amsterdam et le décès de Montesinos à Anvers localisent des personnes sans livrer les motifs de leur départ."
+  },
+  "B1-08": {
+    "echo": "B1-04",
+    "mechanism": "Le pilori ne prouve aucun supplice de Carrança tandis que le reportage décrit une peine publique à Rio de Onor."
+  },
+  "B2-03": {
+    "echo": "B4-04",
+    "mechanism": "Le tiers-ordre laïc peut continuer à administrer une église après la disparition du couvent."
+  },
+  "B2-04": {
+    "echo": "B2-06",
+    "mechanism": "L’admission dans l’ordre ouvre un premier accès aux soins que restreignent encore le domicile et l’état du malade."
+  },
+  "B2-05": {
+    "echo": "B4-01",
+    "mechanism": "Les soins à domicile précèdent la cession du terrain où les tertiaires pourront bâtir leur hôpital."
+  },
+  "B2-06": {
+    "echo": "E1-02",
+    "mechanism": "Le coffre des requêtes montre la voie de la demande sans révéler la réponse faite à chaque malade."
+  },
+  "B4-01": {
+    "echo": "B4-04",
+    "mechanism": "Deux incendies à São Francisco redistribuent les usages des bâtiments et les responsabilités de la Mesa."
+  },
+  "C4-04": {
+    "echo": "C4-05",
+    "mechanism": "Le calendrier des plantations limite ce que l’or du Minas Gerais peut expliquer du financement du sucre."
+  },
+  "D1-01": {
+    "echo": "D1-03",
+    "mechanism": "Le délai fixé pour rapporter les pipes vides entre en concurrence avec les retrouvailles à Barqueiros."
+  },
+  "D1-02": {
+    "echo": "G05",
+    "mechanism": "La pente que les haleurs remontent à grand-peine peut fournir de l’énergie au réseau électrique."
+  },
+  "D1-03": {
+    "echo": "D4-07",
+    "mechanism": "À Barqueiros, le quai des retrouvailles et la gare en fête gardent la mémoire de deux régimes de transport."
+  },
+  "D1-04": {
+    "echo": "D1-05",
+    "mechanism": "Le soupçon sur la qualité devient une menace sur les avances nécessaires à la vendange."
+  },
+  "D1-05": {
+    "echo": "D1-06",
+    "mechanism": "Le conflit sur les mélanges éclaire la surveillance de la provenance confiée à la Compagnie."
+  },
+  "D1-06": {
+    "echo": "D1-07",
+    "mechanism": "L’exclusion du Piar pousse son propriétaire à défendre l’aptitude de son vin au transport."
+  },
+  "D1-07": {
+    "echo": "G03",
+    "mechanism": "La proximité d’un bateau favorise l’accès au marché sans garantir le franchissement de la barre."
+  },
+  "D3-01": {
+    "echo": "D3-04",
+    "mechanism": "La présence visible des négociants britanniques à la Factory House contraste avec leur faible part des expéditions de 1808."
+  },
+  "D3-02": {
+    "echo": "B4-05",
+    "mechanism": "Les flux taxés financent les travaux du fleuve puis, par une recette distincte, le palais des négociants."
+  },
+  "D3-03": {
+    "echo": "D3-09",
+    "mechanism": "Les prélèvements liés au vin supposent une capacité de perception que le siège met à mal."
+  },
+  "D3-05": {
+    "echo": "D3-06",
+    "mechanism": "La proclamation de la junte ne protège pas la ville du retour des troupes françaises."
+  },
+  "D3-04": {
+    "echo": "D3-07",
+    "mechanism": "Expéditeurs au départ et destinataires à l’arrivée ne donnent qu’une partie des intérêts britanniques dans le commerce."
+  },
+  "D3-06": {
+    "echo": "A1-06",
+    "mechanism": "La flotte d’Almanzor et les barques de Wellesley changent un obstacle fluvial en passage pour l’armée."
+  },
+  "D3-07": {
+    "echo": "C4-07",
+    "mechanism": "L’accès direct au marché brésilien peut ôter sa commission au négociant même quand le trafic continue."
+  },
+  "C4-07": {
+    "echo": "D3-07",
+    "mechanism": "Le transport continue tandis que le risque de la vente change de mains, chez le muletier et dans le commerce du Brésil."
+  },
+  "D3-08": {
+    "echo": "A4-05",
+    "mechanism": "Les Cortes réclamées à Porto interviennent jusque dans les prélèvements des institutions ecclésiastiques du Nord."
+  },
+  "A4-05": {
+    "echo": "D3-02",
+    "mechanism": "Attelages agricoles et bateaux de vin procurent des ressources distinctes au chapitre de Porto."
+  },
+  "C4-06": {
+    "echo": "P08",
+    "mechanism": "Le prince qui proclame l’indépendance du Brésil revient au cœur de la succession portugaise."
+  },
+  "D3-09": {
+    "echo": "B4-04",
+    "mechanism": "La guerre transforme le monastère de l’Olival en hôpital et laisse à São Francisco des ruines à réaffecter."
+  },
+  "B4-04": {
+    "echo": "E2-01",
+    "mechanism": "La Bourse et la gare occupent des emprises conventuelles selon des calendriers différents."
+  },
+  "B4-05": {
+    "echo": "C1-01",
+    "mechanism": "La première pierre commémorée dans le patio suppose une concession et une recette dont l’inscription ne dit rien."
+  },
+  "B4-06": {
+    "echo": "C1-02",
+    "mechanism": "L’argent public engagé dans le palais pose la question de ceux qui peuvent parler au nom du commerce."
+  },
+  "C1-01": {
+    "echo": "C1-02",
+    "mechanism": "Les dates du patio font du code, du tribunal et de l’association les fondements de la représentation marchande."
+  },
+  "C1-02": {
+    "echo": "E1-04",
+    "mechanism": "Une famille relie la présidence de l’Association commerciale au patronage épiscopal du Cercle ouvrier."
+  },
+  "D4-01": {
+    "echo": "D4-02",
+    "mechanism": "L’attente devant la barre rend précieux un abri qui risque pourtant d’éloigner la marchandise des magasins."
+  },
+  "D4-02": {
+    "echo": "D4-03",
+    "mechanism": "Le canal projeté cherche à concilier la sécurité de Leixões et les intérêts des entrepôts du Douro."
+  },
+  "D4-03": {
+    "echo": "G04",
+    "mechanism": "Le port d’abri laisse ouverte la question du lieu où les équipages déchargeront."
+  },
+  "D4-04": {
+    "echo": "G04",
+    "mechanism": "Le raccordement ferroviaire par Contumil donne une issue terrestre aux cargaisons de Leixões."
+  },
+  "D4-07": {
+    "echo": "D1-02",
+    "mechanism": "Le gain de temps du rail menace le travail des hommes qui remontaient les bateaux à la corde."
+  },
+  "E1-01": {
+    "echo": "E2-05",
+    "mechanism": "L’exiguïté des ilhas explique l’attrait d’un logement dont l’occupation restera pourtant précaire."
+  },
+  "E1-02": {
+    "echo": "E1-05",
+    "mechanism": "Du coffre à la pétition ouvrière, celui qui reçoit la demande garde le pouvoir de la faire attendre."
+  },
+  "E1-03": {
+    "echo": "E1-05",
+    "mechanism": "Le soutien catholique aux familles privées de travail trouve sa limite lorsque les salariés décident de la grève."
+  },
+  "E1-04": {
+    "echo": "E1-05",
+    "mechanism": "Le patronage épiscopal du Cercle coexiste avec la nomination d’un ancien militant anarchiste à sa direction."
+  },
+  "E1-05": {
+    "echo": "E1-06",
+    "mechanism": "La caisse des orfèvres ouvre une autre possibilité que l’attente d’une réponse patronale."
+  },
+  "E1-06": {
+    "echo": "E1-01",
+    "mechanism": "Le budget d’un ménage ouvrier relie le coût du logement à la durée du secours en cas d’arrêt de travail."
+  },
+  "E2-01": {
+    "echo": "P09",
+    "mechanism": "La gare inaugurée le 5 octobre inscrit la date de proclamation de la République dans le calendrier de Porto."
+  },
+  "E2-02": {
+    "echo": "E2-03",
+    "mechanism": "La tentative monarchiste de 1919 et le coup militaire de 1926 ont des conséquences de durées très différentes."
+  },
+  "E2-03": {
+    "echo": "E2-06",
+    "mechanism": "Face à la censure, la foule accueillant Delgado rend l’opposition visible dans les rues de Porto."
+  },
+  "E2-04": {
+    "echo": "C2-06",
+    "mechanism": "Les Açores fournissent du pastel aux marchés du Nord puis un terrain d’aviation aux Alliés."
+  },
+  "E2-05": {
+    "echo": "E4-01",
+    "mechanism": "Le choix de l’emplacement par les habitants répond aux limites d’un relogement décidé par la municipalité."
+  },
+  "E2-06": {
+    "echo": "D3-05",
+    "mechanism": "L’évêque qui présidait une junte en 1808 et celui qui doit partir en 1959 révèlent deux rapports au pouvoir."
+  },
+  "E2-07": {
+    "echo": "B1-06",
+    "mechanism": "À Rio de Onor, le retour d’émigrés modifie le choix des responsables sans expliquer tous les départs."
+  },
+  "B1-01": {
+    "echo": "B1-02",
+    "mechanism": "La place de chaque maison sur le bâton permet aux mordomos d’attribuer obligations et voix."
+  },
+  "B1-02": {
+    "echo": "B1-06",
+    "mechanism": "La marque corrigée de la maison vingt et un montre comment la tala sert à tenir le compte du scrutin."
+  },
+  "B1-03": {
+    "echo": "B1-05",
+    "mechanism": "La menace de perdre les bénéfices de la garde commune rend le refus d’une amende coûteux."
+  },
+  "B1-04": {
+    "echo": "B1-03",
+    "mechanism": "Les escudos du vol de choux et le vin des absences aux travaux montrent que la sanction dépend de la faute."
+  },
+  "B1-05": {
+    "echo": "B1-06",
+    "mechanism": "La privation de voix prend tout son sens quand les maisons choisissent leurs mordomos."
+  },
+  "B1-06": {
+    "echo": "B1-07",
+    "mechanism": "Le retour du paiement en vin dans les statuts ne renseigne pas sur l’origine du vin utilisé."
+  },
+  "B1-07": {
+    "echo": "A1-01",
+    "mechanism": "Le panneau du pressoir et la coquille de Bragança orientent vers une destination qui peut se trouver ailleurs."
+  },
+  "E4-01": {
+    "echo": "E4-02",
+    "mechanism": "Le maintien au centre dépend de la capacité des associations à choisir un autre terrain."
+  },
+  "E4-02": {
+    "echo": "P10",
+    "mechanism": "Le soutien constitutionnel aux initiatives locales rejoint une pratique déjà engagée à la Bouça."
+  },
+  "D4-05": {
+    "echo": "D4-06",
+    "mechanism": "Entre capacité de stockage et durée d’élevage, le volume immobilisé pèse sur le droit et les moyens d’expédier."
+  },
+  "D4-06": {
+    "echo": "G03",
+    "mechanism": "L’élevage du vin et l’attente du navire prolongent chacun l’immobilisation du capital."
+  },
+  "E4-03": {
+    "echo": "E4-04",
+    "mechanism": "Le recul démographique des quatre paroisses précède la hausse récente des nuitées enregistrées dans la commune."
+  },
+  "E4-04": {
+    "echo": "B4-03",
+    "mechanism": "La taxe de séjour et les billets du Carmo font entrer les dépenses des visiteurs dans deux caisses différentes."
+  },
+  "B4-02": {
+    "echo": "B4-03",
+    "mechanism": "La fermeture de l’hôpital laisse au tiers-ordre des activités de visite et de résidence aux comptes distincts."
+  },
+  "B4-03": {
+    "echo": "E4-05",
+    "mechanism": "Des salles du Carmo aux logements touristiques, accueillir des visiteurs change l’usage des immeubles."
+  },
+  "E4-05": {
+    "echo": "E4-06",
+    "mechanism": "Le rapprochement des compteurs et des hébergements mesure une pression locale sans compter les familles déplacées."
+  },
+  "E4-06": {
+    "echo": "E4-03",
+    "mechanism": "Le rapport observé à Vitória ne suffit pas à expliquer les départs antérieurs dans les quatre paroisses."
+  },
+  "E4-07": {
+    "echo": "B1-02",
+    "mechanism": "La maison sert à compter les voix au village et ramène en ville à la possibilité d’y rester."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "run_id": "PT-R35",
+  "status": "draft",
+  "mode": "composition",
+  "project_roots": [
+    "examples/portugal_norte"
+  ],
+  "runtime_context_files": [],
+  "state_before": {
+    "run": "PT-R34"
+  },
+  "dispatched_skills": [
+    {
+      "skill": "composing-side-stories",
+      "status": "executed",
+      "reason": "Recomposer les cinq détours après gel, réexaminer les anciens et ajouter les repères visuels.",
+      "outputs": [
+        "examples/portugal_norte/09_output/porto_reconstruction/montage.json"
+      ]
+    }
+  ],
+  "skipped_skills": [],
+  "validations": [
+    "audit_workflow",
+    "replay_narrative"
+  ],
+  "state_after": {
+    "candidate": "porto_reconstruction",
+    "checkpoint": "examples/portugal_norte/09_output/porto_reconstruction/montage.json"
+  },
+  "promotion_decision": "hold",
+  "next": [
+    "PT-R36"
+  ]
+}

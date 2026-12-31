@@ -37,13 +37,14 @@ def hil_note(project, hil, *, allow_lecture=False):
     if not re.fullmatch(r"HIL-[\w-]+", hil):
         raise ValueError("invalid HIL")
     root = project / "02_hil"
-    folders = [root / hil, *files(root, hil + "_*")]
-    for name in (("questions.md", "lecture.md") if allow_lecture else ("questions.md",)):
-        matches = [p / name for p in folders if checked_path(p / name).is_file()]
-        if len(matches) > 1:
-            raise ValueError(f"ambiguous HIL note: {hil}")
-        if matches:
-            return matches[0]
+    folders = [p for p in (root / hil, *files(root, hil + "_*")) if checked_path(p).is_dir()]
+    if len(folders) > 1:
+        raise ValueError(f"ambiguous HIL note: {hil}")
+    if folders:
+        for name in (("questions.md", "lecture.md") if allow_lecture else ("questions.md",)):
+            note = checked_path(folders[0] / name)
+            if note.is_file():
+                return note
     raise ValueError(f"missing HIL note: {hil}")
 
 
