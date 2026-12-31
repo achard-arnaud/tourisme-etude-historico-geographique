@@ -5,6 +5,10 @@ import hashlib
 import io
 import json
 from pathlib import Path
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from edition_review import check_edition
 from reader_recovery import check, sha, validate_use
 
 
@@ -27,6 +31,7 @@ def index(rows):
 
 
 def replay(out, until=8, core=False, reviewed=False):
+    check(1 <= until <= 8 and (until == 8 or (core and not reviewed)), "partial edition")
     cfg = read(out / "edition.json")
     project = out.parents[1]
     for name, signature in cfg["inputs"].items():
@@ -147,6 +152,7 @@ def replay(out, until=8, core=False, reviewed=False):
                 fid = atom["id"]
                 check(key in sides[sid] and fid not in evidence and digest(atom["excerpt"]) == atom["sha256"],
                       "bad side evidence")
+                check(atom["claim_id"] not in {f["claim_id"] for f in evidence.values()}, "duplicate assertion")
                 pieces[key]["refs"].append(fid)
                 lookup[fid] = dict(question=atom["question"], pilier_piece=atom["pillar"])
                 evidence[fid] = atom
@@ -216,11 +222,31 @@ if __name__ == "__main__":
     cli.add_argument("--until", type=int, choices=range(1, 9), default=8)
     cli.add_argument("--core", action="store_true")
     cli.add_argument("--write", action="store_true")
+    cli.add_argument("--reviewed", action="store_true", help="include post-freeze revision")
+    cli.add_argument("--export", type=Path, help="new directory for core only")
     args = cli.parse_args()
-    outputs = replay(args.edition, args.until, args.core)
+    directory = args.edition.resolve()
+    project = directory.parents[1]
+    if args.core:
+        if args.write or not args.export:
+            cli.error("--core requires --export NEW_DIRECTORY and forbids --write")
+    elif args.export or args.reviewed:
+        cli.error("--export and --reviewed are for --core")
+    outputs = replay(directory, args.until, args.core, args.reviewed)
+    if args.core:
+        directory = args.export
+        directory.mkdir()
+    else:
+        pin = read(project / "00_method/review_r37.json")
+        canonical = read(project / "00_method/output_state.json")["canonical_markdown"]
+        check_edition(project, directory, pin,
+                      {**outputs, "edition.json": (directory / "edition.json").read_bytes().decode()},
+                      project / canonical)
+        if not args.write:
+            check(sha(directory / pin["pdf"]) == pin["pdf_sha256"], "changed PDF")
     for name, content in outputs.items():
-        path = args.edition / name
-        if args.write:
+        path = directory / name
+        if args.write or args.core:
             path.write_bytes(content.encode())
         else:
             check(path.read_bytes() == content.encode(), "stale " + name)

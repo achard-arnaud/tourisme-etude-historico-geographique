@@ -18,7 +18,39 @@
     "09_output/porto_traversees/edition.json": "b96a538dbe6887d7f1c92a8cdb1eee5a350d3d8cff6c24366be6351d330cd298",
     "05_sources/evidence_r24.json": "d6e353882f33c1dc3bfff46244ab8ae6403a77e523ffd657d3e92c811e20a532",
     "08_questions/question_register.json": "cd82f7c7466671d25255b597e7bffa948579c14da9af9a3d6dccad676a1d9fd4",
-    "00_method/reprise.json": "77715654e516dd7ecefe990b617281e5982b99ac97515ef766e0f455adf82152"
+    "00_method/reprise.json": "77715654e516dd7ecefe990b617281e5982b99ac97515ef766e0f455adf82152",
+    "09_output/porto_reconstruction/montage.json": "0954077285f6f88e20c1f2467cd58224f897c94836c1c20a1eaddb8bff546134",
+    "09_output/porto_reconstruction/revue.json": "53a73a3d56741050ce9f78fdd6d1008c362eab00746b430cefc505062f08ce45",
+    "09_output/porto_reconstruction/echos.json": "58960823c65e50f25980481891c4ebef7914a4252199fd3b7ef539fcda6a1a1a",
+    "07_drifts/reconstruction.md": "eb46ef6f48357bb6122be564f5ac2166d303b0528445e7e328148eec16fe0517",
+    "09_output/porto_reconstruction/passes/01.json": "c052bf43f7ac43b74bd2ed18c358df53265bb790aa7fa2221c11393608bd87df",
+    "09_output/porto_reconstruction/passes/02.json": "0e7345464e19bbb92a6d52954970e3a5d2b3537b163b7198f59b3ae6be793abf",
+    "09_output/porto_reconstruction/passes/03.json": "d7cb52ce85acfd5b3dff206c473d2259c2650f341cc6fc070b243da9000b9843",
+    "09_output/porto_reconstruction/passes/04.json": "8f8566080e48ab2a17147162e969cc2ee5193336d2b38a1a62c9b0cd7f640ad1",
+    "09_output/porto_reconstruction/passes/05.json": "7b5c6068a585edb85149bd3b63eaab24095d9fdcc7461099b295ce70c5cbf3e2",
+    "09_output/porto_reconstruction/passes/06.json": "79f9ac889b939d1edf403e7132c71c930045e0f1504c2a1511ee74074676289e",
+    "09_output/porto_reconstruction/passes/07.json": "f042b52129026aabbae0861655741a9d1d59c1a833d3fffab8864f374ca754b5",
+    "09_output/porto_reconstruction/passes/08.json": "5bd3a3d1fa3f4dd07c79e3bc7d00d196469857b71852a9d8f445ad77ae6c0743",
+    "09_output/porto_reconstruction/figures/douro.svg": "17d559b59945bb12043ac5a15e1184efc1ebd8e377e58c8d3ecc711949a1a7b1",
+    "09_output/porto_reconstruction/figures/vin.svg": "43b5502cdaeddbc1b9c22515627b0620ce4d9a0c0298b09dce8a06f307b7ddf6",
+    "09_output/side_stories/PT-SS01.json": "49d4fa6ccfe8ab7c13f6e0e67f658c22e6ffd145e803c9242251042e63975f25",
+    "09_output/side_stories/PT-SS02.json": "0511001c7682eae976e4164ed90aee3de40e5e01b01335a37eae3385b5092640",
+    "09_output/side_stories/PT-SS03.json": "c66762d1908eaca87835762c23e13b517a1e44a0ea7a5207855f4ba22d0831d1",
+    "09_output/side_stories/PT-SS04.json": "86ea5a8cac00f8489317a120bb329cbf48ab28f67f6f5af0c740950f9f8cb0fd",
+    "09_output/side_stories/PT-SS05.json": "a28084ca7f818ad5927563916515dc5d52bdd2b299cf1b74162ce2237e969162",
+    "09_output/side_stories/PT-SS06.json": "be085d95203922e62a3f6bf0ced3bc6837c87245a8eaefc219b6917ff6849e53",
+    "09_output/side_stories/PT-SS07.json": "4aa42584590e6c5c8305c723252602f31c9d9d8fd6a98851b88f772f5ee510ba",
+    "09_output/side_stories/PT-SS08.json": "b4a2f6c957c857237095e121304dfa99fcd04f47ee3bb75694e88efabd71ed81",
+    "09_output/side_stories/PT-SS09.json": "a9eb3ec4e0b48c26807857b4cfe743c887f8bd06397031158e77778d52c6436c",
+    "09_output/side_stories/PT-SS10.json": "01802c1b6bf5e4420d23b6c32c8c9d651a2d87d273b507ce6a6c17c97e3d7a0c",
+    "09_output/side_stories/PT-SS11.json": "dc8c5ca3ac5691bb7ef1c477f7e36eb9bb1cee0e664aad06f5ee10db85cf0263",
+    "09_output/side_stories/PT-SS12.json": "6a195bc8fb6d6b5f0bb9d673de0e557b5d08e8e3fd0e64aff0582dbffe44225c",
+    "09_output/side_stories/PT-SS13.json": "b9e713cd867032d6378abe91a1b6432f281156d284d5e7c77b7684b8dfa1317e",
+    "09_output/side_stories/PT-SS14.json": "88ec7035515ac78a0c7c06d4c902b5d9dd46fdbccf9ddf2523ee5d50e362412b",
+    "09_output/side_stories/PT-SS15.json": "df749c0cd668922df1c827209303e8cde32ceed335080e51e14e79960dc32468",
+    "09_output/side_stories/PT-SS16.json": "0fe3c9c7356896763e798cbeecc63c2d1547921b0837bb942428f8ac0bf5228e",
+    "09_output/side_stories/PT-SS17.json": "703e62b503dd9df7993189662ef6b7fd3d863c8aba335fcde133f1cd1fec3298",
+    "09_output/side_stories/PT-SS18.json": "a696445e89304c6080cb1388d10a10e709364b03ebbb925115ae919142d5f8a3"
   },
   "routes": {
     "PT-Q01": {
@@ -93,5 +125,13 @@
     }
   },
   "evidence": "05_sources/evidence_r24.json",
-  "review": "revue.json"
+  "review": "revue.json",
+  "candidate": "porto_reconstruction",
+  "outputs": {
+    "recit.md": "72534ca39f05528062d5407770fc2e70ec102399c8519eba35f2b9be2969efc7",
+    "matrice.csv": "0a5f27e4bf37e7a0a5df335d0d3b5989eb14ead67013c64acf4e9e9a694f1eb5",
+    "reserves.json": "29a9b98b19d5809eb8a02454f57d5cfdf1776ddf62f872cdf055a67b42506784",
+    "graphe.json": "676052802cfbc991521ec6671f8918e33ee845ec8fe0c451d391536db66a2fd3",
+    "journal.json": "bbe8ba70a6db850566bbf9fb1fb12157131c8f421dabf720b5b7f53d25811163"
+  }
 }

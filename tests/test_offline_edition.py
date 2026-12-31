@@ -60,3 +60,70 @@ class OfflineEditionTests(unittest.TestCase):
                                     capture_output=True, text=True)
             self.assertNotEqual(result.returncode, 0)
             self.assertIn("offline rebuild: socket.", result.stderr)
+
+class ReconstructionTests(unittest.TestCase):
+    def setUp(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.root = Path(temp.name)
+        shutil.copytree(ROOT / "scripts", self.root / "scripts")
+        shutil.copytree(ROOT / PROJECT, self.root / PROJECT)
+        self.book = self.root / PROJECT / "09_output/porto_reconstruction"
+
+    def replay(self, *args, error=None):
+        proc = subprocess.run([sys.executable, "-IB", "-c", WORKER,
+                               "scripts/replay_narrative.py", str(self.book), *args],
+                              cwd=self.root, capture_output=True, text=True)
+        if error is None:
+            self.assertEqual(proc.returncode, 0, proc.stderr)
+        else:
+            self.assertNotEqual(proc.returncode, 0)
+            self.assertIn(error, proc.stderr)
+
+    def test_from_inputs_alone(self):
+        manifest = json.loads((self.book / "edition.json").read_text())
+        self.replay()
+        for _ in range(2):
+            for name in manifest["outputs"]:
+                (self.book / name).unlink()
+            self.replay("--write")
+            self.replay()
+
+    def test_cumulative_checkpoints(self):
+        history = json.loads((self.book / "journal.json").read_text())
+        for n in range(1, 10):
+            target = self.root / str(n)
+            flags = ["--until", str(n)] if n <= 8 else ["--reviewed"]
+            self.replay("--core", "--export", str(target), *flags)
+            self.assertEqual(json.loads((target / "journal.json").read_text()), history[:n])
+            self.assertNotIn("### Détour", (target / "recit.md").read_text())
+        self.replay("--core", "--write", error="forbids")
+
+    def change(self, name, mutate):
+        path = self.book / name
+        data = json.loads(path.read_text())
+        mutate(data)
+        path.write_text(json.dumps(data))
+        manifest = self.book / "edition.json"
+        config = json.loads(manifest.read_text())
+        config["inputs"][str(path.relative_to(self.root / PROJECT))] = digest(path)
+        manifest.write_text(json.dumps(config))
+
+    def test_wrong_freeze(self):
+        self.change("montage.json", lambda d: d.update(core="stale"))
+        self.replay("--write", error="core changed after freeze")
+
+    def test_circular_landing(self):
+        def loop(data):
+            story = next(iter(data["sides"].values()))
+            story["return"] = story["after"]
+        self.change("montage.json", loop)
+        self.replay("--write", error="lost landing")
+
+    def test_lost_paragraph(self):
+        self.change("passes/01.json", lambda d: d["chapters"][0]["order"].pop())
+        self.replay("--write", error="lost paragraph")
+
+    def test_local_repin_insufficient(self):
+        self.change("montage.json", lambda d: d.update(note="unreviewed"))
+        self.replay("--write", error="changed edition file edition.json")

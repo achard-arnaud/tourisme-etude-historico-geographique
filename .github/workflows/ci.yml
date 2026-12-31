@@ -97,3 +97,23 @@ jobs:
             examples/sri_lanka_post_1948/09_output/*full*.md
             examples/sri_lanka_post_1948/09_output/reader_plan.json
             examples/sri_lanka_post_1948/09_output/story_scaffold.json
+
+  porto-book:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get install -y fonts-dejavu-core fonts-dejavu-extra
+      - run: pip install reportlab==4.4.9 PyMuPDF==1.26.6
+      - name: Porto · replay, typeset twice and compare the extracted paragraphs
+        run: |
+          p=examples/portugal_norte
+          r="$p/09_output/porto_reconstruction"
+          for n in {26..37}; do python scripts/audit_workflow.py "$p/00_method/runs/PT-R$n.json"; done
+          python scripts/replay_narrative.py "$r"
+          python scripts/check_narrative_pdf.py "$r/recit.md" "$r/Porto.pdf"
+          for n in 1 2; do python scripts/render_narrative.py "$r/recit.md" "$RUNNER_TEMP/$n.pdf"; done
+          cmp "$RUNNER_TEMP/1.pdf" "$RUNNER_TEMP/2.pdf"
+          python scripts/check_narrative_pdf.py "$r/recit.md" "$RUNNER_TEMP/1.pdf"

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "run_id": "PT-R37",
+  "status": "draft",
+  "mode": "composition",
+  "project_roots": [
+    "examples/portugal_norte"
+  ],
+  "runtime_context_files": [],
+  "state_before": {
+    "run": "PT-R36"
+  },
+  "dispatched_skills": [
+    {
+      "skill": "editing-historical-travel-output",
+      "status": "executed",
+      "reason": "Contrôler la candidate réassemblée et sa reproduction en PDF.",
+      "outputs": [
+        "examples/portugal_norte/09_output/porto_reconstruction/Porto.pdf"
+      ]
+    }
+  ],
+  "skipped_skills": [],
+  "validations": [
+    "audit_workflow",
+    "replay_narrative"
+  ],
+  "state_after": {
+    "candidate": "porto_reconstruction",
+    "checkpoint": "examples/portugal_norte/09_output/porto_reconstruction/Porto.pdf"
+  },
+  "promotion_decision": "hold",
+  "next": [
+    "Revue de la candidate"
+  ]
+}
