@@ -13,13 +13,18 @@ SCHEMA_VERSION="1.0"
 CONFIDENCE_ORDER={"A":0,"B":1,"C":2,"D":3,"U":4}
 ROLE_ORDER={"driver":0,"mechanism":1,"amplifier":2,"constraint":3,"outcome":4,"context":5,"none":6}
 
-def _records(project:Path,pattern:str, *, strict=False):
+def _records(project:Path,pattern:str, *, strict=False, claim_files=False):
     out=[]
     for path in sorted(project.glob(pattern)):
         try:data=json.loads(path.read_text(encoding="utf-8"))
         except (OSError, ValueError):
             if strict:
                 raise
+            continue
+        if strict and claim_files:
+            if not isinstance(data, dict) or not data.get("id") or data.get("arc") != path.parents[1].name:
+                raise ValueError(f"invalid or misplaced claim: {path}")
+            out.append(data)
             continue
         if strict and (not isinstance(data, list) or not all(isinstance(x, dict) and x.get("id") for x in data)):
             raise ValueError(f"invalid register: {path.name}")
@@ -70,13 +75,16 @@ def _graph_edges(project:Path):
 
 
 def build_scaffold(project:Path)->dict:
-    claims=_records(project,"01_arcs/*/claims/*.json");claim_by_id={x["id"]:x for x in claims}
+    strict = (project / "00_method/reprise.json").exists()
+    claims = _records(project, "01_arcs/*/claims/*.json", strict=strict, claim_files=True)
+    claim_by_id = {x["id"]: x for x in claims}
+    if strict and len(claim_by_id) != len(claims):
+        raise ValueError("duplicate claim in scaffold")
     bridges=_records(project,"06_bridges/*.json")
     edges = list(_graph_edges(project))
     stories=[x for _,x in load_side_stories(project)];recaps=[x for _,x in load_arc_recaps(project)]
     maps=[x for _,x in load_map_assets(project)];illustrations=[x for _,x in load_illustrations(project)]
-    questions=_records(project,"08_questions/question_register*.json",
-                       strict=(project/"00_method/reprise.json").exists())
+    questions=_records(project,"08_questions/question_register*.json", strict=strict)
     from reader_recovery import scaffold_gaps
     recovery=scaffold_gaps(project,questions)
     by_arc_claims=defaultdict(list);by_arc_questions=defaultdict(list);by_arc_stories=defaultdict(list);by_arc_recaps=defaultdict(list);by_arc_illustrations=defaultdict(list)

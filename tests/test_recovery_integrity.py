@@ -105,3 +105,21 @@ class RecoveryTests(unittest.TestCase):
             with patch("build_drafting_packets.build_packet", side_effect=without_one):
                 with self.assertRaisesRegex(ValueError, "lost routed fragment"):
                     build_packets(self.project, self.root / mode, mode)
+
+    def test_move_or_corrupt_claim(self):
+        path = next(self.project.glob("01_arcs/ARC-01/claims/*.json"))
+        other = self.project / "01_arcs/ARC-02/claims" / path.name
+        path.rename(other)
+        with self.assertRaisesRegex(ValueError, "misplaced claim"):
+            build_scaffold(self.project)
+        other.write_text("{", encoding="utf-8")
+        with self.assertRaises(json.JSONDecodeError):
+            build_scaffold(self.project)
+
+    def test_hil_ambiguity_even_when_filenames_differ(self):
+        from graph_loopback import hil_note
+        path = self.project / "02_hil/HIL-01_extra/questions.md"
+        path.parent.mkdir()
+        path.write_text("Question supplémentaire", encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "ambiguous"):
+            hil_note(self.project, "HIL-01", allow_lecture=True)

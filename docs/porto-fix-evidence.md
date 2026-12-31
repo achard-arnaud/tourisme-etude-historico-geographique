@@ -49,3 +49,31 @@ Sur Porto, `build_packets` reconstitue 13 dossiers par mode, avec 305 pièces
 distinctes. La rubrique `evidence.fragment_review` distingue 209 extraits
 seulement indexés, 89 avec contexte et limite explicites et 7 réserves.
 Chaque emploi dans une édition exige encore la revue de portée.
+
+## #152 · Dossiers, sommaire et questions
+
+Le sommaire R24 rétablit les quatre rubriques historiques. Un déplacement de
+fiche entre dossiers conservait toutefois un total exact tout en déconnectant
+le sommaire des dossiers de rédaction. Dans les projets avec reprise explicite,
+l’arc déclaré doit correspondre au répertoire. Une fiche illisible ou un
+identifiant répété bloque aussi le sommaire. Les projets historiques sans ce
+contrat conservent leur mode de lecture, dont le Sri Lanka après 1948 avec
+six répertoires sans fiche de tête.
+
+Le choix entre deux dossiers de même pilier dépendait du nom de fichier.
+La résolution rejette désormais les dossiers ambigus, même si l’un contient
+`questions.md` et l’autre `lecture.md`. Rejeu réel de la revue structurelle
+avec 14 questions enregistrées, les empreintes des huit notes et zéro
+protocole de recherche exécuté. Les six listes d’anomalies sont vides.
+
+```bash
+p=examples/portugal_norte
+python scripts/graph_loopback.py --project "$p" --plan "$p/04_graph/plan_r24.json" \
+  --catalog "$p/05_sources/catalog_r24.json" --evidence "$p/05_sources/evidence_r24.json" \
+  --run-id pt-r26 --agent codex
+python -m unittest tests.test_recovery_integrity tests.test_porto_recovery \
+  tests.test_graph_loopback tests.test_run24_illustration_story_scaffold tests.test_run32_unified_drafting
+```
+
+Les 35 tests ciblés passent sur cette révision, y compris les essais de
+non-régression sur Lille et le Sri Lanka.
