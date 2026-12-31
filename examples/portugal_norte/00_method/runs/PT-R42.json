@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "run_id": "PT-R42",
+  "status": "draft",
+  "mode": "composition",
+  "project_roots": [
+    "examples/portugal_norte"
+  ],
+  "runtime_context_files": [],
+  "state_before": {
+    "run": "PT-R41"
+  },
+  "dispatched_skills": [
+    {
+      "skill": "analyzing-society-and-demography",
+      "status": "executed",
+      "reason": "J’ai relu dans l’ordre les 653 lignes du récit après les passes 01 à 03, puis les 155 lignes du dossier HIL-04, soit 54 entrées de sources, 52 lignes d’assertions et 49 lignes de fragments et d’extraits avec leurs localisateurs et limites disponibles. Je n’ai pas collationné les originaux web. Les neuf réécritures suivent les effets sur une maison du travail, du secours et de l’absence. Les estimations nationales et les écarts de population éclairent ces situations sans donner le revenu ou le trajet d’une famille.",
+      "outputs": [
+        "examples/portugal_norte/09_output/porto_passages/passes/04.json"
+      ]
+    }
+  ],
+  "skipped_skills": [],
+  "validations": [
+    "audit_workflow",
+    "revise_narrative"
+  ],
+  "state_after": {
+    "checkpoint": "09_output/porto_passages/passes/04.json"
+  },
+  "promotion_decision": "hold",
+  "next": [
+    "PT-R43"
+  ]
+}

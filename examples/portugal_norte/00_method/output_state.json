@@ -1,12 +1,13 @@
 {
   "schema_version": 1,
   "baseline_markdown": "09_output/report.md",
-  "delta_markdown": "09_output/report.md",
-  "canonical_markdown": "09_output/report.md",
-  "reader_markdown": "09_output/report.md",
+  "delta_markdown": "09_output/porto_passages/recit.md",
+  "canonical_markdown": "09_output/porto_reconstruction/recit.md",
+  "reader_markdown": "09_output/porto_passages/recit.md",
   "composition": {
     "side_story_coverage_required": false,
     "require_arc_recaps": false,
     "graph_preflight_required": true
-  }
+  },
+  "approval": "00_method/runs/PT-R38.json"
 }

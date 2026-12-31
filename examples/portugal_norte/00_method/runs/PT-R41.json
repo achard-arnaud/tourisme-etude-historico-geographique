@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "run_id": "PT-R41",
+  "status": "draft",
+  "mode": "composition",
+  "project_roots": [
+    "examples/portugal_norte"
+  ],
+  "runtime_context_files": [],
+  "state_before": {
+    "run": "PT-R40"
+  },
+  "dispatched_skills": [
+    {
+      "skill": "analyzing-economy-and-infrastructure",
+      "status": "executed",
+      "reason": "Depuis la frappe des monnaies à Braga jusqu’au loyer d’un ménage de Vitória, le récit suit le moment où le prix, le droit ou le délai change pour une personne précise. Les registres de Freixo, les droits sur le vin et les ressources promises à la Bourse éclairent ce que l’on peut réclamer. Reste à retrouver ce que chacun a versé ou reçu. Lecture intégrale dans l’ordre des 653 lignes du récit sans détours, puis des 283 lignes du dossier HIL-03, soit 102 entrées de sources, 106 lignes d’assertions et 75 lignes de fragments, avec leurs localisateurs, extraits et limites disponibles. Contrôle des renvois dans la matrice. Certaines entrées sont vides ou ne reprennent qu’une notice ou un extrait indexé. Je n’ai pas collationné les originaux en ligne.",
+      "outputs": [
+        "examples/portugal_norte/09_output/porto_passages/passes/03.json"
+      ]
+    }
+  ],
+  "skipped_skills": [],
+  "validations": [
+    "audit_workflow",
+    "revise_narrative"
+  ],
+  "state_after": {
+    "checkpoint": "09_output/porto_passages/passes/03.json"
+  },
+  "promotion_decision": "hold",
+  "next": [
+    "PT-R42"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "run_id": "PT-R46",
+  "status": "draft",
+  "mode": "composition",
+  "project_roots": [
+    "examples/portugal_norte"
+  ],
+  "runtime_context_files": [],
+  "state_before": {
+    "run": "PT-R45"
+  },
+  "dispatched_skills": [
+    {
+      "skill": "auditing-historiography-and-drifts",
+      "status": "executed",
+      "reason": "La passe rend à chaque témoignage sa date et sa portée. Un tesson change de couche, une ville peut bannir sans savoir où le condamné ira vivre, le même registre laisse subsister deux histoires contraires d’un départ. Deux calculs économiques en apparence opposés deviennent lisibles quand on précise ce que chacun retire à l’histoire du Portugal. Récit et dossier HIL-08 lus intégralement, avec contrôle des renvois dans la matrice. Je n’ai pas collationné les originaux en ligne. L’année 1800 a été confirmée en parallèle dans le résumé de l’article. J’ai signalé trois points hors des neuf passages, le premier rappel du muletier à Bragança, la chronologie de la détention de Maria José Ribeiro et la comparaison manquante pour juger les expéditions de 1753.",
+      "outputs": [
+        "examples/portugal_norte/09_output/porto_passages/passes/08.json"
+      ]
+    }
+  ],
+  "skipped_skills": [],
+  "validations": [
+    "audit_workflow",
+    "revise_narrative"
+  ],
+  "state_after": {
+    "checkpoint": "09_output/porto_passages/passes/08.json"
+  },
+  "promotion_decision": "hold",
+  "next": [
+    "PT-R47"
+  ]
+}

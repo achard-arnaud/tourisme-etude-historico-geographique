@@ -241,7 +241,7 @@ if __name__ == "__main__":
         canonical = read(project / "00_method/output_state.json")["canonical_markdown"]
         check_edition(project, directory, pin,
                       {**outputs, "edition.json": (directory / "edition.json").read_bytes().decode()},
-                      project / canonical)
+                      project / canonical, verify_only=not args.write)
         if not args.write:
             check(sha(directory / pin["pdf"]) == pin["pdf_sha256"], "changed PDF")
     for name, content in outputs.items():

@@ -111,9 +111,18 @@ jobs:
         run: |
           p=examples/portugal_norte
           r="$p/09_output/porto_reconstruction"
-          for n in {26..37}; do python scripts/audit_workflow.py "$p/00_method/runs/PT-R$n.json"; done
+          for n in {26..47}; do python scripts/audit_workflow.py "$p/00_method/runs/PT-R$n.json"; done
           python scripts/replay_narrative.py "$r"
           python scripts/check_narrative_pdf.py "$r/recit.md" "$r/Porto.pdf"
           for n in 1 2; do python scripts/render_narrative.py "$r/recit.md" "$RUNNER_TEMP/$n.pdf"; done
           cmp "$RUNNER_TEMP/1.pdf" "$RUNNER_TEMP/2.pdf"
           python scripts/check_narrative_pdf.py "$r/recit.md" "$RUNNER_TEMP/1.pdf"
+
+      - name: Porto · replay the eight revisions and check the new edition
+        run: |
+          r=examples/portugal_norte/09_output/porto_passages
+          python scripts/revise_narrative.py "$r"
+          python scripts/check_narrative_pdf.py "$r/recit.md" "$r/Porto.pdf"
+          for n in 1 2; do python scripts/render_narrative.py "$r/recit.md" "$RUNNER_TEMP/r47-$n.pdf"; done
+          cmp "$RUNNER_TEMP/r47-1.pdf" "$RUNNER_TEMP/r47-2.pdf"
+          python scripts/check_narrative_pdf.py "$r/recit.md" "$RUNNER_TEMP/r47-1.pdf"
