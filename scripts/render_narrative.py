@@ -88,8 +88,11 @@ def cover(canvas, title):
     canvas.setStrokeColor(HexColor("#F2AE78"))
     canvas.setLineWidth(2)
     canvas.line(M, H - 105, M + 47, H - 105)
+    display = inline(title)
+    if " · " in title and pdfmetrics.stringWidth(title, "SerifBold", 34) > WIDTH:
+        display = display.replace(" · ", "<br/>", 1)
     for size in (34, 30, 26, 22):
-        heading = Paragraph(inline(title), style("title", "SerifBold", size, size * 1.24, PAPER))
+        heading = Paragraph(display, style("title", "SerifBold", size, size * 1.24, PAPER))
         _, height = heading.wrap(WIDTH, H)
         if height < 240:
             break
