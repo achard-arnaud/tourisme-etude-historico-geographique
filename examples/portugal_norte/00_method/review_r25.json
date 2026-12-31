@@ -1,0 +1,156 @@
+{
+  "PT-Q01": {
+    "home": {
+      "id": "A3-02",
+      "fragment": "PT-F233"
+    },
+    "return": {
+      "id": "B2-05",
+      "fragment": "PT-F249"
+    },
+    "sha256": "238623cce108b7a679e6c7621793238c835ba9fad23ac77af0fee9d823c60982"
+  },
+  "PT-Q02": {
+    "home": {
+      "id": "A2-01",
+      "fragment": "PT-F227"
+    },
+    "return": {
+      "id": "B2-02",
+      "fragment": "PT-F247"
+    },
+    "sha256": "e8203d72fd92428128b27cdaea90e88ef8f14060860e88fcba0083a8c33ef381"
+  },
+  "PT-Q03": {
+    "home": {
+      "id": "B1-02",
+      "fragment": "PT-F242"
+    },
+    "return": {
+      "id": "E4-07",
+      "fragment": "PT-F243"
+    },
+    "sha256": "12d8302c761f712a8e2d791757b2aa805711bf644743e2a7481f8064c2c0e7a0"
+  },
+  "PT-Q04": {
+    "home": {
+      "id": "B2-06",
+      "fragment": "PT-F252"
+    },
+    "return": {
+      "id": "E1-02",
+      "fragment": "PT-F217"
+    },
+    "sha256": "17374c2b427da5bcb1396b6629335cf8672aa6a135af941aba305af94751c638"
+  },
+  "PT-Q05": {
+    "home": {
+      "id": "B4-05",
+      "fragment": "PT-F257"
+    },
+    "return": {
+      "id": "C1-01",
+      "fragment": "PT-F259"
+    },
+    "sha256": "6cd7bf1fdd5a87beb0033671abd26053f884e5d90d51048520a1dcd49734db45"
+  },
+  "PT-Q06": {
+    "home": {
+      "id": "C1-05",
+      "fragment": "PT-F199"
+    },
+    "return": {
+      "id": "B2-04",
+      "fragment": "PT-F248"
+    },
+    "sha256": "ed5729fdd896b77900d813d11127fe45db14227e56e232c907363c80f89c6c8b"
+  },
+  "PT-Q07": {
+    "home": {
+      "id": "C3-02",
+      "fragment": "PT-F264"
+    },
+    "return": {
+      "id": "D2-02",
+      "fragment": "PT-F275"
+    },
+    "sha256": "f277f0825c1c7ca4f5476fa5dc4eda89f7857dc43a0a0d607df18387a68e17d9"
+  },
+  "PT-Q08": {
+    "home": {
+      "id": "C2-08",
+      "fragment": "PT-F267"
+    },
+    "return": {
+      "id": "D3-07",
+      "fragment": "PT-F080"
+    },
+    "sha256": "d3f4e01d140135717521f9715bb4acd2742a39387b2aae0ce6f554ceeb80f973"
+  },
+  "PT-Q09": {
+    "home": {
+      "id": "D1-02",
+      "fragment": "PT-F271"
+    },
+    "return": {
+      "id": "E2-01",
+      "fragment": "PT-F293"
+    },
+    "sha256": "ee4b47c37624dc7e81b5dc6fb8c89d9850bb67ca4f9078c37a4511301f4acab3"
+  },
+  "PT-Q10": {
+    "home": {
+      "id": "D2-02",
+      "fragment": "PT-F275"
+    },
+    "return": {
+      "id": "C2-06",
+      "fragment": "PT-F124"
+    },
+    "sha256": "0c69292aaaaa985877838660b9eefaa85de78c1c2c9581fb85b05c7432845e8c"
+  },
+  "PT-Q11": {
+    "home": {
+      "id": "D3-09",
+      "fragment": "PT-F281"
+    },
+    "return": {
+      "id": "B4-04",
+      "fragment": "PT-F256"
+    },
+    "sha256": "d78cb476777810c0424455d9e6bd547cc5e48e7d7519c9e67686c12f16b2eb98"
+  },
+  "PT-Q12": {
+    "home": {
+      "id": "E1-02",
+      "fragment": "PT-F217"
+    },
+    "return": {
+      "id": "B3-05",
+      "fragment": "PT-F250"
+    },
+    "sha256": "ed33c22458f45a167abfc1cfd5dea768d72357201ae4dba3ac789a16db55e8ac"
+  },
+  "PT-Q13": {
+    "home": {
+      "id": "E3-04",
+      "fragment": "PT-F204"
+    },
+    "return": {
+      "id": "C4-05",
+      "fragment": "PT-F268"
+    },
+    "sha256": "9ddcf3d59edc568f48399ed25c2e9977a871db69942c2674ca3b19ea0944b996"
+  },
+  "PT-Q14": {
+    "home": {
+      "id": "E4-05",
+      "fragment": "PT-F304"
+    },
+    "return": {
+      "id": "A4-01",
+      "fragment": "PT-F237"
+    },
+    "sha256": "4d111aaa4815fd2e3a8138fe40d2ce364de5508c3797effba32fe723d451be5f"
+  }
+}

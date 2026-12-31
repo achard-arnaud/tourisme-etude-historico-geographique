@@ -14,6 +14,7 @@ from build_drafting_packets import build_packets
 from build_story_scaffold import build_scaffold
 from evidence_coverage_contract import coverage_completeness
 from reader_recovery import check, sha
+from edition_review import check_review
 
 OUTPUT = P / "09_output"
 OUT = OUTPUT / "porto_traversees"
@@ -63,6 +64,7 @@ def sha_payload(data):
 def validate_home(row, placement, chapters, pool):
     home, echo = placement["home"], placement["return"]
     check(home in chapters and echo in chapters and home[0] == row["act"]
+          and home != echo and chapters[echo]["paragraphs"]
           and echo[0] == row["echo"] and placement["reading"].strip(), "broken return " + row["id"])
     found = {f for p in chapters[home]["paragraphs"] for f in p["refs"]}
     check(found.intersection(pool), "insertion without selected evidence " + row["id"])
@@ -96,7 +98,15 @@ def compose():
     parts = {f.stem: read(f) for f in sorted((OUT / "parties").glob("*.json"))}
     check(list(parts) == list("ABCDE") and parts.keys() == montage["figures"].keys(), "part missing")
     sections = index([s for x in parts.values() for s in x["chapters"]])
+    witnesses = read(P / "00_method/review_r25.json")
+    check(witnesses.keys() == routes.keys(), "missing or extra reviewed return")
+    paragraphs = {f"{sid}-{i:02}": para for sid, s in sections.items()
+                  for i, para in enumerate(s["paragraphs"], 1)}
     for key, place in choice.items():
+        witness = witnesses[key]
+        for role in ("home", "return"):
+            check(witness[role]["id"].split("-")[0] == place[role], "displaced " + role + " " + key)
+        check_review(routes[key], place, witness, paragraphs, spec["retrieval"][key])
         validate_home(routes[key], place, sections, spec["retrieval"][key])
     used = defaultdict(list)
     joins = defaultdict(set)
