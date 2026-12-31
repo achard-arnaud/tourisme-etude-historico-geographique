@@ -14,7 +14,7 @@ from build_drafting_packets import build_packets
 from build_story_scaffold import build_scaffold
 from evidence_coverage_contract import coverage_completeness
 from reader_recovery import check, sha
-from edition_review import check_review
+from edition_review import check_review, check_edition
 
 OUTPUT = P / "09_output"
 OUT = OUTPUT / "porto_traversees"
@@ -162,7 +162,11 @@ def compose():
                 detours.append(story["id"])
                 check(story["content"]["body_markdown"] == "\n\n".join(p["text"] for p in s["paragraphs"]),
                       "stale side story")
-                check(n and x["chapters"][n + 1]["paragraphs"][0]["text"].startswith(
+                check(0 < n < len(x["chapters"]) - 1 and
+                      x["chapters"][n - 1]["title"] == story["placement"]["section_anchor"],
+                      "lost host " + key)
+                check(story["placement"]["return_to"].startswith("anchor:") and
+                      story["placement"]["return_to"][7:].strip() and x["chapters"][n + 1]["paragraphs"][0]["text"].startswith(
                     story["placement"]["return_to"].removeprefix("anchor:")), "lost return")
                 check(set(story["lineage"]["claim_ids"]) == {fragments[f]["claim_id"] for p in s["paragraphs"] for f in p["refs"]}, "story lineage")
             else:
@@ -271,6 +275,9 @@ def compose():
 
 def run(write=False):
     files, metrics = compose()
+    pin = read(P / "00_method/edition_r25.json")
+    canonical = P / read(P / "00_method/output_state.json")["canonical_markdown"]
+    check_edition(P, OUT, pin, files, canonical)
     for name, value in files.items():
         path = OUT / name
         if write:
