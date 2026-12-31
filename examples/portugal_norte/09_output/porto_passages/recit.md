@@ -14,7 +14,7 @@ Descendons jusqu’à l’eau du côté de Gaia. En tournant le dos à l’océa
 
 <a id="A1-03"></a>
 
-En haut, autour de la cathédrale, la Sé, on a retrouvé deux maisons rondes au bord d’une voie empierrée et plus de dix tronçons de défenses de dates différentes. Les tessons les plus anciens ont fait espérer une occupation dès l’âge du Bronze. Il leur manque un sol de cet âge où on les aurait retrouvés en place. En bas, sous la future douane, une maison romaine avait des sols en mosaïque. Tout cela fait déjà beaucoup de ville sur la rive nord. Il reste pourtant de la place pour Gaia dans l’histoire du nom du Portugal. L’archéologue Jorge de Alarcão envisage qu’en face de Cale, à Porto, le débarcadère de Gaia ait porté le nom de la ville qu’il desservait. On aurait pu être à Portus Cale en ayant encore le fleuve à passer.
+De Gaia, on voit bien la cathédrale sur la hauteur. Pour apercevoir les maisons qui l’ont précédée, il a fallu creuser. En 2009 et 2010, autour de la Sé, les archéologues en ont dégagé deux, toutes rondes, au bord d’une voie empierrée. Sur la colline, on a reconnu plus de dix tronçons de défenses de dates différentes. Les tessons les plus anciens ont fait espérer une occupation dès l’âge du Bronze. Il leur manque un sol de cet âge où on les aurait retrouvés en place. Descendons jusqu’à la future douane. Ici, on peut encore admirer les mosaïques où marchaient, selon le musée de la Casa do Infante, les habitants d’une riche demeure romaine. Que reste-t-il à Gaia dans l’histoire du nom du Portugal ? L’archéologue Jorge de Alarcão envisage qu’en face de Cale, à Porto, le débarcadère de Gaia ait porté le nom de la ville qu’il desservait. On aurait pu être à Portus Cale en ayant encore le fleuve à passer.
 
 <a id="A1-04"></a>
 
@@ -98,7 +98,7 @@ Le 16 février 1307, sous le porche de São Domingos, les cordonniers s’étaie
 
 <a id="S01"></a>
 
-Le mercredi de foire a laissé deux actes royaux. Il est bien plus difficile de retrouver une matinée de travail ordinaire. Dans les villes du Portugal médiéval, des femmes tiennent un étal ou vont de porte en porte vendre de petites choses d’usage quotidien. D’autres nourrissent un enfant qu’on leur confie. Dans le travail des étoffes on les retrouve d’un bout à l’autre de la fabrication. Pour saisir ce que pouvait rapporter une pièce de drap avant même d’arriver au marché, il faudrait entrer dans toutes les maisons où elle a laissé quelques heures de travail.
+Pour savoir quel jour un homme pouvait venir vendre à Valença, nous avons eu deux actes du roi. Quel jour travaillait celle qui allait de porte en porte vendre les petites choses dont on avait besoin à la maison ? Dans les villes du Portugal médiéval, les unes font ainsi leur tournée, d’autres tiennent un étal, d’autres encore gagnent leur vie à nourrir l’enfant qu’on leur confie. Suivons une pièce de drap en remontant de l’étal vers les maisons où on l’a travaillée. À toutes les étapes de la fabrication, on retrouve des femmes. Tout ce travail pouvait tenir, au bout du chemin, sur le dos d’une seule bête.
 
 <a id="N01"></a>
 
@@ -160,7 +160,7 @@ Une fois les planches de la coque ajustées par le charpentier, il reste encore 
 
 <a id="S02"></a>
 
-Il faut aussi nourrir ceux qui restent à terre. Dans la première moitié du XVIᵉ siècle, des hommes et des femmes quittent les campagnes pour les bourgs. Porto se hisse au deuxième rang des villes du royaume. Peut-être quinze mille habitants, propose Disney. Lisbonne en aurait déjà quelque soixante-cinq mille en 1527. On peut être un port considérable dans le Nord et tenir tout entier dans la croissance de la capitale en une génération. Où un marchand de Porto trouvera-t-il des clients à l’échelle de ses ambitions ? Il en attend sur le quai même, à bord de navires qui lui apportent aussi des marchandises.
+Quand les ouvriers de la Ribeira das Naus rentrent chez eux, ils ont encore de quoi faire travailler du monde en ville. Il faut loger et nourrir leurs familles. Dans la première moitié du XVIᵉ siècle, les bourgs du Portugal voient arriver des hommes et des femmes venus des campagnes. Lisbonne aurait quelque soixante-cinq mille habitants en 1527. Pour Porto, devenue la deuxième ville du royaume, l’historien A. R. Disney avance avec prudence le chiffre de quinze mille habitants. Les deux estimations ne portent pas exactement sur la même date. Du haut de la Sé, un marchand de Porto pouvait embrasser du regard une bonne partie de sa clientèle. D’autres acheteurs, dont il aurait été bien en peine de compter les maisons, arrivaient par la mer.
 
 <a id="C2-07"></a>
 
@@ -306,7 +306,7 @@ Avec les petites sommes versées chaque mois par les membres, les responsables d
 
 <a id="B2-06"></a>
 
-Il faut être membre de l’ordre, habiter à l’intérieur des murailles et établir sa pauvreté devant le supérieur. Les malades contagieux ou jugés incurables restent à l’écart de cette assistance. Même pour les autres, la recette disponible peut être épuisée. Le responsable des soins tient sa liste de patients, le syndic veille sur l’argent, le médecin décide du régime. Il peut prescrire une poule tous les deux jours, livrée morte. Devant le coffre de bois peint de 1766 où les requêtes attendent la décision de la Mesa, on voudrait lire la lettre de celui qui remplit toutes les conditions et qui arrive le lendemain du dernier versement.
+Si le médecin prescrit une poule tous les deux jours, à quelle porte viendra-t-on la livrer, déjà tuée ? En 1731, la réponse tient d’abord à l’adresse. Il faut habiter dans les murs de Porto, être membre de l’ordre et avoir établi sa pauvreté devant le supérieur. Une maladie contagieuse ou jugée incurable suffit à vous écarter des secours. Le responsable des soins tient sa liste de patients, le syndic veille sur l’argent. Que la caisse s’épuise et le prochain malade, même s’il remplit toutes les conditions, risque d’attendre. À São Francisco, on a gardé le coffre de bois peint de 1766 où l’on déposait les requêtes soumises à l’approbation de la Mesa. On aimerait savoir combien de temps pouvait attendre un homme à qui le médecin avait déjà fixé son prochain repas.
 
 <a id="R04"></a>
 
@@ -476,7 +476,7 @@ Remontons du quai vers les ateliers. Dans la géographie d’Élisée Reclus pub
 
 <a id="D4-07"></a>
 
-Retournons une dernière fois à Barqueiros. Le 14 juillet 1879, d’après les souvenirs de Monteiro Ramalho, les gens du village se sont levés tôt et sont partis en foule vers la gare du Bernardo. Au sifflet de la locomotive Andorinha, ils ont couru à sa rencontre sur la voie. Des fleurs, des branches, des jupes de toutes les couleurs. L’homme qui rapporte cette scène un siècle plus tard pense aux mariniers dont les bateaux ont fini par perdre le travail au profit du train. Sur le quai d’une gare, on peut voir ce qu’un pays vient de gagner en temps de transport. Pour savoir ce qu’il en reste aux familles, il faut rentrer chez elles.
+À Barqueiros, souvenons-nous des femmes qui guettaient le retour des bateaux au vieux quai du Bernardo. Le 14 juillet 1879, c’est à la gare du Bernardo que les gens du village se rendent en foule, de bon matin. Dans les souvenirs de Monteiro Ramalho, au premier sifflet de la locomotive Andorinha, ils courent à sa rencontre sur la voie, parmi les fleurs, les branches et les jupes de toutes les couleurs. En rapportant la scène plus d’un siècle après, Bernardino Vieira de Oliveira songe au travail que le chemin de fer a fini par enlever aux mariniers. À quel moment, dans une maison du village, a-t-on cessé de compter sur le prochain voyage du bateau pour vivre ? Revenons à Porto et cherchons derrière les façades de la rue où habitent les familles qui vivent d’une paie.
 
 ## 11 · Combien de jours tenir sans salaire ?
 
@@ -494,7 +494,7 @@ En 1899, la crise commence pour les services d’hygiène de Porto par un signal
 
 <a id="E1-04"></a>
 
-Parmi les adresses où s’organise le monde ouvrier catholique, il y a depuis juillet 1898 le 192 de la Rua dos Mártires da Liberdade. Le Cercle a pour protecteur l’évêque de Porto, le cardinal Américo. Son père João a présidé l’Association commerciale de la ville. Son frère Carlos est parti comme commis chez un oncle au Pará, au Brésil. Devenu associé, il est rentré quatorze ans plus tard et a fait carrière dans la banque à Lisbonne. Entre les fauteuils de la Bourse et le palais épiscopal, il y a parfois la distance d’une génération. Les ouvriers eux-mêmes sont nombreux au Cercle.
+Parmi les adresses où s’organise le monde ouvrier catholique, il y a depuis juillet 1898 le 192 de la Rua dos Mártires da Liberdade. Le Cercle a pour protecteur l’évêque de Porto, le cardinal Américo. Son père João a présidé l’Association commerciale de la ville. Son frère Carlos est parti comme commis chez un oncle au Pará, au Brésil. Devenu associé, il est rentré quatorze ans plus tard et a fait carrière dans la banque à Lisbonne. Entre les fauteuils de la Bourse et le palais épiscopal, il y a parfois la distance d’une génération. Ouvrons maintenant le registre des membres ordinaires. Pour les années 1898 à 1910, Eduardo Cordeiro Gonçalves y relève 489 cordonniers et 188 orfèvres. À la lecture du journal du Cercle, gardons en tête ces 188 inscriptions. Que va-t-on leur conseiller le jour où un patron voudra allonger leur journée ?
 
 <a id="E1-05"></a>
 
@@ -506,11 +506,11 @@ Le 3 octobre 1909, les orfèvres travaillant l’argent se déclarent en séance
 
 <a id="S03"></a>
 
-À la fin d’octobre, une famille qui aurait eu droit au secours depuis plus de quinze jours ne toucherait déjà plus que la moitié de la somme des premiers jours. Le 3, les ouvriers s’étaient déclarés en séance permanente. À quelle date aurait commencé pour ceux de Correia le premier mois sans paie ? Rentrons dans l’allée de l’ilha le jour où le propriétaire vient chercher son loyer. D’une porte à la suivante, la réponse qu’on peut lui faire dépend aussi de la paie qu’un autre membre de la famille rapporte encore à la maison et du crédit qu’on a pu obtenir pour manger. À l’atelier, tous réclament la même heure. Chez eux, ils ont des délais bien différents pour l’obtenir.
+À quel moment commencerait la seconde quinzaine ? Le 3 octobre, les orfèvres se sont déclarés en séance permanente. Pour l’atelier Correia, nous savons qu’à la fin du mois la grève dure encore. Il nous manque le premier jour sans paie, et la caisse a son propre calendrier. Même si elle avait admis un gréviste au secours, il faudrait savoir quand elle avait commencé à le lui verser. Imaginons maintenant le propriétaire qui s’engage dans l’allée d’une *ilha* pour toucher ses loyers. Derrière une porte, une seconde paie rentre encore. Derrière une autre, on a déjà dû demander crédit pour manger. À quel moment l’une de ces familles devra-t-elle souhaiter que l’ouvrier retourne à l’atelier, quitte à y passer une heure de plus ?
 
 <a id="P09"></a>
 
-Les ouvriers de Correia avaient passé une bonne partie d’octobre 1909 à se battre pour une heure de travail. Un an plus tard, c’est à Lisbonne que se joue le sort de la monarchie. Des navires de guerre ouvrent le feu sur le palais royal. Le 5 octobre 1910, la République est proclamée. À Porto, on retrouvera cette date dans l’histoire d’une gare.
+À la fin d’octobre 1909, les ouvriers de Correia se battaient encore pour une heure de travail. Un an plus tard, c’est à Lisbonne que se joue le sort de la monarchie. Des navires de guerre ouvrent le feu sur le palais royal. Le 5 octobre 1910, la République est proclamée. À Porto, on retrouvera cette date dans l’histoire d’une gare.
 
 <a id="E2-01"></a>
 
@@ -540,7 +540,7 @@ Il suffit pourtant d’aller jusqu’aux Açores pour mesurer combien la géogra
 
 <a id="E2-05"></a>
 
-Le plan de 1956 promet au moins six mille logements en dix ans. La cible sera atteinte fin 1966. Mesurons le changement depuis la petite maison à façade unique. On offre un loyer modique aux familles des bâtiments à démolir. Pour entrer, elles reçoivent une autorisation municipale à titre précaire. Ce dernier mot survivra au régime. En 2007, une femme titulaire d’une de ces autorisations réclame la remise du logement qu’occupe une autre personne. En 2013, les juges ont encore à décider devant quel tribunal elle peut se présenter. Ils l’envoient devant la juridiction administrative. On ignore qui a finalement tourné la clé.
+Le plan de 1956 promet au moins six mille logements en dix ans. Quand a-t-on passé le seuil des six mille ? Une étude publiée par l’université de Porto situe ce moment à la fin de 1966. Sara Martins, qui reprend les chiffres de Cardoso, compte déjà 6 072 logements construits entre 1956 et 1964 dans treize quartiers. Avant de choisir une date, il faudrait retrouver la liste des opérations retenues de part et d’autre et distinguer, pour un même immeuble, la fin des travaux du jour où les familles ont pu entrer. Mesurons le changement depuis la petite maison à façade unique. On offre un loyer modique aux familles des bâtiments à démolir. Pour entrer, elles reçoivent une autorisation municipale à titre précaire. Ce dernier mot survivra au régime. En 2007, une femme titulaire d’une de ces autorisations réclame la remise du logement qu’occupe une autre personne. En 2013, les juges ont encore à décider devant quel tribunal elle peut se présenter. Ils l’envoient devant la juridiction administrative. On ignore qui a finalement tourné la clé.
 
 <a id="H04"></a>
 
@@ -560,7 +560,7 @@ En 1968, Marcelo Caetano succède à Salazar. Il reste à la tête du gouverneme
 
 <a id="S04"></a>
 
-Sur une photographie de départ, la séparation est nette. Les uns montent dans le train, les autres restent sur le quai. Dans les campagnes du Nord, une femme restée au pays peut prendre en main l’exploitation, tandis qu’une part du salaire gagné à l’étranger revient au village. D’autres femmes montent à leur tour dans le train. Qui, dans ces conditions, parlera pour la maison commune le jour où l’on distribuera le travail ? À Rio de Onor on a conservé un objet qui permet presque de regarder par-dessus l’épaule du scrutateur.
+Qui s’occupera de la ferme au prochain labour ? Dans les campagnes du Nord, il arrive qu’une femme prenne la tête de l’exploitation et qu’une partie du salaire gagné à l’étranger revienne à la maison. Gardons-nous pourtant de laisser toutes les femmes sur le quai. Dans l’émigration portugaise d’après-guerre, les femmes représentent environ quatre émigrants sur dix, d’après l’étude dirigée par Eric Solsten. Au village, on peut remplacer l’absent aux champs, recevoir de lui de l’argent, attendre son retour. Mais qui répondra pour la maison le jour où les voisins se partageront le travail ? À Rio de Onor, près de Bragança, la place de chaque maison est marquée dans le bois.
 
 <a id="B1-01"></a>
 
@@ -592,7 +592,7 @@ D’où pouvait venir le vin que les voisins de Rio de Onor donnaient autrefois 
 
 <a id="S05"></a>
 
-Déplions la carte de 1911 à 1989. Le district de Bragança a perdu environ un habitant sur vingt. Celui de Porto a plus que doublé. Il serait facile de tracer une flèche du premier au second et d’y faire tenir l’histoire de ces familles. Nous venons pourtant d’en retrouver certaines en France et en Allemagne. Et quand le district de Porto grossit, rien ne dit encore si les fenêtres vont s’allumer le soir dans les vieilles rues de la Sé. Il faut une carte assez précise pour y retrouver une allée entre deux rangées de maisons.
+Pour compter les maisons qui ont pris part au vote, il nous a suffi d’une branche de peuplier. Pour compter les habitants du district de Bragança, il faut changer de carte. Entre 1911 et 1989, sa population diminue d’environ un vingtième. Dans le même temps, celle du district de Porto fait plus que doubler. Où tracer la flèche qui relierait les deux chiffres ? Il faudrait déjà retrouver, parmi les familles qui ont quitté le premier district, celles qui se sont établies dans le second. À Rio de Onor, quatre voisins nous ont menés jusqu’en France et en Allemagne. Et du district de Porto à la petite porte d’une *ilha*, il reste assez de chemin pour qu’une ville grandisse alentour tandis qu’une rue se vide.
 
 ## 13 · Le droit de rester
 
@@ -622,7 +622,7 @@ Dans les salles de l’Institut des vins du Douro et de Porto, à côté du text
 
 <a id="E4-03"></a>
 
-Au tournant du siècle, le centre que l’on avait voulu conserver pour ses habitants s’est déjà vidé de beaucoup d’entre eux. Retenons quatre anciennes paroisses, Miragaia, São Nicolau, Vitória et Sé. Elles comptent près de vingt-huit mille habitants en 1981. En 2001 il en reste treize mille deux cent dix-huit. La baisse dépasse la moitié de la population de départ. L’inscription du centre historique au patrimoine mondial, en 1996, tombe dans les cinq dernières années de cet intervalle. Imputer les deux décennies de départs aux visiteurs des années 2020 ferait commencer l’histoire par sa fin.
+De l’autre côté du Douro, combien de gens habitent encore les maisons qu’on aperçoit depuis Gaia ? Rassemblons quatre anciennes paroisses de Porto, Miragaia, São Nicolau, Vitória et Sé. La ville y compte 27 961 habitants en 1981 et 13 218 en 2001. Sur les pentes qui descendent au Douro, cela fait 14 743 habitants de moins en vingt ans, une baisse de près de 53 %. Combien sont partis, combien sont morts, combien d’enfants sont nés entre les deux dates ? Pour comprendre ce qui s’est passé dans une seule de ces rues, il nous faudrait aussi les registres de l’état civil. L’inscription du centre historique au patrimoine mondial, en 1996, intervient à cinq ans de la fin de ce décompte et suit d’autres limites. L’affluence touristique des années 2020 trouvera ici un quartier qui a déjà perdu plus de la moitié de sa population.
 
 <a id="E4-04"></a>
 
