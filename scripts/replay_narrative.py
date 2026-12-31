@@ -67,6 +67,12 @@ def replay(out, until=8, core=False):
                 text = pieces[key]["text"]
                 check(text.count(before) == 1 and before != after, "stale edit " + key)
                 pieces[key]["text"] = text.replace(before, after)
+        for source, target, refs in patch.get("moves", []):
+            check(source in used and target in used, "bad reference transfer")
+            for fid in refs:
+                pieces[source]["refs"].remove(fid)
+                if fid not in pieces[target]["refs"]:
+                    pieces[target]["refs"].append(fid)
         for item in patch["add"]:
             key = item["id"]
             pos = item["after"]
