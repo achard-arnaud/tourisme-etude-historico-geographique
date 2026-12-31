@@ -51,5 +51,26 @@
       "E4-04"
     ],
     "bilan": "Depuis le débarcadère de Gaia jusqu’aux quais de Matosinhos, le lecteur peut suivre les opérations successives qui donnent sa valeur à une rive. Le trajet d’un fût fait apparaître la durée d’une avance, celui d’un ballot le coût d’un magasin resté à Porto. Dans l’intérieur, la destination du sentier corrige deux attributions trop rapides, le passage par Porto et le vin de Rio de Onor. Lecture intégrale du récit, des notices, assertions, localisateurs, extraits et limites du dossier HIL-02, avec contrôle des renvois dans la matrice. Je n’ai pas collationné les originaux en ligne. Les notices sans extrait et les pistes d’index ne valent pas vérification des documents. La date du changement de port, le lieu où l’on pressait le vin des amendes et la production propre au Douro demeurent ouverts."
+  },
+  {
+    "run": "PT-R41",
+    "hil": 3,
+    "avant": "1b73d677c2840c0fd498409dcecd52566606d86b744fe476aaefaef3de610a0a",
+    "apres": "17d61c8ad962ba56d176a0373c60de1b4f1cf1beec84aa05b0ff7f96d7aea8a5",
+    "passages": [
+      "A1-04",
+      "M01",
+      "M02",
+      "C2-03",
+      "N02",
+      "M03",
+      "D3-02",
+      "C4-06",
+      "B4-06",
+      "S03",
+      "E4-06",
+      "B4-03"
+    ],
+    "bilan": "Depuis la frappe des monnaies à Braga jusqu’au loyer d’un ménage de Vitória, le récit suit le moment où le prix, le droit ou le délai change pour une personne précise. Les registres de Freixo, les droits sur le vin et les ressources promises à la Bourse éclairent ce que l’on peut réclamer. Reste à retrouver ce que chacun a versé ou reçu. Lecture intégrale dans l’ordre des 653 lignes du récit sans détours, puis des 283 lignes du dossier HIL-03, soit 102 entrées de sources, 106 lignes d’assertions et 75 lignes de fragments, avec leurs localisateurs, extraits et limites disponibles. Contrôle des renvois dans la matrice. Certaines entrées sont vides ou ne reprennent qu’une notice ou un extrait indexé. Je n’ai pas collationné les originaux en ligne."
   }
 ]

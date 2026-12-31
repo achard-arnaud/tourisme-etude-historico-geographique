@@ -18,7 +18,7 @@ En haut, autour de la cathédrale, la Sé, on a retrouvé deux maisons rondes au
 
 <a id="A1-04"></a>
 
-Deux petites pièces d’argent trouvées dans la maison aux mosaïques ont, elles, un point de départ certain. Elles ont été frappées à Braga pour Requiário, roi des Suèves. Quand le roi vaincu s’enfuit en 456, l’évêque Hydace inscrit dans son récit le nom de Portumcalem. On serait tenté de mettre les pièces dans la bourse d’un fuyard. Il manque la date de leur arrivée. Pour voir apparaître à son tour le nom de la ville au bas d’un acte d’évêques, il faut changer de siècle et de ville. En 572, à Braga, Viator porte le titre de Magneto, associé à Meinedo. En 589, à Tolède, après la conquête wisigothique, Portucale a deux évêques à la fois, le catholique Constâncio et l’arien Argiovito.
+Dans la maison aux mosaïques, deux petites pièces d’argent ont fait une partie de notre chemin en sens inverse. On les a frappées à Braga entre 453 et 456, au nom de Requiário, roi des Suèves. En 456, dans le récit que fait l’évêque Hydace de la fuite du roi vaincu, on lit le nom de Portumcalem. Les pièces étaient-elles déjà là en 456 ? Nous savons dater le travail du monnayeur. Nous ignorons quand l’argent est arrivé au bord du Douro. Pour retrouver le nom de la ville parmi les signatures des évêques, il faut attendre plus d’un siècle. Au concile de Braga, en 572, Viator porte le titre de Magneto, associé à Meinedo. À Tolède en 589, après la conquête wisigothique, deux évêques se réclament de Portucale, le catholique Constâncio et l’arien Argiovito.
 
 <a id="A1-05"></a>
 
@@ -94,7 +94,7 @@ Le 16 février 1307, sous le porche de São Domingos, les cordonniers s’étaie
 
 <a id="M01"></a>
 
-En avril 1315, à Valença, sur le Minho, le problème des voyageurs occupe jusqu’à la chancellerie de Dinis. Un jour de foire par mois, certes, mais lequel ? Il faut que le jour diffère de celui des foires voisines et que l’intervalle laisse aux gens le temps de se rendre de l’une à l’autre. Défense de saisir les bêtes de ceux qui viennent vendre ou acheter. Le premier avril, le roi donne ces instructions. Le quatre, il confirme le choix du mercredi. Une bête de somme est lente. En décalant deux dates, le roi vient d’élargir le marché où son maître pourra offrir le contenu des bâts.
+À la fin d’une journée de foire, le voyageur le plus pressé de reprendre la route pourrait bien être celui qui a le moins vendu. S’il reste de quoi charger sa bête, il a intérêt à gagner la prochaine foire avant que les acheteurs ne se dispersent. À Valença, sur le Minho, le roi Dinis y a pensé. Le 1ᵉʳ avril 1315, il demande qu’on choisisse pour la foire mensuelle un jour différent de celui des foires voisines, assez éloigné pour que les gens aient le temps d’aller de l’une à l’autre. Défense aussi de saisir les bêtes de ceux qui viennent vendre ou acheter. Le 4 avril, le roi confirme le choix du mercredi.
 
 <a id="S01"></a>
 
@@ -156,7 +156,7 @@ La galère qui défend une rade et le voilier qui emporte des soldats à travers
 
 <a id="M02"></a>
 
-À la dépense d’un départ s’ajoute celle des métiers qu’il faut garder sur place entre deux armements. Le calfateur ferme les joints de la coque. Sans lui, le travail du charpentier ne suffira pas à mettre le navire à l’eau. La concentration de ces hommes à Lisbonne donne au roi une possibilité dont ne dispose guère un marchand isolé du Douro, celle d’entretenir ensemble des bâtiments de fonctions très différentes. En 1497, pour partir à la recherche des épices, Vasco de Gama emmène avec deux grandes nefs une caravelle et un navire de ravitaillement. L’un des quatre part pour que les autres puissent aller plus loin.
+Une fois les planches de la coque ajustées par le charpentier, il reste encore assez de place entre elles pour que l’eau entre. C’est là que travaille le calfat. À Lisbonne, on se fait une idée du nombre de bras que le port devait garder entre deux armements en lisant une description de la Ribeira das Naus au XVIᵉ siècle. On y compte deux cent vingt-sept charpentiers et cent calfats. Un peu plus tôt, en 1497, quand Manuel Ier avait envoyé Vasco de Gama chercher les épices, les hommes des chantiers avaient eu à préparer quatre bateaux. Avec les deux grandes nefs, la São Gabriel et la São Rafael, partaient une caravelle, la Bérrio, et un petit navire chargé de vivres pour les autres. Pour avoir de quoi renouveler l’entreprise, Manuel Iᵉʳ peut offrir aux marchands quelque chose qui, pour l’heure, ne lui coûte aucune sortie d’argent. Le 13 février 1503, il accorde des privilèges aux Welser d’Augsbourg. Qu’ils apportent de l’argent métal, il entrera sans acquitter de taxe. Qu’ils mettent des fonds dans la construction navale au Portugal, la faveur pourra s’étendre. Dans un chantier où les ouvriers ont besoin d’être payés bien avant le retour de la première cargaison, un droit auquel le roi renonce peut attirer l’argent qui manque.
 
 <a id="S02"></a>
 
@@ -184,7 +184,7 @@ Revenons à la façon dont les cordonniers ont financé leur maison. Entre 1447 
 
 <a id="C2-03"></a>
 
-Près de la frontière, à Freixo, un marchand pourrait faire le calcul de son voyage avant de charger ses mules. Une clause de 1517 prévoit trois cents réis par drap, sur huit draps, qu’il les introduise ou non. Deux mille quatre cents réis pour le lot. Gardons-nous de lui appliquer le calcul qu’on lit sur une autre écriture du 28 décembre de cette année. Deux charges évaluées à neuf mille réis y doivent neuf cents réis, le dixième. Si l’on ne conservait que la recette du premier contrat, comment saurait-on combien de draps ont réellement traversé la frontière ?
+À Freixo de Espada à Cinta, en 1517, João Esteves pourrait laisser ses huit draps de l’autre côté de la frontière et devoir tout de même deux mille quatre cents réis à la douane. Il s’est engagé à payer trois cents réis par drap, qu’il le fasse entrer ou non. La clause réunit deux droits, la *dízima* et la *sisa*. Le 28 décembre, c’est la seule *dízima* qu’on peut calculer pour Pedro de Gomes. Sur deux charges évaluées à neuf mille réis, il en doit neuf cents, le dixième. Au bout de ces deux lignes du registre, nous savons ce qu’on peut réclamer à chacun. Nous attendons encore la quittance de l’un et de l’autre.
 
 <a id="R02"></a>
 
@@ -206,7 +206,7 @@ Le petit indice d’un voyage véritable nous vient d’une attaque. En 1518 des
 
 <a id="N02"></a>
 
-L’acheteur des sucres de Madère a vu arriver autre chose sur son marché. En 1499, le comptoir portugais des Flandres s’est déplacé de Bruges à Anvers. On y vend du poivre venu par le cap de Bonne-Espérance. Venise perd une partie du commerce qu’elle alimentait depuis la Méditerranée. Pour Lisbonne, l’intérêt d’Anvers tient aussi à ce qu’on peut y acheter, en particulier le cuivre et l’argent du centre de l’Europe dont on a besoin pour commercer en Asie. Dans ce circuit, la vente du poivre à une maison allemande peut préparer l’achat de la cargaison suivante. Reste à négocier, en Asie même, avec des souverains dont les priorités sont tout autres.
+En 1499, le comptoir portugais des Flandres quitte Bruges pour Anvers. Au marché où l’on achetait le sucre de Madère arrive du poivre qui a fait le tour de l’Afrique par le cap de Bonne-Espérance. Venise perd une partie du commerce qu’elle alimentait par la Méditerranée. À Anvers, en 1504, regardons ce que font les Höchstetter, d’Augsbourg. Ils achètent des épices et vendent du cuivre et du laiton au comptoir portugais. Pour Lisbonne, l’intérêt de cette place tient aussi à l’argent et au cuivre du centre de l’Europe dont on a besoin pour acheter en Asie. Dès l’année suivante, on retrouve la maison d’Augsbourg parmi ceux qui avancent des fonds pour armer des navires. Reste à savoir ce que les princes de l’Inde attendent, eux, de l’arrivée des bateaux.
 
 <a id="C4-01"></a>
 
@@ -280,7 +280,7 @@ Sur notre carte des réseaux sépharades, il faudra donc deux crayons. Avec le p
 
 <a id="M03"></a>
 
-Des négociants portugais, on a surtout suivi jusqu’ici les voyages. Les contrats laissent parfois le marchand à Madrid et déplacent autour de lui ceux qui le représentent. Entre 1638 et 1653, Manuel Cortizos est le premier acheteur de laine exportable de Ségovie et de sa région, selon Carmen Sanz Ayán. Pour une vente, un habitant de Ségovie représente un homme de la Mesta, le groupement des éleveurs. On peut ainsi remonter d’une signature à l’organisation de l’élevage. On perd la laine avant le port. Le drap taxé un siècle plus tôt à Freixo ne nous la rendra pas.
+À Madrid, un négociant peut acheter les laines de Ségovie sans avoir jamais rencontré l’homme qui a élevé les moutons. Entre 1638 et 1653, Manuel Cortizos est, selon Carmen Sanz Ayán, le premier acheteur de laine exportable de Ségovie et de ses environs. Dans les contrats des années 1648 à 1650 apparaît un habitant de Ségovie nommé Bergara. Qui l’a chargé de traiter l’affaire ? Du côté des éleveurs, on retrouve Francisco Rodríguez Segura, membre de la Mesta, leur puissante association. C’est lui que représente Bergara. La destination des ballots nous échappe. Une part du revenu que l’on peut encore tirer de cette laine reviendra à ceux qui sauront en faire du drap.
 
 <a id="M04"></a>
 
@@ -364,7 +364,7 @@ Dans le bas de Porto, les négociants britanniques en vin se retrouvent à la Fa
 
 <a id="D3-02"></a>
 
-Entre la maison des négociants et le clocher des Clercs, comment suivre l’argent du vin ? Ouvrons les comptes de la Compagnie. Deux sommes identiques y figurent pour des travaux différents. D’après les décrets de 1790, sur la vente du vin, 480 réis par pipe vont aux ouvrages de la barre, à l’entrée du fleuve. Un autre droit de 480 réis par pipe revient à la commission des travaux publics de Porto. Et dans les années 1828 à 1832, lorsque la Compagnie perçoit la canadagem, un droit de 1 300 réis par bateau chargé de certaines catégories de vin, on retrouve parmi les bénéficiaires le marquis d’Abrantes, l’évêque et le chapitre de la cathédrale. L’évêque a perdu la seigneurie de la ville en 1406. Des siècles plus tard, des bateaux qui entrent à Porto lui procurent encore des revenus.
+De là-haut, on peut chercher à l’ouest l’endroit où les navires attendent de pouvoir entrer dans le Douro. Voilà un chantier dont on retrouve la trace dans les comptes du vin. Les 15 et 16 février 1790, deux décrets affectent chacun 480 réis par pipe vendue à des travaux. L’un destine l’argent aux ouvrages de la barre, l’autre à la commission des travaux publics de Porto. Entre 1828 et 1832, pour percevoir la *canadagem*, les agents de la Compagnie ont une tout autre façon de compter. Que le bateau transporte du *vinho de ramo* ou du *separado*, c’est le bateau qui doit 1 300 réis. Parmi ceux qui se partagent le produit de ce droit figurent le marquis d’Abrantes, l’évêque et le chapitre de la cathédrale. Depuis 1406, l’évêque a perdu la seigneurie de Porto. Il lui reste un intérêt dans l’arrivée des bateaux.
 
 <a id="D3-03"></a>
 
@@ -410,7 +410,7 @@ Dans le Nord, la recette la plus trompeuse porte le nom même de saint Jacques. 
 
 <a id="C4-06"></a>
 
-À cette date, la souveraineté que les députés veulent exercer depuis Lisbonne leur échappe déjà outre-Atlantique. Le 7 septembre 1822, Pierre proclame l’indépendance du Brésil. De quel jour un négociant de Lisbonne daterait-il la perte de son client ? Il pourrait remonter jusqu’en 1808. En protégeant la traversée de la cour, les Britanniques avaient aidé la monarchie à échapper aux armées de Napoléon. Réfugiée à Rio, elle pouvait désormais régler les échanges sans passer par Lisbonne. Les accords de 1810 ont facilité l’accès des Britanniques au marché brésilien, au grand dam des intermédiaires de Lisbonne. La cour avait pourtant pris soin, en ouvrant les ports, de réserver le sort du bois-brésil. Un prince pouvait proclamer l’indépendance en un jour. Une partie du travail de séparation s’était faite à la douane.
+Parmi les marchandises qu’un négociant pouvait désormais faire venir directement du Brésil, il en manquait une qui portait le nom du pays. En 1808, la cour avait excepté le bois-brésil de la permission d’exporter, moyennant paiement des droits, vers les nations amies. La marine britannique avait protégé le départ de la famille royale devant l’invasion française et espagnole de 1807. Le blocus devait fermer aux Anglais les ports du Portugal. Trois ans plus tard, la cour installée à Rio leur facilitait par traité l’accès au marché brésilien, au grand dam des intermédiaires de Lisbonne. Ce pouvoir de décider à Rio du sort d’une cargaison, la monarchie en avait donc fait usage quatorze ans avant que le prince Pierre ne proclame l’indépendance du Brésil le 7 septembre 1822.
 
 <a id="P08"></a>
 
@@ -440,7 +440,7 @@ L’archive franciscaine parle d’une acquisition en 1841. Le palais retient la
 
 <a id="B4-06"></a>
 
-Les négociants obtiennent avec les ruines une part des ressources que procure la circulation des marchandises. Sous les voûtes de la Bourse, il y a donc aussi de l’argent public. Mais qui parle au nom du commerce ?
+En passant à la douane de Porto, un ballot de drap pouvait ainsi contribuer à la construction du palais, même si son propriétaire n’avait jamais assisté à une réunion de l’Association. Pour savoir quelle part du chantier les marchandises ont payée, il faudrait rapprocher des sommes perçues à la douane les factures des entrepreneurs. Entrons dans le palais. À qui les négociants ont-ils fait une place dans l’histoire de leur maison ?
 
 <a id="C1-01"></a>
 
@@ -506,7 +506,7 @@ Le 3 octobre 1909, les orfèvres travaillant l’argent se déclarent en séance
 
 <a id="S03"></a>
 
-Faisons l’essai sur le calendrier des orfèvres. Pour une grève commencée le 3 octobre, une famille qui aurait touché le secours dès le premier jour en aurait déjà vu fondre la moitié vers le 18. Au début de novembre elle serait arrivée au bout de ses droits. L’effet d’une quinzaine de travail perdue dépend des autres salaires qui franchissent la porte de l’ilha, de la possibilité d’acheter à crédit, de la date où le propriétaire vient réclamer son loyer. Aucun de ces trois renseignements ne figure dans le barème de la caisse. Les ouvriers et leurs patrons peuvent attendre la même réponse et disposer de temps très différents.
+À la fin d’octobre, une famille qui aurait eu droit au secours depuis plus de quinze jours ne toucherait déjà plus que la moitié de la somme des premiers jours. Le 3, les ouvriers s’étaient déclarés en séance permanente. À quelle date aurait commencé pour ceux de Correia le premier mois sans paie ? Rentrons dans l’allée de l’ilha le jour où le propriétaire vient chercher son loyer. D’une porte à la suivante, la réponse qu’on peut lui faire dépend aussi de la paie qu’un autre membre de la famille rapporte encore à la maison et du crédit qu’on a pu obtenir pour manger. À l’atelier, tous réclament la même heure. Chez eux, ils ont des délais bien différents pour l’obtenir.
 
 <a id="P09"></a>
 
@@ -634,7 +634,7 @@ Pendant ce temps, la ville donne de nouvelles raisons de venir. Le Portugal a ac
 
 <a id="B4-03"></a>
 
-En 2021, la direction du Carmo se félicite que le chiffre d’affaires du circuit touristique atteigne presque le double de ce qu’elle avait prévu. Elle l’attribue en partie aux salles supplémentaires ouvertes à la visite. La résidence pour personnes âgées, elle, retrouve à peu près le chiffre de l’année précédente. Un visiteur qui paie sa place aide-t-il à servir le repas d’un résident ? Il faudrait suivre l’argent au-delà de la billetterie, déduire ce que coûte la visite et retrouver la décision de consacrer le reste aux pensionnaires. Les deux activités figurent désormais côte à côte dans le même rapport.
+En 2021, les administrateurs du Carmo tirent deux traits fort différents sous leurs comptes. Le circuit touristique, agrandi de nouvelles salles, a presque doublé le chiffre d’affaires prévu au budget. La résidence pour personnes âgées a tout juste retrouvé celui de 2020. La billetterie paie-t-elle la chambre des résidents ? Le rapport nous conduit ailleurs, à l’assemblée générale qui a dû autoriser la vente d’un immeuble pour achever les travaux de la résidence. Et l’on attend encore l’issue d’un litige pour y ouvrir une entrée indépendante. D’après le même rapport, une chambre sur cinq est réservée à d’anciens salariés et à des personnes démunies qui versent une contribution symbolique. Nous savons ainsi à qui l’on fait une place et quel bien on a vendu. Pour attribuer aux touristes le repas d’un pensionnaire, il nous manquerait encore la dépense et le compte où elle est inscrite.
 
 <a id="E4-05"></a>
 
@@ -642,7 +642,7 @@ Où dort ce monde ? Pour limiter l’ouverture de nouveaux hébergements, Porto 
 
 <a id="E4-06"></a>
 
-À Vitória, cela fait mille neuf établissements face à mille six cent soixante-huit logements de référence. Combien de ces établissements étaient auparavant le domicile d’une famille ? Les deux registres ne le disent pas. Et le loyer médian des nouveaux baux, 8,85 euros le mètre carré en 2024 dans l’aire métropolitaine, nous emmène bien trop loin de Vitória pour dire ce qu’un ménage devrait payer pour revenir dans sa rue.
+Prenons à Vitória une famille qui cherche à revenir dans sa rue. En 2022, on y comptait, dans toute l’ancienne paroisse, 1 009 établissements de courte durée pour 1 668 logements de référence. Combien de ces établissements avaient autrefois une famille à demeure ? Les deux registres nous laissent au seuil. Et si un logement se libère dans la rue, quel loyer va-t-on demander ? En 2024, pour les nouveaux baux, la médiane atteint 8,85 euros le mètre carré dans l’aire métropolitaine de Porto, contre 7,97 dans l’ensemble du pays. À l’échelle de cette métropole, la famille pourrait avoir passé le Douro depuis longtemps sans être sortie du territoire auquel s’applique le chiffre.
 
 <a id="H05"></a>
 
