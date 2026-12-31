@@ -416,5 +416,148 @@
     "echo": "C1-05",
     "scope": "Interventions à Rome.",
     "limit": "Poids relatif incertain."
+  },
+  {
+    "source": "PT-SXD",
+    "fragment": "PT-XK021",
+    "assertion": "PT-CXK021",
+    "pillar": "HIL-06",
+    "mechanism": "La marine met à contribution les localités du littoral.",
+    "passage": "K02",
+    "echo": "C2-05",
+    "scope": "Recrutement littoral pour les galères.",
+    "limit": "Les rameurs ne sont pas un décompte des soldats de Ceuta."
+  },
+  {
+    "source": "PT-SXD",
+    "fragment": "PT-XK022",
+    "assertion": "PT-CXK022",
+    "pillar": "HIL-06",
+    "mechanism": "La marine met à contribution les localités du littoral.",
+    "passage": "K02",
+    "echo": "C2-05",
+    "scope": "Capacité de transport des troupes vers l’Afrique.",
+    "limit": "Pas d’effectif portuense."
+  },
+  {
+    "source": "PT-SXL",
+    "fragment": "PT-XK031",
+    "assertion": "PT-CXK031",
+    "pillar": "HIL-06",
+    "mechanism": "Les ports conquis offrent une prise inégale sur les routes marchandes.",
+    "passage": "K03",
+    "echo": "C2-08",
+    "scope": "Conquête de Malacca et échec devant Aden.",
+    "limit": "Ni fermeture de la mer Rouge ni monopole général."
+  },
+  {
+    "source": "PT-SXD",
+    "fragment": "PT-XK041",
+    "assertion": "PT-CXK041",
+    "pillar": "HIL-06",
+    "mechanism": "La dépendance du ravitaillement divise les fidélités.",
+    "passage": "K04",
+    "echo": "C2-04",
+    "scope": "Fidélité de Ceuta à Philippe.",
+    "limit": "Le ravitaillement ne suffit pas à expliquer le choix."
+  },
+  {
+    "source": "PT-SXL",
+    "fragment": "PT-XK051",
+    "assertion": "PT-CXK051",
+    "pillar": "HIL-06",
+    "mechanism": "L’échec d’une garnison conduit à organiser une expédition depuis l’exil.",
+    "passage": "K05",
+    "echo": "D3-09",
+    "scope": "Les Cortes de 1828 invalident la Charte.",
+    "limit": "L’appui à Michel est disputé."
+  },
+  {
+    "source": "PT-SXL",
+    "fragment": "PT-XK052",
+    "assertion": "PT-CXK052",
+    "pillar": "HIL-06",
+    "mechanism": "L’échec d’une garnison conduit à organiser une expédition depuis l’exil.",
+    "passage": "K05",
+    "echo": "D3-09",
+    "scope": "Soulèvement de la garnison et répression des révoltes.",
+    "limit": "Les milliers de personnes concernent le pays."
+  },
+  {
+    "source": "PT-SXL",
+    "fragment": "PT-XK053",
+    "assertion": "PT-CXK053",
+    "pillar": "HIL-06",
+    "mechanism": "L’échec d’une garnison conduit à organiser une expédition depuis l’exil.",
+    "passage": "K05",
+    "echo": "D3-09",
+    "scope": "Préparation de l’expédition et Açores libérales.",
+    "limit": "Ne pas reprendre la date incohérente du départ dans cette synthèse."
+  },
+  {
+    "source": "PT-SXL",
+    "fragment": "PT-XK061",
+    "assertion": "PT-CXK061",
+    "pillar": "HIL-06",
+    "mechanism": "Distinguer engagements européens et africains du même gouvernement.",
+    "passage": "K06",
+    "echo": "E2-04",
+    "scope": "Deux divisions en France et combats au Mozambique.",
+    "limit": "Pas de liste locale de mobilisés."
+  },
+  {
+    "source": "PT-SXL",
+    "fragment": "PT-XK062",
+    "assertion": "PT-CXK062",
+    "pillar": "HIL-06",
+    "mechanism": "Distinguer engagements européens et africains du même gouvernement.",
+    "passage": "K06",
+    "echo": "E2-04",
+    "scope": "Crainte de perdre les colonies.",
+    "limit": "Un motif parmi plusieurs."
+  },
+  {
+    "source": "PT-SXL",
+    "fragment": "PT-XK071",
+    "assertion": "PT-CXK071",
+    "pillar": "HIL-06",
+    "mechanism": "Les conflits impériaux entrent dans la carrière des officiers.",
+    "passage": "K07",
+    "echo": "E4-01",
+    "scope": "Sanctions consécutives à Goa.",
+    "limit": "Ne suffisent pas à expliquer 1974."
+  },
+  {
+    "source": "PT-SXL",
+    "fragment": "PT-XK072",
+    "assertion": "PT-CXK072",
+    "pillar": "HIL-06",
+    "mechanism": "Les conflits impériaux entrent dans la carrière des officiers.",
+    "passage": "K07",
+    "echo": "E4-01",
+    "scope": "Conflit de carrière.",
+    "limit": "Revendications hétérogènes."
+  },
+  {
+    "source": "PT-SXL",
+    "fragment": "PT-XK073",
+    "assertion": "PT-CXK073",
+    "pillar": "HIL-06",
+    "mechanism": "Les conflits impériaux entrent dans la carrière des officiers.",
+    "passage": "K07",
+    "echo": "E4-01",
+    "scope": "Élargissement du mouvement.",
+    "limit": "Pas d’unanimité sur le régime futur."
+  },
+  {
+    "source": "PT-SXL",
+    "fragment": "PT-XK074",
+    "assertion": "PT-CXK074",
+    "pillar": "HIL-06",
+    "mechanism": "Les conflits impériaux entrent dans la carrière des officiers.",
+    "passage": "K07",
+    "echo": "E4-01",
+    "scope": "Le MFA renverse Caetano.",
+    "limit": "Distinguer renversement et élections."
   }
 ]

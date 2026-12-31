@@ -96,6 +96,10 @@ Le mercredi de foire a laissé deux actes royaux. Il est bien plus difficile de 
 
 Deux siècles après les campagnes d’Afonso, sur une petite pièce de La Corogne frappée au nom d’un autre roi du Portugal, Fernando, on reconnaît la tour d’Hercule et trois lettres, CRU. En 1369, l’offensive d’Henri II de Trastamare oblige Fernando à rembarquer. Son autorité se maintient quelque temps encore à La Corogne et à Tui. Pour nourrir La Corogne, il a fallu ordonner de charger à Lisbonne du blé, de l’orge et du vin. L’expansion sur le continent prenait déjà la mer. Entre la valeur du port et le coût de sa défense, on cherche encore dans cette affaire la part qui aurait décidé un roi à se battre pour les revenus des pèlerins.
 
+<a id="K01"></a>
+
+À Porto aussi, il faut changer la mesure de l’effort de défense. La colline de la Sé pouvait tenir derrière ses vieux murs et laisser à découvert une bonne part de ce qui faisait vivre ses habitants. Vers 1370, une enceinte nouvelle presque achevée suit la berge jusqu’à Miragaia. Celui qui lève les yeux depuis les quais vers le pan de muraille qui escalade encore la pente peut en saisir l’enjeu. Pour enfermer le port avec la ville, il fallait aussi défendre tout le dénivelé qui les sépare.
+
 <a id="P05"></a>
 
 À la mort de Fernando, en 1383, sa fille Béatrice est mariée au roi de Castille. La régence revient à sa veuve, Leonor Teles. Pour ceux qui se rangent derrière le maître de l’ordre d’Avis, Jean, demi-frère du défunt, il faut empêcher le roi de Castille de prendre le royaume en main. La division traverse le Nord. En 1384, parmi les hommes qui viennent assiéger Porto, il y a des Portugais partisans de la succession légitime. À leur tête, avec les Castillans, se trouve l’archevêque de Compostelle. On peut à Porto tenir un lit prêt pour les pèlerins de son église et lui fermer les portes de la ville. Le siège échoue.
@@ -133,6 +137,10 @@ En quelle langue écrire au roi pour se plaindre de l’évêque ? Le galaïco-p
 <a id="C2-04"></a>
 
 Revenons en bas de la pente, à l’ancienne douane et à la monnaie de Porto. Après le passage de la ville sous la seigneurie du roi en 1406, on rassemble sur le Douro une partie de la flotte destinée à Ceuta. En 1415, l’infant Henri conduit les navires partis d’ici. On raconte aux visiteurs que les habitants avaient cédé aux équipages les bons morceaux de viande et gardé les tripes. La légende des *tripeiros* pose à sa manière une question que le compte des victoires laisse de côté. Qu’a-t-on dû prendre en ville pour qu’une flotte puisse partir ?
+
+<a id="K02"></a>
+
+La galère qui défend une rade et le voilier qui emporte des soldats à travers le détroit posent des problèmes différents. Pour les galères du XIVᵉ siècle, on recrute des rameurs dans les communautés du littoral. En 1384, ces bâtiments ont aidé à défendre Lisbonne. Pour prendre Ceuta, sur la côte africaine, il faut pouvoir transporter par mer une armée entière. À cette échelle, le travail de plusieurs ports peut se concentrer sur une seule ville adverse. Reste à trouver comment nourrir les hommes qu’on y laissera.
 
 <a id="M02"></a>
 
@@ -188,6 +196,10 @@ Pendant que le sucre gagne les Flandres, une autre route s’ouvre. Vu d’Anver
 
 Le bénéfice d’un cheval acquis se double pour un prince de celui d’en priver l’adversaire. Offrir la préférence aux deux camps ouvre une négociation sans prouver qu’on ait pu satisfaire l’un ou l’autre. À Galle, dans un récit sur Ceylan, voici quatre cents *bahars* de cannelle offerts. Une promesse sur le quai ne dit encore rien de la quantité embarquée, et moins encore de ce qu’on a payé pour en obtenir livraison.
 
+<a id="K03"></a>
+
+Dès 1511, Albuquerque quitte Goa et prend Malacca, où passent des marchandises venues de Chine. Devant Aden, qui commande l’entrée de la mer Rouge, il échoue. On comprend mieux la forme de cet empire en rapprochant la prise et l’échec. On peut armer un navire à Lisbonne, le ravitailler à Goa et lui donner des ordres au nom du même roi. On ne peut obliger pour autant chaque marchand de l’océan Indien à lui livrer son poivre. À Porto, les hommes qui attendent les cargaisons du Brésil disposent d’un autre moyen de s’assurer qu’il y aura quelque chose à charger.
+
 <a id="C2-08"></a>
 
 Dans les années 1570, des hommes de Porto possèdent des moulins à sucre et des exploitations au Brésil. Barros les retrouve dans les actes de la ville. Il voit des navires flamands et hollandais attendre dans le Douro l’arrivée du sucre. Au moment de repartir, ils prennent aussi du sel d’Aveiro et du sumac de la vallée. On comprend, en regardant le chargement se faire, ce que gagne le port à tenir ensemble deux horizons. L’arrivée d’un navire du Brésil donne du fret aux produits de l’arrière-pays.
@@ -221,6 +233,10 @@ Quand Porto acclame Jean IV le 8 décembre 1640, Montesinos a cinquante-deux ans
 <a id="P07"></a>
 
 Comment apprend-on que le roi a changé, loin de la foule qui l’acclame ? Au conseil d’une ville arrive l’ordre d’envoyer des députés à Lisbonne. Convoquer les Cortes est une prérogative du souverain. En choisissant leurs représentants, presque tous les conseils concernés ont déjà traité le duc de Bragance en roi. Le 28 janvier 1641, à l’ouverture des Cortes, Jean IV prête serment. Rien dans le départ d’un délégué ne nous dit pour qui auraient opté les familles de sa rue. À commencer par celles dont les affaires réclament des correspondants des deux côtés de la frontière.
+
+<a id="K04"></a>
+
+À Ceuta, les vivres peuvent arriver bien plus vite d’Andalousie que du Douro. Des places d’Afrique du Nord exposées à une riposte des Habsbourg et dépendantes de fournitures espagnoles, Ceuta reste finalement fidèle à Philippe. Deux siècles après avoir fait partir du Douro des hommes pour s’en emparer, on ne pouvait plus décider à Porto du roi que la ville défendrait.
 
 <a id="C2-01"></a>
 
@@ -362,7 +378,11 @@ Dans le Nord, la recette la plus trompeuse porte le nom même de saint Jacques. 
 
 <a id="P08"></a>
 
-Pierre, empereur du Brésil, hérite en 1826 de la couronne portugaise. Il accorde au Portugal une Charte, puis cède ses droits à sa fille Marie. Le texte ménage au monarque une part du pouvoir que les constituants de 1822 n’avaient pas voulu lui laisser. Pour les partisans de son frère Michel, c’est encore trop de pouvoir cédé aux assemblées. En janvier 1832, des exilés réunis à Plymouth demandent à Pierre de prendre la régence dès qu’il aura touché une terre de la Couronne. Le problème des libéraux tient maintenant dans cette condition. Où débarquer, et comment tenir ?
+Pierre, empereur du Brésil, hérite en 1826 de la couronne portugaise. Il accorde au Portugal une Charte, puis cède ses droits à sa fille Marie. Le texte ménage au monarque une part du pouvoir que les constituants de 1822 n’avaient pas voulu lui laisser. Pour les partisans de son frère Michel, c’est encore trop de pouvoir cédé aux assemblées. En 1828, Michel, revenu comme régent, dissout les chambres. Les Cortes réunies selon les anciens ordres le proclament roi. En janvier 1832, des exilés réunis à Plymouth demandent à Pierre de prendre la régence dès qu’il aura touché une terre de la Couronne. Le problème des libéraux tient maintenant dans cette condition. Où débarquer, et comment tenir ?
+
+<a id="K05"></a>
+
+Les exilés savent ce qu’il en coûte de tenir Porto sans appui au large. Le 18 mai 1828, la garnison s’était déclarée pour Pierre, Marie et la Charte. La répression des soulèvements libéraux a jeté des milliers de gens en prison ou sur les routes de l’Espagne et de la Grande-Bretagne. Cette fois, après avoir abdiqué au Brésil, Pierre dispose d’une base dans les Açores aux mains des libéraux. Un homme qui aborde le Nord avec une flotte a derrière lui tout un autre pays que celui qui s’insurge dans sa caserne.
 
 <a id="D3-09"></a>
 
@@ -452,6 +472,10 @@ Un an après le conflit des orfèvres, le 5 octobre 1910, la République est pro
 
 Pour voir ce qu’on a fait d’un autre morceau de la ville religieuse, il suffit d’acheter un billet. Le nom imprimé sur les panneaux de la gare, São Bento, est celui du couvent de São Bento de Avé-Maria qui se trouvait là. Aux ruines des franciscains, les négociants avaient trouvé un emploi pour leurs assemblées. Sur ce terrain-ci, la foule entre et ressort au rythme des trains. L’édifice de Marques da Silva, avec les azulejos de Jorge Colaço, est inauguré le 5 octobre 1916. Le calendrier lui donne pour anniversaire celui de la République.
 
+<a id="K06"></a>
+
+En cet automne 1916 où l’on inaugure la gare, le Portugal est en guerre. L’Allemagne lui a déclaré la guerre en mars. Le gouvernement républicain redoute ce qu’une victoire allemande coûterait à ses possessions africaines. Des soldats portugais combattent au Mozambique contre les troupes de l’Afrique orientale allemande. Deux divisions sont envoyées en France. Sur la Lys, en avril 1918, elles subissent de lourdes pertes. Pour les familles, la distance qui sépare le pays du front dépend donc aussi du continent où l’on envoie leurs fils.
+
 <a id="E2-02"></a>
 
 Quel régime tient Porto ? La question avait déjà reçu plusieurs réponses dans ses rues. Le 31 janvier 1891, les républicains avaient tenté sans succès de soulever la ville, dans le sillage de l’ultimatum britannique qui contrariait les ambitions portugaises en Afrique. Le chant A Portuguesa, composé en 1890, était devenu en 1911 l’hymne du nouveau régime. En janvier 1919, le drapeau bleu et blanc de la monarchie flotte de nouveau au gouvernement civil de Porto. La Monarchie du Nord a moins d’un mois devant elle.
@@ -460,7 +484,7 @@ Quel régime tient Porto ? La question avait déjà reçu plusieurs réponses da
 
 <a id="E2-03"></a>
 
-Un coup d’État militaire ouvre en 1926 une longue période de dictature. Salazar prend la présidence du Conseil en 1932. La Constitution de 1933 organise l’Estado Novo. À Porto, la Rua do Heroísmo garde une adresse de la police politique, la PIDE, où l’on emprisonne. Hors des prisons, la censure décide de ce qui pourra circuler. Et dans les ilhas, la municipalité se prépare à décider de l’adresse de milliers de familles.
+Un coup d’État militaire ouvre en 1926 une longue période de dictature. Salazar prend la présidence du Conseil en 1932. Soumise à plébiscite, la Constitution de 1933 organise l’Estado Novo. À Porto, la Rua do Heroísmo garde une adresse de la police politique, la PIDE, où l’on emprisonne. Hors des prisons, la censure décide de ce qui pourra circuler. Et dans les ilhas, la municipalité se prépare à décider de l’adresse de milliers de familles.
 
 <a id="E2-04"></a>
 
@@ -473,6 +497,10 @@ Le plan de 1956 promet au moins six mille logements en dix ans. La cible sera at
 <a id="E2-06"></a>
 
 Dans la rue, d’autres choix se dessinent. En mai 1958, à Porto, des milliers de personnes accueillent le candidat d’opposition Humberto Delgado. L’année suivante commence pour l’évêque António Ferreira Gomes un exil forcé de dix ans. Le prédécesseur qui avait patronné le Cercle catholique disposait d’une autorité sur les affaires de la ville. Son lointain successeur pouvait désormais être tenu à distance de sa propre cathédrale.
+
+<a id="K07"></a>
+
+En 1961, l’armée indienne met fin à la domination portugaise à Goa. Salazar sanctionne des militaires qui n’ont pu tenir la place. Dans les années qui suivent, les affectations se prolongent sur les fronts africains. Aux désaccords sur la poursuite de la guerre s’ajoute en 1973 un conflit sur l’avancement. Des officiers de carrière contestent les conditions faites à leurs camarades venus de la réserve. Le mouvement des capitaines s’élargit à d’autres armes et devient le Mouvement des forces armées. Quand, le 25 avril 1974, il renverse le gouvernement, une organisation née au sein de l’armée ouvre aux civils une occasion de décider à leur tour de la conduite du pays.
 
 <a id="E2-07"></a>
 

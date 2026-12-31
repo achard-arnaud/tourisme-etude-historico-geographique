@@ -1,0 +1,265 @@
+{
+  "pillar": 6,
+  "decision": "Relier le coût du siège, la protection de la rive et l’armement maritime. Réparer la rupture de 1828 et suivre le pouvoir des garnisons jusqu’aux guerres africaines. Écarter toute filiation directe entre crise militaire et démocratie.",
+  "edits": {
+    "P08": [
+      [
+        "En janvier 1832,",
+        "En 1828, Michel, revenu comme régent, dissout les chambres. Les Cortes réunies selon les anciens ordres le proclament roi. En janvier 1832,"
+      ]
+    ],
+    "E2-03": [
+      [
+        "La Constitution de 1933 organise",
+        "Soumise à plébiscite, la Constitution de 1933 organise"
+      ]
+    ]
+  },
+  "add": [
+    {
+      "id": "K01",
+      "after": "A2-05",
+      "question": "PT-Q02",
+      "echo": "P05",
+      "mechanism": "Défendre ensemble le haut de la ville et le front marchand.",
+      "text": "À Porto aussi, il faut changer la mesure de l’effort de défense. La colline de la Sé pouvait tenir derrière ses vieux murs et laisser à découvert une bonne part de ce qui faisait vivre ses habitants. Vers 1370, une enceinte nouvelle presque achevée suit la berge jusqu’à Miragaia. Celui qui lève les yeux depuis les quais vers le pan de muraille qui escalade encore la pente peut en saisir l’enjeu. Pour enfermer le port avec la ville, il fallait aussi défendre tout le dénivelé qui les sépare.",
+      "refs": [
+        "PT-F152",
+        "PT-F138"
+      ],
+      "atoms": []
+    },
+    {
+      "id": "K02",
+      "after": "C2-04",
+      "question": "PT-Q07",
+      "echo": "C2-05",
+      "mechanism": "La marine met à contribution les localités du littoral.",
+      "text": "La galère qui défend une rade et le voilier qui emporte des soldats à travers le détroit posent des problèmes différents. Pour les galères du XIVᵉ siècle, on recrute des rameurs dans les communautés du littoral. En 1384, ces bâtiments ont aidé à défendre Lisbonne. Pour prendre Ceuta, sur la côte africaine, il faut pouvoir transporter par mer une armée entière. À cette échelle, le travail de plusieurs ports peut se concentrer sur une seule ville adverse. Reste à trouver comment nourrir les hommes qu’on y laissera.",
+      "refs": [],
+      "atoms": [
+        {
+          "id": "PT-XK021",
+          "source_id": "PT-SXD",
+          "url": "https://fenix.iseg.ulisboa.pt/downloadFile/1126033050836544/A.%20R.%20Disney%20-%20A%20History%20of%20Portugal%20and%20the%20Portuguese%20Empire_%20From%20Beginnings%20to%201807%20%28Volume%201%29%20%282009%29.pdf#page=174",
+          "locator": "Disney, A History of Portugal, I, 2009, PDF p. 174",
+          "excerpt": "rowers were recruited",
+          "sha256": "f4247c9e99ef1cfe2d1017bc23b7243f7e7a2b01a2bbbd1fe396585be7a6b47b",
+          "scope": "Recrutement littoral pour les galères.",
+          "limit": "Les rameurs ne sont pas un décompte des soldats de Ceuta.",
+          "claim_id": "PT-CXK021",
+          "read": true
+        },
+        {
+          "id": "PT-XK022",
+          "source_id": "PT-SXD",
+          "url": "https://fenix.iseg.ulisboa.pt/downloadFile/1126033050836544/A.%20R.%20Disney%20-%20A%20History%20of%20Portugal%20and%20the%20Portuguese%20Empire_%20From%20Beginnings%20to%201807%20%28Volume%201%29%20%282009%29.pdf#page=174",
+          "locator": "Disney, A History of Portugal, I, 2009, PDF p. 174",
+          "excerpt": "move substantial military forces by sea",
+          "sha256": "afb83e393d7d3b8142bb0f81a925b942b5cd680bfdf9583a1e5625d31843cb52",
+          "scope": "Capacité de transport des troupes vers l’Afrique.",
+          "limit": "Pas d’effectif portuense.",
+          "claim_id": "PT-CXK022",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "K03",
+      "after": "C4-02",
+      "question": "PT-Q07",
+      "echo": "C2-08",
+      "mechanism": "Les ports conquis offrent une prise inégale sur les routes marchandes.",
+      "text": "Dès 1511, Albuquerque quitte Goa et prend Malacca, où passent des marchandises venues de Chine. Devant Aden, qui commande l’entrée de la mer Rouge, il échoue. On comprend mieux la forme de cet empire en rapprochant la prise et l’échec. On peut armer un navire à Lisbonne, le ravitailler à Goa et lui donner des ordres au nom du même roi. On ne peut obliger pour autant chaque marchand de l’océan Indien à lui livrer son poivre. À Porto, les hommes qui attendent les cargaisons du Brésil disposent d’un autre moyen de s’assurer qu’il y aura quelque chose à charger.",
+      "refs": [],
+      "atoms": [
+        {
+          "id": "PT-XK031",
+          "source_id": "PT-SXL",
+          "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/po/portugalcountrys00sols_0/portugalcountrys00sols_0.pdf#page=71",
+          "locator": "Solsten (dir.), Portugal, 1994, PDF p. 71",
+          "excerpt": "failed to take Aden",
+          "sha256": "dbff17fea5161e07162c7864983fc384f837a159d3ba61598ef2a4328c43a791",
+          "scope": "Conquête de Malacca et échec devant Aden.",
+          "limit": "Ni fermeture de la mer Rouge ni monopole général.",
+          "claim_id": "PT-CXK031",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "K04",
+      "after": "P07",
+      "question": "PT-Q06",
+      "echo": "C2-04",
+      "mechanism": "La dépendance du ravitaillement divise les fidélités.",
+      "text": "À Ceuta, les vivres peuvent arriver bien plus vite d’Andalousie que du Douro. Des places d’Afrique du Nord exposées à une riposte des Habsbourg et dépendantes de fournitures espagnoles, Ceuta reste finalement fidèle à Philippe. Deux siècles après avoir fait partir du Douro des hommes pour s’en emparer, on ne pouvait plus décider à Porto du roi que la ville défendrait.",
+      "refs": [],
+      "atoms": [
+        {
+          "id": "PT-XK041",
+          "source_id": "PT-SXD",
+          "url": "https://fenix.iseg.ulisboa.pt/downloadFile/1126033050836544/A.%20R.%20Disney%20-%20A%20History%20of%20Portugal%20and%20the%20Portuguese%20Empire_%20From%20Beginnings%20to%201807%20%28Volume%201%29%20%282009%29.pdf#page=257",
+          "locator": "Disney, A History of Portugal, I, 2009, PDF p. 257",
+          "excerpt": "Ceuta alone stayed with Filipe",
+          "sha256": "759dd6aeb0fb2e169902dd44a121d942671ad38a038da40eea55294677cb8e6e",
+          "scope": "Fidélité de Ceuta à Philippe.",
+          "limit": "Le ravitaillement ne suffit pas à expliquer le choix.",
+          "claim_id": "PT-CXK041",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "K05",
+      "after": "P08",
+      "question": "PT-Q11",
+      "echo": "D3-09",
+      "mechanism": "L’échec d’une garnison conduit à organiser une expédition depuis l’exil.",
+      "text": "Les exilés savent ce qu’il en coûte de tenir Porto sans appui au large. Le 18 mai 1828, la garnison s’était déclarée pour Pierre, Marie et la Charte. La répression des soulèvements libéraux a jeté des milliers de gens en prison ou sur les routes de l’Espagne et de la Grande-Bretagne. Cette fois, après avoir abdiqué au Brésil, Pierre dispose d’une base dans les Açores aux mains des libéraux. Un homme qui aborde le Nord avec une flotte a derrière lui tout un autre pays que celui qui s’insurge dans sa caserne.",
+      "refs": [],
+      "atoms": [
+        {
+          "id": "PT-XK051",
+          "source_id": "PT-SXL",
+          "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/po/portugalcountrys00sols_0/portugalcountrys00sols_0.pdf#page=87",
+          "locator": "Solsten (dir.), Portugal, 1994, PDF p. 87",
+          "excerpt": "nullifying the Constitutional Charter",
+          "sha256": "09633cc2c9b4c2f8e8449190458bb563a3aec660d3a0e36bb9897aebc4405560",
+          "scope": "Les Cortes de 1828 invalident la Charte.",
+          "limit": "L’appui à Michel est disputé.",
+          "claim_id": "PT-CXK051",
+          "read": true
+        },
+        {
+          "id": "PT-XK052",
+          "source_id": "PT-SXL",
+          "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/po/portugalcountrys00sols_0/portugalcountrys00sols_0.pdf#page=87",
+          "locator": "Solsten (dir.), Portugal, 1994, PDF p. 87",
+          "excerpt": "the garrison in Porto declared its loyalty",
+          "sha256": "d4e18701fc2bb5e945b7ac833103bd0cbc680408a81fe8745e5ea64ef30287e2",
+          "scope": "Soulèvement de la garnison et répression des révoltes.",
+          "limit": "Les milliers de personnes concernent le pays.",
+          "claim_id": "PT-CXK052",
+          "read": true
+        },
+        {
+          "id": "PT-XK053",
+          "source_id": "PT-SXL",
+          "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/po/portugalcountrys00sols_0/portugalcountrys00sols_0.pdf#page=88",
+          "locator": "Solsten (dir.), Portugal, 1994, PDF p. 88",
+          "excerpt": "went to the Azores",
+          "sha256": "d51a811acd6128b12b20acc50d42d055940398d2391b37b61f4671b376de0ec7",
+          "scope": "Préparation de l’expédition et Açores libérales.",
+          "limit": "Ne pas reprendre la date incohérente du départ dans cette synthèse.",
+          "claim_id": "PT-CXK053",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "K06",
+      "after": "E2-01",
+      "question": "PT-Q11",
+      "echo": "E2-04",
+      "mechanism": "Distinguer engagements européens et africains du même gouvernement.",
+      "text": "En cet automne 1916 où l’on inaugure la gare, le Portugal est en guerre. L’Allemagne lui a déclaré la guerre en mars. Le gouvernement républicain redoute ce qu’une victoire allemande coûterait à ses possessions africaines. Des soldats portugais combattent au Mozambique contre les troupes de l’Afrique orientale allemande. Deux divisions sont envoyées en France. Sur la Lys, en avril 1918, elles subissent de lourdes pertes. Pour les familles, la distance qui sépare le pays du front dépend donc aussi du continent où l’on envoie leurs fils.",
+      "refs": [],
+      "atoms": [
+        {
+          "id": "PT-XK061",
+          "source_id": "PT-SXL",
+          "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/po/portugalcountrys00sols_0/portugalcountrys00sols_0.pdf#page=269",
+          "locator": "Solsten (dir.), Portugal, 1994, PDF p. 269",
+          "excerpt": "Battle of Lys in April 1918",
+          "sha256": "56ff6a41935642cffddb0834624765ee361da87dfba0e62474f2740960ca0f83",
+          "scope": "Deux divisions en France et combats au Mozambique.",
+          "limit": "Pas de liste locale de mobilisés.",
+          "claim_id": "PT-CXK061",
+          "read": true
+        },
+        {
+          "id": "PT-XK062",
+          "source_id": "PT-SXL",
+          "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/po/portugalcountrys00sols_0/portugalcountrys00sols_0.pdf#page=95",
+          "locator": "Solsten (dir.), Portugal, 1994, PDF p. 95",
+          "excerpt": "loss of Portugal's African",
+          "sha256": "b588eb050152a5f643c039ee0e3725b13a54cf0210994da0cabe33ac5fafc56d",
+          "scope": "Crainte de perdre les colonies.",
+          "limit": "Un motif parmi plusieurs.",
+          "claim_id": "PT-CXK062",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "K07",
+      "after": "E2-06",
+      "question": "PT-Q11",
+      "echo": "E4-01",
+      "mechanism": "Les conflits impériaux entrent dans la carrière des officiers.",
+      "text": "En 1961, l’armée indienne met fin à la domination portugaise à Goa. Salazar sanctionne des militaires qui n’ont pu tenir la place. Dans les années qui suivent, les affectations se prolongent sur les fronts africains. Aux désaccords sur la poursuite de la guerre s’ajoute en 1973 un conflit sur l’avancement. Des officiers de carrière contestent les conditions faites à leurs camarades venus de la réserve. Le mouvement des capitaines s’élargit à d’autres armes et devient le Mouvement des forces armées. Quand, le 25 avril 1974, il renverse le gouvernement, une organisation née au sein de l’armée ouvre aux civils une occasion de décider à leur tour de la conduite du pays.",
+      "refs": [
+        "PT-F098"
+      ],
+      "atoms": [
+        {
+          "id": "PT-XK071",
+          "source_id": "PT-SXL",
+          "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/po/portugalcountrys00sols_0/portugalcountrys00sols_0.pdf#page=275",
+          "locator": "Solsten (dir.), Portugal, 1994, PDF p. 275",
+          "excerpt": "Salazar punished the army",
+          "sha256": "7a7f2550e27e8a26b60fc617f798dcb296f6834d7fdbcc378d14bb5f6811fd95",
+          "scope": "Sanctions consécutives à Goa.",
+          "limit": "Ne suffisent pas à expliquer 1974.",
+          "claim_id": "PT-CXK071",
+          "read": true
+        },
+        {
+          "id": "PT-XK072",
+          "source_id": "PT-SXL",
+          "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/po/portugalcountrys00sols_0/portugalcountrys00sols_0.pdf#page=275",
+          "locator": "Solsten (dir.), Portugal, 1994, PDF p. 275",
+          "excerpt": "consideration for promotion",
+          "sha256": "4e0869dc7ad14e30fa5806762cf7c9dd20bc794f13b125eb7fb08f08b353e4ef",
+          "scope": "Conflit de carrière.",
+          "limit": "Revendications hétérogènes.",
+          "claim_id": "PT-CXK072",
+          "read": true
+        },
+        {
+          "id": "PT-XK073",
+          "source_id": "PT-SXL",
+          "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/po/portugalcountrys00sols_0/portugalcountrys00sols_0.pdf#page=276",
+          "locator": "Solsten (dir.), Portugal, 1994, PDF p. 276",
+          "excerpt": "became the Armed",
+          "sha256": "855ef2ad17bc80ae0e72822969cdc9cd8895d25d90e38292e59c314b5ac2d0c4",
+          "scope": "Élargissement du mouvement.",
+          "limit": "Pas d’unanimité sur le régime futur.",
+          "claim_id": "PT-CXK073",
+          "read": true
+        },
+        {
+          "id": "PT-XK074",
+          "source_id": "PT-SXL",
+          "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/po/portugalcountrys00sols_0/portugalcountrys00sols_0.pdf#page=215",
+          "locator": "Solsten (dir.), Portugal, 1994, PDF p. 215",
+          "excerpt": "On April 25, 1974",
+          "sha256": "2865b7f18a7b34d7b3a2ca1b25c07c68f663572efab1b233304f8ee4e2626148",
+          "scope": "Le MFA renverse Caetano.",
+          "limit": "Distinguer renversement et élections.",
+          "claim_id": "PT-CXK074",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "restore": {
+    "PT-F152": {
+      "id": "PT-S249",
+      "url": "https://www.cm-porto.pt/files/uploads/cms/cmp/45/files/95/40-pdmp-ecd-ocup-solo.pdf",
+      "reason": "Retrouver la fonction de l’enceinte avant le siège de 1384.",
+      "limit": "Le début du chantier se situe vers le milieu du siècle et précède le règne de Fernando."
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "run_id": "PT-R32",
+  "status": "draft",
+  "mode": "composition",
+  "project_roots": [
+    "examples/portugal_norte"
+  ],
+  "runtime_context_files": [],
+  "state_before": {
+    "run": "PT-R31"
+  },
+  "dispatched_skills": [
+    {
+      "skill": "analyzing-security-and-geopolitics",
+      "status": "executed",
+      "reason": "Relier le coût du siège, la protection de la rive et l’armement maritime. Réparer la rupture de 1828 et suivre le pouvoir des garnisons jusqu’aux guerres africaines. Écarter toute filiation directe entre crise militaire et démocratie.",
+      "outputs": [
+        "examples/portugal_norte/09_output/porto_reconstruction/passes/06.json"
+      ]
+    }
+  ],
+  "skipped_skills": [],
+  "validations": [
+    "audit_workflow",
+    "replay_narrative"
+  ],
+  "state_after": {
+    "candidate": "porto_reconstruction",
+    "checkpoint": "examples/portugal_norte/09_output/porto_reconstruction/passes/06.json"
+  },
+  "promotion_decision": "hold",
+  "next": [
+    "PT-R33"
+  ]
+}
