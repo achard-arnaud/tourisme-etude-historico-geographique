@@ -65,6 +65,28 @@ def verify_dossier(out, patch, n):
                   for r in sources), "unmatched URL")
 
 
+def contextualize(project, rows, objections):
+    """Preserve inherited source notes separately from claim and passage boundaries."""
+    registry = {}
+    for path in sorted((project / "05_sources").glob("source_register*.json")):
+        registry.update({r["id"]: r for r in read(path)})
+    claims = {path.stem: read(path) for path in (project / "01_arcs").glob("*/claims/*.json")}
+    found = set()
+    for row in rows:
+        key = row["fragment"] + "/" + row["passage"]
+        claim = claims.get(row["assertion"])
+        bound = claim["bounded_by"] if claim else row["limite"]
+        source = registry.get(row["source"])
+        row["notice_historique"] = (source.get("limitations") if source else None) or "Voir le repère de la pièce."
+        row["borne_assertion"] = bound
+        if key in objections:
+            found.add(key)
+            row["limite"] = objections[key]
+        elif claim and row["limite"] == row["notice_historique"]:
+            row["limite"] = bound
+    check(found == objections.keys(), "orphan objection")
+
+
 def assemble(out, until=8, *, final=False):
     project = out.parents[1]
     pin = read(project / "00_method/review_r37.json")
@@ -75,11 +97,13 @@ def assemble(out, until=8, *, final=False):
     original = replay(base, core=True, reviewed=True)
     text = original["recit.md"]
     proof = []
+    objections = {}
     history = []
     for n in range(1, until + 1):
         patch = read(out / f"passes/{n:02}.json")
         verify_dossier(out, patch, n)
         text = revise(text, patch, n)
+        objections.update(patch.get("objections", {}))
         history.append(dict(run=f"PT-R{38+n}", hil=n, avant=patch["avant"], apres=patch["apres"],
                             passages=list(patch["textes"]), bilan=patch["bilan"]))
         for item in patch["preuves"]:
@@ -118,6 +142,8 @@ def assemble(out, until=8, *, final=False):
         existing.add(item["fragment"])
         assertions.add(item["assertion"])
         rows.append({k: item[k] for k in rows[0]})
+    if objections:
+        contextualize(project, rows, objections)
     check(all(all(r.values()) and r["passage"] in ids for r in rows), "incomplete proof")
     if final:
         check(all(r["rappel"] in ids and r["rappel"] != r["passage"] for r in rows), "invalid echo")

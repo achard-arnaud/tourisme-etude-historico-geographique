@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "run_id": "PT-R44",
+  "status": "draft",
+  "mode": "composition",
+  "project_roots": [
+    "examples/portugal_norte"
+  ],
+  "runtime_context_files": [],
+  "state_before": {
+    "run": "PT-R43"
+  },
+  "dispatched_skills": [
+    {
+      "skill": "analyzing-security-and-geopolitics",
+      "status": "executed",
+      "reason": "Un pont de bateaux permet à une armée de passer en 997. Un autre cède sous les habitants en fuite en 1809. À Ceuta comme à Porto assiégée, on comprend ce que vaut la maîtrise de la côte le jour où des vivres et des hommes doivent arriver. Ce fil conduit aux absences qui changent la vie des familles, puis à la question des soins au retour. J’ai relu les 653 lignes du récit après les passes 01 à 05, puis les 183 lignes du dossier HIL-06, ses 63 entrées de sources, 63 lignes d’assertions et 57 lignes de fragments, avec les localisateurs, extraits et limites disponibles. J’ai contrôlé les renvois dans la matrice. Une partie des notices est vide ou reprend un extrait indexé. Cette lecture ne tient pas lieu de collation des originaux en ligne. Le nombre des victimes du pont, le détail des rations pendant le siège et l’affectation des mobilisés de Porto restent à établir.",
+      "outputs": [
+        "examples/portugal_norte/09_output/porto_passages/passes/06.json"
+      ]
+    }
+  ],
+  "skipped_skills": [],
+  "validations": [
+    "audit_workflow",
+    "revise_narrative"
+  ],
+  "state_after": {
+    "checkpoint": "09_output/porto_passages/passes/06.json"
+  },
+  "promotion_decision": "hold",
+  "next": [
+    "PT-R45"
+  ]
+}

@@ -26,7 +26,7 @@ Le fleuve allait-il tenir les conquérants à distance ? Au début du VIIIᵉ si
 
 <a id="A1-06"></a>
 
-En 997, la guerre revient par le sud. L’objectif d’Almanzor est Saint-Jacques-de-Compostelle. Dans le récit qu’en fera, trois siècles plus tard, le chroniqueur Ibn Idari, une flotte remonte le Douro au-devant des troupes. Les navires cherchent le bon endroit, s’arrêtent et deviennent le pont sur lequel l’armée passe. A-t-elle pris Porto ? Le chroniqueur permet de raconter la traversée sans donner la ville au vainqueur. Une armée qui a franchi le Douro une fois peut s’éloigner. Tenir ses deux rives demande de rester.
+Reprenons notre place sur la rive de Gaia. Pour aller à Braga, il nous fallait trouver où aborder en face. En 997, Almanzor arrive du sud avec une armée à faire passer sur l’autre rive. Son objectif est Saint-Jacques-de-Compostelle. Dans le récit qu’en donne vers 1312 le chroniqueur Ibn Idari, une flotte remonte le Douro à la rencontre des troupes. Quand les navires ont trouvé l’endroit qui convient, ils s’arrêtent. C’est sur eux que passe l’armée. A-t-elle pris Porto ? Si l’on s’en tient à ce que raconte Ibn Idari, nous pouvons suivre les soldats jusqu’au bout du pont. Pour savoir qui commandait à Porto le lendemain, il nous faudrait un témoin dans la ville.
 
 <a id="P01"></a>
 
@@ -106,11 +106,11 @@ Deux ans après le choix du mercredi à Valença, Dinis passe contrat avec un G�
 
 <a id="A2-05"></a>
 
-Deux siècles après les campagnes d’Afonso, sur une petite pièce de La Corogne frappée au nom d’un autre roi du Portugal, Fernando, on reconnaît la tour d’Hercule et trois lettres, CRU. En 1369, l’offensive d’Henri II de Trastamare oblige Fernando à rembarquer. Son autorité se maintient quelque temps encore à La Corogne et à Tui. Pour nourrir La Corogne, il a fallu ordonner de charger à Lisbonne du blé, de l’orge et du vin. L’expansion sur le continent prenait déjà la mer. Entre la valeur du port et le coût de sa défense, on cherche encore dans cette affaire la part qui aurait décidé un roi à se battre pour les revenus des pèlerins.
+Deux siècles après les campagnes d’Afonso, sur une petite pièce de La Corogne frappée au nom d’un autre roi du Portugal, Fernando, l’historien Anselmo López Carreira reconnaît la tour d’Hercule et trois lettres, CRU. En 1369, l’offensive d’Henri II de Trastamare oblige Fernando à rembarquer. Son autorité se maintient quelque temps encore à La Corogne et à Tui. Pour nourrir La Corogne, il a fallu ordonner de charger à Lisbonne du blé, de l’orge et du vin. L’expansion sur le continent prenait déjà la mer. Entre la valeur du port et le coût de sa défense, on cherche encore dans cette affaire la part qui aurait décidé un roi à se battre pour les revenus des pèlerins.
 
 <a id="K01"></a>
 
-À Porto aussi, il faut changer la mesure de l’effort de défense. La colline de la Sé pouvait tenir derrière ses vieux murs et laisser à découvert une bonne part de ce qui faisait vivre ses habitants. Vers 1370, une enceinte nouvelle presque achevée suit la berge jusqu’à Miragaia. Celui qui lève les yeux depuis les quais vers le pan de muraille qui escalade encore la pente peut en saisir l’enjeu. Pour enfermer le port avec la ville, il fallait aussi défendre tout le dénivelé qui les sépare.
+Du haut de la Sé, qu’aurait-on pu faire pour la douane, tout en bas, si des assaillants s’étaient présentés par le fleuve ? Sur la colline, les archéologues ont retrouvé des défenses qu’ils datent, selon les tronçons, de la fin de l’âge du Fer à l’Antiquité tardive. Au XIVᵉ siècle, c’est jusqu’au bord de l’eau qu’il faut étendre la protection des murs. Le chantier commence vers le milieu du siècle, avant le règne de Fernando. Vers 1370, la nouvelle enceinte, presque achevée, suit la berge du Douro jusqu’à Miragaia. Depuis les quais, on voit encore un pan de muraille escalader la pente pour rejoindre la ville haute. À qui allait-on devoir fermer les portes ?
 
 <a id="P05"></a>
 
@@ -152,7 +152,7 @@ Au bas de la pente, les murs de la Casa do Infante ont abrité la douane et l’
 
 <a id="K02"></a>
 
-La galère qui défend une rade et le voilier qui emporte des soldats à travers le détroit posent des problèmes différents. Pour les galères du XIVᵉ siècle, on recrute des rameurs dans les communautés du littoral. En 1384, ces bâtiments ont aidé à défendre Lisbonne. Pour prendre Ceuta, sur la côte africaine, il faut pouvoir transporter par mer une armée entière. À cette échelle, le travail de plusieurs ports peut se concentrer sur une seule ville adverse. Reste à trouver comment nourrir les hommes qu’on y laissera.
+Une fois les navires partis, qui manque à table ? Au XIVᵉ siècle, c’est dans les communautés du littoral qu’on allait chercher les rameurs des galères. L’année où Porto fermait ses portes à l’archevêque de Compostelle, en 1384, des galères aidaient à défendre Lisbonne. En 1415, il faut faire traverser le détroit à toute une armée pour la débarquer devant Ceuta, sur la côte d’Afrique. Les hommes d’un seul port, même aussi affairés que ceux du Douro, ne préparent qu’une partie des bâtiments. Une fois la ville prise, qui apportera des vivres à ceux qui la gardent ? Avant même de charger les vivres, il faut s’assurer à terre que la coque tiendra la mer.
 
 <a id="M02"></a>
 
@@ -218,7 +218,7 @@ Le bénéfice d’un cheval acquis se double pour un prince de celui d’en priv
 
 <a id="K03"></a>
 
-Dès 1511, Albuquerque quitte Goa et prend Malacca, où passent des marchandises venues de Chine. Plus tard, devant Aden, qui commande l’entrée de la mer Rouge, il échoue. On comprend mieux la forme de cet empire en rapprochant la prise et l’échec. On peut armer un navire à Lisbonne, le ravitailler à Goa et lui donner des ordres au nom du même roi. On ne peut obliger pour autant chaque marchand de l’océan Indien à lui livrer son poivre. À Porto, les hommes qui attendent les cargaisons du Brésil disposent d’un autre moyen de s’assurer qu’il y aura quelque chose à charger.
+À l’est de Ceylan, les marchandises venues de Chine passent par Malacca. En 1511, Albuquerque quitte Goa et s’empare de ce port. Repartons de l’Inde dans l’autre sens, vers la mer Rouge. À son entrée, devant Aden, le même capitaine échoue. La route du poivre vers la Méditerranée, celle qui fait vivre depuis si longtemps les marchands de Venise, reste ouverte. Les hommes qui ont équipé à Lisbonne un navire et prévu son ravitaillement à Goa doivent encore trouver de quoi remplir la cale au retour. À Porto, pour s’assurer du sucre à charger au Brésil, des négociants vont remonter jusqu’au moulin.
 
 <a id="C2-08"></a>
 
@@ -260,7 +260,7 @@ Le duc de Bragance écrit aux conseils des villes pour leur demander d’envoyer
 
 <a id="K04"></a>
 
-À Ceuta, les vivres peuvent arriver bien plus vite d’Andalousie que du Douro. Parmi les places d’Afrique du Nord exposées à une riposte des Habsbourg et dépendantes de fournitures espagnoles, seule Ceuta reste finalement fidèle à Philippe IV d’Espagne. Deux siècles après avoir fait partir du Douro des hommes pour s’en emparer, on ne pouvait plus décider à Porto du roi que la ville défendrait.
+Qui apportera les vivres à Ceuta ? La question se posait déjà en 1415, quand l’infant Henri avait pris le commandement des navires partis du Douro pour la conquête. En 1640, du haut des murs de Ceuta, on aperçoit par beau temps la côte d’Andalousie. Que risque la ville si elle se prononce pour Jean IV et que, de l’autre côté du détroit, on décide de ne plus rien lui envoyer ? D’autres places portugaises d’Afrique du Nord dépendent elles aussi de fournitures espagnoles et s’exposent à une riposte des Habsbourg. Seule Ceuta reste finalement fidèle à Philippe IV d’Espagne. À quelle autre crainte ou à quel espoir les habitants de Ceuta ont-ils donné plus de poids que leurs voisins ?
 
 <a id="V01"></a>
 
@@ -386,7 +386,7 @@ Revenons à la Factory House. Au plus fort de la crise de 1808, que reste-t-il d
 
 <a id="D3-06"></a>
 
-Le 29 mars 1809, à l’entrée des Français de Soult, les habitants se précipitent vers Gaia. Le pont fait de bateaux cède sous la foule. Combien ont péri dans le Douro ? Les comptes du vin ont une précision qui manque au dénombrement des morts. Six semaines plus tard, regardons depuis la Serra do Pilar, côté Gaia, vers le séminaire en amont de Porto. C’est le passage que choisit Wellesley. Selon le récit de la Société historique britannique du Portugal, des hommes de la brigade de Hill traversent dans des barques à vin. Le 12 mai, les troupes anglo-portugaises reprennent la ville. La même économie fluviale qui ramène les pipes vides vers les vignes vient de fournir à l’armée un moyen de transport.
+Pour le vin, nous avions les chiffres à une pipe près. Combien d’habitants de Porto ont péri dans le Douro le 29 mars 1809 ? Ce jour-là, à l’entrée des Français de Soult, les gens se précipitent vers Gaia. Sous le poids de la foule, le pont de bateaux cède. La télévision publique portugaise avance le chiffre d’environ quatre mille morts sans donner le détail du décompte. Six semaines plus tard, c’est de Gaia qu’on cherche à gagner Porto. Depuis la Serra do Pilar, regardons en amont vers le séminaire, sur l’autre rive. Wellesley choisit ce passage. La Société historique britannique du Portugal raconte qu’on avait réussi à cacher aux Français quatre de ces barques qui servaient au transport du vin. Au lieu des pipes vides que les mariniers ramènent vers les vignes, ces barques emportent des hommes de la brigade de Hill. Le 12 mai, les troupes anglo-portugaises reprennent la ville.
 
 <a id="D3-07"></a>
 
@@ -422,7 +422,7 @@ Les exilés savent ce qu’il en coûte de tenir Porto sans appui au large. Le 1
 
 <a id="D3-09"></a>
 
-En 1832, Pierre prend pied dans le nord du Portugal à la tête des libéraux. Les forces de Michel l’assiègent à Porto. À l’Olival, sur les hauteurs où la communauté juive avait autrefois négocié son bail, les moines quittent São Bento da Vitória. À quoi sert l’encerclement si l’on ne ferme pas la bouche du fleuve ? Le ravitaillement par mer reste irrégulier, mais les partisans de Michel ne l’interrompent jamais tout à fait. Le 1er juin 1833, Palmela et l’amiral anglais Charles Napier arrivent avec des renforts. Bientôt, du port assiégé sort une expédition qui va débarquer à l’autre bout du pays, en Algarve. Les libéraux prennent Lisbonne le 24 juillet. À Porto, il faut encore attendre l’offensive d’août, à l’est, pour sortir de treize mois de siège. Le fleuve a laissé passer des troupes. Il a cessé de rapporter comme autrefois. Dès 1832, la guerre prive la Compagnie des vins de la capacité de percevoir nombre de ses impôts, deux ans avant leur suppression. On pouvait tenir les assiégés loin des campagnes voisines sans les empêcher de gagner l’Algarve par mer et de marcher de là sur Lisbonne.
+En 1832, avec l’appui des Anglais, Pierre débarque dans le nord du Portugal à la tête des libéraux. Dès juillet, les troupes de Michel les assiègent à Porto. À l’Olival, sur les hauteurs où la communauté juive avait autrefois négocié son bail, les moines quittent São Bento da Vitória. En bas, sur le Douro, la Compagnie des vins perd dès cette année-là le moyen de percevoir nombre de ses impôts, deux ans avant leur suppression. Que passe-t-il encore par la barre ? Les vivres arrivent irrégulièrement. Jamais pourtant les assiégeants ne parviennent à fermer tout à fait l’embouchure. Le 1ᵉʳ juin 1833, Palmela et l’amiral anglais Charles Napier arrivent avec des renforts. Bientôt les assiégés ont de quoi envoyer à leur tour une expédition par mer. Elle débarque en Algarve, à l’autre bout du pays. De là les libéraux marchent sur Lisbonne et la prennent le 24 juillet. On pouvait désormais entrer en vainqueur dans la capitale et trouver encore, en rentrant chez soi à Porto, les hommes de Michel sur le chemin. Il faut une offensive à l’est de la ville en août pour mettre fin à treize mois de siège.
 
 <a id="V02"></a>
 
@@ -518,7 +518,7 @@ Pour voir ce qu’on a fait d’un autre morceau de la ville religieuse, il suff
 
 <a id="K06"></a>
 
-En cet automne 1916 où l’on inaugure la gare, le Portugal est en guerre. L’Allemagne lui a déclaré la guerre en mars. Le gouvernement républicain redoute ce qu’une victoire allemande coûterait à ses possessions africaines. Des soldats portugais combattent au Mozambique contre les troupes de l’Afrique orientale allemande. Le corps expéditionnaire envoyé en France compte deux divisions. Sur la Lys, en avril 1918, il subit de lourdes pertes. Pour les familles, la distance qui sépare le pays du front dépend donc aussi du continent où l’on envoie leurs fils.
+En octobre 1916, à quelle adresse une famille de Porto peut-elle écrire au fils qui est sous les drapeaux ? En mars, l’Allemagne a déclaré la guerre au Portugal. Parmi les raisons qu’a le gouvernement républicain de redouter une victoire allemande, il y a le sort de ses colonies africaines. Au Mozambique, les soldats portugais affrontent les troupes de l’Afrique orientale allemande. D’autres familles vont apprendre à situer sur la carte du nord de la France une rivière qui s’appelle la Lys. En avril 1918, le corps expéditionnaire portugais, fort de deux divisions, y subit de lourdes pertes. Pour ceux qui rentrent blessés, combien de temps encore faudra-t-il attendre avant de pouvoir retourner à l’atelier ?
 
 <a id="N07"></a>
 
@@ -532,11 +532,11 @@ En janvier 1919, moins de trois mois après la fin des combats en France, le dra
 
 <a id="E2-03"></a>
 
-Un coup d’État militaire ouvre en 1926 une longue période de dictature. Salazar prend la présidence du Conseil en 1932. Soumise à plébiscite, la Constitution de 1933 organise l’Estado Novo. À Porto, la Rua do Heroísmo garde une adresse de la police politique, la PIDE, où l’on emprisonne. Hors des prisons, la censure décide de ce qui pourra circuler. Et dans les ilhas, la municipalité se prépare à décider de l’adresse de milliers de familles.
+Un coup d’État militaire ouvre en 1926 une longue période de dictature. Salazar prend la présidence du Conseil en 1932. Soumise à plébiscite, la Constitution de 1933 organise l’Estado Novo. À Porto, sur la Rua do Heroísmo, on entre aujourd’hui au Musée militaire là où la police politique, la PIDE, eut son siège et sa prison. En avril 2024, à l’approche du cinquantième anniversaire de la révolution, le musée de la ville y annonce une rencontre avec Maria José Ribeiro. Son nom est accompagné de deux précisions. Elle a été prisonnière de la PIDE. En 1968, elle a participé à la fondation du Mouvement démocratique des femmes. En lisant seulement le registre d’écrou d’une police, on pourrait ne jamais apprendre ce que ses prisonnières ont organisé après leur libération. Revenons aux années trente. La censure surveille les textes qui circulent. Reste à savoir ce que les gouvernants de Lisbonne vont laisser passer par les ports du pays.
 
 <a id="E2-04"></a>
 
-Il suffit pourtant d’aller jusqu’aux Açores pour mesurer combien la géographie de la vieille route des îles compte encore. En 1939, Salazar proclame la neutralité du Portugal. Pendant la guerre, les Alliés obtiennent l’usage de la base de Lajes. Les navires de Gama et les avions des Alliés appartiennent à deux histoires très éloignées. Les uns et les autres obligent à se demander ce que peut négocier un gouvernement qui dispose, entre deux continents, du droit de laisser les voyageurs faire escale.
+Le 3 septembre 1939, Salazar déclare le Portugal neutre. Cela n’empêche guère la guerre de se faire sentir jusque dans les montagnes du Nord. Dans la région d’Arouca, le minerai que l’on recherche est le tungstène, le volfrâmio des Portugais. Il entre dans la fabrication des aciers d’armement. Lisbonne en vend aux deux camps. Chaque cargaison achetée est aussi une cargaison que le concurrent n’aura pas. Dans l’Atlantique, la géographie donne à Lisbonne un autre moyen de négocier. Les avions qui franchissent l’océan ont besoin de carburant. À Lajes, sur l’île de Terceira, les Alliés obtiennent l’usage d’une base pendant la guerre. En 1949, l’intérêt stratégique des Açores contribue à faire du Portugal de Salazar l’un des membres fondateurs de l’Alliance atlantique. Un pays où l’opposition ne peut s’exprimer librement a retrouvé une place à la table de ses alliés.
 
 <a id="E2-05"></a>
 
@@ -552,7 +552,7 @@ Dans la rue, d’autres choix se dessinent. En mai 1958, à Porto, des milliers 
 
 <a id="K07"></a>
 
-En 1961, l’armée indienne met fin à la domination portugaise à Goa. Salazar sanctionne des militaires qui n’ont pu tenir la place. Dans les années qui suivent, les affectations se prolongent sur les fronts africains. Aux désaccords sur la poursuite de la guerre s’ajoute en 1973 un conflit sur l’avancement. Des officiers de carrière contestent les conditions faites à leurs camarades venus de la réserve. Le mouvement des capitaines s’élargit à d’autres armes et devient le Mouvement des forces armées. Quand, le 25 avril 1974, il renverse le gouvernement, une organisation née au sein de l’armée ouvre aux civils une occasion de décider à leur tour de la conduite du pays.
+À Goa, le port qu’Albuquerque avait pris avec l’aide de Timayya, l’armée indienne met fin en 1961 à la domination portugaise. Salazar sanctionne des militaires qui n’ont pu tenir la place. Les guerres d’Angola, de Guinée et du Mozambique s’ouvrent l’une après l’autre. Au fil des affectations qui se prolongent en Afrique, jusqu’à quand les officiers devront-ils servir loin de chez eux ? Aux désaccords sur la poursuite des campagnes s’ajoute en 1973 une querelle d’avancement. Des officiers de carrière contestent les conditions faites à leurs camarades venus de la réserve. Le mouvement des capitaines gagne d’autres armes et devient le Mouvement des forces armées. Le 25 avril 1974, les militaires qui renversent le gouvernement de Marcelo Caetano ont réussi à s’entendre sur ce qu’ils allaient faire ce jour-là. Le choix du régime qui suivra reste ouvert.
 
 <a id="E2-07"></a>
 
