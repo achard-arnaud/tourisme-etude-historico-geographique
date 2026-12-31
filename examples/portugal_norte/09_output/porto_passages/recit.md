@@ -10,7 +10,7 @@
 
 <a id="G01"></a>
 
-Plaçons-nous au bord de l’eau, dos à l’océan. Devant nous, le Douro vient d’Espagne. Sur la gauche, la rive de Porto monte vite, de la Ribeira à la Sé. À droite, sur la pente de Gaia, on est encore du côté de Lisbonne. Pour le voyageur qui gagne Braga, le courant coupe le chemin. Pour celui qui vient des vignobles de l’intérieur, il le trace. Le premier a intérêt à trouver les deux rives aussi proches que possible. Le second aimerait assez d’eau sous sa coque et une berge où poser le pied. Au même endroit, la rive où débarque un homme peut être celle où s’use la corde du batelier.
+Descendons jusqu’à l’eau du côté de Gaia. En tournant le dos à l’océan, nous avons devant nous le Douro qui vient d’Espagne. À main gauche, les maisons de Porto s’étagent de la Ribeira à la Sé. Nous avons encore les deux pieds du côté de Lisbonne. Pour gagner Braga, nous chercherions volontiers le passage le plus court. Encore faut-il pouvoir aborder en face. Vue du bateau, une berge où l’on trouve assez d’eau pour approcher à pleine charge et assez de place pour décharger vaut bien un détour. Les hommes qui remonteront un jour d’ici vers les vignobles du Douro connaîtront jusqu’aux pierres de la rive qui entament leur câble.
 
 <a id="A1-03"></a>
 
@@ -86,7 +86,7 @@ En 1249, les forces d’Alphonse III achèvent la conquête de l’Algarve. Dans
 
 <a id="G02"></a>
 
-Pourquoi ce détour par Bragança ? Du Minho à Trás-os-Montes, la montagne change de visage. L’ouest reçoit les pluies de l’Atlantique. Au-delà des reliefs, vers la frontière orientale, le pays est plus sec. Pour les gens qui vivent derrière ces montagnes, rejoindre la Galice peut avoir plus de sens que descendre vers un port. Il faut une raison précise pour faire de Porto le centre de leur carte. Les cordonniers de la ville nous en donnent une, à condition d’avoir déjà choisi le chemin du littoral.
+Depuis Bragança, la route de Porto nous ramènerait vers les pluies de l’Atlantique. Au Minho elles entretiennent le vert des campagnes. Vers l’est, au-delà des montagnes, le pays de Trás-os-Montes est plus sec, bien qu’il y reste des vallées humides. Sur le chemin de Saint-Jacques que le diocèse de Bragança décrit en 2022, on peut passer en Galice à Segirei en restant loin de la mer. Quelle chance aurions-nous de profiter d’un lit offert à Porto ? Pour en éprouver la valeur, arrivons plutôt du sud, à pied, au bas de la côte qui monte dans la ville.
 
 <a id="A4-02"></a>
 
@@ -176,7 +176,7 @@ Le mot qui trompe ici est celui de peuplement. Pour le roi qui veut fixer des ha
 
 <a id="A4-04"></a>
 
-Sur le chemin du retour, en 1522, Sebald Örtel prend soin de noter ce que ses compagnons et lui dépensent à Ponte de Lima, puis à Barcelos. À Porto, ils veulent embarquer pour Lisbonne. Ils ne trouvent aucun bateau pour cette destination. Ces hommes ont de quoi payer et doivent encore compter avec les mouvements du port. Ce qu’ils ont laissé en chemin a pu faire vivre des aubergistes. Il faudrait une quittance d’une tout autre nature pour porter ces sommes au crédit du roi. Et beaucoup d’autres carnets pour fixer le moment où le flot a commencé à se tarir. Au XVIᵉ siècle, relève l’historienne Satoko Nakajima, la crainte de voir entrer des protestants d’au-delà des Pyrénées renforce la surveillance des frontières. Les voyageurs étrangers en pâtissent. Elle n’explique guère pourquoi, un siècle plus tôt, les licences anglaises de 1451 offraient déjà moins de places qu’en 1434.
+En 1522, au retour de Compostelle, Sebald Örtel et ses compagnons refont en sens inverse une partie du chemin de Münzer. Örtel note ce qu’ils dépensent à Ponte de Lima, puis à Barcelos. À Porto, ils ont l’intention de s’épargner la route de Lisbonne en prenant la mer. Il y a tout un port à leurs pieds et personne qui appareille pour Lisbonne. Les dépenses consignées en chemin ont pu faire vivre des aubergistes. Quelle part de l’argent laissé en chemin a pu revenir au roi ? Le voyageur ne le dit pas. Son carnet nous laisse aussi loin de pouvoir dater un recul du pèlerinage à Porto. Au XVIᵉ siècle, relève l’historienne Satoko Nakajima, la crainte de voir entrer des protestants d’au-delà des Pyrénées fait renforcer la surveillance des frontières et gêne les voyageurs étrangers. En Angleterre, la diminution des places autorisées entre les jubilés de 1434 et de 1451 était déjà vieille de plusieurs générations.
 
 <a id="A4-06"></a>
 
@@ -324,7 +324,7 @@ Tandis que les confrères cherchent à financer les soins, la Couronne dispose d
 
 <a id="M05"></a>
 
-À Porto, on mesure autrement ce que vaut un drap anglais. En 1703, par le traité de Methuen, le Portugal accepte à nouveau les lainages britanniques. En retour, pour la même quantité de vin, la douane anglaise exigera du portugais au plus les deux tiers du droit frappant le français. Un négociant pouvait fort bien profiter du tarif en achetant à Viana do Castelo. Ceux qui choisissent le Haut-Douro encouragent les plantations et organisent le transport. D’après les estimations reprises par Disney, vers 1715, sur trois parts de vin portugais expédiées en Grande-Bretagne, deux sortent par Porto. Dans les terres où l’on tisse et dans celles où l’on plante, le même traité suscite des espérances fort différentes.
+Pour vendre du vin aux Anglais, Porto avait une rivale plus au nord sur la côte, Viana do Castelo. C’est autour de Viana que les Britanniques avaient d’abord acheté le gros de leur vin portugais. En 1703, le traité de Methuen rouvre le Portugal aux lainages britanniques. En échange, à quantité égale, la douane anglaise demandera pour le vin portugais au plus les deux tiers du droit qu’elle prélève sur le français. À Viana comme à Porto, le négociant peut refaire ses comptes au nouveau tarif. Celui qui se décide pour le Haut-Douro doit encore encourager les plantations et trouver le moyen de faire descendre les fûts jusqu’à la mer. Vers 1715, selon les estimations reprises par Disney, sur trois pipes de vin portugais expédiées en Grande-Bretagne, deux passent par Porto.
 
 <a id="D1-01"></a>
 
@@ -340,7 +340,7 @@ Suivons l’un de ces grands fûts à contre-courant. À la descente, le patron 
 
 <a id="G03"></a>
 
-Sur le quai de Gaia, tournons-nous maintenant vers la mer. Le vin est descendu. Il lui reste à sortir du fleuve. À quelques kilomètres du magasin, la barre de sable et de roche peut interdire l’entrée au navire qui devait le prendre. Un fût disponible, un client prêt à payer, un équipage au large, tout peut être réuni et la vente rester en suspens. Quand le marchand de Porto avance au producteur le prix de la récolte, le temps perdu entre la vigne et le large devient aussi le sien.
+Au retour de Barqueiros, arrêtons-nous sur le quai de Gaia, à hauteur des magasins. Le plus dur du voyage semble fait pour le vin qui vient de descendre le Douro. On pourrait encore l’attendre longtemps en Angleterre. À quelques kilomètres d’ici, là où le fleuve se jette dans l’Atlantique, le sable et les rochers de la barre peuvent tenir au large le navire venu le chercher. Pour le négociant qui a avancé de l’argent au vigneron, voilà une singulière façon de voir passer le temps. Il peut aller chaque matin toucher du doigt les fûts où dort son argent.
 
 <a id="D1-04"></a>
 
@@ -464,11 +464,11 @@ L’un des dessins les plus révélateurs de cette hésitation date de 1879. Geo
 
 <a id="G04"></a>
 
-Les cartes où l’on remplace le point de Porto par celui de Leixões font disparaître le choix le plus difficile. Où va-t-on décharger ? Tant que le capitaine se contente d’attendre à l’abri des rochers pour entrer dans le Douro, les portefaix et les magasins de la Ribeira restent sur son chemin. Qu’il débarque sa cargaison à Matosinhos et il faut chercher des voitures, des voies, de nouveaux terrains. À l’ancienne question de la profondeur d’eau s’en ajoute une autre, celle du prix du dernier trajet à terre.
+En 1895, un capitaine à l’abri à Leixões a encore une décision à prendre. Où fera-t-il ouvrir les cales ? S’il attend le passage de la barre pour remonter jusqu’à la Ribeira, les portefaix trouveront les marchandises à quelques pas des magasins du quai. S’il décharge à Matosinhos, comment fera-t-on parvenir un ballot à son destinataire de Porto ? Il faut payer la voiture et les hommes qui le hisseront dessus. À force de payer ce trajet, un négociant peut trouver avantage à bâtir son magasin près du lieu de débarquement. Pour dater le déménagement du commerce, il faudrait suivre les ballots à terre d’une année à l’autre.
 
 <a id="D4-04"></a>
 
-Entre-temps, trois ponts ont répondu à trois façons de traverser le Douro. Le pont suspendu Pênsil est en service dès 1843. En 1877, le pont Maria Pia donne au train une liaison entre le nord et le sud du pays. L’ouvrage de Théophile Seyrig donne à Porto et à Gaia deux hauteurs où se rejoindre. Mais si l’on vient à l’inauguration de 1886, il vaut mieux habiter en haut. Le tablier inférieur ne sera achevé qu’en 1888. Entre les deux, en 1887, la ligne du Douro a atteint la liaison avec Salamanque. À Leixões en revanche, après des décennies de projets qui auraient ramené le train vers la douane au fil du littoral, c’est par l’intérieur que la ligne de ceinture rejoindra Contumil. L’inauguration officielle attend septembre 1938.
+Pour mener une voiture de Gaia à Porto, on disposait depuis 1843 du pont suspendu Pênsil. Le 4 novembre 1877, le train à son tour franchit le Douro par le pont Maria Pia, qui relie le nord et le sud du pays. Reste à résoudre une difficulté familière à qui va de la Ribeira à la Sé. À quelle hauteur faire déboucher une rue sur l’autre rive ? Pour remplacer le pont suspendu, Théophile Seyrig dessine le pont Luiz I à deux tabliers. En 1886, on inaugure celui du haut. Quand celui du bas est achevé en 1888, voilà déjà un an que la ligne du Douro a rejoint la liaison vers Salamanque. À quelques kilomètres de Porto, Leixões va attendre bien plus longtemps sa liaison avec Contumil. Durant des décennies on a dessiné des voies qui longeraient la mer pour ramener les marchandises à la douane du Douro. La ligne de ceinture finira par tourner le dos à l’océan pour rejoindre Contumil par l’intérieur. L’inauguration officielle a lieu en septembre 1938.
 
 <a id="N06"></a>
 
@@ -588,7 +588,7 @@ On a relevé des assemblées de voisins dans bien des villages de la Terra Fria.
 
 <a id="B1-07"></a>
 
-D’où venait ce vin ? Au départ du sentier de Rio de Onor, on tient presque une réponse. Le panneau des moulins et des prés de fauche signale un pressoir communautaire. Il faut lire la troisième étape jusqu’au bout. Le pressoir est à Guadramil, le village où l’on arrive. Nous avons retrouvé le lieu où des voisins pouvaient presser ensemble. La provenance du vin de l’amende nous échappe toujours.
+D’où pouvait venir le vin que les voisins de Rio de Onor donnaient autrefois en amende ? Au départ du sentier, sur le panneau qui nous emmène à travers les prés de fauche et le long des moulins, quelques mots retiennent le regard. Il y a sur ce chemin un pressoir communautaire. Pour le trouver, il faut aller au bout de la troisième étape. Nous voilà à Guadramil. Le pressoir appartient à l’histoire du village où nous venons d’entrer. Pour le vin que devait la maison d’un absent, il faudrait reprendre l’enquête au village que nous avons quitté.
 
 <a id="S05"></a>
 
@@ -618,7 +618,7 @@ Dans les salles de l’Institut des vins du Douro et de Porto, à côté du text
 
 <a id="G05"></a>
 
-À la fin du XXᵉ siècle, on peut aussi regarder la pente des rivières portugaises avec les yeux de ceux qui alimentent les usines en électricité. Au début des années 1990, l’étude dirigée par Eric Solsten attribue à l’hydraulique près de la moitié de la fourniture électrique du pays. C’est une proportion nationale. Elle ne dit ni quelle part descend du Douro ni ce que consomme un chai de Gaia. Mais voilà ce qui a changé depuis les hommes de Barqueiros. Une dénivellation qu’ils payaient en heures de halage peut se compter, pour le réseau, en énergie disponible.
+À Barqueiros, les hommes attelés au câble devaient, en remontant le Douro, hisser peu à peu leur bateau au-dessus du niveau de la mer. Un ingénieur qui cherche où installer une turbine s’intéresse de près à la hauteur ainsi gagnée. Il compte ce que la même eau peut fournir de travail en les redescendant. Au début des années 1990, d’après l’étude dirigée par Eric Solsten, les centrales hydrauliques produisent près de la moitié de l’électricité du Portugal. Pour retrouver dans cet ensemble la part du Douro, il faudrait avoir les chiffres de ses centrales. Pour savoir ce que consomme un chai de Gaia, il faudrait encore aller lire le compteur.
 
 <a id="E4-03"></a>
 
@@ -626,7 +626,7 @@ Au tournant du siècle, le centre que l’on avait voulu conserver pour ses habi
 
 <a id="E4-04"></a>
 
-Pendant ce temps, la ville donne de nouvelles raisons de venir. Le Portugal a accès dès 1986 aux instruments financiers des Communautés européennes. Pour leur attribuer une salle de spectacle, il faudrait encore en retrouver le plan de financement. Porto, capitale européenne de la culture en 2001, imagine pour l’occasion une Casa da Música qui ouvrira à Boavista en 2005. Deux décomptes municipaux donnent l’échelle de l’accueil dans la ville entière, 4,8 millions de nuitées en 2022 et près de 6,3 millions en 2024. Un voyageur qui passe cinq nuits en fournit cinq à la statistique. Depuis décembre 2024, chaque nuitée imposable rapporte trois euros à la ville.
+Pendant ce temps, la ville donne de nouvelles raisons de venir. Le Portugal a accès dès 1986 aux instruments financiers des Communautés européennes. Pour leur attribuer une salle de spectacle, il faudrait encore en retrouver le plan de financement. Porto, capitale européenne de la culture en 2001, imagine pour l’occasion une Casa da Música qui ouvrira à Boavista en 2005. La station qui porte son nom l’a précédée. C’est là que se tient, le 7 décembre 2002, la cérémonie d’inauguration du métro. On peut déjà aller de Trindade à Matosinhos. En 2005, la ligne jaune joint la mairie de Gaia au pôle universitaire. Sur le pont Luiz I, voici le voyageur revenu à la hauteur du premier tablier de Seyrig. De là, il gagne la Sé sans descendre aux quais. En bas, sur le quai, on peut désormais voir passer au-dessus de soi une partie de la ville qui va travailler ou étudier ailleurs. Deux décomptes municipaux donnent l’échelle de l’accueil dans la ville entière, 4,8 millions de nuitées en 2022 et près de 6,3 millions en 2024. Un voyageur qui passe cinq nuits en fournit cinq à la statistique. Depuis décembre 2024, chaque nuitée imposable rapporte trois euros à la ville.
 
 <a id="B4-02"></a>
 

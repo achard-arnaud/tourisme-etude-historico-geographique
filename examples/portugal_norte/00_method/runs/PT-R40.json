@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "run_id": "PT-R40",
+  "status": "draft",
+  "mode": "composition",
+  "project_roots": [
+    "examples/portugal_norte"
+  ],
+  "runtime_context_files": [],
+  "state_before": {
+    "run": "PT-R39"
+  },
+  "dispatched_skills": [
+    {
+      "skill": "analyzing-geography-and-environment",
+      "status": "executed",
+      "reason": "Depuis le débarcadère de Gaia jusqu’aux quais de Matosinhos, le lecteur peut suivre les opérations successives qui donnent sa valeur à une rive. Le trajet d’un fût fait apparaître la durée d’une avance, celui d’un ballot le coût d’un magasin resté à Porto. Dans l’intérieur, la destination du sentier corrige deux attributions trop rapides, le passage par Porto et le vin de Rio de Onor. Lecture intégrale du récit, des notices, assertions, localisateurs, extraits et limites du dossier HIL-02, avec contrôle des renvois dans la matrice. Je n’ai pas collationné les originaux en ligne. Les notices sans extrait et les pistes d’index ne valent pas vérification des documents. La date du changement de port, le lieu où l’on pressait le vin des amendes et la production propre au Douro demeurent ouverts.",
+      "outputs": [
+        "examples/portugal_norte/09_output/porto_passages/passes/02.json"
+      ]
+    }
+  ],
+  "skipped_skills": [],
+  "validations": [
+    "audit_workflow",
+    "revise_narrative"
+  ],
+  "state_after": {
+    "checkpoint": "09_output/porto_passages/passes/02.json"
+  },
+  "promotion_decision": "hold",
+  "next": [
+    "PT-R41"
+  ]
+}

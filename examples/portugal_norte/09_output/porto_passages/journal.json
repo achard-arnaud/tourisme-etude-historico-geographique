@@ -32,5 +32,24 @@
       "D4-05"
     ],
     "bilan": "J’ai lu dans l’ordre les 653 lignes du récit sans détours, soit 156 paragraphes en 13 chapitres, puis les 243 lignes du dossier HIL-01, y compris les 84 entrées de sources, 80 lignes d’assertions et 79 lignes de fragments et d’extraits avec leurs localisateurs et limites disponibles. Les rapprochements vont de l’autorisation de vendre une maison à celle d’exporter son vin et au choix du lieu de résidence. La question décisive devient celle de la personne encore en mesure d’agir après la décision. Certaines notices sont vides ou ne reprennent qu’un extrait indexé. Cette lecture intégrale du corpus fourni ne vaut pas consultation des originaux web."
+  },
+  {
+    "run": "PT-R40",
+    "hil": 2,
+    "avant": "f7cf4564c7ba723ef8ad6468c29969dc7123e35b2b9e1d92648b565f850b38af",
+    "apres": "1b73d677c2840c0fd498409dcecd52566606d86b744fe476aaefaef3de610a0a",
+    "passages": [
+      "G01",
+      "G02",
+      "A4-04",
+      "M05",
+      "G03",
+      "G04",
+      "D4-04",
+      "B1-07",
+      "G05",
+      "E4-04"
+    ],
+    "bilan": "Depuis le débarcadère de Gaia jusqu’aux quais de Matosinhos, le lecteur peut suivre les opérations successives qui donnent sa valeur à une rive. Le trajet d’un fût fait apparaître la durée d’une avance, celui d’un ballot le coût d’un magasin resté à Porto. Dans l’intérieur, la destination du sentier corrige deux attributions trop rapides, le passage par Porto et le vin de Rio de Onor. Lecture intégrale du récit, des notices, assertions, localisateurs, extraits et limites du dossier HIL-02, avec contrôle des renvois dans la matrice. Je n’ai pas collationné les originaux en ligne. Les notices sans extrait et les pistes d’index ne valent pas vérification des documents. La date du changement de port, le lieu où l’on pressait le vin des amendes et la production propre au Douro demeurent ouverts."
   }
 ]
