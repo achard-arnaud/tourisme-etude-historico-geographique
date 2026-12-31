@@ -13,11 +13,16 @@ SCHEMA_VERSION="1.0"
 CONFIDENCE_ORDER={"A":0,"B":1,"C":2,"D":3,"U":4}
 ROLE_ORDER={"driver":0,"mechanism":1,"amplifier":2,"constraint":3,"outcome":4,"context":5,"none":6}
 
-def _records(project:Path,pattern:str):
+def _records(project:Path,pattern:str, *, strict=False):
     out=[]
     for path in sorted(project.glob(pattern)):
         try:data=json.loads(path.read_text(encoding="utf-8"))
-        except Exception:continue
+        except (OSError, ValueError):
+            if strict:
+                raise
+            continue
+        if strict and (not isinstance(data, list) or not all(isinstance(x, dict) and x.get("id") for x in data)):
+            raise ValueError(f"invalid register: {path.name}")
         for item in (data if isinstance(data,list) else [data]):
             if isinstance(item,dict) and item.get("id"):out.append(item)
     return out
@@ -70,7 +75,8 @@ def build_scaffold(project:Path)->dict:
     edges = list(_graph_edges(project))
     stories=[x for _,x in load_side_stories(project)];recaps=[x for _,x in load_arc_recaps(project)]
     maps=[x for _,x in load_map_assets(project)];illustrations=[x for _,x in load_illustrations(project)]
-    questions=_records(project,"08_questions/question_register*.json")
+    questions=_records(project,"08_questions/question_register*.json",
+                       strict=(project/"00_method/reprise.json").exists())
     from reader_recovery import scaffold_gaps
     recovery=scaffold_gaps(project,questions)
     by_arc_claims=defaultdict(list);by_arc_questions=defaultdict(list);by_arc_stories=defaultdict(list);by_arc_recaps=defaultdict(list);by_arc_illustrations=defaultdict(list)
@@ -92,6 +98,12 @@ def build_scaffold(project:Path)->dict:
     if recovery and sum(row["claim_count"] for row in arcs) != len(claims):
         missing = set(by_arc_claims) - {row["arc"] for row in arcs}
         raise ValueError(f"omitted claim arcs without ARC.md: {sorted(missing)}")
+    if recovery:
+        active = [x["id"] for x in illustrations if x["status"] != "retired"]
+        routed = [iid for row in arcs for iid in
+                  row["illustration_ids"] + row["illustration_review_queue_ids"]]
+        if len(set(active)) != len(active) or sorted(active) != sorted(routed):
+            raise ValueError("unrouted or duplicate illustration")
     all_linked=set()
     for edge in edges:
         all_linked.update((edge.get("from"), edge.get("to")))

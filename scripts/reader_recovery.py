@@ -22,8 +22,14 @@ def scaffold_gaps(project, questions):
         return {}
     spec = json.loads(contract.read_text(encoding="utf-8"))
     inputs = spec["field_notes"]
-    files = {f.name: f for f in (project / "08_questions").iterdir()
-             if f.is_file() and f.suffix.lower() in {".md", ".csv", ".txt"}}
+    root = project / "08_questions"
+    files = {}
+    for path in root.rglob("*"):
+        check(not path.is_symlink(), "linked field note: " + path.name)
+        if path.name == ".gitkeep" and path.stat().st_size == 0:
+            continue
+        if path.is_file() and not (path.parent == root and path.match("question_register*.json")):
+            files[path.relative_to(root).as_posix()] = path
     check(set(inputs) == set(files), "missing or unrouted field note")
     routes = {entry["id"]: dict(entry, inputs=[]) for entry in spec["gaps"]}
     known = {q["id"]: q for q in questions}
@@ -31,9 +37,12 @@ def scaffold_gaps(project, questions):
           and routes.keys() == known.keys(), "missing or duplicate question route")
     for name in sorted(inputs):
         row = inputs[name]
-        check(not files[name].is_symlink(), "linked field note: " + name)
         check(sha(files[name]) == row["sha256"], "field note changed: " + name)
-        check(row["target"] in routes, "unresolved field note: " + name)
+        if "reserve" in row:
+            check(not row.get("target") and isinstance(row["reserve"], str)
+                  and row["reserve"].strip(), "ambiguous or empty field reserve: " + name)
+            continue
+        check(row.get("target") in routes, "unresolved field note: " + name)
         routes[row["target"]]["inputs"].append(name)
     for k, row in routes.items():
         check(row["mechanism"] and row["insert"] and row["echo"] != row["act"]

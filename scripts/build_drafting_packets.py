@@ -371,12 +371,14 @@ def build_packet(project: Path, arc_dir: Path, shared: dict, ledger: ReadLedger,
 def build_packets(project: Path, output: Path, mode: str="iterative", journal: Path|None=None) -> dict:
     project=project.resolve()
     ledger=ReadLedger(project,mode)
+    recovery = (project / "00_method/reprise.json").exists()
     shared={
         "sources":source_register(project,ledger),
         "fragments":fragment_index(project,ledger),
         "bridges":_records(project,ledger,"06_bridges/*.json"),
         "side_stories":_records(project,ledger,"09_output/side_stories/*.json"),
-        "questions":_records(project,ledger,"08_questions/*.json"),
+        "questions":_records(project,ledger,"08_questions/question_register*.json"
+                             if recovery else "08_questions/*.json"),
         "reader_scaffold":_reader_scaffold(project,ledger),
         "story_scaffold":_story_scaffold(project,ledger),
     }

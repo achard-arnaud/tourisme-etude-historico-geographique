@@ -19,3 +19,18 @@ l’assertion, la lecture, le repère, la portée, le contexte et l’objection.
 Le test écarte les deux extraits intacts, accepte le remplacement PT-F225
 puis rejette sa réaffectation, une objection absente et un contexte copié.
 L’évaluation du sens reste à la charge de la personne qui relit.
+
+## #147 · Carnets, conversations et vues
+
+La reprise R24 couvrait déjà les 20 carnets au premier niveau, les 14 questions
+et les 18 vues indexées. Deux mutations auparavant acceptées par le sommaire
+échouent désormais, une conversation JSON en sous-dossier sans destination et
+une vue rattachée à un arc absent. La séparation du registre en deux fichiers
+reste valide. Un registre suffixé illisible déclenche une erreur.
+
+Pour les projets avec `reprise.json`, les registres de questions sont des
+listes JSON à la racine de `08_questions`. Chaque autre pièce doit figurer dans
+`field_notes` avec son chemin relatif et son empreinte, puis une question
+`target` ou un motif `reserve`. Les textes routés servent à lancer l’enquête.
+Les photographies restent des notices en attente de revue. Les deux modes de
+rédaction ne chargent aucune photo privée.
