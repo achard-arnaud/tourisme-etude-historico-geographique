@@ -92,5 +92,6 @@
       "mechanism": "Le dortoir encombré de marchandises et la rue vouée aux séjours courts ramènent la question de la place disponible pour autrui."
     }
   },
-  "evidence": "05_sources/evidence_r24.json"
+  "evidence": "05_sources/evidence_r24.json",
+  "review": "revue.json"
 }

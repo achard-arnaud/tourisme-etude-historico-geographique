@@ -26,7 +26,7 @@ def index(rows):
     return result
 
 
-def replay(out, until=8, core=False):
+def replay(out, until=8, core=False, reviewed=False):
     cfg = read(out / "edition.json")
     project = out.parents[1]
     for name, signature in cfg["inputs"].items():
@@ -58,8 +58,19 @@ def replay(out, until=8, core=False):
     graph = []
     limits = {}
     links = {}
-    for number in range(1, until + 1):
-        patch = read(out / "passes" / f"{number:02}.json")
+    passes = [(n, f"passes/{n:02}.json") for n in range(1, until + 1)]
+    if (not core or reviewed) and cfg.get("review"):
+        passes.append((8, cfg["review"]))
+    for number, filename in passes:
+        patch = read(out / filename)
+        if "reopens" in patch:
+            check(changes[-1]["sha256"] == patch["reopens"], "wrong revision to reopen")
+            for key, refs in patch.get("correct_refs", {}).items():
+                check(key in pieces and refs, "invalid correction")
+                pieces[key]["refs"] = refs
+            for key, update in patch.get("correct_echoes", {}).items():
+                check(key in links and update.strip(), "unknown echo")
+                links[key]["mechanism"] = update
         check(patch["pillar"] == number, "pass order")
         if number == 1:
             chapters = patch["chapters"]
@@ -111,7 +122,7 @@ def replay(out, until=8, core=False):
                                pillar=f"HIL-{number:02}", question=item["question"])
             used.append(key)
         check(patch["add"] and patch["decision"], "empty pass")
-        changes.append(dict(pillar=number, order=[k for c in chapters for k in c["order"]], edited=list(patch["edits"]),
+        changes.append(dict(revision=filename, pillar=number, order=[k for c in chapters for k in c["order"]], edited=list(patch["edits"]),
                             added=[i["id"] for i in patch["add"]],
                             sha256=digest(encode([(c["title"], [(k, pieces[k]) for k in c["order"]])
                                                   for c in chapters]))))
@@ -123,6 +134,7 @@ def replay(out, until=8, core=False):
         layout = read(out / "montage.json")
         check(layout["core"] == changes[-1]["sha256"], "core changed after freeze")
         check(layout["sides"].keys() == sides.keys(), "side inventory")
+        used = changes[-1]["order"]
         for sid, story in layout["sides"].items():
             check(story["id"] == side_ids[sid], "wrong side ID")
             anchor = story["after"]
@@ -136,7 +148,7 @@ def replay(out, until=8, core=False):
                 check(key in sides[sid] and fid not in evidence and digest(atom["excerpt"]) == atom["sha256"],
                       "bad side evidence")
                 pieces[key]["refs"].append(fid)
-                pieces[key].update(question=atom["question"], pillar=atom["pillar"])
+                lookup[fid] = dict(question=atom["question"], pilier_piece=atom["pillar"])
                 evidence[fid] = atom
                 graph.append(dict(source=atom["source_id"], fragment=fid, assertion=atom["claim_id"],
                                   pillar=atom["pillar"], mechanism=story["mechanism"], passage=key,
@@ -188,13 +200,14 @@ def replay(out, until=8, core=False):
         for route in routes.values():
             check(route["home"] != route["return"] and all(k in seen for k in
                   (route["home"], route["return"])), "broken route")
+        check(all(all(r) for r in rows), "incomplete matrix")
         check(all(r[9] in seen and r[9] != r[8] for r in rows), "invalid echo")
     table = io.StringIO()
     writer = csv.writer(table, lineterminator="\n")
     writer.writerow("source url repère fragment assertion question pilier mécanisme passage rappel apport limite".split())
     writer.writerows(rows)
     return {"recit.md": "\n\n".join(blocks) + "\n", "matrice.csv": table.getvalue(),
-            "graphe.json": encode(graph), "journal.json": encode(changes)}
+            "reserves.json": encode(reserve), "graphe.json": encode(graph), "journal.json": encode(changes)}
 
 
 if __name__ == "__main__":

@@ -10,7 +10,7 @@
 
 <a id="G01"></a>
 
-Plaçons-nous au bord de l’eau, dos à l’océan. Devant nous, le Douro vient d’Espagne. Sur la gauche, la rive de Porto monte vite, de la Ribeira à la Sé. À droite, sur la pente de Gaia, on est encore du côté de Lisbonne. Pour le voyageur qui gagne Braga, le courant coupe le chemin. Pour celui qui vient des vignobles de l’intérieur, il le trace. Le premier a intérêt à trouver les deux rives aussi proches que possible. Le second aimerait assez d’eau sous sa coque et une berge où poser le pied. Au même endroit, un rocher peut faire le bonheur du bâtisseur de ponts et le malheur du batelier.
+Plaçons-nous au bord de l’eau, dos à l’océan. Devant nous, le Douro vient d’Espagne. Sur la gauche, la rive de Porto monte vite, de la Ribeira à la Sé. À droite, sur la pente de Gaia, on est encore du côté de Lisbonne. Pour le voyageur qui gagne Braga, le courant coupe le chemin. Pour celui qui vient des vignobles de l’intérieur, il le trace. Le premier a intérêt à trouver les deux rives aussi proches que possible. Le second aimerait assez d’eau sous sa coque et une berge où poser le pied. Au même endroit, la rive où débarque un homme peut être celle où s’use la corde du batelier.
 
 ![Les deux axes du Douro](figures/douro.svg)
 
@@ -38,7 +38,7 @@ Pour gouverner ce pays, il faut d’abord regarder au nord de Porto, vers Guimar
 
 <a id="A2-01"></a>
 
-De quel côté du Douro finissait l’autorité de l’évêque de Porto ? Après la reprise de Coimbra par les chrétiens en 1064, il restait à se partager les églises. Celles de la Terra de Santa Maria, au sud du fleuve, relevaient de Coimbra. Hugo, le nouvel évêque de Porto, les voulait dans son diocèse. En 1114, il profita d’une assemblée à Compostelle pour demander à Diego Gelmírez de faire pression sur son confrère de Coimbra. L’homme à qui il s’adressait était un proche. Hugo avait été chanoine à Saint-Jacques. L’année suivante, il porta sa cause jusqu’à Rome.
+De quel côté du Douro s’arrêtait l’autorité de l’évêque de Porto ? Après la reprise de Coimbra par les chrétiens en 1064, il restait à se partager les églises. Celles de la Terra de Santa Maria, au sud du fleuve, relevaient de Coimbra. Hugo, le nouvel évêque de Porto, les voulait dans son diocèse. En 1114, il profita d’une assemblée à Compostelle pour demander à Diego Gelmírez de faire pression sur son confrère de Coimbra. L’homme à qui il s’adressait était un proche. Hugo avait été chanoine à Saint-Jacques. L’année suivante, il porta sa cause jusqu’à Rome.
 
 <a id="A2-02"></a>
 
@@ -54,7 +54,7 @@ La donatrice avait donné à l’évêque des raisons de tenir à ses droits sur
 
 <a id="H01"></a>
 
-On a fait de São Mamede la première victoire du Portugal sur l’étranger. Essayons de reconnaître les deux nations dans la maison du vainqueur. Son père était bourguignon, sa mère fille du roi de León. Lui-même avait grandi chez les Mendes, précisément l’une des familles que l’on voit s’éloigner de sa mère. Pour les hommes de cette maison, défendre le garçon qu’ils ont élevé et retrouver une place auprès du pouvoir ont pu être une seule et même cause.
+Faut-il voir dans São Mamede la première victoire du Portugal sur l’étranger ? Essayons de reconnaître les deux nations dans la maison du vainqueur. Son père était bourguignon, sa mère fille du roi de León. Lui-même avait grandi chez les Mendes, précisément l’une des familles que l’on voit s’éloigner de sa mère. Pour les hommes de cette maison, défendre le garçon qu’ils ont élevé et retrouver une place auprès du pouvoir ont pu être une seule et même cause.
 
 <a id="A2-03"></a>
 
@@ -138,7 +138,7 @@ Deux siècles après les campagnes d’Afonso, sur une petite pièce de La Corog
 
 <a id="P05"></a>
 
-À la mort de Fernando, en 1383, sa fille Béatrice est mariée au roi de Castille. La régence revient à sa veuve, Leonor Teles. Pour ceux qui se rangent derrière le maître de l’ordre d’Avis, Jean, demi-frère du défunt, il faut empêcher le roi de Castille de prendre le royaume en main. La division traverse le Nord. En 1384, parmi les hommes qui viennent assiéger Porto, il y a des Portugais partisans de la succession légitime. À leur tête, avec les Castillans, se trouve l’archevêque de Compostelle. On peut à Porto tenir un lit prêt pour les pèlerins de son église et lui fermer les portes de la ville. Le siège échoue.
+À la mort de Fernando, en 1383, sa fille Béatrice est mariée au roi de Castille. La régence revient à la veuve de Fernando, Leonor Teles. Pour ceux qui se rangent derrière le maître de l’ordre d’Avis, Jean, demi-frère du défunt, il faut empêcher le roi de Castille de prendre le royaume en main. La division traverse le Nord. En 1384, parmi les hommes qui viennent assiéger Porto, il y a des Portugais partisans de la succession légitime. À leur tête, avec les Castillans, se trouve l’archevêque de Compostelle. On peut à Porto tenir un lit prêt pour les pèlerins de son église et lui fermer les portes de la ville. Le siège échoue.
 
 <a id="P06"></a>
 
@@ -150,7 +150,7 @@ Remontons vers l’Olival. Le 9 octobre 1386, la communauté juive de Porto donn
 
 <a id="C1-04"></a>
 
-Le 2 juin 1388, la municipalité donne à bail le terrain où doit s’établir le quartier juif. La somme convenue est de deux cents anciens maravédis par an. Comment les familles se répartissaient-elles ce loyer ? Le chiffre donne la charge du quartier entier. Pour les descendants des signataires, la protection de ce bail aura une fin. Un peu plus d’un siècle après, le 5 décembre 1496, l’édit d’expulsion met fin à l’existence officielle de la *judiaria* de l’Olival. En 1497 viennent les baptêmes forcés.
+Le 2 juin 1388, la municipalité donne à bail le terrain où doit s’établir le quartier juif. La somme convenue est de deux cents anciens maravédis par an. Comment les familles se répartissaient-elles ce loyer ? Le chiffre donne la charge du quartier entier. Pour les familles de l’Olival, la protection de ce bail aura une fin. Un peu plus d’un siècle après, le 5 décembre 1496, l’édit d’expulsion met fin à l’existence officielle de la *judiaria* de l’Olival. En 1497 viennent les baptêmes forcés.
 
 <a id="A4-01"></a>
 
@@ -188,7 +188,7 @@ Il faut aussi nourrir ceux qui restent à terre. Dans la première moitié du XV
 
 <a id="C2-07"></a>
 
-Sur une carte des routes, les archipels sont de commodes points d’appui. À hauteur d’habitant, les différences sont considérables. Aux Canaries, il faut compter avec la résistance des insulaires et les ambitions castillanes. En 1479, les deux couronnes s’entendent à Alcáçovas pour laisser ces îles à la Castille. Au Cap-Vert, inhabité à l’arrivée des Portugais, le privilège du 12 juin 1466 permet aux habitants de Santiago d’aller acheter des captifs sur la côte d’Afrique. Le roi se réserve la zone d’Arguim et interdit d’emporter notamment des armes et des navires comme marchandises. À Ribeira Grande, on les rassemble avant de les déporter. La possibilité même de mener ces opérations entre dans la valeur du privilège. Aux Canaries, la conquête dirigée par la Couronne de Castille s’étend de 1478 à 1496 pour Grande Canarie, La Palma et Tenerife. Elle avait commencé avant le traité. Elle dure encore dix-sept ans après lui.
+Sur une carte des routes, les archipels sont de commodes points d’appui. À hauteur d’habitant, les différences sont considérables. Aux Canaries, il faut compter avec la résistance des insulaires et les ambitions castillanes. En 1479, les deux couronnes s’entendent à Alcáçovas pour laisser ces îles à la Castille. Au Cap-Vert, inhabité à l’arrivée des Portugais, le privilège du 12 juin 1466 permet aux habitants de Santiago d’aller acheter des captifs sur la côte d’Afrique. Le roi se réserve la zone d’Arguim et interdit d’emporter notamment des armes et des navires comme marchandises. À Ribeira Grande, on rassemble les captifs avant de les déporter. La possibilité même de mener ces opérations entre dans la valeur du privilège. Aux Canaries, la conquête dirigée par la Couronne de Castille s’étend de 1478 à 1496 pour Grande Canarie, La Palma et Tenerife. Elle avait commencé avant le traité. Elle dure encore dix-sept ans après lui.
 
 <a id="H03"></a>
 
@@ -262,7 +262,7 @@ En confiant de l’argent au roi, une maison peut espérer une part du bénéfic
 
 <a id="C4-01"></a>
 
-Vu d’Anvers, le poivre fait l’intérêt du voyage. Vu du plateau du Deccan, Goa vaut aussi pour les chevaux qu’on peut y débarquer. Plus de deux siècles séparent la fin de la puissance chola, en 1279, de la prise de Goa à Bijapur par les Portugais en 1510. Leur allié sur place s’appelle Timayya. Savoir qui l’avait mandaté est une autre affaire. En 1530, Goa remplacera Cochin comme capitale de l’Asie portugaise. Pour l’heure, le souverain de Vijayanagara voudrait que les chevaux qui arrivent au port lui soient réservés. Le récit de Sewell évoque aussi une offre de priorité faite à son rival de Bijapur.
+Vu d’Anvers, le poivre fait l’intérêt du voyage. Vu du plateau du Deccan, Goa vaut aussi pour les chevaux qu’on peut y débarquer. Les Chola, dont on retrouve l’histoire au Sri Lanka, ont perdu leur puissance en 1279. Plus de deux siècles les séparent des adversaires que les Portugais rencontrent ici. En 1510 ceux-ci prennent Goa au sultanat de Bijapur. Leur allié sur place s’appelle Timayya. Savoir qui l’avait mandaté est une autre affaire. En 1530, Goa remplacera Cochin comme capitale de l’Asie portugaise. Pour l’heure, le souverain de Vijayanagara voudrait que les chevaux qui arrivent au port lui soient réservés. Le récit de Sewell évoque aussi une offre de priorité faite à son rival de Bijapur.
 
 <a id="C4-02"></a>
 
@@ -270,7 +270,7 @@ Le bénéfice d’un cheval acquis se double pour un prince de celui d’en priv
 
 <a id="K03"></a>
 
-Dès 1511, Albuquerque quitte Goa et prend Malacca, où passent des marchandises venues de Chine. Devant Aden, qui commande l’entrée de la mer Rouge, il échoue. On comprend mieux la forme de cet empire en rapprochant la prise et l’échec. On peut armer un navire à Lisbonne, le ravitailler à Goa et lui donner des ordres au nom du même roi. On ne peut obliger pour autant chaque marchand de l’océan Indien à lui livrer son poivre. À Porto, les hommes qui attendent les cargaisons du Brésil disposent d’un autre moyen de s’assurer qu’il y aura quelque chose à charger.
+Dès 1511, Albuquerque quitte Goa et prend Malacca, où passent des marchandises venues de Chine. Plus tard, devant Aden, qui commande l’entrée de la mer Rouge, il échoue. On comprend mieux la forme de cet empire en rapprochant la prise et l’échec. On peut armer un navire à Lisbonne, le ravitailler à Goa et lui donner des ordres au nom du même roi. On ne peut obliger pour autant chaque marchand de l’océan Indien à lui livrer son poivre. À Porto, les hommes qui attendent les cargaisons du Brésil disposent d’un autre moyen de s’assurer qu’il y aura quelque chose à charger.
 
 <a id="C2-08"></a>
 
@@ -312,11 +312,15 @@ Comment apprend-on que le roi a changé, loin de la foule qui l’acclame ? Au c
 
 <a id="K04"></a>
 
-À Ceuta, les vivres peuvent arriver bien plus vite d’Andalousie que du Douro. Des places d’Afrique du Nord exposées à une riposte des Habsbourg et dépendantes de fournitures espagnoles, Ceuta reste finalement fidèle à Philippe. Deux siècles après avoir fait partir du Douro des hommes pour s’en emparer, on ne pouvait plus décider à Porto du roi que la ville défendrait.
+À Ceuta, les vivres peuvent arriver bien plus vite d’Andalousie que du Douro. Parmi les places d’Afrique du Nord exposées à une riposte des Habsbourg et dépendantes de fournitures espagnoles, seule Ceuta reste finalement fidèle à Philippe IV d’Espagne. Deux siècles après avoir fait partir du Douro des hommes pour s’en emparer, on ne pouvait plus décider à Porto du roi que la ville défendrait.
+
+<a id="V01"></a>
+
+Qu’était-ce au juste que de partir pour les Flandres ? À Lille, après la paix d’Arras de 1579 et de nouveau après les événements de mai 1581, des opposants, pour la plupart protestants, sont bannis. En dépouillant la décision qui les frappe, on apprend de quelle ville on les chasse. On ne sait toujours pas quelle autre ville acceptera de les recevoir. Pour le Portugais Montesinos nous avons le morceau de l’histoire qui nous manquait à Lille.
 
 <a id="C2-01"></a>
 
-À Lille, notre enquête sur le sort des bannis s’était arrêtée à la sortie de la ville. Devant le panneau de Bragança, la même difficulté revient en sens inverse. Nous avons une ville d’arrivée. Était-elle un refuge ? Le dossier de Montesinos nous conduit à Anvers. Rien ici ne permet de lui faire traverser Lille, ni d’exclure qu’il y soit passé. À Anvers, entre 1530 et 1550, des nouveaux-chrétiens portugais participent aux processions et font des dons aux œuvres chrétiennes de la ville. Que sait-on de la liberté qu’ils avaient de prier autrement ? À partir de 1585, on retrouve des luthériens d’Anvers réfugiés à Amsterdam pour échapper aux persécutions espagnoles. Pour eux, Anvers était la ville à quitter.
+Cette ville était-elle un refuge ? Le dossier de Montesinos nous conduit à Anvers. Rien ici ne permet de lui faire traverser Lille, ni d’exclure qu’il y soit passé. À Anvers, entre 1530 et 1550, des nouveaux-chrétiens portugais participent aux processions et font des dons aux œuvres chrétiennes de la ville. Que sait-on de la liberté qu’ils avaient de prier autrement ? À partir de 1585, on retrouve des luthériens d’Anvers réfugiés à Amsterdam pour échapper aux persécutions espagnoles. Pour eux, Anvers était la ville à quitter.
 
 <a id="C2-02"></a>
 
@@ -358,7 +362,7 @@ Il faut être membre de l’ordre, habiter à l’intérieur des murailles et é
 
 <a id="R04"></a>
 
-Sur le chemin de Saint-Jacques, la qualité d’étranger pauvre pouvait valoir un lit. Au seuil de l’infirmerie des tertiaires, elle aurait joué contre le malade. Il fallait avoir fait ses preuves, au sens le plus littéral du terme, dès l’entrée dans l’ordre. Le malade du dehors et le confrère du dedans pouvaient prier dans la même église et compter sur des secours bien différents. La muraille de Porto, depuis longtemps débordée par la vie du port, retrouvait ainsi une fonction très précise à l’heure de porter le dîner.
+Sur le chemin de Saint-Jacques, la qualité d’étranger pauvre pouvait valoir un lit. Pour recevoir chez soi les soins des tertiaires, il fallait au contraire être du lieu et de l’ordre. Il fallait avoir fait ses preuves, au sens le plus littéral du terme, dès l’entrée dans l’ordre. Le malade du dehors et le confrère du dedans pouvaient prier dans la même église et compter sur des secours bien différents. La muraille de Porto, depuis longtemps débordée par la vie du port, retrouvait ainsi une fonction très précise à l’heure de porter le dîner.
 
 ### Détour · Neuf femmes pour douze places
 
@@ -512,7 +516,7 @@ Dans le Nord, la recette la plus trompeuse porte le nom même de saint Jacques. 
 
 <a id="P08"></a>
 
-Pierre, empereur du Brésil, hérite en 1826 de la couronne portugaise. Il accorde au Portugal une Charte, puis cède ses droits à sa fille Marie. Le texte ménage au monarque une part du pouvoir que les constituants de 1822 n’avaient pas voulu lui laisser. Pour les partisans de son frère Michel, c’est encore trop de pouvoir cédé aux assemblées. En 1828, Michel, revenu comme régent, dissout les chambres. Les Cortes réunies selon les anciens ordres le proclament roi. En janvier 1832, des exilés réunis à Plymouth demandent à Pierre de prendre la régence dès qu’il aura touché une terre de la Couronne. Le problème des libéraux tient maintenant dans cette condition. Où débarquer, et comment tenir ?
+Pierre, empereur du Brésil, hérite en 1826 de la couronne portugaise. Il accorde au Portugal une Charte, puis cède ses droits à sa fille Marie. Le texte ménage au monarque une part du pouvoir que les constituants de 1822 n’avaient pas voulu lui laisser. Les absolutistes lui préfèrent son frère Michel, qu’ils considèrent comme le souverain légitime. En 1828, Michel, revenu comme régent, dissout les chambres. Les Cortes réunies selon les anciens ordres le proclament roi. En janvier 1832, des exilés réunis à Plymouth demandent à Pierre de prendre la régence dès qu’il aura touché une terre de la Couronne. Le problème des libéraux tient maintenant dans cette condition. Où débarquer, et comment tenir ?
 
 <a id="K05"></a>
 
@@ -526,13 +530,17 @@ Les exilés savent ce qu’il en coûte de tenir Porto sans appui au large. Le 1
 
 <a id="D3-09"></a>
 
-En 1832, Pierre prend pied dans le nord du Portugal à la tête des libéraux. Les forces de Michel l’assiègent à Porto. À l’Olival, sur les hauteurs où la communauté juive avait autrefois négocié son bail, les moines quittent São Bento da Vitória. À quoi sert l’encerclement si l’on ne ferme pas la bouche du fleuve ? Le ravitaillement par mer reste irrégulier, mais les partisans de Michel ne l’interrompent jamais tout à fait. Le 1er juin 1833, Palmela et l’amiral anglais Charles Napier arrivent avec des renforts. Bientôt, du port assiégé sort une expédition qui va débarquer à l’autre bout du pays, en Algarve. Les libéraux prennent Lisbonne le 24 juillet. À Porto, il faut encore attendre l’offensive d’août, à l’est, pour sortir de treize mois de siège. Le fleuve a laissé passer des troupes. Il a cessé de rapporter comme autrefois. Dès 1832, la guerre prive la Compagnie des vins de la capacité de percevoir nombre de ses impôts, deux ans avant leur suppression. On pouvait tenir les assiégés loin des campagnes voisines sans les empêcher d’atteindre par mer la capitale.
+En 1832, Pierre prend pied dans le nord du Portugal à la tête des libéraux. Les forces de Michel l’assiègent à Porto. À l’Olival, sur les hauteurs où la communauté juive avait autrefois négocié son bail, les moines quittent São Bento da Vitória. À quoi sert l’encerclement si l’on ne ferme pas la bouche du fleuve ? Le ravitaillement par mer reste irrégulier, mais les partisans de Michel ne l’interrompent jamais tout à fait. Le 1er juin 1833, Palmela et l’amiral anglais Charles Napier arrivent avec des renforts. Bientôt, du port assiégé sort une expédition qui va débarquer à l’autre bout du pays, en Algarve. Les libéraux prennent Lisbonne le 24 juillet. À Porto, il faut encore attendre l’offensive d’août, à l’est, pour sortir de treize mois de siège. Le fleuve a laissé passer des troupes. Il a cessé de rapporter comme autrefois. Dès 1832, la guerre prive la Compagnie des vins de la capacité de percevoir nombre de ses impôts, deux ans avant leur suppression. On pouvait tenir les assiégés loin des campagnes voisines sans les empêcher de gagner l’Algarve par mer et de marcher de là sur Lisbonne.
+
+<a id="V02"></a>
+
+Il s’écoule encore neuf mois entre la délivrance de Porto et la convention d’Évoramonte, le 26 mai 1834. Michel doit quitter le pays. Le pouvoir qui s’installe dispose désormais, dans une ville en partie ruinée, de la faculté d’attribuer à de nouveaux occupants des terrains admirablement situés au-dessus du fleuve. Nulle part le passage des armes au droit de propriété ne se voit aussi bien qu’au pied de São Francisco.
 
 ## 10 · La ville des négociants cherche son port
 
 <a id="B4-04"></a>
 
-Redescendons à São Francisco. Le 24 juillet 1832, pendant le siège de Porto, c’est le couvent qui brûle. Son église subsiste. Deux ans plus tard, la suppression des maisons masculines des ordres réguliers bouleverse les possibilités de reconstruire. Les laïcs que les frères avaient accueillis dans leur cloître reçoivent l’administration de l’église. Le 15 octobre 1834, le pouvoir royal autorise le corps du commerce à employer les ruines pour son association et son tribunal. Le même domaine doit maintenant accueillir deux institutions aux publics bien différents.
+Quelques pas suffisent ici pour remonter de deux ans le cours de la guerre. Le 24 juillet 1832, pendant le siège de Porto, c’est le couvent qui brûle. Son église subsiste. Deux ans plus tard, la suppression des maisons masculines des ordres réguliers bouleverse les possibilités de reconstruire. Les laïcs que les frères avaient accueillis dans leur cloître reçoivent l’administration de l’église. Le 15 octobre 1834, le pouvoir royal autorise le corps du commerce à employer les ruines pour son association et son tribunal. Le même domaine doit maintenant accueillir deux institutions aux publics bien différents.
 
 <a id="B4-05"></a>
 
@@ -618,7 +626,7 @@ Pour voir ce qu’on a fait d’un autre morceau de la ville religieuse, il suff
 
 <a id="K06"></a>
 
-En cet automne 1916 où l’on inaugure la gare, le Portugal est en guerre. L’Allemagne lui a déclaré la guerre en mars. Le gouvernement républicain redoute ce qu’une victoire allemande coûterait à ses possessions africaines. Des soldats portugais combattent au Mozambique contre les troupes de l’Afrique orientale allemande. Deux divisions sont envoyées en France. Sur la Lys, en avril 1918, elles subissent de lourdes pertes. Pour les familles, la distance qui sépare le pays du front dépend donc aussi du continent où l’on envoie leurs fils.
+En cet automne 1916 où l’on inaugure la gare, le Portugal est en guerre. L’Allemagne lui a déclaré la guerre en mars. Le gouvernement républicain redoute ce qu’une victoire allemande coûterait à ses possessions africaines. Des soldats portugais combattent au Mozambique contre les troupes de l’Afrique orientale allemande. Le corps expéditionnaire envoyé en France compte deux divisions. Sur la Lys, en avril 1918, il subit de lourdes pertes. Pour les familles, la distance qui sépare le pays du front dépend donc aussi du continent où l’on envoie leurs fils.
 
 <a id="N07"></a>
 
@@ -734,7 +742,7 @@ Reprenons à Porto l’autorisation précaire donnée aux familles relogées. Le
 
 <a id="E4-02"></a>
 
-Si le terrain est trop exigu ou trop mauvais, qui choisit le suivant ? Le programme confie ce choix aux associations d’habitants. À São Victor et à la Bouça, l’architecte Álvaro Siza travaille dans cette aventure collective. À la Bouça, qu’il conçoit avec António Madureira, la seconde phase du chantier court de 2000 à 2006. Une génération sépare l’élan des premiers travaux des dernières maisons. Pour savoir si les enfants des ilhas ont pu grandir dans le quartier, il faudrait retrouver ensemble les adresses de départ et les noms sur les portes à l’arrivée.
+Si le terrain est trop exigu ou trop mauvais, qui choisit le suivant ? Le programme confie ce choix aux associations d’habitants. À São Victor et à la Bouça, l’architecte Álvaro Siza travaille avec les habitants. À la Bouça, qu’il conçoit avec António Madureira, la seconde phase du chantier court de 2000 à 2006. Une génération sépare l’élan des premiers travaux des dernières maisons. Pour savoir si les enfants des ilhas ont pu grandir dans le quartier, il faudrait retrouver ensemble les adresses de départ et les noms sur les portes à l’arrivée.
 
 <a id="P10"></a>
 
@@ -754,7 +762,7 @@ Dans les salles de l’Institut des vins du Douro et de Porto, à côté du text
 
 <a id="E4-03"></a>
 
-Au tournant du siècle, le centre que l’on avait voulu conserver pour ses habitants s’est déjà vidé de beaucoup d’entre eux. Retenons quatre anciennes paroisses, Miragaia, São Nicolau, Vitória et Sé. Elles comptent près de vingt-huit mille habitants en 1981. En 2001 il en reste treize mille deux cent dix-huit. Plus de la moitié a disparu du compte. L’inscription du centre historique au patrimoine mondial, en 1996, tombe dans les cinq dernières années de cet intervalle. Imputer les deux décennies de départs aux visiteurs des années 2020 ferait commencer l’histoire par sa fin.
+Au tournant du siècle, le centre que l’on avait voulu conserver pour ses habitants s’est déjà vidé de beaucoup d’entre eux. Retenons quatre anciennes paroisses, Miragaia, São Nicolau, Vitória et Sé. Elles comptent près de vingt-huit mille habitants en 1981. En 2001 il en reste treize mille deux cent dix-huit. La baisse dépasse la moitié de la population de départ. L’inscription du centre historique au patrimoine mondial, en 1996, tombe dans les cinq dernières années de cet intervalle. Imputer les deux décennies de départs aux visiteurs des années 2020 ferait commencer l’histoire par sa fin.
 
 <a id="E4-04"></a>
 
@@ -786,7 +794,7 @@ Où dort ce monde ? Pour limiter l’ouverture de nouveaux hébergements, Porto 
 
 <a id="H05"></a>
 
-Pour écrire le prochain chapitre de l’histoire de Vitória, je chercherais une maison dont on puisse suivre la porte. Dans le dossier de l’évêque Hugo, une vente avait un prix, des témoins, un homme chargé de donner son accord. Ici, il faudrait pouvoir rapprocher la fin d’un bail, le départ de ses occupants et l’ouverture du premier séjour de courte durée, puis retrouver ces occupants. S’ils ont acheté la maison voisine ou s’ils ont dû quitter Porto, le compteur d’eau peut raconter exactement la même histoire.
+Pour écrire le prochain chapitre de l’histoire de Vitória, je chercherais une maison dont on puisse suivre la porte. Le foral d’Hugo nous disait de qui il fallait obtenir la permission de vendre. Ici, il faudrait pouvoir rapprocher la fin d’un bail, le départ de ses occupants et l’ouverture du premier séjour de courte durée, puis retrouver ces occupants. S’ils ont acheté la maison voisine ou s’ils ont dû quitter Porto, le compteur d’eau peut raconter exactement la même histoire.
 
 <a id="E4-07"></a>
 

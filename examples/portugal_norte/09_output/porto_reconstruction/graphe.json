@@ -649,6 +649,28 @@
     "limit": "Synthèse de la clause, sans décompte des captifs."
   },
   {
+    "source": "PT-SX3c8687f9",
+    "fragment": "PT-XV011",
+    "assertion": "PT-CXV011",
+    "pillar": "HIL-08",
+    "mechanism": "Distinguer preuve du départ et preuve de l’arrivée.",
+    "passage": "V01",
+    "echo": "C2-01",
+    "scope": "Bannissements lillois après 1579 et 1581.",
+    "limit": "Aucun itinéraire de Montesinos à Lille."
+  },
+  {
+    "source": "PT-SX4fb75230",
+    "fragment": "PT-XV021",
+    "assertion": "PT-CXV021",
+    "pillar": "HIL-08",
+    "mechanism": "La fin de la guerre permet de redistribuer le patrimoine conventuel.",
+    "passage": "V02",
+    "echo": "B4-04",
+    "scope": "Convention du 26 mai 1834 et obligation d’exil.",
+    "limit": "La concession de São Francisco exige un acte distinct."
+  },
+  {
     "source": "PT-SX1842",
     "fragment": "PT-X1842",
     "assertion": "PT-CX1842",
