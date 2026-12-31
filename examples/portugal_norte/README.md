@@ -1,5 +1,7 @@
 # Portugal • Une frontière, plusieurs horizons
 
+**[Porto · Qui fait la ville ? — Édition de lecture PT-R47](09_output/porto_passages/recit.md)** · [PDF](09_output/porto_passages/Porto.pdf) · [Huit passes et limites des sources](09_output/porto_passages/README.md) · [Édition approuvée PT-R37](09_output/porto_reconstruction/recit.md)
+
 **[Porto, la part du passage](09_output/porto_traversees/recit.md)** · 31 décembre 2026 · [Reprise et limites](09_output/porto_traversees/README.md) · [Du carnet aux cinq parties](09_output/porto_traversees/revue.md) · [Matrice](09_output/porto_traversees/matrice.csv)
 
 **[Porto, la ville à deux hauteurs](09_output/porto_chronologique/recit.md)** · 31 décembre 2026 · [Atelier des quatre versions](09_output/porto_chronologique/) · [Revue des preuves](04_graph/revue_r23.md)

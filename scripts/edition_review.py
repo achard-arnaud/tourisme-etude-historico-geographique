@@ -25,7 +25,7 @@ def check_review(route, placement, witness, paragraphs, selected):
         raise ValueError(f"{route['id']}: stale passage review")
 
 
-def check_edition(project, directory, pin, files, canonical):
+def check_edition(project, directory, pin, files, canonical, *, verify_only=False):
     """Check a reassembly against an external review before touching any file.
 
     files is a mapping of filenames to the rebuilt Unicode payloads, including
@@ -46,7 +46,8 @@ def check_edition(project, directory, pin, files, canonical):
         raise ValueError("unreviewed manuscript")
     for name, digest in {**outputs, "edition.json": pin["manifest_sha256"]}.items():
         target = directory / name
-        if (target.parent != directory or target.is_symlink() or target.resolve() == canonical.resolve()
+        if (target.parent != directory or target.is_symlink()
+                or (target.resolve() == canonical.resolve() and not verify_only)
                 or (target.exists() and target.stat().st_nlink > 1)):
             raise ValueError("unsafe edition output")
         if hashlib.sha256(files[name].encode()).hexdigest() != digest:

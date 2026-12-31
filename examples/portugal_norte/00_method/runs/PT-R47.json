@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "run_id": "PT-R47",
+  "status": "draft",
+  "mode": "composition",
+  "project_roots": [
+    "examples/portugal_norte"
+  ],
+  "runtime_context_files": [],
+  "state_before": {
+    "run": "PT-R46"
+  },
+  "dispatched_skills": [
+    {
+      "skill": "editing-historical-travel-output",
+      "status": "executed",
+      "reason": "Réviser les cinq détours après le gel R46, vérifier leurs seuils et leurs retours et recomposer le livre.",
+      "outputs": [
+        "examples/portugal_norte/09_output/porto_passages/montage.json",
+        "examples/portugal_norte/09_output/porto_passages/recit.md",
+        "examples/portugal_norte/09_output/porto_passages/matrice.csv",
+        "examples/portugal_norte/09_output/porto_passages/Porto.pdf"
+      ]
+    }
+  ],
+  "skipped_skills": [],
+  "validations": [
+    "audit_workflow",
+    "revise_narrative",
+    "test_revision",
+    "check_narrative_pdf",
+    "check_test_isolation"
+  ],
+  "state_after": {
+    "checkpoint": "09_output/porto_passages/montage.json",
+    "canonical_markdown": "09_output/porto_reconstruction/recit.md",
+    "reader_markdown": "09_output/porto_passages/recit.md",
+    "core_sha256": "4b029437e88baffdd8699fc8d3608948b92293204e771aeae0aa173fb99b310c"
+  },
+  "promotion_decision": "hold",
+  "next": [
+    "Relecture de la nouvelle édition"
+  ]
+}

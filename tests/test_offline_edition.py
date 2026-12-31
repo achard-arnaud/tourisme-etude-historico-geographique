@@ -80,7 +80,19 @@ class ReconstructionTests(unittest.TestCase):
             self.assertNotEqual(proc.returncode, 0)
             self.assertIn(error, proc.stderr)
 
+    def protect_baseline(self):
+        # Exercise candidate rebuilds in a disposable project with a distinct canonical text.
+        state = self.root / PROJECT / "00_method/output_state.json"
+        config = json.loads(state.read_text())
+        config["canonical_markdown"] = config["baseline_markdown"]
+        state.write_text(json.dumps(config))
+
+    def test_approved_book_is_read_only(self):
+        self.replay()
+        self.replay("--write", error="unsafe edition output")
+
     def test_from_inputs_alone(self):
+        self.protect_baseline()
         manifest = json.loads((self.book / "edition.json").read_text())
         self.replay()
         for _ in range(2):
@@ -125,5 +137,6 @@ class ReconstructionTests(unittest.TestCase):
         self.replay("--write", error="lost paragraph")
 
     def test_local_repin_insufficient(self):
+        self.protect_baseline()
         self.change("montage.json", lambda d: d.update(note="unreviewed"))
         self.replay("--write", error="changed edition file edition.json")

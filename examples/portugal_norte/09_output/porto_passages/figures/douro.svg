@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="476" viewBox="0 0 384 238" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="titre texte">
+  <title id="titre">Les deux axes du Douro</title>
+  <desc id="texte">Schéma sans échelle. Le Douro descend de l’intérieur vers l’Atlantique. La voie de Lisbonne à Braga le traverse de Gaia à Porto.</desc>
+  <rect x="0" y="0" width="384" height="238" fill="#faf7ef"/>
+  <text x="13" y="21" font-size="13" font-weight="bold" fill="#143649">Les deux axes du Douro</text>
+  <text x="372" y="20" text-anchor="end" font-size="8" fill="#076763">SCHÉMA SANS ÉCHELLE</text>
+  <rect x="0" y="33" width="384" height="167" fill="#d5ebe9"/>
+  <polygon points="84,33 384,33 384,90 326,104 275,96 224,108 170,117 126,108 89,117 84,94 91,69 78,56" fill="#f3e7d0"/>
+  <polygon points="86,144 125,136 170,145 227,136 276,124 327,132 384,118 384,200 76,200 79,178" fill="#f3e7d0"/>
+  <polyline points="384,104 327,118 276,110 226,122 170,131 125,122 89,131 47,131" fill="none" stroke="#076763" stroke-width="2"/>
+  <polygon points="39,131 50,126 50,136" fill="#076763"/>
+  <polygon points="233,120 243,113 245,123" fill="#076763"/>
+  <text x="10" y="110" font-size="10" font-weight="bold" fill="#143649">Atlantique</text>
+  <text x="272" y="83" font-size="9" font-weight="bold" fill="#076763">Vignobles en amont</text>
+  <text x="252" y="146" font-size="10" font-weight="bold" fill="#076763">Douro</text>
+  <polyline points="160,194 169,159 169,98 181,47" fill="none" stroke="#a24225" stroke-width="2.6"/>
+  <polygon points="183,39 175,50 186,52" fill="#a24225"/>
+  <text x="195" y="51" font-size="9" font-weight="bold" fill="#a24225">Vers Braga</text>
+  <text x="172" y="192" font-size="9" font-weight="bold" fill="#a24225">Depuis Lisbonne</text>
+  <circle cx="169" cy="98" r="4" fill="#143649"/>
+  <circle cx="169" cy="159" r="4" fill="#143649"/>
+  <text x="181" y="101" font-size="11" font-weight="bold" fill="#143649">Porto</text>
+  <text x="181" y="163" font-size="11" font-weight="bold" fill="#143649">Gaia</text>
+  <text x="117" y="87" font-size="8" fill="#143649">Rive nord</text>
+  <text x="119" y="174" font-size="8" fill="#143649">Rive sud</text>
+  <polyline points="91,116 88,125 89,134 87,144" fill="none" stroke="#143649" stroke-width="1.5"/>
+  <text x="76" y="158" text-anchor="end" font-size="9" fill="#143649">Barre</text>
+  <polyline points="77,151 87,141" fill="none" stroke="#143649" stroke-width="0.7"/>
+  <polygon points="26,47 21,61 26,58 31,61" fill="#143649"/>
+  <text x="26" y="74" text-anchor="middle" font-size="9" font-weight="bold" fill="#143649">N</text>
+  <rect x="13" y="218" width="19" height="2.6" fill="#a24225"/>
+  <text x="39" y="222" font-size="9" fill="#143649">Franchir le fleuve du sud au nord</text>
+  <rect x="208" y="218" width="19" height="2.6" fill="#076763"/>
+  <text x="234" y="222" font-size="9" fill="#143649">Suivre le courant vers la mer</text>
+</svg>
