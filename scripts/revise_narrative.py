@@ -60,6 +60,13 @@ def verify_dossier(out, patch, n):
     check(sorted(claims) == packet["assertions"], "incomplete claims")
     accessible = {r["source"] for r in sources if r["sha256"] and r["accès"] in ("pdf", "web")}
     for item in patch["preuves"]:
+        if item.get("nature") == "notice":
+            registry = read(out.parents[1] / "05_sources/source_register.json")
+            check(any(x["id"] == item["source"] and x["scope"] == item["extrait"]
+                      and x.get("field_file") == item["repère"] and item["assertion"] in x["claims_supported"]
+                      and x["id"] in packet["sources"] and item["url"] == "urn:field:" + x["field_file"]
+                      for x in registry if x.get("field_file")), "unsupported field note")
+            continue
         check(item["source"] in accessible, "unverified source")
         check(any(r["source"] == item["source"] and r["url"] == item["url"].split("#")[0]
                   for r in sources), "unmatched URL")

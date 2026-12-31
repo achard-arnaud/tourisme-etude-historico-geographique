@@ -14,7 +14,7 @@ Descendons jusqu’à l’eau du côté de Gaia. En tournant le dos à l’océa
 
 <a id="A1-03"></a>
 
-De Gaia, on voit bien la cathédrale sur la hauteur. Pour apercevoir les maisons qui l’ont précédée, il a fallu creuser. En 2009 et 2010, autour de la Sé, les archéologues en ont dégagé deux, toutes rondes, au bord d’une voie empierrée. Sur la colline, on a reconnu plus de dix tronçons de défenses de dates différentes. Les tessons les plus anciens ont fait espérer une occupation dès l’âge du Bronze. Il leur manque un sol de cet âge où on les aurait retrouvés en place. Descendons jusqu’à la future douane. Ici, on peut encore admirer les mosaïques où marchaient, selon le musée de la Casa do Infante, les habitants d’une riche demeure romaine. Que reste-t-il à Gaia dans l’histoire du nom du Portugal ? L’archéologue Jorge de Alarcão envisage qu’en face de Cale, à Porto, le débarcadère de Gaia ait porté le nom de la ville qu’il desservait. On aurait pu être à Portus Cale en ayant encore le fleuve à passer.
+De Gaia, on voit bien la cathédrale sur la hauteur. Pour apercevoir les maisons qui l’ont précédée, il a fallu creuser. En 2009 et 2010, autour de la Sé, les archéologues en ont dégagé deux, toutes rondes, au bord d’une voie empierrée. Sur la colline, on a reconnu plus de dix tronçons de défenses de dates différentes. Jusqu’où remonter ? Quelques tessons font envisager qu’on ait habité là dès l’âge du Bronze. Une fois la terre remuée, un morceau de pot peut se retrouver parmi les débris d’une maison bien plus récente. Dans les fouilles que récapitule la ville autour de la Sé, on n’a pu isoler aucune couche antérieure au milieu du premier millénaire avant notre ère. En bas, sous la future douane, on peut encore admirer les mosaïques où marchaient, selon le musée de la Casa do Infante, les habitants d’une riche demeure romaine. Que reste-t-il à Gaia dans l’histoire du nom du Portugal ? D’après le guide de la ville, il pourrait remonter à *Portus Cale*. L’archéologue Jorge de Alarcão situe Cale à Porto et envisage qu’en face, sur la rive de Gaia, le débarcadère ait porté le nom de la ville qu’il desservait. On aurait pu être à Portus Cale en ayant encore le fleuve à passer.
 
 <a id="A1-04"></a>
 
@@ -40,7 +40,7 @@ De quel côté du Douro s’arrêtait l’autorité de l’évêque de Porto ? A
 
 <a id="A2-02"></a>
 
-À Porto même, il faudra bientôt passer par Hugo pour vendre sa maison au voisin. En 1120, Thérèse donne le bourg à l’église de Santa Maria de Porto, à l’évêque et à ses successeurs. En 1123, Hugo règle par une charte, le *foral*, les droits et les charges des habitants. Une maison doit un sou le jeudi saint. Le jour de la vente, le vendeur et son voisin ont beau s’être entendus, il leur faut encore l’audience et l’autorisation du prélat ou de son officier, le *meirinho*. Qu’une nécessité pressante oblige l’habitant à quitter le bourg, et l’un ou l’autre a la priorité pour acheter. Qui empêchera alors l’acheteur de profiter de la hâte du vendeur pour lui dicter son prix ? La charte confie l’estimation aux hommes de la ville.
+À Porto même, il faudra bientôt passer par Hugo pour vendre sa maison au voisin. En 1120, Thérèse donne le bourg à l’église de Santa Maria de Porto, à l’évêque et à ses successeurs. En 1123, Hugo règle par une charte, le *foral*, les droits et les charges des habitants. Une maison doit un sou le jeudi saint. Le jour de la vente, le vendeur et son voisin ont beau s’être entendus, il leur faut encore l’audience et l’autorisation du prélat ou de son officier, le *meirinho*. Qu’une nécessité pressante oblige l’habitant à quitter le bourg, et l’un ou l’autre a la priorité pour acheter. Qui empêchera alors l’acheteur de profiter de la hâte du vendeur pour lui dicter son prix ? La charte confie l’estimation aux hommes de la ville. Qui nous a conservé la règle de l’évêque ? Le parchemin que le musée de Porto présente pour les neuf cents ans du *foral* est une copie du XIIIᵉ siècle, sortie de la chancellerie d’un roi, Dinis. Il a donc fallu que, bien après la mort d’Hugo, on ait encore eu besoin de lire ce qu’il avait décidé.
 
 <a id="H02"></a>
 
@@ -52,7 +52,7 @@ Huit ans après avoir reçu le bourg des mains de Thérèse, l’évêque de Por
 
 <a id="H01"></a>
 
-Faut-il voir dans São Mamede la première victoire du Portugal sur l’étranger ? Essayons de reconnaître les deux nations dans la maison du vainqueur. Son père était bourguignon, sa mère fille du roi de León. Lui-même avait grandi chez les Mendes, précisément l’une des familles que l’on voit s’éloigner de sa mère. Pour les hommes de cette maison, défendre le garçon qu’ils ont élevé et retrouver une place auprès du pouvoir ont pu être une seule et même cause.
+Dans quelle maison le fils de Thérèse avait-il grandi ? Chez les Mendes, rappelle l’historien A. R. Disney. Quand les Trava prennent le dessus à la cour de la comtesse, les Mendes connaissent donc de longue date celui qui pourrait lui succéder. Pour les Mendes, défendre le garçon qu’ils avaient élevé pouvait aussi être une façon de retrouver l’oreille du prince. Si l’on veut faire de São Mamede la première victoire du Portugal sur l’étranger, il reste à tracer la frontière au beau milieu de la famille du vainqueur, entre un père bourguignon, une mère fille du roi de León et leur fils.
 
 <a id="A2-03"></a>
 
@@ -168,7 +168,7 @@ En 1479, à Alcáçovas, le roi du Portugal reconnaît à la Castille les Canari
 
 <a id="H03"></a>
 
-Le mot qui trompe ici est celui de peuplement. Pour le roi qui veut fixer des habitants à Santiago, entrer dans la traite est un avantage offert à ceux qu’il souhaite voir rester. Pour ceux qu’on arrache à la côte pour les déporter, cette même permission organise le départ forcé. On ne retrouvera pas leurs lieux de naissance en consultant la liste des faveurs accordées aux insulaires.
+Pour qui cherche à savoir comment on a peuplé l’île de Santiago, la lettre du roi réserve une difficulté. Elle donne aux habitants de l’île une raison d’y rester en leur permettant d’aller acheter des êtres humains sur le continent. D’un côté de la mer, on peut lire jusque dans le détail des marchandises permises ou défendues ce que le nouvel habitant aura le droit de faire. De l’autre, où vivait celui qu’on a forcé à embarquer ? Pour retrouver un seul de ces départs, avec un lieu, un nom et un jour, on chercherait en vain dans les privilèges du premier.
 
 <a id="A4-03"></a>
 
@@ -252,7 +252,7 @@ Le 16 janvier 1588, une lettre du roi laisse au conseil de Porto le soin de fixe
 
 <a id="C1-07"></a>
 
-Quand Porto acclame Jean IV le 8 décembre 1640, Montesinos a cinquante-deux ans. La frontière entre le Portugal et la Castille sépare de nouveau deux souverains. Le panneau situe en 1657 sa fuite vers Anvers devant les poursuites inquisitoriales. La biographie de l’Académie royale d’histoire donne lieu et date de décès, Anvers, 14 avril 1659. On tient l’extrémité du voyage. Reste à trouver le papier qui ferait entendre, au moment du départ, ce que le fugitif redoutait et ce qu’il espérait de ses correspondants.
+Quand Porto acclame Jean IV le 8 décembre 1640, Montesinos a cinquante-deux ans. La frontière entre le Portugal et la Castille sépare de nouveau deux souverains. Le panneau situe en 1657 sa fuite vers Anvers devant les poursuites inquisitoriales. La biographie de l’Académie royale d’histoire donne lieu et date de décès, Anvers, 14 avril 1659. Le centre séfarade de Bragança invite aussi à ouvrir deux livres. L’un est le quatrième volume de l’*Etnografia Portuguesa* de José Leite de Vasconcelos. L’autre est le recueil de mémoires sur le district de Bragança de Francisco Manuel Alves, l’abbé de Baçal. Ces titres nous renseignent sur la bibliothèque des auteurs de l’exposition. Rien ne dit que les deux ouvrages racontent ce départ. On tient l’extrémité du voyage. Reste à trouver le papier qui ferait entendre, au moment du départ, ce que le fugitif redoutait et ce qu’il espérait de ses correspondants.
 
 <a id="P07"></a>
 
@@ -264,7 +264,7 @@ Qui apportera les vivres à Ceuta ? La question se posait déjà en 1415, quand 
 
 <a id="V01"></a>
 
-Qu’était-ce au juste que de partir pour les Flandres ? À Lille, après la paix d’Arras de 1579 et de nouveau après les événements de mai 1581, des opposants, pour la plupart protestants, sont bannis. En dépouillant la décision qui les frappe, on apprend de quelle ville on les chasse. On ne sait toujours pas quelle autre ville acceptera de les recevoir. Pour le Portugais Montesinos nous avons le morceau de l’histoire qui nous manquait à Lille.
+À Ceuta, nous avons vu une ville choisir son roi. Que devient un habitant quand sa ville a choisi l’autre camp ? À Lille, après la paix d’Arras de 1579 et de nouveau après les événements de mai 1581, l’historien Alain Lottin relève le bannissement de nombreux opposants, pour la plupart protestants. De la vie d’un banni, la sentence nous donne avec précision le lieu où on lui défend de rester. Où trouvera-t-il à se loger ? Plus de trois quarts de siècle après ces bannissements, pour Fernando Montesinos, le musée de Bragança nous a donné le nom de la ville où il cherchait à se rendre. Sa biographie nous apprend qu’il y est mort.
 
 <a id="C2-01"></a>
 
@@ -320,7 +320,7 @@ Dans ce coin de Porto, que reste-t-il à qui perd son bâtiment ? En 1734, les f
 
 <a id="C4-04"></a>
 
-Tandis que les confrères cherchent à financer les soins, la Couronne dispose d’une ressource nouvelle. Au Brésil, l’or alluvionnaire du Minas Gerais donne prise à une opération fiscale, le *quinto*. Sur cent unités assujetties, vingt reviennent au roi. Le prélèvement, la marge du négociant et le revenu d’un habitant de Porto sont trois sommes différentes. On peut trouver un effet favorable des échanges impériaux sur le revenu et conclure, par un autre calcul, qu’en l’absence de la manne aurifère le pays aurait mieux développé certaines activités. Dans le premier calcul on retranche des marchés. Dans le second on retranche de l’or.
+Pour payer les soins, les tertiaires de Porto devaient compter les cotisations de leurs membres. Au Brésil, la Couronne pouvait compter une part de l’or que l’on trouvait depuis 1694 environ dans les alluvions du futur Minas Gerais. À la fonte, sur cent parts d’or soumises au *quinto*, vingt revenaient au roi. Que gagnait à tout cela un habitant de Porto ? Pour apprécier la différence entre les recettes du roi et les revenus du pays, essayons de nous passer d’abord des marchés de l’empire. Les négociants du Douro y perdraient, entre autres, leurs affaires de sucre. Au plus fort de ces échanges, estiment Costa, Palma et Reis, les supprimer aurait réduit d’environ un cinquième le revenu par habitant du Portugal. Rendons aux négociants leurs marchés et imaginons qu’on n’ait jamais découvert l’or du Brésil. Pour l’année 1800, Kedrosky et Palma estiment que le revenu par habitant au Portugal a été inférieur de 40 % à celui qu’il aurait pu atteindre sans cet afflux d’or. Comment des arrivages qui enrichissent le roi pourraient-ils nuire à celui qui gagne sa vie en tissant du drap ?
 
 <a id="M05"></a>
 
@@ -344,7 +344,7 @@ Au retour de Barqueiros, arrêtons-nous sur le quai de Gaia, à hauteur des maga
 
 <a id="D1-04"></a>
 
-Et si, dans l’intervalle, le client se ravisait ? En 1753, des médecins britanniques vont jusqu’à déconseiller le vin du Douro, qu’ils disent vénéneux. La même année, 21 107 pipes partent pourtant pour l’Angleterre. Le doute sur la qualité peut gagner le marché sans que les commandes s’effondrent aussitôt.
+Et si, dans l’intervalle, le client se ravisait ? En 1753, des médecins britanniques vont jusqu’à déconseiller le vin du Douro, qu’ils disent vénéneux. La même année, 21 107 pipes partent pourtant pour l’Angleterre. Combien en avait-on expédié l’année précédente ? Et parmi celles de 1753, combien avaient trouvé preneur avant que les médecins se prononcent ? Le total des expéditions nous laisse avec ces deux questions.
 
 <a id="D1-05"></a>
 
@@ -398,7 +398,7 @@ Une commande perdue peut être plus difficile à reconquérir qu’une ville. D�
 
 <a id="C4-07"></a>
 
-À Bragança, un cartel nous avait fait suivre un muletier. Le jour où il achète lui-même ce qu’il charge, il fait le même chemin, à la même allure, mais il dépend maintenant du prix qu’on lui donnera à l’arrivée. Pour le négociant, le changement de 1808 peut être l’inverse. Les bateaux continuent d’aller et venir, seulement on peut se passer de lui.
+Ce correspondant dont on peut se passer à Lisbonne, cherchons son contraire dans les montagnes de Bragança. Au centre d’interprétation, un panneau porte le titre *De almocreve a mercador*, du muletier au marchand. Tant qu’il transporte la charge qu’on lui confie, le muletier vend un service. S’il achète lui-même ce qu’il charge, il peut continuer à faire le même chemin, à la même allure, tout en dépendant désormais du prix qu’on lui donnera au bout du trajet. Entre les deux ports de l’Atlantique comme entre deux bourgs du Nord, le voyage peut se poursuivre alors que le risque de la vente a changé de mains.
 
 <a id="D3-08"></a>
 
@@ -426,7 +426,7 @@ En 1832, avec l’appui des Anglais, Pierre débarque dans le nord du Portugal �
 
 <a id="V02"></a>
 
-Neuf mois après la levée du siège, le 26 mai 1834, la convention d’Évoramonte oblige Michel à quitter le pays. À Porto, la paix laisse aux vainqueurs une ville en partie ruinée. Au-dessus du Douro, les murs calcinés du couvent de São Francisco intéressent les négociants. Pour y installer leur tribunal, il leur faudra obtenir du pouvoir royal une autorisation distincte de l’accord qui vient de mettre fin à la guerre.
+La guerre dure encore neuf mois après la levée du siège de Porto. Le 26 mai 1834, à Évoramonte, la convention qui y met fin oblige Michel à quitter le pays. À Porto, les vainqueurs ont sous les yeux une ville en partie ruinée. Si les négociants pouvaient disposer des murs calcinés du couvent de São Francisco, au-dessus du Douro, ils sauraient déjà à qui en ouvrir les portes. Ils cherchent une place pour leur tribunal. Qui peut leur en donner la permission ? À cet endroit précis de Porto, les effets de la victoire vont se lire dans une autorisation du pouvoir royal.
 
 ## 10 · La ville des négociants cherche son port
 
@@ -526,13 +526,13 @@ Revenons à Santo António, l’hôpital dont la Misericórdia de Porto avait po
 
 <a id="E2-02"></a>
 
-En janvier 1919, moins de trois mois après la fin des combats en France, le drapeau bleu et blanc de la monarchie flotte au gouvernement civil de Porto. Vingt-huit ans auparavant, le 31 janvier 1891, c’étaient les républicains qui avaient tenté de soulever la ville. Ils avaient échoué dans le tumulte qui suivit l’ultimatum britannique de 1890 sur les prétentions du Portugal entre l’Angola et le Mozambique. La marche *A Portuguesa*, composée cette année-là, était devenue en 1911 l’hymne de la République. Combien de temps Porto va-t-elle vivre de nouveau sous les couleurs royales ? Proclamée le 19 janvier, la Monarchie du Nord s’effondre le 13 février.
+Au gouvernement civil de Porto, en janvier 1919, moins de trois mois après la fin des combats en France, on voit de nouveau flotter le bleu et le blanc de la monarchie. Vingt-huit ans plus tôt, le 31 janvier 1891, des républicains avaient essayé de soulever cette même ville. Le Portugal venait de céder devant l’ultimatum britannique de 1890 qui visait ses prétentions sur les terres entre l’Angola et le Mozambique. Du mouvement de protestation était née une marche, *A Portuguesa*. Les insurgés de Porto avaient échoué. Il avait fallu attendre le 5 octobre 1910 pour que la République soit proclamée et le 19 juin 1911 pour que la marche devienne officiellement son hymne. Combien de temps les royalistes de 1919 garderont-ils leur drapeau au gouvernement civil ? Proclamée le 19 janvier, la Monarchie du Nord s’effondre le 13 février.
 
 ## 12 · Gouverner les départs
 
 <a id="E2-03"></a>
 
-Un coup d’État militaire ouvre en 1926 une longue période de dictature. Salazar prend la présidence du Conseil en 1932. Soumise à plébiscite, la Constitution de 1933 organise l’Estado Novo. À Porto, sur la Rua do Heroísmo, on entre aujourd’hui au Musée militaire là où la police politique, la PIDE, eut son siège et sa prison. En avril 2024, à l’approche du cinquantième anniversaire de la révolution, le musée de la ville y annonce une rencontre avec Maria José Ribeiro. Son nom est accompagné de deux précisions. Elle a été prisonnière de la PIDE. En 1968, elle a participé à la fondation du Mouvement démocratique des femmes. En lisant seulement le registre d’écrou d’une police, on pourrait ne jamais apprendre ce que ses prisonnières ont organisé après leur libération. Revenons aux années trente. La censure surveille les textes qui circulent. Reste à savoir ce que les gouvernants de Lisbonne vont laisser passer par les ports du pays.
+Un coup d’État militaire ouvre en 1926 une longue période de dictature. Salazar prend la présidence du Conseil en 1932. Soumise à plébiscite, la Constitution de 1933 organise l’Estado Novo. À Porto, sur la Rua do Heroísmo, on entre aujourd’hui au Musée militaire là où la police politique, la PIDE, eut son siège et sa prison. En avril 2024, à l’approche du cinquantième anniversaire de la révolution, le musée de la ville y annonce une rencontre avec Maria José Ribeiro. Son nom est accompagné de deux précisions. Elle a été prisonnière de la PIDE. En 1968, elle a participé à la fondation du Mouvement démocratique des femmes. En lisant seulement le registre d’écrou d’une police, on pourrait ne jamais apprendre ce que ses prisonnières ont organisé ensemble ou avec d’autres. Revenons aux années trente. La censure surveille les textes qui circulent. Reste à savoir ce que les gouvernants de Lisbonne vont laisser passer par les ports du pays.
 
 <a id="E2-04"></a>
 
@@ -544,7 +544,7 @@ Le plan de 1956 promet au moins six mille logements en dix ans. Quand a-t-on pas
 
 <a id="H04"></a>
 
-Le plan permettait aussi de déplacer des habitants vers la périphérie. Mettons côte à côte les deux plans qu’il faudrait dessiner pour juger ce que chacun a gagné. Sur celui de l’appartement, on mesurerait la surface, on chercherait la fenêtre et la salle de bains. Sur celui de la ville, on tracerait depuis la nouvelle porte le trajet vers l’usine, l’école et la maison de celle qui garde les enfants. Un succès sur le premier dessin peut s’accompagner d’une perte sur le second. Pour la mesurer il nous manque les deux adresses du même ménage.
+Revenons au premier jour du déménagement. Une fois la clé dans la serrure, il reste encore à refaire le chemin du travail. Le plan de 1956 permettait de reloger des familles à la périphérie de Porto. Sur le dessin du nouvel appartement, en regard des vingt mètres carrés de certaines vieilles *ilhas*, on chercherait la surface gagnée, les fenêtres, la salle de bains. Prenons maintenant le plan des rues. Si l’on conduit d’abord un enfant chez la voisine qui le garde, puis un autre à l’école, avant de rejoindre l’usine, que devient cette tournée le jour où la voisine habite encore l’ancienne rue ? Pour une seule famille, il nous manque déjà de pouvoir poser sur la carte les deux adresses successives.
 
 <a id="E2-06"></a>
 
@@ -634,7 +634,7 @@ Le voyageur qui a payé ses trois euros à la ville et qui prend un billet pour 
 
 <a id="B4-03"></a>
 
-En 2021, les administrateurs du Carmo tirent deux traits fort différents sous leurs comptes. Le circuit touristique, agrandi de nouvelles salles, a presque doublé le chiffre d’affaires prévu au budget. La résidence pour personnes âgées a tout juste retrouvé celui de 2020. La billetterie paie-t-elle la chambre des résidents ? Le rapport nous conduit ailleurs, à l’assemblée générale qui a dû autoriser la vente d’un immeuble pour achever les travaux de la résidence. Et l’on attend encore l’issue d’un litige pour y ouvrir une entrée indépendante. D’après le même rapport, une chambre sur cinq est réservée à d’anciens salariés et à des personnes démunies qui versent une contribution symbolique. Nous savons ainsi à qui l’on fait une place et quel bien on a vendu. Pour attribuer aux touristes le repas d’un pensionnaire, il nous manquerait encore la dépense et le compte où elle est inscrite.
+En 2021, les administrateurs du Carmo tirent deux traits fort différents sous leurs comptes. Le circuit touristique, agrandi de nouvelles salles, a presque doublé le chiffre d’affaires prévu au budget. La résidence pour personnes âgées a tout juste retrouvé celui de 2020. La billetterie paie-t-elle la chambre des résidents ? Le rapport nous conduit ailleurs, à l’assemblée générale qui a dû autoriser la vente d’un immeuble pour achever les travaux de la résidence. Et l’on attend encore l’issue d’un litige pour y ouvrir une entrée indépendante. D’après le même rapport, une chambre sur cinq est réservée à d’anciens salariés et à des personnes démunies qui versent une contribution symbolique. Nous savons ainsi à qui l’on fait une place et quelle vente l’assemblée a autorisée. Pour attribuer aux touristes le repas d’un pensionnaire, il nous manquerait encore la dépense et le compte où elle est inscrite.
 
 <a id="E4-05"></a>
 
@@ -646,7 +646,7 @@ Prenons à Vitória une famille qui cherche à revenir dans sa rue. En 2022, on 
 
 <a id="H05"></a>
 
-Pour écrire le prochain chapitre de l’histoire de Vitória, je chercherais une maison dont on puisse suivre la porte. Le foral d’Hugo nous disait de qui il fallait obtenir la permission de vendre. Ici, il faudrait pouvoir rapprocher la fin d’un bail, le départ de ses occupants et l’ouverture du premier séjour de courte durée, puis retrouver ces occupants. S’ils ont acheté la maison voisine ou s’ils ont dû quitter Porto, le compteur d’eau peut raconter exactement la même histoire.
+Le *foral* d’Hugo nous disait à qui deux voisins devaient demander la permission de se vendre une maison. À Vitória, j’aimerais retrouver deux voisins dont l’un a vu l’autre partir. À quelle date le propriétaire avait-il décidé d’accueillir des voyageurs ? Le ménage avait-il déjà annoncé son départ ? Ou bien est-ce en apprenant que son bail prendrait fin qu’il s’est mis à chercher une autre maison ? Pour comprendre le départ, il faudrait remonter plus haut que le premier enregistrement de l’hébergement, pour lequel le règlement de 2024 prévoit des restrictions et des exceptions. Et puis il faudrait retrouver la famille. Qu’elle ait pu acheter la maison voisine ou qu’elle ait dû quitter Porto, le compteur d’eau de son ancien logement pourrait raconter exactement la même histoire.
 
 <a id="E4-07"></a>
 
