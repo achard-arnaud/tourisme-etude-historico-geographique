@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "run_id": "PT-R45",
+  "status": "draft",
+  "mode": "composition",
+  "project_roots": [
+    "examples/portugal_norte"
+  ],
+  "runtime_context_files": [],
+  "state_before": {
+    "run": "PT-R44"
+  },
+  "dispatched_skills": [
+    {
+      "skill": "analyzing-regional-global-systems",
+      "status": "executed",
+      "reason": "J’ai lu dans l’ordre les 653 lignes du récit après les passes 01 à 06 et les 139 lignes du dossier HIL-07, dont 50 entrées de sources, 47 lignes d’assertions et 42 lignes de fragments et d’extraits avec leurs localisateurs et limites disponibles. Je n’ai pas collationné les originaux web. Les neuf réécritures suivent le passage d’un intermédiaire à l’autre, depuis la vente du drap jusqu’à l’arrivée du coton à la filature. Le point d’arrivée du voyage ne suffit à identifier ni celui qui a avancé les fonds ni celui qui a touché le prix.",
+      "outputs": [
+        "examples/portugal_norte/09_output/porto_passages/passes/07.json"
+      ]
+    }
+  ],
+  "skipped_skills": [],
+  "validations": [
+    "audit_workflow",
+    "revise_narrative"
+  ],
+  "state_after": {
+    "checkpoint": "09_output/porto_passages/passes/07.json"
+  },
+  "promotion_decision": "hold",
+  "next": [
+    "PT-R46"
+  ]
+}
