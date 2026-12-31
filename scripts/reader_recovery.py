@@ -84,3 +84,17 @@ def join_evidence(project, ledger, shared, claims):
               "invalid retrieval: " + qid)
         shared["routing"].setdefault(topics[qid], set()).update(fids)
     check(topics.keys() == spec["retrieval"].keys(), "missing retrieval assignment")
+
+
+def validate_use(fragment, exceptions, *, claim_id, context, objection):
+    """Check a proposed use against its reviewed scope. This cannot judge meaning."""
+    fid = fragment["id"]
+    check(fid not in exceptions, "reserved fragment: " + fid)
+    check(fragment.get("read") is True and claim_id and fragment.get("claim_id") == claim_id,
+          "unread or unrelated claim: " + fid)
+    values = (fragment.get("excerpt"), fragment.get("locator"), fragment.get("scope"),
+              context, objection)
+    check(all(isinstance(v, str) and v.strip() for v in values),
+          "missing excerpt, locator, scope, context or objection: " + fid)
+    check(len({" ".join(v.casefold().split()) for v in (values[0], context, objection)}) == 3,
+          "verbatim, context and objection must be distinct: " + fid)
