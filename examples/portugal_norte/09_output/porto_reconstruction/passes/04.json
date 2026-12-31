@@ -1,0 +1,145 @@
+{
+  "pillar": 4,
+  "decision": "Changer les unités du récit. Derrière le commerce de rue et la famille marchande, retrouver le travail féminin, puis distinguer croissance du district, déplacements des ménages et droit de vote de la maison.",
+  "edits": {
+    "E2-07": [
+      [
+        "Que vaut encore la voix de celui qui quitte sa maison ? Pour le savoir, remontons vers la frontière au nord de Bragança.",
+        "Remontons vers la frontière au nord de Bragança."
+      ]
+    ]
+  },
+  "add": [
+    {
+      "id": "S01",
+      "after": "M01",
+      "question": "PT-Q03",
+      "echo": "M06",
+      "mechanism": "La vente au détail et le filage font travailler les ménages entre les foires.",
+      "text": "Le mercredi de foire a laissé deux actes royaux. Il est bien plus difficile de retrouver une matinée de travail ordinaire. Dans les villes du Portugal médiéval, des femmes tiennent un étal ou vont de porte en porte vendre de petites choses d’usage quotidien. D’autres nourrissent un enfant qu’on leur confie. Dans le travail des étoffes on les retrouve d’un bout à l’autre de la fabrication. Pour saisir ce que pouvait rapporter une pièce de drap avant même d’arriver au marché, il faudrait entrer dans toutes les maisons où elle a laissé quelques heures de travail.",
+      "refs": [],
+      "atoms": [
+        {
+          "id": "PT-XS011",
+          "source_id": "PT-SXD",
+          "url": "https://fenix.iseg.ulisboa.pt/downloadFile/1126033050836544/A.%20R.%20Disney%20-%20A%20History%20of%20Portugal%20and%20the%20Portuguese%20Empire_%20From%20Beginnings%20to%201807%20%28Volume%201%29%20%282009%29.pdf#page=138",
+          "locator": "Disney, A History of Portugal, I, 2009, PDF p. 138",
+          "excerpt": "from door to door",
+          "sha256": "d14c102420d767754147f06e5d746bcc9e6cef9fb06a79b16eb73bbb0596ea7f",
+          "scope": "Les femmes participent à la vente et au travail textile urbain.",
+          "limit": "Tableau portugais, sans chiffre propre à Porto.",
+          "claim_id": "PT-CXS011",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "after": "M02",
+      "question": "PT-Q08",
+      "echo": "C2-08",
+      "mechanism": "L’agrandissement des villes attire travailleurs et vivres de l’intérieur.",
+      "text": "Il faut aussi nourrir ceux qui restent à terre. Dans la première moitié du XVIᵉ siècle, des hommes et des femmes quittent les campagnes pour les bourgs. Porto se hisse au deuxième rang des villes du royaume. Peut-être quinze mille habitants, propose Disney. Lisbonne en aurait déjà quelque soixante-cinq mille en 1527. On peut être un port considérable dans le Nord et tenir tout entier dans la croissance de la capitale en une génération. Où un marchand de Porto trouvera-t-il des clients à l’échelle de ses ambitions ? Il en attend sur le quai même, à bord de navires qui lui apportent aussi des marchandises.",
+      "refs": [],
+      "atoms": [
+        {
+          "id": "PT-XS021",
+          "source_id": "PT-SXD",
+          "url": "https://fenix.iseg.ulisboa.pt/downloadFile/1126033050836544/A.%20R.%20Disney%20-%20A%20History%20of%20Portugal%20and%20the%20Portuguese%20Empire_%20From%20Beginnings%20to%201807%20%28Volume%201%29%20%282009%29.pdf#page=177",
+          "locator": "Disney, A History of Portugal, I, 2009, PDF p. 177",
+          "excerpt": "perhaps 15,000 inhabitants",
+          "sha256": "fe86a489c84aa93925e8c5a0fcb11fbad44a8718c8e995d19b3ead44076db9de",
+          "scope": "Porto au deuxième rang. Ordres de grandeur estimés.",
+          "limit": "Dates non synchronisées. Ce ne sont pas deux recensements comparables.",
+          "claim_id": "PT-CXS021",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "after": "E1-06",
+      "question": "PT-Q12",
+      "echo": "E2-05",
+      "mechanism": "Comparer la durée de la caisse avec celle du besoin.",
+      "text": "Faisons l’essai sur le calendrier des orfèvres. Pour une grève commencée le 3 octobre, une famille qui aurait touché le secours dès le premier jour en aurait déjà vu fondre la moitié vers le 18. Au début de novembre elle serait arrivée au bout de ses droits. L’effet d’une quinzaine de travail perdue dépend des autres salaires qui franchissent la porte de l’ilha, de la possibilité d’acheter à crédit, de la date où le propriétaire vient réclamer son loyer. Aucun de ces trois renseignements ne figure dans le barème de la caisse. Les ouvriers et leurs patrons peuvent attendre la même réponse et disposer de temps très différents.",
+      "refs": [
+        "PT-F196",
+        "PT-F197",
+        "PT-F174",
+        "PT-F300"
+      ],
+      "atoms": []
+    },
+    {
+      "id": "S04",
+      "after": "E2-07",
+      "question": "PT-Q03",
+      "echo": "B1-06",
+      "mechanism": "Le retour d’un émigré redistribue les tâches et la représentation du foyer.",
+      "text": "Sur une photographie de départ, la séparation est nette. Les uns montent dans le train, les autres restent sur le quai. Dans les campagnes du Nord, une femme restée au pays peut prendre en main l’exploitation, tandis qu’une part du salaire gagné à l’étranger revient au village. D’autres femmes montent à leur tour dans le train. Qui, dans ces conditions, parlera pour la maison commune le jour où l’on distribuera le travail ? À Rio de Onor on a conservé un objet qui permet presque de regarder par-dessus l’épaule du scrutateur.",
+      "refs": [],
+      "atoms": [
+        {
+          "id": "PT-XS041",
+          "source_id": "PT-SXL",
+          "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/po/portugalcountrys00sols_0/portugalcountrys00sols_0.pdf#page=121",
+          "locator": "Solsten (dir.), Portugal, 1994, PDF p. 121",
+          "excerpt": "they managed the family farm",
+          "sha256": "44cf10b4de4d832e033f41ef1a9e77abaf52bf15888fd0ef11555199325d60e3",
+          "scope": "Des femmes prennent en charge la ferme et des revenus reviennent au pays.",
+          "limit": "Les transferts nationaux ne documentent pas chaque ménage de Rio de Onor.",
+          "claim_id": "PT-CXS041",
+          "read": true
+        },
+        {
+          "id": "PT-XS042",
+          "source_id": "PT-SXL",
+          "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/po/portugalcountrys00sols_0/portugalcountrys00sols_0.pdf#page=120",
+          "locator": "Solsten (dir.), Portugal, 1994, PDF p. 120",
+          "excerpt": "women made up about 40 percent",
+          "sha256": "018f4a140d77241ddcedd3c03902e3bf4f494c7d5701877cc937c8cf79c00c72",
+          "scope": "Participation féminine aux départs après guerre.",
+          "limit": "Ni série annuelle ni taux du village.",
+          "claim_id": "PT-CXS042",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "after": "B1-07",
+      "question": "PT-Q14",
+      "echo": "E4-03",
+      "mechanism": "Distinguer le déplacement vers la côte et la dépopulation des paroisses centrales.",
+      "text": "Déplions la carte de 1911 à 1989. Le district de Bragança a perdu environ un habitant sur vingt. Celui de Porto a plus que doublé. Il serait facile de tracer une flèche du premier au second et d’y faire tenir l’histoire de ces familles. Nous venons pourtant d’en retrouver certaines en France et en Allemagne. Et quand le district de Porto grossit, rien ne dit encore si les fenêtres vont s’allumer le soir dans les vieilles rues de la Sé. Il faut une carte assez précise pour y retrouver une allée entre deux rangées de maisons.",
+      "refs": [],
+      "atoms": [
+        {
+          "id": "PT-XS051",
+          "source_id": "PT-SXL",
+          "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/po/portugalcountrys00sols_0/portugalcountrys00sols_0.pdf#page=118",
+          "locator": "Solsten (dir.), Portugal, 1994, PDF p. 118",
+          "excerpt": "Braganga and Portalegre each lost about one-twentieth",
+          "sha256": "793d9c577524e3993671008215e03eb2c187c5c49aad2ab79e1b43b5e97ae50c",
+          "scope": "Recul du district de Bragança dans la série 1911–1989.",
+          "limit": "Pas un solde migratoire.",
+          "claim_id": "PT-CXS051",
+          "read": true
+        },
+        {
+          "id": "PT-XS052",
+          "source_id": "PT-SXL",
+          "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/po/portugalcountrys00sols_0/portugalcountrys00sols_0.pdf#page=118",
+          "locator": "Solsten (dir.), Portugal, 1994, PDF p. 118",
+          "excerpt": "districts of Lisbon and Porto increased",
+          "sha256": "c9476a70caa9a2b6ad6052016a5888c03d598ddddee2715e030482d8493fe120",
+          "scope": "Croissance de la population du district de Porto.",
+          "limit": "Le district inclut bien plus que le centre ancien.",
+          "claim_id": "PT-CXS052",
+          "read": true
+        }
+      ]
+    }
+  ]
+}

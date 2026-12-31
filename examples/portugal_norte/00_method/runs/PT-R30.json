@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "run_id": "PT-R30",
+  "status": "draft",
+  "mode": "composition",
+  "project_roots": [
+    "examples/portugal_norte"
+  ],
+  "runtime_context_files": [],
+  "state_before": {
+    "run": "PT-R29"
+  },
+  "dispatched_skills": [
+    {
+      "skill": "analyzing-society-and-demography",
+      "status": "executed",
+      "reason": "Changer les unités du récit. Derrière le commerce de rue et la famille marchande, retrouver le travail féminin, puis distinguer croissance du district, déplacements des ménages et droit de vote de la maison.",
+      "outputs": [
+        "examples/portugal_norte/09_output/porto_reconstruction/passes/04.json"
+      ]
+    }
+  ],
+  "skipped_skills": [],
+  "validations": [
+    "audit_workflow",
+    "replay_narrative"
+  ],
+  "state_after": {
+    "candidate": "porto_reconstruction",
+    "checkpoint": "examples/portugal_norte/09_output/porto_reconstruction/passes/04.json"
+  },
+  "promotion_decision": "hold",
+  "next": [
+    "PT-R31"
+  ]
+}

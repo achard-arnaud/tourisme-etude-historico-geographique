@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="456" viewBox="0 0 384 228" font-family="DejaVu Sans, sans-serif" role="img" aria-labelledby="titre texte">
+  <title id="titre">Le vin et les droits</title>
+  <desc id="texte">Deux prélèvements distincts de 480 réis par pipe visent des travaux différents. La canadagem est assise sur le bateau.</desc>
+  <rect x="0" y="0" width="384" height="228" fill="#faf7ef"/>
+  <text x="13" y="21" font-size="13" font-weight="bold" fill="#143649">Le vin et les droits</text>
+  <text x="372" y="20" text-anchor="end" font-size="8" fill="#076763">COMPTES DE LA COMPAGNIE</text>
+  <rect x="12" y="34" width="360" height="29" fill="#143649"/>
+  <text x="192" y="52" text-anchor="middle" font-size="10" font-weight="bold" fill="#faf7ef">Vente de vin  ·  Décrets de 1790</text>
+  <polyline points="192,63 192,73 100,73 100,85" fill="none" stroke="#076763" stroke-width="1.4"/>
+  <polyline points="192,73 284,73 284,85" fill="none" stroke="#076763" stroke-width="1.4"/>
+  <polygon points="100,89 95,81 105,81" fill="#076763"/>
+  <polygon points="284,89 279,81 289,81" fill="#076763"/>
+  <rect x="12" y="90" width="176" height="67" fill="#d5ebe9"/>
+  <rect x="196" y="90" width="176" height="67" fill="#d5ebe9"/>
+  <text x="100" y="109" text-anchor="middle" font-size="12" font-weight="bold" fill="#076763">480 réis par pipe</text>
+  <text x="284" y="109" text-anchor="middle" font-size="12" font-weight="bold" fill="#076763">480 réis par pipe</text>
+  <text x="100" y="130" text-anchor="middle" font-size="9.5" fill="#143649">Ouvrages de la barre</text>
+  <text x="100" y="143" text-anchor="middle" font-size="9.5" fill="#143649">à l’entrée du Douro</text>
+  <text x="284" y="130" text-anchor="middle" font-size="9.5" fill="#143649">Commission des travaux</text>
+  <text x="284" y="143" text-anchor="middle" font-size="9.5" fill="#143649">publics de Porto</text>
+  <rect x="12" y="170" width="360" height="47" fill="#f3e7d0"/>
+  <rect x="12" y="170" width="3" height="47" fill="#a24225"/>
+  <text x="24" y="188" font-size="10" font-weight="bold" fill="#a24225">1828–1832  ·  Autre unité, autre droit</text>
+  <text x="24" y="205" font-size="9" fill="#143649">Canadagem · 1 300 réis par bateau, pour certains vins seulement.</text>
+</svg>

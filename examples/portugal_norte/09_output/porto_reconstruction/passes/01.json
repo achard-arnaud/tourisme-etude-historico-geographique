@@ -1,0 +1,647 @@
+{
+  "pillar": 1,
+  "decision": "Remplacer les cinq enquêtes thématiques par treize séquences. Distinguer juridiction, titre et capacité de lever des ressources. Déplacer la Bourse après le siège, les visites contemporaines après la démocratie. Garder hors du tronc les cinq détours pour éprouver son autonomie.",
+  "edits": {
+    "A2-03": [
+      [
+        "Le fils de Thérèse, Afonso Henriques, a pris le pouvoir en 1128.",
+        "Le vainqueur se nomme Afonso Henriques."
+      ]
+    ],
+    "A2-04": [
+      [
+        "En 1147,",
+        "En 1143, à Zamora, les cousins négocient sous la médiation d’un légat du pape. En 1147,"
+      ]
+    ],
+    "A2-05": [
+      [
+        "Deux siècles plus tard,",
+        "Deux siècles après les campagnes d’Afonso,"
+      ]
+    ],
+    "C1-03": [
+      [
+        "Bien avant que les négociants de la Bourse se choisissent des représentants, le",
+        "Le"
+      ],
+      [
+        "avait donné",
+        "donne"
+      ]
+    ],
+    "C1-04": [
+      [
+        "Un peu plus d’un siècle après,",
+        "Pour les descendants des signataires, la protection de ce bail aura une fin. Un peu plus d’un siècle après,"
+      ]
+    ],
+    "A4-01": [
+      [
+        "Que fait-on",
+        "Revenons aux années où se construit le quartier. Que fait-on"
+      ]
+    ],
+    "A4-06": [
+      [
+        "Laissons les bœufs au champ et revenons",
+        "Revenons"
+      ],
+      [
+        " Une ligne de ces comptes nous ramène à la montagne. Que doit à ses voisins celui qui manque à l’appel ?",
+        ""
+      ]
+    ],
+    "C4-01": [
+      [
+        "Vu d’Anvers,",
+        "Pendant que le sucre gagne les Flandres, une autre route s’ouvre. Vu d’Anvers,"
+      ]
+    ],
+    "C4-05": [
+      [
+        "Le sucre de ces marchands du Douro précède la ruée vers le Minas Gerais.",
+        "Au Brésil, les hommes du Douro ont investi dans le sucre bien avant la grande ruée vers l’or du Minas Gerais."
+      ]
+    ],
+    "B2-03": [
+      [
+        "Quatre siècles après ces démêlés,",
+        "Quatre siècles après la querelle des franciscains avec l’évêque de Porto,"
+      ]
+    ],
+    "C4-04": [
+      [
+        "Au Brésil,",
+        "Tandis que les confrères cherchent à financer les soins, la Couronne dispose d’une ressource nouvelle. Au Brésil,"
+      ]
+    ],
+    "C4-07": [
+      [
+        " Sur le Douro, nous retrouvons ce partage des rôles au moment où le batelier se sépare du vin. La livraison est faite. Le voyage de celui qui l’a transporté, lui, se poursuit.",
+        ""
+      ]
+    ],
+    "D3-08": [
+      [
+        "Le 7 septembre",
+        "La même assemblée peut donc toucher à la répartition des pouvoirs et aux revenus d’un prélat. Le 7 septembre"
+      ],
+      [
+        " Le 7 septembre 1822, le prince Pierre lance au Brésil le cri d’indépendance dont le pays retiendra la date. Dix ans plus tard, il revient prendre pied dans le nord du Portugal à la tête des libéraux. Les forces de son frère Michel, partisan du pouvoir absolu, l’assiègent à Porto. À l’Olival, sur les hauteurs où la communauté juive avait autrefois négocié son bail, les moines quittent São Bento da Vitória. En 1832, le monastère devient hôpital.",
+        ""
+      ]
+    ],
+    "C4-06": [
+      [
+        "Le 7 septembre",
+        "À cette date, la souveraineté que les députés veulent exercer depuis Lisbonne leur échappe déjà outre-Atlantique. Le 7 septembre"
+      ]
+    ],
+    "D3-09": [
+      [
+        "À quoi sert",
+        "En 1832, Pierre prend pied dans le nord du Portugal à la tête des libéraux. Les forces de Michel l’assiègent à Porto. À l’Olival, sur les hauteurs où la communauté juive avait autrefois négocié son bail, les moines quittent São Bento da Vitória. Le monastère devient hôpital. À quoi sert"
+      ]
+    ],
+    "A4-05": [
+      [
+        "La recette",
+        "Dans le Nord, la recette"
+      ]
+    ],
+    "B4-06": [
+      [
+        "Les neuf femmes avaient trouvé de quoi payer les murs avant de savoir comment faire vivre la maison. Les négociants",
+        "Les négociants"
+      ],
+      [
+        " Pour le découvrir, il faut remonter le temps et retrouver des marchands pour qui l’ascendance, celle-là même qu’examinaient les tertiaires, pouvait décider dans quelle ville d’Europe ils établiraient leur maison.",
+        ""
+      ]
+    ],
+    "E2-07": [
+      [
+        "De ceux qui sont restés à terre et ont fait vivre le ménage, on trouve parfois la trace dans un geste aussi ordinaire que retourner un poisson.",
+        "Que vaut encore la voix de celui qui quitte sa maison ? Pour le savoir, remontons vers la frontière au nord de Bragança."
+      ]
+    ],
+    "B1-01": [
+      [
+        "Chez les cordonniers de Porto,",
+        "Nous avions laissé à Porto des cordonniers dont"
+      ],
+      [
+        "dont celui qui manque une cérémonie risque une amende.",
+        "la confrérie mettait à l’amende celui qui manquait une cérémonie."
+      ]
+    ],
+    "E4-01": [
+      [
+        "Un billet pour entrer, une autorisation pour habiter.",
+        "Reprenons à Porto l’autorisation précaire donnée aux familles relogées."
+      ]
+    ],
+    "B4-02": [
+      [
+        "une troisième adresse",
+        "une autre adresse"
+      ]
+    ]
+  },
+  "add": [
+    {
+      "id": "P01",
+      "after": "A1-06",
+      "question": "PT-Q02",
+      "echo": "A2-02",
+      "mechanism": "La concession du territoire laisse au comte le choix de ses relais.",
+      "text": "Pour gouverner ce pays, il faut d’abord regarder au nord de Porto, vers Guimarães. À la fin du XIᵉ siècle, le roi de León Alphonse VI confie à Henri de Bourgogne, mari de sa fille Thérèse, le gouvernement de terres qui s’étendent jusqu’à Coimbra. Henri doit venir au conseil et combattre pour le roi. Mais à qui confier les offices du comté ? À Guimarães, c’est lui qui distribue les charges et les terres aux grands du pays. Servir le souverain de León permet ainsi de former une cour autour de laquelle on pourra un jour se passer de lui. À la mort d’Henri, Thérèse hérite de cette cour. Les hommes qu’elle y admet vont compter autant que les limites du comté.",
+      "refs": [],
+      "atoms": [
+        {
+          "id": "PT-XP011",
+          "source_id": "PT-SXL",
+          "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/po/portugalcountrys00sols_0/portugalcountrys00sols_0.pdf#page=49",
+          "locator": "Solsten (dir.), Portugal, 1994, PDF p. 49",
+          "excerpt": "Henry set up his court at Guimaraes",
+          "sha256": "576d4e74279ea006af47a2266e4c68c134743fe3802c3404e812fedc74e3eadb",
+          "scope": "Henri s’appuie sur les barons locaux pour gouverner comme vassal.",
+          "limit": "Aucune indépendance acquise par la nomination.",
+          "claim_id": "PT-CXP011",
+          "read": true
+        },
+        {
+          "id": "PT-XP012",
+          "source_id": "PT-SXL",
+          "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/po/portugalcountrys00sols_0/portugalcountrys00sols_0.pdf#page=49",
+          "locator": "Solsten (dir.), Portugal, 1994, PDF p. 49",
+          "excerpt": "inherited the county",
+          "sha256": "327628e152a63ca59c27f1221457bf49cc92aa885dd1ab7d0909e29f9e759e4f",
+          "scope": "Thérèse succède à Henri.",
+          "limit": "Ne précise pas les pouvoirs de chaque officier.",
+          "claim_id": "PT-CXP012",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "P02",
+      "after": "A2-02",
+      "question": "PT-Q02",
+      "echo": "B2-02",
+      "mechanism": "Changer d’alliance sans abandonner la seigneurie.",
+      "text": "La donatrice avait donné à l’évêque des raisons de tenir à ses droits sur Porto. Elle n’avait pas acheté sa fidélité. Quand les familles des Sousas, des Mendes et des Ribadouros quittent son entourage, les évêques de Porto et de Coimbra les suivent. La place prise par les Trava, une grande famille galicienne, menace les chances de leurs concurrents. En 1128, à São Mamede près de Guimarães, ceux qui se sont rangés derrière le fils de Thérèse battent les forces de la mère. Pour qui vient de vendre sa maison à Porto, le renversement est singulier. La comtesse a perdu le pouvoir. Le seigneur qui doit approuver la vente est du côté des vainqueurs.",
+      "refs": [],
+      "atoms": [
+        {
+          "id": "PT-XP021",
+          "source_id": "PT-SXD",
+          "url": "https://fenix.iseg.ulisboa.pt/downloadFile/1126033050836544/A.%20R.%20Disney%20-%20A%20History%20of%20Portugal%20and%20the%20Portuguese%20Empire_%20From%20Beginnings%20to%201807%20%28Volume%201%29%20%282009%29.pdf#page=106",
+          "locator": "Disney, A History of Portugal, I, 2009, PDF p. 106",
+          "excerpt": "They were followed by the bishops of Porto and Coimbra.",
+          "sha256": "b3347def2b938847b75d5fcaf987eb86a48b8f4ac0d6e3b5db426f35d7dbeb28",
+          "scope": "Défection des évêques dans la coalition contre Thérèse.",
+          "limit": "Leur intérêt personnel reste une interprétation.",
+          "claim_id": "PT-CXP021",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "P03",
+      "after": "A2-04",
+      "question": "PT-Q02",
+      "echo": "B2-01",
+      "mechanism": "Dissocier dignité royale et dépendance féodale.",
+      "text": "Quelle date de naissance inscrire à côté du nom de Portugal ? À São Mamede, on a départagé deux prétendants au gouvernement du comté. À Zamora, Alphonse VII paraît s’être accommodé du titre de roi pris par son cousin. Le texte de l’accord nous manque. Un empereur pouvait fort bien se flatter d’avoir un roi parmi ses vassaux. En 1179, la reconnaissance vient cette fois de Rome. On comprend mieux pourquoi, dans Porto même, il faudra encore demander au pape de trancher une affaire de terrain.",
+      "refs": [
+        "PT-F198"
+      ],
+      "atoms": [
+        {
+          "id": "PT-XP031",
+          "source_id": "PT-SXD",
+          "url": "https://fenix.iseg.ulisboa.pt/downloadFile/1126033050836544/A.%20R.%20Disney%20-%20A%20History%20of%20Portugal%20and%20the%20Portuguese%20Empire_%20From%20Beginnings%20to%201807%20%28Volume%201%29%20%282009%29.pdf#page=108",
+          "locator": "Disney, A History of Portugal, I, 2009, PDF p. 108",
+          "excerpt": "No text of the deal has survived",
+          "sha256": "9b1a262c721046b006de3bb908f5d56b5741a5bfe6beffb24368637a5b285909",
+          "scope": "Disney infère un consentement au titre royal à Zamora.",
+          "limit": "L’acte perdu ne permet pas de fixer les concessions.",
+          "claim_id": "PT-CXP031",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "P04",
+      "after": "B2-02",
+      "question": "PT-Q02",
+      "echo": "C1-04",
+      "mechanism": "Faire siéger les mandataires des villes auprès du roi.",
+      "text": "À Leiria en 1254, Alphonse III convoque aux Cortes, avec les grands et les prélats, des représentants des villes. Pour parler au roi, les gens des bourgs peuvent donc aussi envoyer l’un des leurs. Qui l’a choisi ? De qui peut-il engager les biens ? À Porto, la réponse change à quelques portes de distance. Une communauté de métier peut posséder une maison, accepter une charge et défendre sa gestion. La municipalité, elle, peut donner à bail tout un quartier.",
+      "refs": [],
+      "atoms": [
+        {
+          "id": "PT-XP041",
+          "source_id": "PT-SXD",
+          "url": "https://fenix.iseg.ulisboa.pt/downloadFile/1126033050836544/A.%20R.%20Disney%20-%20A%20History%20of%20Portugal%20and%20the%20Portuguese%20Empire_%20From%20Beginnings%20to%201807%20%28Volume%201%29%20%282009%29.pdf#page=125",
+          "locator": "Disney, A History of Portugal, I, 2009, PDF p. 125",
+          "excerpt": "representatives from the towns",
+          "sha256": "6f108455dfe7f26030b300211c418d1b6fc985e5bb94719580767c846856f3f7",
+          "scope": "Des délégués urbains participent aux Cortes.",
+          "limit": "La composition ne garantit aucune égalité du suffrage.",
+          "claim_id": "PT-CXP041",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "P05",
+      "after": "A2-05",
+      "question": "PT-Q02",
+      "echo": "C1-03",
+      "mechanism": "La succession contestée rend décisif le ralliement des villes.",
+      "text": "À la mort de Fernando, en 1383, sa fille Béatrice est mariée au roi de Castille. La régence revient à sa veuve, Leonor Teles. Pour ceux qui se rangent derrière le maître de l’ordre d’Avis, Jean, demi-frère du défunt, il faut empêcher le roi de Castille de prendre le royaume en main. La division traverse le Nord. En 1384, parmi les hommes qui viennent assiéger Porto, il y a des Portugais partisans de la succession légitime. À leur tête, avec les Castillans, se trouve l’archevêque de Compostelle. On peut à Porto tenir un lit prêt pour les pèlerins de son église et lui fermer les portes de la ville. Le siège échoue.",
+      "refs": [],
+      "atoms": [
+        {
+          "id": "PT-XP051",
+          "source_id": "PT-SXL",
+          "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/po/portugalcountrys00sols_0/portugalcountrys00sols_0.pdf#page=59",
+          "locator": "Solsten (dir.), Portugal, 1994, PDF p. 59",
+          "excerpt": "His only daughter, Beatriz, was married to Juan I",
+          "sha256": "aefaaa68b65fe89c48cecb9725c1bf532cae2d72fddd061fc22273b5aad2e840",
+          "scope": "Mariage de Béatrice et régence.",
+          "limit": "Distinguer mariage et prise de contrôle.",
+          "claim_id": "PT-CXP051",
+          "read": true
+        },
+        {
+          "id": "PT-XP052",
+          "source_id": "PT-SXD",
+          "url": "https://fenix.iseg.ulisboa.pt/downloadFile/1126033050836544/A.%20R.%20Disney%20-%20A%20History%20of%20Portugal%20and%20the%20Portuguese%20Empire_%20From%20Beginnings%20to%201807%20%28Volume%201%29%20%282009%29.pdf#page=151",
+          "locator": "Disney, A History of Portugal, I, 2009, PDF p. 151",
+          "excerpt": "combined army of Castilians and Portuguese legitimists",
+          "sha256": "67dc9a08b898da65cb14220c877997efc0ff67a7a353909a22e133e6dd8c7102",
+          "scope": "Le siège de Porto échoue.",
+          "limit": "Pas d’unanimité régionale.",
+          "claim_id": "PT-CXP052",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "P06",
+      "after": "P05",
+      "question": "PT-Q10",
+      "echo": "C2-04",
+      "mechanism": "La coalition militaire obtient des droits réciproques de commerce.",
+      "text": "Aux Cortes de Coimbra, les partisans de Jean retournent alors la question. Si les prétendants ont perdu leurs droits, le trône est vacant et l’assemblée peut choisir. Le 6 avril 1385, Jean est proclamé roi. Il lui faut encore gagner la bataille d’Aljubarrota, en août. L’accord de Windsor, en 1386, promet aux deux rois, celui du Portugal et celui d’Angleterre, une aide militaire et navale. Il ouvre aussi à leurs sujets la possibilité de commercer chez le partenaire. Un an plus tard, à la Sé de Porto, Jean épouse Philippa de Lancastre. Pour la ville qui vient de subir un siège, la nouvelle dynastie se donne à voir dans l’église de son seigneur.",
+      "refs": [
+        "PT-F153",
+        "PT-F155"
+      ],
+      "atoms": [
+        {
+          "id": "PT-XP061",
+          "source_id": "PT-SXD",
+          "url": "https://fenix.iseg.ulisboa.pt/downloadFile/1126033050836544/A.%20R.%20Disney%20-%20A%20History%20of%20Portugal%20and%20the%20Portuguese%20Empire_%20From%20Beginnings%20to%201807%20%28Volume%201%29%20%282009%29.pdf#page=152",
+          "locator": "Disney, A History of Portugal, I, 2009, PDF p. 152",
+          "excerpt": "the throne was now vacant",
+          "sha256": "0b08f4dac32374b90313511d73d28174000cd9e45da119c665e30865ade2d590",
+          "scope": "Argument de vacance et proclamation de Jean.",
+          "limit": "Argument des vainqueurs.",
+          "claim_id": "PT-CXP061",
+          "read": true
+        },
+        {
+          "id": "PT-XP062",
+          "source_id": "PT-SXD",
+          "url": "https://fenix.iseg.ulisboa.pt/downloadFile/1126033050836544/A.%20R.%20Disney%20-%20A%20History%20of%20Portugal%20and%20the%20Portuguese%20Empire_%20From%20Beginnings%20to%201807%20%28Volume%201%29%20%282009%29.pdf#page=152",
+          "locator": "Disney, A History of Portugal, I, 2009, PDF p. 152",
+          "excerpt": "reciprocal trading rights",
+          "sha256": "c9eb1e99bc36c408ae9c35f34f91a0acf1b5cb190050d6c698cddc7dd89c4e91",
+          "scope": "Windsor associe aide et réciprocité commerciale.",
+          "limit": "Ne garantit aucun débouché.",
+          "claim_id": "PT-CXP062",
+          "read": true
+        },
+        {
+          "id": "PT-XP063",
+          "source_id": "PT-SXL",
+          "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/po/portugalcountrys00sols_0/portugalcountrys00sols_0.pdf#page=61",
+          "locator": "Solsten (dir.), Portugal, 1994, PDF p. 61",
+          "excerpt": "Battle of Aljubarrota",
+          "sha256": "138700ce0173b95b531eac04cfeb2a213cf247278e4a2c50f39ee8bfaa1c806d",
+          "scope": "Victoire sur la Castille.",
+          "limit": "La guerre n’est pas close.",
+          "claim_id": "PT-CXP063",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "P07",
+      "after": "C1-07",
+      "question": "PT-Q06",
+      "echo": "B2-04",
+      "mechanism": "La convocation des Cortes oblige les pouvoirs locaux à se prononcer.",
+      "text": "Comment apprend-on que le roi a changé, loin de la foule qui l’acclame ? Au conseil d’une ville arrive l’ordre d’envoyer des députés à Lisbonne. Convoquer les Cortes est une prérogative du souverain. En choisissant leurs représentants, presque tous les conseils concernés ont déjà traité le duc de Bragance en roi. Le 28 janvier 1641, à l’ouverture des Cortes, Jean IV prête serment. Rien dans le départ d’un délégué ne nous dit pour qui auraient opté les familles de sa rue. À commencer par celles dont les affaires réclament des correspondants des deux côtés de la frontière.",
+      "refs": [],
+      "atoms": [
+        {
+          "id": "PT-XP071",
+          "source_id": "PT-SXD",
+          "url": "https://fenix.iseg.ulisboa.pt/downloadFile/1126033050836544/A.%20R.%20Disney%20-%20A%20History%20of%20Portugal%20and%20the%20Portuguese%20Empire_%20From%20Beginnings%20to%201807%20%28Volume%201%29%20%282009%29.pdf#page=253",
+          "locator": "Disney, A History of Portugal, I, 2009, PDF p. 253",
+          "excerpt": "selected their representatives and sent them to Lisbon",
+          "sha256": "e7066e0388a06e71a615489d370ff47ff020f20444fa608c42b8878fa787ced0",
+          "scope": "Participation des conseils et serment royal.",
+          "limit": "Aucun plébiscite.",
+          "claim_id": "PT-CXP071",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "P08",
+      "after": "C4-06",
+      "question": "PT-Q11",
+      "echo": "D3-09",
+      "mechanism": "La succession transporte le conflit constitutionnel sur le terrain militaire.",
+      "text": "Pierre, empereur du Brésil, hérite en 1826 de la couronne portugaise. Il accorde au Portugal une Charte, puis cède ses droits à sa fille Marie. Le texte ménage au monarque une part du pouvoir que les constituants de 1822 n’avaient pas voulu lui laisser. Pour les partisans de son frère Michel, c’est encore trop de pouvoir cédé aux assemblées. En janvier 1832, des exilés réunis à Plymouth demandent à Pierre de prendre la régence dès qu’il aura touché une terre de la Couronne. Le problème des libéraux tient maintenant dans cette condition. Où débarquer, et comment tenir ?",
+      "refs": [],
+      "atoms": [
+        {
+          "id": "PT-XP081",
+          "source_id": "PT-SXL",
+          "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/po/portugalcountrys00sols_0/portugalcountrys00sols_0.pdf#page=87",
+          "locator": "Solsten (dir.), Portugal, 1994, PDF p. 87",
+          "excerpt": "known as the Constitutional Charter",
+          "sha256": "bfa3dd9ed4e2a692ce3df4f068ceffbbce6dfb42052f7721bfd597c1f1c6474c",
+          "scope": "Charte et solution dynastique de 1826.",
+          "limit": "Projet distinct de sa mise en œuvre.",
+          "claim_id": "PT-CXP081",
+          "read": true
+        },
+        {
+          "id": "PT-XP082",
+          "source_id": "PT-SX837410ee",
+          "url": "https://ahpweb.parlamento.pt/Detalhe/?id=83767&pesq=ps&t=8&tx=assembleia+and+nacional",
+          "locator": "PT-AHP/CD/DSG/S257/D1, Sumário, 14 janvier 1832",
+          "excerpt": "assumir interinamente o governo e a regência do reino",
+          "sha256": "984bfced2e0660563ee02d2da95244c9f0af60f9349d08c949cd544d704a6a8f",
+          "scope": "Des exilés demandent la régence.",
+          "limit": "Notice, pas décompte des exilés.",
+          "claim_id": "PT-CXP082",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "P09",
+      "after": "E1-06",
+      "question": "PT-Q12",
+      "echo": "E2-02",
+      "mechanism": "Changer de régime donne une nouvelle date au calendrier civique.",
+      "text": "Un an après le conflit des orfèvres, le 5 octobre 1910, la République est proclamée. À Lisbonne, des navires de guerre ont tiré sur le palais royal. À Porto, la ville va donner à cette journée une seconde vie. Chaque voyageur qui lève les yeux en arrivant de l’intérieur du pays peut voir la place que les bâtisseurs de la République ont laissée aux rois.",
+      "refs": [
+        "PT-F216"
+      ],
+      "atoms": [
+        {
+          "id": "PT-XP091",
+          "source_id": "PT-SXL",
+          "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/po/portugalcountrys00sols_0/portugalcountrys00sols_0.pdf#page=92",
+          "locator": "Solsten (dir.), Portugal, 1994, PDF p. 92",
+          "excerpt": "warships began to shell the royal palace",
+          "sha256": "9174f46c967d9e48b0e5b31af186995f3817aa82a2a9e13e3c9dbf3b461817cb",
+          "scope": "Bombardement du palais à Lisbonne.",
+          "limit": "Le soulèvement ne renseigne pas sur chaque quartier de Porto.",
+          "claim_id": "PT-CXP091",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "P10",
+      "after": "E4-02",
+      "question": "PT-Q14",
+      "echo": "E4-05",
+      "mechanism": "Passer de la revendication locale au principe constitutionnel.",
+      "text": "Trois fois le 25 avril. En 1974, les militaires renversent la dictature. En 1975, les électeurs choisissent une assemblée constituante. En 1976 entre en vigueur une Constitution qui demande à l’État de soutenir les initiatives locales et de prévoir, avec les habitations, des transports et des équipements. Relisons-la en partant de la Bouça. À quoi sert un appartement moins cher si le trajet jusqu’à l’atelier absorbe le gain de loyer ? Les habitants avaient posé le problème avant que les constituants lui donnent la forme d’un droit. Ni la date du vote ni celle de l’entrée en vigueur ne livrent les clefs de la maison.",
+      "refs": [],
+      "atoms": [
+        {
+          "id": "PT-XP101",
+          "source_id": "PT-SXacf53df1",
+          "url": "https://www.cne.pt/content/eleicoes-para-assembleia-constituinte-1975",
+          "locator": "CNE, Assembleia Constituinte",
+          "excerpt": "25 Abril, 1975",
+          "sha256": "482a569457b1a35d3925cb68186e2f2fcd885082fa8786c798142dbf0827c146",
+          "scope": "Date des élections constituantes.",
+          "limit": "Aucune conclusion sur un quartier.",
+          "claim_id": "PT-CXP101",
+          "read": true
+        },
+        {
+          "id": "PT-XP102",
+          "source_id": "PT-SX934dd03a",
+          "url": "https://www.tribunalconstitucional.pt/tc/content/files/crp/crp1976.pdf",
+          "locator": "Texte initial, art. 65 §2, p. 20",
+          "excerpt": "Incentivar e apoiar as iniciativas das comunidades locais",
+          "sha256": "122980028bb5f60c5258779280045de85fc150a374d623d5fd82a8574379e68b",
+          "scope": "Soutenir les initiatives locales et prévoir les équipements.",
+          "limit": "Ne prouve pas l’exécution.",
+          "claim_id": "PT-CXP102",
+          "read": true
+        },
+        {
+          "id": "PT-XP103",
+          "source_id": "PT-SX934dd03a",
+          "url": "https://www.tribunalconstitucional.pt/tc/content/files/crp/crp1976.pdf",
+          "locator": "Texte initial, art. 312 §3, p. 85",
+          "excerpt": "entra em vigor no dia 25 de Abril de 1976",
+          "sha256": "3b405a3ff2ab4d8b51ceccdc2e7ddebcc403810258657bbc61452cbf97c43705",
+          "scope": "Entrée en vigueur de la Constitution.",
+          "limit": "Distincte de son adoption.",
+          "claim_id": "PT-CXP103",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "title": "1 · Du débarcadère à la frontière mouvante",
+      "order": [
+        "A1-02",
+        "A1-03",
+        "A1-04",
+        "A1-05",
+        "A1-06"
+      ]
+    },
+    {
+      "title": "2 · Un comte à Guimarães, un seigneur à la Sé",
+      "order": [
+        "A2-01",
+        "A2-02",
+        "A2-03",
+        "A2-04",
+        "B2-01",
+        "B2-02"
+      ]
+    },
+    {
+      "title": "3 · Les villes ont voix au chapitre",
+      "order": [
+        "A1-01",
+        "A4-02",
+        "A2-05",
+        "C1-03",
+        "C1-04",
+        "A4-01",
+        "A2-06",
+        "A2-07"
+      ]
+    },
+    {
+      "title": "4 · Armer une flotte, garder un lit",
+      "order": [
+        "C2-04",
+        "C2-07",
+        "A4-03",
+        "A4-04",
+        "A4-06",
+        "C2-03"
+      ]
+    },
+    {
+      "title": "5 · Les quais du sucre et les portes de l’Olival",
+      "order": [
+        "C1-05",
+        "C2-06",
+        "C4-01",
+        "C4-02",
+        "C2-08",
+        "C2-09",
+        "C4-03",
+        "C4-05"
+      ]
+    },
+    {
+      "title": "6 · Deux couronnes, plusieurs exils",
+      "order": [
+        "C1-06",
+        "C2-05",
+        "C1-07",
+        "C2-01",
+        "C2-02",
+        "B1-08"
+      ]
+    },
+    {
+      "title": "7 · Les comptes de la charité",
+      "order": [
+        "B2-03",
+        "B2-04",
+        "B2-05",
+        "B2-06",
+        "B4-01"
+      ]
+    },
+    {
+      "title": "8 · Le prix d’une rive",
+      "order": [
+        "C4-04",
+        "D1-01",
+        "D1-02",
+        "D1-03",
+        "D1-04",
+        "D1-05",
+        "D1-06",
+        "D1-07",
+        "D3-01",
+        "D3-02",
+        "D3-03"
+      ]
+    },
+    {
+      "title": "9 · Quand la cour traverse l’Atlantique",
+      "order": [
+        "D3-05",
+        "D3-04",
+        "D3-06",
+        "D3-07",
+        "C4-07",
+        "D3-08",
+        "A4-05",
+        "C4-06",
+        "D3-09"
+      ]
+    },
+    {
+      "title": "10 · La ville des négociants cherche son port",
+      "order": [
+        "B4-04",
+        "B4-05",
+        "B4-06",
+        "C1-01",
+        "C1-02",
+        "D4-01",
+        "D4-02",
+        "D4-03",
+        "D4-04",
+        "D4-07"
+      ]
+    },
+    {
+      "title": "11 · Combien de jours tenir sans salaire ?",
+      "order": [
+        "E1-01",
+        "E1-02",
+        "E1-03",
+        "E1-04",
+        "E1-05",
+        "E1-06",
+        "E2-01",
+        "E2-02"
+      ]
+    },
+    {
+      "title": "12 · Gouverner les départs",
+      "order": [
+        "E2-03",
+        "E2-04",
+        "E2-05",
+        "E2-06",
+        "E2-07",
+        "B1-01",
+        "B1-02",
+        "B1-03",
+        "B1-04",
+        "B1-05",
+        "B1-06",
+        "B1-07"
+      ]
+    },
+    {
+      "title": "13 · Le droit de rester",
+      "order": [
+        "E4-01",
+        "E4-02",
+        "D4-05",
+        "D4-06",
+        "E4-03",
+        "E4-04",
+        "B4-02",
+        "B4-03",
+        "E4-05",
+        "E4-06",
+        "E4-07"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "pillar": 8,
+  "decision": "Réouverture après revue indépendante. Corriger les raccourcis sur la guerre civile, l’Olival, les baptêmes et le logement. Rendre à Lille son ancrage et ajouter la fin de la guerre civile aux conséquences du siège.",
+  "edits": {
+    "H01": [
+      [
+        "On a fait de São Mamede la première victoire du Portugal sur l’étranger.",
+        "Faut-il voir dans São Mamede la première victoire du Portugal sur l’étranger ?"
+      ]
+    ],
+    "C2-07": [
+      [
+        "À Ribeira Grande, on les rassemble",
+        "À Ribeira Grande, on rassemble les captifs"
+      ]
+    ],
+    "K04": [
+      [
+        "Des places d’Afrique du Nord exposées à une riposte des Habsbourg et dépendantes de fournitures espagnoles, Ceuta reste finalement fidèle à Philippe.",
+        "Parmi les places d’Afrique du Nord exposées à une riposte des Habsbourg et dépendantes de fournitures espagnoles, seule Ceuta reste finalement fidèle à Philippe IV d’Espagne."
+      ]
+    ],
+    "C2-01": [
+      [
+        "À Lille, notre enquête sur le sort des bannis s’était arrêtée à la sortie de la ville. Devant le panneau de Bragança, la même difficulté revient en sens inverse. Nous avons une ville d’arrivée. Était-elle un refuge ?",
+        "À Lille, on avait quitté les bannis à la porte de la ville. À Bragança, nous avons une ville d’arrivée. Était-elle un refuge ?"
+      ],
+      [
+        "À Lille, on avait quitté les bannis à la porte de la ville. À Bragança, nous avons une ville d’arrivée. Était-elle un refuge ?",
+        "Cette ville était-elle un refuge ?"
+      ]
+    ],
+    "R04": [
+      [
+        "Au seuil de l’infirmerie des tertiaires, elle aurait joué contre le malade.",
+        "Pour recevoir chez soi les soins des tertiaires, il fallait au contraire être du lieu et de l’ordre."
+      ]
+    ],
+    "D3-09": [
+      [
+        "sans les empêcher d’atteindre par mer la capitale.",
+        "sans les empêcher de gagner l’Algarve par mer et de marcher de là sur Lisbonne."
+      ]
+    ],
+    "K06": [
+      [
+        "Deux divisions sont envoyées en France. Sur la Lys, en avril 1918, elles subissent",
+        "Le corps expéditionnaire envoyé en France compte deux divisions. Sur la Lys, en avril 1918, il subit"
+      ]
+    ],
+    "H05": [
+      [
+        "Dans le dossier de l’évêque Hugo, une vente avait un prix, des témoins, un homme chargé de donner son accord.",
+        "Le foral d’Hugo nous disait de qui il fallait obtenir la permission de vendre."
+      ]
+    ],
+    "A2-01": [
+      [
+        "De quel côté du Douro finissait",
+        "De quel côté du Douro s’arrêtait"
+      ]
+    ],
+    "G01": [
+      [
+        "un rocher peut faire le bonheur du bâtisseur de ponts et le malheur du batelier",
+        "la rive où débarque un homme peut être celle où s’use la corde du batelier"
+      ]
+    ],
+    "P05": [
+      [
+        "La régence revient à sa veuve",
+        "La régence revient à la veuve de Fernando"
+      ]
+    ],
+    "C1-04": [
+      [
+        "Pour les descendants des signataires",
+        "Pour les familles de l’Olival"
+      ]
+    ],
+    "P08": [
+      [
+        "Pour les partisans de son frère Michel, c’est encore trop de pouvoir cédé aux assemblées.",
+        "Les absolutistes lui préfèrent son frère Michel, qu’ils considèrent comme le souverain légitime."
+      ]
+    ],
+    "B4-04": [
+      [
+        "Redescendons à São Francisco.",
+        "Quelques pas suffisent ici pour remonter de deux ans le cours de la guerre."
+      ]
+    ],
+    "E4-02": [
+      [
+        "dans cette aventure collective",
+        "avec les habitants"
+      ]
+    ],
+    "E4-03": [
+      [
+        "Plus de la moitié a disparu du compte.",
+        "La baisse dépasse la moitié de la population de départ."
+      ]
+    ],
+    "C4-01": [
+      [
+        "Plus de deux siècles séparent la fin de la puissance chola, en 1279, de la prise de Goa à Bijapur par les Portugais en 1510.",
+        "Les Chola, dont on retrouve l’histoire au Sri Lanka, ont perdu leur puissance en 1279. Plus de deux siècles les séparent des adversaires que les Portugais rencontrent ici. En 1510 ceux-ci prennent Goa au sultanat de Bijapur."
+      ]
+    ],
+    "K03": [
+      [
+        "Devant Aden",
+        "Plus tard, devant Aden"
+      ]
+    ]
+  },
+  "add": [
+    {
+      "id": "V01",
+      "after": "K04",
+      "question": "PT-Q06",
+      "echo": "C2-01",
+      "mechanism": "Distinguer preuve du départ et preuve de l’arrivée.",
+      "text": "Qu’était-ce au juste que de partir pour les Flandres ? À Lille, après la paix d’Arras de 1579 et de nouveau après les événements de mai 1581, des opposants, pour la plupart protestants, sont bannis. En dépouillant la décision qui les frappe, on apprend de quelle ville on les chasse. On ne sait toujours pas quelle autre ville acceptera de les recevoir. Pour le Portugais Montesinos nous avons le morceau de l’histoire qui nous manquait à Lille.",
+      "refs": [],
+      "atoms": [
+        {
+          "id": "PT-XV011",
+          "source_id": "PT-SX3c8687f9",
+          "url": "https://www.persee.fr/doc/rnord_0035-2624_1984_num_66_261_4023",
+          "locator": "Alain Lottin, Revue du Nord, 1984, p. 481",
+          "excerpt": "bannissement massif des opposants les plus actifs",
+          "sha256": "ff931a6f68b2fc43268e40ac0a3e8a7ab951ef4a5dfd2149a0270bcf202ca610",
+          "scope": "Bannissements lillois après 1579 et 1581.",
+          "limit": "Aucun itinéraire de Montesinos à Lille.",
+          "claim_id": "PT-CXV011",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "V02",
+      "after": "D3-09",
+      "question": "PT-Q11",
+      "echo": "B4-04",
+      "mechanism": "La fin de la guerre permet de redistribuer le patrimoine conventuel.",
+      "text": "Il s’écoule encore neuf mois entre la délivrance de Porto et la convention d’Évoramonte, le 26 mai 1834. Michel doit quitter le pays. Le pouvoir qui s’installe dispose désormais, dans une ville en partie ruinée, de la faculté d’attribuer à de nouveaux occupants des terrains admirablement situés au-dessus du fleuve. Nulle part le passage des armes au droit de propriété ne se voit aussi bien qu’au pied de São Francisco.",
+      "refs": [
+        "PT-F256"
+      ],
+      "atoms": [
+        {
+          "id": "PT-XV021",
+          "source_id": "PT-SX4fb75230",
+          "url": "https://ensina.rtp.pt/artigo/a-convencao-de-evoramonte/",
+          "locator": "RTP Ensina, A Convenção de Évoramonte",
+          "excerpt": "impunha a sua saída do país",
+          "sha256": "b653c3fe7d8fd0104115d7119b80ae41113a5f4c9f8a12ddd54c51442a85c359",
+          "scope": "Convention du 26 mai 1834 et obligation d’exil.",
+          "limit": "La concession de São Francisco exige un acte distinct.",
+          "claim_id": "PT-CXV021",
+          "read": true
+        }
+      ]
+    }
+  ],
+  "reopens": "37bb4c91e291161bcf8e52dec6a7cc16bdb79904206ae4c1fd1f69a1e0fb34fe",
+  "correct_refs": {
+    "K01": [
+      "PT-F152",
+      "PT-F135"
+    ]
+  },
+  "correct_echoes": {
+    "D3-09": "Le siège chasse les moines de São Bento da Vitória et laisse à São Francisco des ruines à réaffecter."
+  }
+}

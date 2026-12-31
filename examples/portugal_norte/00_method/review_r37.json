@@ -1,0 +1,9 @@
+{
+  "directory": "09_output/porto_reconstruction",
+  "candidate": "porto_reconstruction",
+  "manuscript": "recit.md",
+  "sha256": "72534ca39f05528062d5407770fc2e70ec102399c8519eba35f2b9be2969efc7",
+  "manifest_sha256": "62b6bbfce495bdae1bb054429d0bb3c3bbacf4b1ffe1f4047acbb2730e672674",
+  "pdf": "Porto.pdf",
+  "pdf_sha256": "9e56fecf60732fed78a1f59c37ab6986bc879925af229aafddf59863c1a7eea5"
+}

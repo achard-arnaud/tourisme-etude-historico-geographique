@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "run_id": "PT-R36",
+  "status": "draft",
+  "mode": "composition",
+  "project_roots": [
+    "examples/portugal_norte"
+  ],
+  "runtime_context_files": [],
+  "state_before": {
+    "run": "PT-R35"
+  },
+  "dispatched_skills": [
+    {
+      "skill": "auditing-historiography-and-drifts",
+      "status": "executed",
+      "reason": "Réouverture après revue indépendante. Corriger les raccourcis sur la guerre civile, l’Olival, les baptêmes et le logement. Rendre à Lille son ancrage et ajouter la fin de la guerre civile aux conséquences du siège.",
+      "outputs": [
+        "examples/portugal_norte/09_output/porto_reconstruction/revue.json"
+      ]
+    }
+  ],
+  "skipped_skills": [],
+  "validations": [
+    "audit_workflow",
+    "replay_narrative"
+  ],
+  "state_after": {
+    "candidate": "porto_reconstruction",
+    "checkpoint": "examples/portugal_norte/09_output/porto_reconstruction/revue.json"
+  },
+  "promotion_decision": "hold",
+  "next": [
+    "PT-R37"
+  ]
+}
