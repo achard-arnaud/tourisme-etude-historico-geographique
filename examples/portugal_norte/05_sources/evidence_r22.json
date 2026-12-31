@@ -4517,7 +4517,7 @@
     },
     {
       "claim_id": "PT-C332",
-      "excerpt": "entre 1932 e 1968 foi António de Oliveira Salazar",
+      "excerpt": "entre 1932 e 1968",
       "id": "PT-F182",
       "locator": "Notice institutionnelle, présidence du Conseil",
       "period": [
@@ -4526,7 +4526,7 @@
       ],
       "read": true,
       "scope": "Après la dictature militaire commencée en mai 1926, Salazar préside le Conseil de 1932 à 1968. Marcelo Caetano lui succède jusqu’à la chute du régime le 25 avril 1974.",
-      "sha256": "56d980a013bdb40d23e809c04738edd41d7a62f190045abb391a83a5cbb0ea3f",
+      "sha256": "cedad0590040a0c0db98b1719e1563192aa39512033b6d64ca641297f06dbedb",
       "source_id": "PT-S277",
       "stance": "supports",
       "version": "r22-f182"
@@ -4709,7 +4709,7 @@
     },
     {
       "claim_id": "PT-C344",
-      "excerpt": "o CCOP promoveu cerrada campanha contra o recurso",
+      "excerpt": "promoveu cerrada campanha",
       "id": "PT-F194",
       "locator": "p. 269, § Por sua vez",
       "period": [
@@ -4718,7 +4718,7 @@
       ],
       "read": true,
       "scope": "Le Cercle catholique ouvrier de Porto mène campagne dans O Grito do Povo contre le recours à la grève tout en jugeant la revendication juste.",
-      "sha256": "c9adbb2b4f269437bd3bf829224e7f886b02741c506eeec4c5743dee20455381",
+      "sha256": "a22dccc2915a3069b4989193f86123b8a44714fdf28ab1e6e86f3dd4453111aa",
       "source_id": "PT-S288",
       "stance": "supports",
       "version": "r22-f194"

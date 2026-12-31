@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.2",
+  "class": "side_story",
+  "id": "PT-SS08",
+  "kind": "detour",
+  "status": "candidate",
+  "lineage_quality": "full",
+  "title": "Combien de bateaux faut-il pour perdre sa mise ?",
+  "arc": "ARC-07",
+  "related_arcs": [],
+  "purpose": "Comparer commande royale, financement et emploi des navires. Revenir au risque d’un armateur du Douro.",
+  "reason_off_trunk": "Le changement de lieu, de période ou d’échelle demande un détour. Comparer commande royale, financement et emploi des navires. Revenir au risque d’un armateur du Douro.",
+  "payoff": "Comparer commande royale, financement et emploi des navires. Revenir au risque d’un armateur du Douro.",
+  "map_eligible": false,
+  "reader_policy": {
+    "min_age": 14,
+    "long_form": true
+  },
+  "lineage": {
+    "claim_ids": [
+      "PT-C09",
+      "PT-C124",
+      "PT-C127",
+      "PT-C133",
+      "PT-C166",
+      "PT-C173",
+      "PT-C186",
+      "PT-C187",
+      "PT-C192",
+      "PT-C193",
+      "PT-C194",
+      "PT-C195",
+      "PT-C196",
+      "PT-C273",
+      "PT-C274"
+    ],
+    "source_ids": [
+      "PT-S09",
+      "PT-S134",
+      "PT-S135",
+      "PT-S136",
+      "PT-S142",
+      "PT-S154",
+      "PT-S155",
+      "PT-S156",
+      "PT-S160",
+      "PT-S161",
+      "PT-S162",
+      "PT-S163",
+      "PT-S164",
+      "PT-S230",
+      "PT-S231"
+    ],
+    "bridge_ids": [],
+    "hil_ids": [
+      "HIL-01",
+      "HIL-03",
+      "HIL-06",
+      "HIL-07"
+    ],
+    "drift_paths": [],
+    "origin_paths": []
+  },
+  "placement": {
+    "section_anchor": "8. Les îles vues de la cale",
+    "return_to": "anchor:Redescendons vers la douane. Pour les marchands"
+  },
+  "zoom_excursion": null,
+  "analysis": null,
+  "visual": null,
+  "content": {
+    "takeaway": "Comparer commande royale, financement et emploi des navires. Revenir au risque d’un armateur du Douro.",
+    "body_markdown": "Mettons-nous à la place du marchand qui apprend qu’un navire chargé de sucre a été attaqué en route vers les Flandres. La première chose qu’il veut savoir tient en quelques mots. De quel bateau s’agit-il ? Il lui reste ensuite à faire la liste de ceux qui vont perdre de l’argent. Derrière le nom d’un port inscrit dans une archive se cachent l’homme qui a fourni le bâtiment, celui qui a avancé les fonds et les propriétaires des marchandises. Le même homme a pu jouer plusieurs rôles. C’est justement ce que nous ignorons du navire de Porto en 1518.\n\nSur la route des Indes, nous avons la chance de pouvoir ouvrir deux autres documents. Le premier est la copie conservée d’un journal du voyage de Vasco de Gama. À l’ouverture du récit, en 1497, la décision revient à Manuel Ier. Le roi envoie quatre navires chercher les épices. Sa volonté suffit à faire tenir le départ dans une phrase. Essayons d’en faire autant avec la liste des dépenses. Quelle part du prix des voiles, des vivres et des coques a-t-il avancée ? Sur ce point, la phrase ne nous est d’aucun secours.\n\nEn revanche, on peut regarder la flotte quitter le port bâtiment par bâtiment. Deux *naus*, le São Gabriel et le São Rafael. Une caravelle, le Bérrio. Un bâtiment pour les provisions. Un quart de la flottille, à compter les coques, sert donc au ravitaillement. Le galion, que l’on imagine si bien ouvrant la route aux navigateurs, manque à l’appel.\n\nÀ Lisbonne, une description du XVIe siècle donne une idée du travail à terre. À la Ribeira das Naus, il distingue 227 charpentiers de marine et 100 calfats. Les uns montent les coques. Aux autres de faire en sorte que la mer reste à l’extérieur, joint après joint. Pour comparer ce chantier avec ceux du Douro, il nous faudrait trouver à Porto une liste établie la même année et comptant les métiers de la même façon.\n\nLe second document change de narrateur. En 1505, le marchand Lucas Rem raconte avoir passé contrat avec le roi du Portugal pour armer trois navires. L’historien qui cite son journal, Jürgen Pohle, chiffre à 65 400 cruzados le capital nécessaire. On aurait vite fait de poser à côté de cette somme les quatre bâtiments de Gama et d’en tirer le prix moyen d’une expédition. Huit ans séparent les deux départs. Quant au contrat de Rem, il faudrait en lire les clauses sur les pertes pour savoir lequel des signataires aurait payé si un navire avait manqué au retour.\n\nEt de quoi aurait-on rempli les cales ? À Galle, dans l’actuel Sri Lanka, une compilation fait état d’une offre de quatre cents *bahars* de cannelle. Au moment où l’offre est faite, il reste à savoir si la marchandise a été livrée et payée. Pour calculer ce qui reviendra à un associé en Europe, il faudra aussi connaître les pertes du voyage. Quatre cents mesures promises sur un quai sont bien loin de quatre cents mesures vendues sur l’autre.\n\nChangeons de quai. L’histoire du sud de l’Inde nous a laissé le souvenir des Chola. Leur puissance s’achève au XIIIe siècle. Plus de deux cents ans séparent cette fin de la prise de Goa, sur la côte occidentale, en 1510. Les Portugais y combattent le sultanat de Bijapur avec l’aide de Timayya, un allié local. Les chevaux expliquent une partie de l’intérêt que les voisins de Goa portent à son port.\n\nLe souverain de Vijayanagara, désigné dans le récit sous le nom de Narsinga, voudrait que tous les chevaux débarqués à Goa lui soient réservés. On comprend l’avantage militaire qu’il aurait pu en tirer. De là à faire de Timayya l’exécutant d’un plan arrêté à sa cour, il manque une instruction, une lettre, quelque chose qui relie l’aide apportée en 1510 à la négociation sur les chevaux.\n\nUn récit des négociations rapporte pourtant qu’on offrait aussi à Bijapur de choisir les chevaux en priorité. Que pouvait donc valoir une promesse d’exclusivité dans un port où les deux ennemis trouvaient à qui parler ? En 1530, lorsque Goa prend à Cochin son rang de capitale des possessions portugaises d’Orient, on y traite des rivalités du continent autant que du départ des cargaisons vers l’Atlantique.\n\nDe retour à Porto, le marchand qui attend une lettre des Flandres garde son inquiétude entière. Mais on sait désormais quelles pièces lui demander pour juger de ses pertes. Il faudrait le contrat qui l’engage et le compte de la vente, si vente il y eut. Entre les deux, il y a toute la place d’un océan.",
+    "legacy_titles": []
+  },
+  "render": {
+    "label": "Petit détour",
+    "marker": "[SIDE-STORY:PT-SS08]",
+    "required_in_reader": false
+  }
+}

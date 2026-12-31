@@ -1,0 +1,16 @@
+{
+  "id": "PT-C364",
+  "arc": "ARC-07",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Après un débarquement en Algarve, les libéraux prennent Lisbonne le 24 juillet 1833.",
+  "claim": "Après un débarquement en Algarve, les libéraux prennent Lisbonne le 24 juillet 1833.",
+  "bounded_by": "La levée du siège à Porto est distincte.",
+  "run": "PT-R23",
+  "source_ids": [
+    "PT-S302"
+  ]
+}

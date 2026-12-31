@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.2",
+  "class": "side_story",
+  "id": "PT-SS10",
+  "kind": "false_lead",
+  "status": "candidate",
+  "lineage_quality": "full",
+  "title": "Le vin avait mauvaise presse avant le séisme",
+  "arc": "ARC-07",
+  "related_arcs": [],
+  "purpose": "Éprouver l’hypothèse d’un déplacement du commerce de Lisbonne vers Porto.",
+  "reason_off_trunk": "Le changement de lieu, de période ou d’échelle demande un détour. Éprouver l’hypothèse d’un déplacement du commerce de Lisbonne vers Porto.",
+  "payoff": "Éprouver l’hypothèse d’un déplacement du commerce de Lisbonne vers Porto.",
+  "map_eligible": false,
+  "reader_policy": {
+    "min_age": 14,
+    "long_form": false
+  },
+  "lineage": {
+    "claim_ids": [
+      "PT-C181",
+      "PT-C182",
+      "PT-C218",
+      "PT-C257",
+      "PT-C301"
+    ],
+    "source_ids": [
+      "PT-S149",
+      "PT-S150",
+      "PT-S186",
+      "PT-S216",
+      "PT-S242"
+    ],
+    "bridge_ids": [],
+    "hil_ids": [
+      "HIL-01",
+      "HIL-03"
+    ],
+    "drift_paths": [],
+    "origin_paths": []
+  },
+  "placement": {
+    "section_anchor": "10. Le vin qu’on disait dangereux",
+    "return_to": "anchor:À combien se vend alors une pipe"
+  },
+  "zoom_excursion": null,
+  "analysis": null,
+  "visual": null,
+  "content": {
+    "takeaway": "Éprouver l’hypothèse d’un déplacement du commerce de Lisbonne vers Porto.",
+    "body_markdown": "Le 1er novembre 1755, à Lisbonne, le séisme détruit entre autres l’édifice de la douane, sur le Tage. Sur le Douro, la maison où l’on a levé les droits est toujours là. Il serait tentant de transporter d’une ville à l’autre, avec les bureaux, les contrats et les cargaisons.\n\nLa lettre de septembre 1754 nous en empêche. Les commissionnaires de Porto s’inquiétaient déjà pour le vin alors que la douane de Lisbonne tenait encore debout. Qu’une partie du trafic ait pu changer de port après la catastrophe reste à mesurer. Pour y parvenir, il faudrait suivre les mêmes consignataires avant et après le séisme, sur les deux fleuves.",
+    "legacy_titles": []
+  },
+  "render": {
+    "label": "Fausse piste",
+    "marker": "[SIDE-STORY:PT-SS10]",
+    "required_in_reader": false
+  }
+}

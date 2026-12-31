@@ -1,0 +1,58 @@
+{
+  "id": "PT-RC08",
+  "arc": "ARC-08",
+  "class": "arc_recap",
+  "schema_version": "1.0",
+  "status": "candidate",
+  "causal_schema": {
+    "drivers": [
+      {
+        "summary": "Le 4 novembre 1877, l’ouverture du pont Maria Pia permet la liaison ferroviaire entre nord et sud au-dessus du Douro.",
+        "claim_id": "PT-C322"
+      }
+    ],
+    "amplifiers": [
+      {
+        "summary": "Le 7 décembre 2002, la ligne bleue ouvre de Trindade à Senhor de Matosinhos. Le métro reste gratuit jusqu’au lancement du service payant en janvier 2003.",
+        "claim_id": "PT-C337"
+      }
+    ],
+    "constraints": [
+      {
+        "summary": "Dans les premières ilhas ouvrières de Porto, des logements d’environ 20 m² ont une seule façade et aucune salle de bains privative.",
+        "claim_id": "PT-C324"
+      }
+    ],
+    "consequences": [
+      {
+        "summary": "Les quatre anciennes paroisses de Miragaia, São Nicolau, Vitória et Sé comptent ensemble 27 961 habitants en 1981 et 13 218 en 2001, soit environ 53 % de baisse.",
+        "claim_id": "PT-C339"
+      }
+    ]
+  },
+  "protagonists": [
+    {
+      "name": "Habitants des ilhas",
+      "objective": "Obtenir un logement décent",
+      "claim_ids": [
+        "PT-C322",
+        "PT-C337",
+        "PT-C324",
+        "PT-C339"
+      ]
+    }
+  ],
+  "what_changed": [
+    "L’amélioration des accès accompagne une forte baisse du nombre d’habitants de quatre paroisses. Aucun effet causal direct n’est établi."
+  ],
+  "prepares_next": [
+    {
+      "bullet": "Peut-on retrouver des séries de loyers et de population à périmètre constant ?",
+      "bridge_ids": []
+    }
+  ],
+  "render": {
+    "marker": "[ARC-RECAP:PT-RC08]",
+    "required_in_reader": false
+  }
+}

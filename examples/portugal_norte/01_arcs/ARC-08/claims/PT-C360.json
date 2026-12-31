@@ -1,0 +1,16 @@
+{
+  "id": "PT-C360",
+  "arc": "ARC-08",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le décret permet aux producteurs remplissant les conditions d’exporter leur porto en bouteilles.",
+  "claim": "Le décret permet aux producteurs remplissant les conditions d’exporter leur porto en bouteilles.",
+  "bounded_by": "Il reste des exigences de qualité et de capacité.",
+  "run": "PT-R23",
+  "source_ids": [
+    "PT-S299"
+  ]
+}

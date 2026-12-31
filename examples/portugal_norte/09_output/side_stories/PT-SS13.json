@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.2",
+  "class": "side_story",
+  "id": "PT-SS13",
+  "kind": "detour",
+  "status": "candidate",
+  "lineage_quality": "full",
+  "title": "Le métal qui manque aux comptes de Porto",
+  "arc": "ARC-07",
+  "related_arcs": [],
+  "purpose": "Distinguer or échangé, métal extrait, impôt et simulations nationales.",
+  "reason_off_trunk": "Le changement de lieu, de période ou d’échelle demande un détour. Distinguer or échangé, métal extrait, impôt et simulations nationales.",
+  "payoff": "Distinguer or échangé, métal extrait, impôt et simulations nationales.",
+  "map_eligible": false,
+  "reader_policy": {
+    "min_age": 14,
+    "long_form": false
+  },
+  "lineage": {
+    "claim_ids": [
+      "PT-C175",
+      "PT-C176",
+      "PT-C177",
+      "PT-C178",
+      "PT-C179",
+      "PT-C180",
+      "PT-C212",
+      "PT-C53",
+      "PT-C54"
+    ],
+    "source_ids": [
+      "PT-S139",
+      "PT-S140",
+      "PT-S144",
+      "PT-S145",
+      "PT-S146",
+      "PT-S147",
+      "PT-S148",
+      "PT-S180",
+      "PT-S51"
+    ],
+    "bridge_ids": [],
+    "hil_ids": [
+      "HIL-01",
+      "HIL-03",
+      "HIL-06",
+      "HIL-07",
+      "HIL-08"
+    ],
+    "drift_paths": [],
+    "origin_paths": []
+  },
+  "placement": {
+    "section_anchor": "10. Le vin qu’on disait dangereux",
+    "return_to": "anchor:Reste à trouver preneur. Que vaut cet"
+  },
+  "zoom_excursion": null,
+  "analysis": null,
+  "visual": null,
+  "content": {
+    "takeaway": "Distinguer or échangé, métal extrait, impôt et simulations nationales.",
+    "body_markdown": "Vers 1694, quelques années avant le traité de Methuen, on trouve de l’or alluvionnaire dans la région du Brésil qui deviendra le Minas Gerais. Au moment de la fonte, le prélèvement qu’on appelle *quinto* réserve au roi une part sur cinq. Quelle fraction de la richesse qui passe par les mains des marchands de Porto cette découverte peut-elle expliquer ? L’histoire d’un métal change beaucoup selon l’endroit où l’on tient la balance.\n\nAuparavant, pour obtenir de l’or sur la Costa da Mina, on apportait entre autres des textiles marocains et des manilles de cuivre. Les Portugais entraient dans un commerce où les Wangara occupaient déjà, selon l’historien Ivor Wilks, une position dominante dans les échanges d’or akan. Plus loin, les mines du Bouré relevaient des souverains du Mali. Un acheteur présent sur la côte pouvait donc rester entièrement tributaire des hommes qui faisaient venir le métal jusqu’à lui.\n\nEn Angola, le métal qu’on espère trouver à Cambambe en 1605 est de l’argent. Les gisements fabuleux se dérobent. À Massangano, ce qui relie la région à l’économie luso-brésilienne se lit dans le sort de personnes capturées et réduites en esclavage. Une carte des « pays de l’or » laisserait dans l’ombre ces liens forcés entre les deux rives de l’Atlantique.\n\nDeux expériences tentées par des historiens de l’économie donnent des résultats qui semblent se contredire. Dans l’une, un Portugal privé de l’afflux d’or brésilien aurait eu vers 1800 un revenu par tête plus élevé. Dans l’autre, supprimer les liens commerciaux avec l’empire à leur apogée coûte au pays environ un cinquième de son revenu par habitant. Le premier calcul retire le choc de l’or, le second enlève aussi aux marchands leurs débouchés. Il manque toujours, pour descendre à l’échelle de Porto, le compte d’une maison qui aurait encaissé de l’or et payé avec lui sa prochaine commande.",
+    "legacy_titles": []
+  },
+  "render": {
+    "label": "Petit détour",
+    "marker": "[SIDE-STORY:PT-SS13]",
+    "required_in_reader": false
+  }
+}

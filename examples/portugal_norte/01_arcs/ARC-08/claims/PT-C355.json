@@ -1,0 +1,16 @@
+{
+  "id": "PT-C355",
+  "arc": "ARC-08",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Dans sa lettre à son mari, alors gouverneur de São Paulo, l’épouse du morgado de Mateus se plaint qu’une fille de ce dernier préfère volailles et douceurs au bœuf et à la morue.",
+  "claim": "Dans sa lettre à son mari, alors gouverneur de São Paulo, l’épouse du morgado de Mateus se plaint qu’une fille de ce dernier préfère volailles et douceurs au bœuf et à la morue.",
+  "bounded_by": "Lettre connue par citation indirecte. La jeune fille n’exprime pas elle-même ses goûts dans cet extrait.",
+  "run": "PT-R23",
+  "source_ids": [
+    "PT-S296"
+  ]
+}

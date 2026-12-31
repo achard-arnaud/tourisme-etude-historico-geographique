@@ -1,0 +1,16 @@
+{
+  "id": "PT-C366",
+  "arc": "ARC-08",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La proclamation de la République date du 5 octobre 1910.",
+  "claim": "La proclamation de la République date du 5 octobre 1910.",
+  "bounded_by": "Date distincte de l’adoption de la Constitution.",
+  "run": "PT-R23",
+  "source_ids": [
+    "PT-S304"
+  ]
+}

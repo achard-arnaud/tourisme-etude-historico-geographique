@@ -1,0 +1,16 @@
+{
+  "id": "PT-C357",
+  "arc": "ARC-08",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "À l’approche de Noël 2024, le reportage de JPN à Porto signale que les commerces commencent à emballer les tranches de morue.",
+  "claim": "À l’approche de Noël 2024, le reportage de JPN à Porto signale que les commerces commencent à emballer les tranches de morue.",
+  "bounded_by": "Le geste est documenté. Le pays d’origine de ces morceaux n’est pas établi.",
+  "run": "PT-R23",
+  "source_ids": [
+    "PT-S298"
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "0": {
+    "title": "Avant de passer le pont",
+    "index": 0,
+    "fragment_ids": [
+      "PT-F030",
+      "PT-F134",
+      "PT-F137",
+      "PT-F159",
+      "PT-F173"
+    ],
+    "side_stories": []
+  },
+  "1": {
+    "title": "1. Deux maisons sous la Sé",
+    "index": 1,
+    "fragment_ids": [
+      "PT-F133",
+      "PT-F134",
+      "PT-F135"
+    ],
+    "side_stories": []
+  },
+  "2": {
+    "title": "2. Le dernier relais avant Braga",
+    "index": 2,
+    "fragment_ids": [
+      "PT-F030",
+      "PT-F136",
+      "PT-F137",
+      "PT-F138"
+    ],
+    "side_stories": []
+  },
+  "3": {
+    "title": "3. L’argent du roi suève",
+    "index": 3,
+    "fragment_ids": [
+      "PT-F137",
+      "PT-F138",
+      "PT-F139",
+      "PT-F140",
+      "PT-F141",
+      "PT-F142"
+    ],
+    "side_stories": []
+  },
+  "4": {
+    "title": "4. Le jour où les navires firent un pont",
+    "index": 4,
+    "fragment_ids": [
+      "PT-F143",
+      "PT-F144",
+      "PT-F145",
+      "PT-F146"
+    ],
+    "side_stories": []
+  },
+  "5": {
+    "title": "5. Un sou le jeudi saint",
+    "index": 5,
+    "fragment_ids": [
+      "PT-F031",
+      "PT-F064",
+      "PT-F070",
+      "PT-F071",
+      "PT-F072",
+      "PT-F073",
+      "PT-F101",
+      "PT-F121",
+      "PT-F122",
+      "PT-F147",
+      "PT-F148",
+      "PT-F149",
+      "PT-F150",
+      "PT-F151",
+      "PT-F198"
+    ],
+    "side_stories": [
+      "PT-SS07"
+    ]
+  },
+  "6": {
+    "title": "6. Deux cents maravédis pour l’Olival",
+    "index": 6,
+    "fragment_ids": [
+      "PT-F065",
+      "PT-F150",
+      "PT-F151",
+      "PT-F152",
+      "PT-F153",
+      "PT-F154",
+      "PT-F155",
+      "PT-F156",
+      "PT-F157",
+      "PT-F158"
+    ],
+    "side_stories": []
+  },
+  "7": {
+    "title": "7. Ce qui reste sur le quai",
+    "index": 7,
+    "fragment_ids": [
+      "PT-F032",
+      "PT-F123",
+      "PT-F151",
+      "PT-F158",
+      "PT-F159"
+    ],
+    "side_stories": []
+  },
+  "7a": {
+    "title": "8. Les îles vues de la cale",
+    "index": 8,
+    "fragment_ids": [
+      "PT-F001",
+      "PT-F002",
+      "PT-F003",
+      "PT-F004",
+      "PT-F017",
+      "PT-F018",
+      "PT-F019",
+      "PT-F020",
+      "PT-F032",
+      "PT-F033",
+      "PT-F034",
+      "PT-F039",
+      "PT-F040",
+      "PT-F041",
+      "PT-F042",
+      "PT-F043",
+      "PT-F058",
+      "PT-F074",
+      "PT-F075",
+      "PT-F076",
+      "PT-F104",
+      "PT-F105",
+      "PT-F106",
+      "PT-F123",
+      "PT-F124",
+      "PT-F151",
+      "PT-F156",
+      "PT-F160",
+      "PT-F161",
+      "PT-F199"
+    ],
+    "side_stories": [
+      "PT-SS08"
+    ]
+  },
+  "8": {
+    "title": "9. La licence des cent pipes",
+    "index": 9,
+    "fragment_ids": [
+      "PT-F005",
+      "PT-F006",
+      "PT-F007",
+      "PT-F008",
+      "PT-F009",
+      "PT-F015",
+      "PT-F016",
+      "PT-F035",
+      "PT-F036",
+      "PT-F037",
+      "PT-F038",
+      "PT-F102",
+      "PT-F103",
+      "PT-F125",
+      "PT-F126",
+      "PT-F156",
+      "PT-F160",
+      "PT-F161",
+      "PT-F162",
+      "PT-F199",
+      "PT-F200",
+      "PT-F201",
+      "PT-F202",
+      "PT-F211"
+    ],
+    "side_stories": [
+      "PT-SS09",
+      "PT-SS12"
+    ]
+  },
+  "9": {
+    "title": "10. Le vin qu’on disait dangereux",
+    "index": 10,
+    "fragment_ids": [
+      "PT-F010",
+      "PT-F011",
+      "PT-F012",
+      "PT-F013",
+      "PT-F021",
+      "PT-F022",
+      "PT-F023",
+      "PT-F024",
+      "PT-F025",
+      "PT-F026",
+      "PT-F027",
+      "PT-F028",
+      "PT-F029",
+      "PT-F062",
+      "PT-F066",
+      "PT-F067",
+      "PT-F068",
+      "PT-F069",
+      "PT-F107",
+      "PT-F108",
+      "PT-F127",
+      "PT-F151",
+      "PT-F163",
+      "PT-F164",
+      "PT-F165",
+      "PT-F166"
+    ],
+    "side_stories": [
+      "PT-SS13",
+      "PT-SS10"
+    ]
+  },
+  "10": {
+    "title": "11. Le jour où le pont a cédé",
+    "index": 11,
+    "fragment_ids": [
+      "PT-F077",
+      "PT-F078",
+      "PT-F079",
+      "PT-F080",
+      "PT-F081",
+      "PT-F082",
+      "PT-F083",
+      "PT-F084",
+      "PT-F085",
+      "PT-F086",
+      "PT-F087",
+      "PT-F088",
+      "PT-F109",
+      "PT-F110",
+      "PT-F111",
+      "PT-F128",
+      "PT-F146",
+      "PT-F167"
+    ],
+    "side_stories": []
+  },
+  "10a": {
+    "title": "12. Le retour de Pierre",
+    "index": 12,
+    "fragment_ids": [
+      "PT-F089",
+      "PT-F090",
+      "PT-F112",
+      "PT-F113",
+      "PT-F156",
+      "PT-F167",
+      "PT-F168",
+      "PT-F169",
+      "PT-F170",
+      "PT-F212",
+      "PT-F213",
+      "PT-F214"
+    ],
+    "side_stories": []
+  },
+  "11": {
+    "title": "13. Le temps gagné sur le Douro",
+    "index": 13,
+    "fragment_ids": [
+      "PT-F099",
+      "PT-F115",
+      "PT-F116",
+      "PT-F170",
+      "PT-F171",
+      "PT-F172",
+      "PT-F173",
+      "PT-F174"
+    ],
+    "side_stories": []
+  },
+  "11a": {
+    "title": "14. La onzième heure",
+    "index": 14,
+    "fragment_ids": [
+      "PT-F175",
+      "PT-F176",
+      "PT-F177",
+      "PT-F178",
+      "PT-F179",
+      "PT-F180",
+      "PT-F193",
+      "PT-F194",
+      "PT-F195",
+      "PT-F196",
+      "PT-F197",
+      "PT-F215",
+      "PT-F216"
+    ],
+    "side_stories": []
+  },
+  "12": {
+    "title": "15. L’adresse qu’on vous donne",
+    "index": 15,
+    "fragment_ids": [
+      "PT-F018",
+      "PT-F044",
+      "PT-F045",
+      "PT-F046",
+      "PT-F047",
+      "PT-F048",
+      "PT-F049",
+      "PT-F050",
+      "PT-F051",
+      "PT-F052",
+      "PT-F053",
+      "PT-F054",
+      "PT-F055",
+      "PT-F060",
+      "PT-F061",
+      "PT-F063",
+      "PT-F091",
+      "PT-F092",
+      "PT-F093",
+      "PT-F094",
+      "PT-F095",
+      "PT-F096",
+      "PT-F097",
+      "PT-F098",
+      "PT-F100",
+      "PT-F114",
+      "PT-F117",
+      "PT-F118",
+      "PT-F119",
+      "PT-F120",
+      "PT-F129",
+      "PT-F130",
+      "PT-F131",
+      "PT-F132",
+      "PT-F174",
+      "PT-F180",
+      "PT-F181",
+      "PT-F182",
+      "PT-F183",
+      "PT-F184",
+      "PT-F189",
+      "PT-F203",
+      "PT-F204",
+      "PT-F205",
+      "PT-F206",
+      "PT-F208",
+      "PT-F209",
+      "PT-F210"
+    ],
+    "side_stories": [
+      "PT-SS11"
+    ]
+  },
+  "13": {
+    "title": "16. Une nuit à Porto",
+    "index": 16,
+    "fragment_ids": [
+      "PT-F056",
+      "PT-F057",
+      "PT-F134",
+      "PT-F185",
+      "PT-F186",
+      "PT-F187",
+      "PT-F188",
+      "PT-F189",
+      "PT-F190",
+      "PT-F191",
+      "PT-F192",
+      "PT-F207"
+    ],
+    "side_stories": []
+  }
+}

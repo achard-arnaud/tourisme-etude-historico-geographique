@@ -1,4 +1,7 @@
 # Portugal • Une frontière, plusieurs horizons
+
+**[Porto, la ville à deux hauteurs](09_output/porto_chronologique/recit.md)** · 31 décembre 2026 · [Atelier des quatre versions](09_output/porto_chronologique/) · [Revue des preuves](04_graph/revue_r23.md)
+
 29 décembre 2026 · Première enquête, sans promotion au manuscrit.
 
 **Pourquoi une couronne commune n’a-t-elle pas effacé le royaume et comment les circuits économiques ont-ils traversé la frontière ?** Le Nord constitue le terrain principal. Lisbonne possède son propre dossier. Le cadre national sert à tester ce que les politiques de cour changent à l’échelle de la rue, du troupeau et du navire.
