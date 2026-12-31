@@ -1,0 +1,96 @@
+{
+  "title": "Porto · Qui fait la ville ?",
+  "base": "09_output/porto_traversees",
+  "parts": [
+    "A.json",
+    "B.json",
+    "C.json",
+    "D.json",
+    "E.json"
+  ],
+  "inputs": {
+    "09_output/porto_traversees/parties/A.json": "867685ba6899f7e1ada61711ac412e0b806f69cf4c149c62c434a9da8620d762",
+    "09_output/porto_traversees/parties/B.json": "58a5ea481955c775e4b69b271a7c326b2d8014de217486912dd68427505f104a",
+    "09_output/porto_traversees/parties/C.json": "bb11e3fbe200f8ff32d11fc98de910fc860d8356e93d7656ced0dc34b6fd288e",
+    "09_output/porto_traversees/parties/D.json": "9a0f33b50d1a3c1c216a91c7504f8b0f0ab45f8b7d280ed1b2e2a59feeb64455",
+    "09_output/porto_traversees/parties/E.json": "5eee54b99f488b2854c515f9ef82d7b06b43f4a771d7618bcccc21fef4637229",
+    "09_output/porto_traversees/matrice.csv": "c17572efe84b2f147e4519ae929cba4d5874957adf69ffbc7829122883c669bb",
+    "09_output/porto_traversees/edition.json": "b96a538dbe6887d7f1c92a8cdb1eee5a350d3d8cff6c24366be6351d330cd298",
+    "05_sources/evidence_r24.json": "d6e353882f33c1dc3bfff46244ab8ae6403a77e523ffd657d3e92c811e20a532",
+    "08_questions/question_register.json": "cd82f7c7466671d25255b597e7bffa948579c14da9af9a3d6dccad676a1d9fd4",
+    "00_method/reprise.json": "77715654e516dd7ecefe990b617281e5982b99ac97515ef766e0f455adf82152"
+  },
+  "routes": {
+    "PT-Q01": {
+      "home": "A4-02",
+      "return": "B2-05",
+      "mechanism": "Les revenus affectés au gîte puis les cotisations financent l’accueil."
+    },
+    "PT-Q02": {
+      "home": "A2-01",
+      "return": "B2-02",
+      "mechanism": "Hugo arrive de Compostelle. Un siècle après, Rome sollicite le prélat de cette même ville au sujet des franciscains de Porto."
+    },
+    "PT-Q03": {
+      "home": "B1-02",
+      "return": "E4-07",
+      "mechanism": "La maison décomptée sur le bâton revient dans le calcul des adresses. L’unité de compte change avec le droit en jeu."
+    },
+    "PT-Q04": {
+      "home": "B2-06",
+      "return": "E1-02",
+      "mechanism": "Le coffre des requêtes revient à côté de la caisse des ouvriers. Le droit de demander diffère du pouvoir de décider."
+    },
+    "PT-Q05": {
+      "home": "B4-05",
+      "return": "C1-01",
+      "mechanism": "Une part des recettes douanières paie le palais dont les quatre médaillons célèbrent des actes de droit."
+    },
+    "PT-Q06": {
+      "home": "C1-05",
+      "return": "B2-04",
+      "mechanism": "Relire les admissions de l’ordre à la lumière du statut des nouveaux-chrétiens. Un nom ou une profession ne livre pas une croyance."
+    },
+    "PT-Q07": {
+      "home": "C4-01",
+      "return": "D1-05",
+      "mechanism": "Réserver un achat permet de peser sur le fournisseur."
+    },
+    "PT-Q08": {
+      "home": "C2-08",
+      "return": "D3-07",
+      "mechanism": "La liaison du Brésil avec le Nord change de sens quand les ports s’ouvrent. On peut continuer à transporter et perdre son rôle d’intermédiaire."
+    },
+    "PT-Q09": {
+      "home": "D1-02",
+      "return": "D4-07",
+      "mechanism": "La traction sur la rive devient un travail menacé par le rail."
+    },
+    "PT-Q10": {
+      "home": "D1-05",
+      "return": "D3-04",
+      "mechanism": "Une rupture du crédit et une guerre modifient séparément les expéditions."
+    },
+    "PT-Q11": {
+      "home": "D3-09",
+      "return": "B4-04",
+      "mechanism": "Le siège réapparaît dans les murs et les recettes des bâtiments réaffectés après les combats."
+    },
+    "PT-Q12": {
+      "home": "E1-05",
+      "return": "E1-06",
+      "mechanism": "À la pétition répond le financement de la grève."
+    },
+    "PT-Q13": {
+      "home": "E3-04",
+      "return": "E3-07",
+      "mechanism": "Rendre visible le travail féminin à terre dans deux filières différentes."
+    },
+    "PT-Q14": {
+      "home": "E4-05",
+      "return": "A4-01",
+      "mechanism": "Le dortoir encombré de marchandises et la rue vouée aux séjours courts ramènent la question de la place disponible pour autrui."
+    }
+  },
+  "evidence": "05_sources/evidence_r24.json"
+}
