@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "run_id": "PT-R33",
+  "status": "draft",
+  "mode": "composition",
+  "project_roots": [
+    "examples/portugal_norte"
+  ],
+  "runtime_context_files": [],
+  "state_before": {
+    "run": "PT-R32"
+  },
+  "dispatched_skills": [
+    {
+      "skill": "analyzing-regional-global-systems",
+      "status": "executed",
+      "reason": "Tester les liaisons par une opération identifiable. Séparer métiers génois et concurrence vénitienne, géographie des refuges et appartenance religieuse, volumes de navigation et bénéfices. Réintroduire les ateliers de Porto dans le récit du port.",
+      "outputs": [
+        "examples/portugal_norte/09_output/porto_reconstruction/passes/07.json"
+      ]
+    }
+  ],
+  "skipped_skills": [],
+  "validations": [
+    "audit_workflow",
+    "replay_narrative"
+  ],
+  "state_after": {
+    "candidate": "porto_reconstruction",
+    "checkpoint": "examples/portugal_norte/09_output/porto_reconstruction/passes/07.json"
+  },
+  "promotion_decision": "hold",
+  "next": [
+    "PT-R34"
+  ]
+}

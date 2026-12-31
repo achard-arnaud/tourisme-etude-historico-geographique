@@ -92,6 +92,10 @@ En avril 1315, à Valença, sur le Minho, le problème des voyageurs occupe jusq
 
 Le mercredi de foire a laissé deux actes royaux. Il est bien plus difficile de retrouver une matinée de travail ordinaire. Dans les villes du Portugal médiéval, des femmes tiennent un étal ou vont de porte en porte vendre de petites choses d’usage quotidien. D’autres nourrissent un enfant qu’on leur confie. Dans le travail des étoffes on les retrouve d’un bout à l’autre de la fabrication. Pour saisir ce que pouvait rapporter une pièce de drap avant même d’arriver au marché, il faudrait entrer dans toutes les maisons où elle a laissé quelques heures de travail.
 
+<a id="N01"></a>
+
+Deux ans après le choix du mercredi à Valença, Dinis passe contrat avec un Génois, Manuel Pessagno, pour établir à Lisbonne une flotte permanente de galères. Les Génois savent aussi prêter aux souverains et faire crédit aux marchands. En 1338, Alphonse IV leur accorde une charte de libertés. Pour le roi qui attend de la douane une part du prix des échanges, attirer celui qui sait faire venir des cargaisons peut rapporter davantage que lui faire payer au plus cher le droit de s’établir. À Porto même, la douane et la monnaie ont laissé leur adresse en bas de la ville, dans le bâtiment que l’on visite aujourd’hui sous le nom de Casa do Infante.
+
 <a id="A2-05"></a>
 
 Deux siècles après les campagnes d’Afonso, sur une petite pièce de La Corogne frappée au nom d’un autre roi du Portugal, Fernando, on reconnaît la tour d’Hercule et trois lettres, CRU. En 1369, l’offensive d’Henri II de Trastamare oblige Fernando à rembarquer. Son autorité se maintient quelque temps encore à La Corogne et à Tui. Pour nourrir La Corogne, il a fallu ordonner de charger à Lisbonne du blé, de l’orge et du vin. L’expansion sur le continent prenait déjà la mer. Entre la valeur du port et le coût de sa défense, on cherche encore dans cette affaire la part qui aurait décidé un roi à se battre pour les revenus des pèlerins.
@@ -188,9 +192,13 @@ Depuis la maison hébraïque de Tolède, une question nous accompagne. Que devie
 
 Le petit indice d’un voyage véritable nous vient d’une attaque. En 1518 des corsaires français interceptent un bâtiment de Porto qui va vers les Flandres avec du sucre. Un marchand de la ville, João Martins Ferreira, arme par ailleurs des navires pour Madère, où le sucre emploie des travailleurs libres et asservis. Impossible d’attribuer à Ferreira la cargaison attaquée. Le commerce des îles a déjà plusieurs géographies. Aux Açores, dont sept îles ont fait l’objet d’une autorisation de peuplement en 1439, le pastel des teinturiers trouve lui aussi des acheteurs en Europe du Nord.
 
+<a id="N02"></a>
+
+L’acheteur des sucres de Madère a vu arriver autre chose sur son marché. En 1499, le comptoir portugais des Flandres s’est déplacé de Bruges à Anvers. On y vend du poivre venu par le cap de Bonne-Espérance. Venise perd une partie du commerce qu’elle alimentait depuis la Méditerranée. Pour Lisbonne, l’intérêt d’Anvers tient aussi à ce qu’on peut y acheter, en particulier le cuivre et l’argent du centre de l’Europe dont on a besoin pour commercer en Asie. Dans ce circuit, la vente du poivre à une maison allemande peut préparer l’achat de la cargaison suivante. Reste à négocier, en Asie même, avec des souverains dont les priorités sont tout autres.
+
 <a id="C4-01"></a>
 
-Pendant que le sucre gagne les Flandres, une autre route s’ouvre. Vu d’Anvers, le poivre fait l’intérêt du voyage. Vu du plateau du Deccan, Goa vaut aussi pour les chevaux qu’on peut y débarquer. Plus de deux siècles séparent la fin de la puissance chola, en 1279, de la prise de Goa à Bijapur par les Portugais en 1510. Leur allié sur place s’appelle Timayya. Savoir qui l’avait mandaté est une autre affaire. En 1530, Goa remplacera Cochin comme capitale de l’Asie portugaise. Pour l’heure, le souverain de Vijayanagara voudrait que les chevaux qui arrivent au port lui soient réservés. Le récit de Sewell évoque aussi une offre de priorité faite à son rival de Bijapur.
+Vu d’Anvers, le poivre fait l’intérêt du voyage. Vu du plateau du Deccan, Goa vaut aussi pour les chevaux qu’on peut y débarquer. Plus de deux siècles séparent la fin de la puissance chola, en 1279, de la prise de Goa à Bijapur par les Portugais en 1510. Leur allié sur place s’appelle Timayya. Savoir qui l’avait mandaté est une autre affaire. En 1530, Goa remplacera Cochin comme capitale de l’Asie portugaise. Pour l’heure, le souverain de Vijayanagara voudrait que les chevaux qui arrivent au port lui soient réservés. Le récit de Sewell évoque aussi une offre de priorité faite à son rival de Bijapur.
 
 <a id="C4-02"></a>
 
@@ -222,6 +230,10 @@ Au Brésil, les hommes du Douro ont investi dans le sucre bien avant la grande r
 
 Au musée de Bragança, la famille Lopes Teles occupe quelques lignes. Elles obligent à déplier la carte de Madrid à Anvers. Un des siens, Fernando Montesinos, est né à Vila Flor en 1588. Il grandit sous un monarque qui règne aussi sur la Castille. Il a fallu une crise de succession et une intervention militaire en 1580 pour en arriver là. Aux Cortes de Tomar, l’année suivante, Philippe II d’Espagne, premier du nom au Portugal, a accepté le maintien de la monnaie, des institutions et des frontières du royaume. On peut donc travailler pour le même roi et changer de juridiction en route.
 
+<a id="N03"></a>
+
+À quoi le reconnaîtrait-on dans le sac d’un courrier ? L’une des dispositions de Tomar prévoit que les dépêches du conseil concerné seront faites en langue portugaise. Le souverain a changé. La chancellerie de Dinis nous avait appris à guetter, dans le registre, le passage du latin au portugais. Trois siècles après, le maintien de la langue fait partie de ce que le nouveau souverain doit garantir. Il faudrait ouvrir les plis, cette fois, pour vérifier comment ses officiers s’en acquittent.
+
 <a id="C2-05"></a>
 
 Une lettre du temps de l’Union laisse surprendre une négociation entre le roi et Porto. En janvier 1588 le roi autorise la sortie de cent pipes de vin, ou de la fraction que les édiles jugeront raisonnable. Il faut empêcher que l’on en tire davantage au préjudice des habitants. L’Armada part de Lisbonne en mai et les brûlots anglais s’approchent au large de Calais. On aurait là une magnifique histoire à raconter sur le vin de Porto embarqué contre les Anglais. La lettre s’arrête à la licence. Qui a vu les fûts monter à bord ?
@@ -240,11 +252,15 @@ Comment apprend-on que le roi a changé, loin de la foule qui l’acclame ? Au c
 
 <a id="C2-01"></a>
 
-En repensant à Lille, on se demande qui trouvait refuge en Flandre. Le dossier de Montesinos nous conduit à Anvers. Rien ici ne permet de lui faire traverser Lille, ni d’exclure qu’il y soit passé. À Anvers, entre 1530 et 1550, des nouveaux-chrétiens portugais participent aux processions et font des dons aux œuvres chrétiennes de la ville. Que sait-on de la liberté qu’ils avaient de prier autrement ? À partir de 1585, on retrouve des luthériens d’Anvers réfugiés à Amsterdam pour échapper aux persécutions espagnoles. Pour eux, Anvers était la ville à quitter.
+À Lille, notre enquête sur le sort des bannis s’était arrêtée à la sortie de la ville. Devant le panneau de Bragança, la même difficulté revient en sens inverse. Nous avons une ville d’arrivée. Était-elle un refuge ? Le dossier de Montesinos nous conduit à Anvers. Rien ici ne permet de lui faire traverser Lille, ni d’exclure qu’il y soit passé. À Anvers, entre 1530 et 1550, des nouveaux-chrétiens portugais participent aux processions et font des dons aux œuvres chrétiennes de la ville. Que sait-on de la liberté qu’ils avaient de prier autrement ? À partir de 1585, on retrouve des luthériens d’Anvers réfugiés à Amsterdam pour échapper aux persécutions espagnoles. Pour eux, Anvers était la ville à quitter.
 
 <a id="C2-02"></a>
 
 À Amsterdam, les archives montrent une synagogue portugaise en 1675. Dans les documents du XVIIe siècle dépouillés par une chercheuse, on retrouve dix-sept personnes venues de Porto. Avec un acte de décès, une liste et un édifice, on répond à trois questions différentes. Où un homme a-t-il fini ses jours ? D’où venaient certains membres d’un groupe ? Où ce groupe pouvait-il bâtir un lieu de prière ? Pour reconstituer le trajet d’une seule famille de Bragança, il faut résister à l’envie de prendre une réponse pour les trois.
+
+<a id="N04"></a>
+
+Sur notre carte des réseaux sépharades, il faudra donc deux crayons. Avec le premier, on pourra inscrire les lieux où des communautés juives issues de la péninsule Ibérique ont constitué des institutions. Avec le second, les places où les négociants d’origine portugaise ont noué des affaires. À Amsterdam, des noms pourront se retrouver sur les deux cartes. Il serait imprudent de compléter l’une par l’autre à Anvers ou à Madrid. Une maison qui a du crédit auprès d’un banquier peut fort bien être suspecte au tribunal de la foi.
 
 <a id="M03"></a>
 
@@ -360,6 +376,10 @@ Le 29 mars 1809, à l’entrée des Français de Soult, les habitants se précip
 
 Une commande perdue peut être plus difficile à reconquérir qu’une ville. Dès 1808, le Brésil ouvre sous conditions ses ports aux nations amies. Un acheteur britannique de coton peut désormais traiter directement au Brésil. Les accords de 1810 confortent cette ouverture, au détriment notamment des intermédiaires de Lisbonne. Où retrouver les Britanniques dans les comptes de Porto ? Pour les 37 bâtiments partis de Porto vers le Brésil en 1811, aucune maison britannique n’est inscrite comme destinataire. Il suffit de tourner la page de l’étude de Domingos Oliveira Silva pour découvrir que des Britanniques utilisent alors le nom de maisons portugaises pour servir leurs clients en Angleterre. Cela ne révèle aucun destinataire caché au Brésil. Cela montre combien il est difficile de savoir pour qui travaille un bateau.
 
+<a id="N05"></a>
+
+Entre 1808 et 1811, à Lisbonne, le nombre des navires qui sortent du port augmente. Comment perdre un commerce quand on voit davantage de voiles ? Imaginons une balle de coton. Tant que l’acheteur doit passer par un correspondant portugais, il y a dans le prix du voyage de quoi payer la commission de celui-ci. Si le client traite directement avec le vendeur, cette ligne peut disparaître du compte sans que personne ait renoncé à un seul ballot. Il faudrait savoir ce que portent les autres bateaux pour tirer du spectacle de la rade une conclusion sur les bénéfices de la place.
+
 <a id="C4-07"></a>
 
 À Bragança, un cartel nous avait fait suivre un muletier. Le jour où il achète lui-même ce qu’il charge, il fait le même chemin, à la même allure, mais il dépend maintenant du prix qu’on lui donnera à l’arrivée. Pour le négociant, le changement de 1808 peut être l’inverse. Les bateaux continuent d’aller et venir, seulement on peut se passer de lui.
@@ -374,7 +394,7 @@ Dans le Nord, la recette la plus trompeuse porte le nom même de saint Jacques. 
 
 <a id="C4-06"></a>
 
-À cette date, la souveraineté que les députés veulent exercer depuis Lisbonne leur échappe déjà outre-Atlantique. Le 7 septembre 1822, Pierre proclame l’indépendance du Brésil. De quel jour un négociant de Lisbonne daterait-il la perte de son client ? Il pourrait remonter jusqu’en 1808. La cour portugaise, réfugiée au Brésil devant l’invasion franco-espagnole, y autorise l’exportation directe vers les nations amies, moyennant des droits et avec une exception pour le bois-brésil. En 1810, les Britanniques obtiennent un accès encore plus facile à ce marché.
+À cette date, la souveraineté que les députés veulent exercer depuis Lisbonne leur échappe déjà outre-Atlantique. Le 7 septembre 1822, Pierre proclame l’indépendance du Brésil. De quel jour un négociant de Lisbonne daterait-il la perte de son client ? Il pourrait remonter jusqu’en 1808. En protégeant la traversée de la cour, les Britanniques avaient aidé la monarchie à échapper aux armées de Napoléon. Réfugiée à Rio, elle pouvait désormais régler les échanges sans passer par Lisbonne. Les accords de 1810 ont facilité l’accès des Britanniques au marché brésilien, au grand dam des intermédiaires de Lisbonne. La cour avait pourtant pris soin, en ouvrant les ports, de réserver le sort du bois-brésil. Un prince pouvait proclamer l’indépendance en un jour. Une partie du travail de séparation s’était faite à la douane.
 
 <a id="P08"></a>
 
@@ -430,6 +450,10 @@ Les cartes où l’on remplace le point de Porto par celui de Leixões font disp
 
 Entre-temps, trois ponts ont répondu à trois façons de traverser le Douro. Le pont suspendu Pênsil est en service dès 1843. En 1877, le pont Maria Pia donne au train une liaison entre le nord et le sud du pays. L’ouvrage de Théophile Seyrig donne à Porto et à Gaia deux hauteurs où se rejoindre. Mais si l’on vient à l’inauguration de 1886, il vaut mieux habiter en haut. Le tablier inférieur ne sera achevé qu’en 1888. Entre les deux, en 1887, la ligne du Douro a atteint la liaison avec Salamanque. À Leixões en revanche, après des décennies de projets qui auraient ramené le train vers la douane au fil du littoral, c’est par l’intérieur que la ligne de ceinture rejoindra Contumil. L’inauguration officielle attend septembre 1938.
 
+<a id="N06"></a>
+
+Remontons du quai vers les ateliers. Dans la géographie d’Élisée Reclus publiée en anglais en 1883, on trouve à Porto des filatures et des manufactures de coton, de lin, de soie et de laine, des fonderies et des raffineries de sucre. Les étoffes que nous avions vues compter par pièces à la frontière et le sucre qu’attendaient les navires flamands reparaissent dans une ville où l’on travaille la matière. Pour l’entrepreneur qui fait tourner les machines, l’avantage d’un bon accès à la ville vaut dans les deux sens. Il faut faire entrer les matières premières avant de pouvoir expédier les produits. Tous les matins, il faut aussi que les ouvriers puissent venir à l’heure.
+
 <a id="D4-07"></a>
 
 Retournons une dernière fois à Barqueiros. Le 14 juillet 1879, d’après les souvenirs de Monteiro Ramalho, les gens du village se sont levés tôt et sont partis en foule vers la gare du Bernardo. Au sifflet de la locomotive Andorinha, ils ont couru à sa rencontre sur la voie. Des fleurs, des branches, des jupes de toutes les couleurs. L’homme qui rapporte cette scène un siècle plus tard pense aux mariniers dont les bateaux ont fini par perdre le travail au profit du train. Sur le quai d’une gare, on peut voir ce qu’un pays vient de gagner en temps de transport. Pour savoir ce qu’il en reste aux familles, il faut rentrer chez elles.
@@ -475,6 +499,10 @@ Pour voir ce qu’on a fait d’un autre morceau de la ville religieuse, il suff
 <a id="K06"></a>
 
 En cet automne 1916 où l’on inaugure la gare, le Portugal est en guerre. L’Allemagne lui a déclaré la guerre en mars. Le gouvernement républicain redoute ce qu’une victoire allemande coûterait à ses possessions africaines. Des soldats portugais combattent au Mozambique contre les troupes de l’Afrique orientale allemande. Deux divisions sont envoyées en France. Sur la Lys, en avril 1918, elles subissent de lourdes pertes. Pour les familles, la distance qui sépare le pays du front dépend donc aussi du continent où l’on envoie leurs fils.
+
+<a id="N07"></a>
+
+Pour retrouver à Porto une trace de ces campagnes, retournons à Santo António, l’hôpital dont la Misericórdia avait posé la première pierre. Un siècle après les combats, on y a reconstitué pour une exposition jusqu’à la salle où l’on opérait en guerre. Les chercheurs qui ont préparé cette histoire des blessés ont prolongé l’enquête jusqu’en 1960. Le calendrier du soldat qui rentre chez lui blessé peut être plus long que celui de la République qui l’a envoyé au front.
 
 <a id="E2-02"></a>
 

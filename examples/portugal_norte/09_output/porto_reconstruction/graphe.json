@@ -559,5 +559,71 @@
     "echo": "E4-01",
     "scope": "Le MFA renverse Caetano.",
     "limit": "Distinguer renversement et élections."
+  },
+  {
+    "source": "PT-SXD",
+    "fragment": "PT-XN011",
+    "assertion": "PT-CXN011",
+    "pillar": "HIL-07",
+    "mechanism": "Le roi attire des compétences de navigation comme du crédit commercial.",
+    "passage": "N01",
+    "echo": "K02",
+    "scope": "Accord de Dinis en 1317.",
+    "limit": "Base à Lisbonne, aucune installation locale démontrée."
+  },
+  {
+    "source": "PT-SXD",
+    "fragment": "PT-XN012",
+    "assertion": "PT-CXN012",
+    "pillar": "HIL-07",
+    "mechanism": "Le roi attire des compétences de navigation comme du crédit commercial.",
+    "passage": "N01",
+    "echo": "K02",
+    "scope": "Crédit et privilèges génois.",
+    "limit": "Aucun prêt local attribuable à Pessagno."
+  },
+  {
+    "source": "PT-SXD",
+    "fragment": "PT-XN021",
+    "assertion": "PT-CXN021",
+    "pillar": "HIL-07",
+    "mechanism": "Les mêmes comptoirs servent à écouler les épices et à obtenir les métaux.",
+    "passage": "N02",
+    "echo": "K03",
+    "scope": "Déplacement du comptoir et concurrence avec Venise.",
+    "limit": "L’ampleur exacte de la perte vénitienne reste à vérifier."
+  },
+  {
+    "source": "PT-SXD",
+    "fragment": "PT-XN022",
+    "assertion": "PT-CXN022",
+    "pillar": "HIL-07",
+    "mechanism": "Les mêmes comptoirs servent à écouler les épices et à obtenir les métaux.",
+    "passage": "N02",
+    "echo": "K03",
+    "scope": "Liaisons avec les marchés métalliques.",
+    "limit": "Ne suit pas un lot individuel."
+  },
+  {
+    "source": "PT-SX24ff8f75",
+    "fragment": "PT-XN061",
+    "assertion": "PT-CXN061",
+    "pillar": "HIL-07",
+    "mechanism": "Distinguer ce que le port transporte de ce que les ateliers transforment.",
+    "passage": "N06",
+    "echo": "E1-06",
+    "scope": "Inventaire des industries citées vers 1883.",
+    "limit": "Ni masse salariale ni part du capital étranger."
+  },
+  {
+    "source": "PT-SX4ee46d0b",
+    "fragment": "PT-XN071",
+    "assertion": "PT-CXN071",
+    "pillar": "HIL-07",
+    "mechanism": "La mémoire de la guerre rejoint un établissement charitable devenu lieu d’exposition.",
+    "passage": "N07",
+    "echo": "B4-01",
+    "scope": "Scénographie et période de recherche.",
+    "limit": "Aucun décompte d’admissions déduit."
   }
 ]
