@@ -124,6 +124,10 @@ Sur un bail de 1407, le chapitre de Tui a inscrit les noms de Constança Louren�
 
 Dans le deuxième registre de la chancellerie de Dinis, ouvert en 1291, il faut déjà chercher les actes en latin. Le royaume écrit de plus en plus dans sa langue. Au sud du vieux foyer galicien, Coimbra et Lisbonne gagnent en prestige. Au nord du Minho, dans les actes de Galice, le castillan gagne du terrain à la fin du XVe siècle. Un homme qui traverse la rivière peut encore se faire comprendre du passeur. Ce qui s’est éloigné, ce sont les bureaux où chacun va faire reconnaître ses droits.
 
+<a id="R01"></a>
+
+En quelle langue écrire au roi pour se plaindre de l’évêque ? Le galaïco-portugais de la péninsule du Nord-Ouest a fourni une grande partie de son vocabulaire à la langue des actes royaux. Elle a aussi accueilli, à mesure que le royaume s’étendait, des mots d’origine arabe passés par les parlers des chrétiens du Sud. Cette langue d’écriture commune rend d’autant plus frappante la diversité des droits qu’on y défend. À Porto, les bourgeois en conflit avec le prélat cherchent à plusieurs reprises un appui auprès du roi. Tous n’ont pas les mêmes intérêts. On négocie, on s’accorde, on se querelle de nouveau. En 1406, un contrat fait passer la prépondérance dans la ville à la Couronne. Le roi vient de gagner à l’embouchure du fleuve ce qu’aucune campagne victorieuse à la frontière ne pouvait lui donner.
+
 ## 4 · Armer une flotte, garder un lit
 
 <a id="C2-04"></a>
@@ -157,6 +161,14 @@ Revenons à la façon dont les cordonniers ont financé leur maison. Entre 1447 
 <a id="C2-03"></a>
 
 Près de la frontière, à Freixo, un marchand pourrait faire le calcul de son voyage avant de charger ses mules. Une clause de 1517 prévoit trois cents réis par drap, sur huit draps, qu’il les introduise ou non. Deux mille quatre cents réis pour le lot. Gardons-nous de lui appliquer le calcul qu’on lit sur une autre écriture du 28 décembre de cette année. Deux charges évaluées à neuf mille réis y doivent neuf cents réis, le dixième. Si l’on ne conservait que la recette du premier contrat, comment saurait-on combien de draps ont réellement traversé la frontière ?
+
+<a id="R02"></a>
+
+La douane de Freixo pouvait mettre un prix au franchissement de la frontière. Pour les familles juives de l’Olival, à la fin du siècle précédent, la question avait été de savoir si on les laisserait partir. Manuel Ier veut épouser Isabelle, la fille des Rois Catholiques. Selon l’historien A. R. Disney, l’exigence des parents de la princesse pèse lourd dans la décision d’expulser les Juifs. Mais le départ des familles inquiète le pouvoir. On oblige des enfants à recevoir le baptême, on entrave les départs, on impose aussi le baptême à des adultes. Des voisins qui auraient dû quitter le royaume y demeurent, désormais appelés nouveaux-chrétiens. Ce que le souverain exige d’eux a changé jusque dans leur maison.
+
+<a id="R03"></a>
+
+À Lisbonne en avril 1506, des frères dominicains excitent contre les nouveaux-chrétiens une foule qui en massacre un grand nombre au Rossio. Trente ans séparent cette tuerie de l’autorisation donnée par Rome, en 1536, à une Inquisition portugaise aux pouvoirs d’abord restreints. Des nouveaux-chrétiens avaient tenté d’en empêcher la création en intervenant eux aussi à Rome. Avec le tribunal apparaît un danger durable. Puisque le baptême a fait d’eux des chrétiens, on peut examiner leur manière de vivre en chrétiens et les poursuivre si on les soupçonne de judaïser.
 
 ## 5 · Les quais du sucre et les portes de l’Olival
 
@@ -247,6 +259,10 @@ Avec les petites sommes versées chaque mois par les membres, les responsables d
 <a id="B2-06"></a>
 
 Il faut être membre de l’ordre, habiter à l’intérieur des murailles et établir sa pauvreté devant le supérieur. Les malades contagieux ou jugés incurables restent à l’écart de cette assistance. Même pour les autres, la recette disponible peut être épuisée. Le responsable des soins tient sa liste de patients, le syndic veille sur l’argent, le médecin décide du régime. Il peut prescrire une poule tous les deux jours, livrée morte. Devant le coffre de bois peint de 1766 où les requêtes attendent la décision de la Mesa, on voudrait lire la lettre de celui qui remplit toutes les conditions et qui arrive le lendemain du dernier versement.
+
+<a id="R04"></a>
+
+Sur le chemin de Saint-Jacques, la qualité d’étranger pauvre pouvait valoir un lit. Au seuil de l’infirmerie des tertiaires, elle aurait joué contre le malade. Il fallait avoir fait ses preuves, au sens le plus littéral du terme, dès l’entrée dans l’ordre. Le malade du dehors et le confrère du dedans pouvaient prier dans la même église et compter sur des secours bien différents. La muraille de Porto, depuis longtemps débordée par la vie du port, retrouvait ainsi une fonction très précise à l’heure de porter le dîner.
 
 <a id="B4-01"></a>
 
@@ -356,7 +372,7 @@ En 1832, Pierre prend pied dans le nord du Portugal à la tête des libéraux. L
 
 <a id="B4-04"></a>
 
-Redescendons à São Francisco. Le 24 juillet 1832, pendant le siège de Porto, c’est le couvent qui brûle. Son église subsiste. Deux ans plus tard, la suppression des ordres réguliers bouleverse les possibilités de reconstruire. Les laïcs que les frères avaient accueillis dans leur cloître reçoivent l’administration de l’église. Le 15 octobre 1834, le pouvoir royal autorise le corps du commerce à employer les ruines pour son association et son tribunal. Le même domaine doit maintenant accueillir deux institutions aux publics bien différents.
+Redescendons à São Francisco. Le 24 juillet 1832, pendant le siège de Porto, c’est le couvent qui brûle. Son église subsiste. Deux ans plus tard, la suppression des maisons masculines des ordres réguliers bouleverse les possibilités de reconstruire. Les laïcs que les frères avaient accueillis dans leur cloître reçoivent l’administration de l’église. Le 15 octobre 1834, le pouvoir royal autorise le corps du commerce à employer les ruines pour son association et son tribunal. Le même domaine doit maintenant accueillir deux institutions aux publics bien différents.
 
 <a id="B4-05"></a>
 

@@ -350,5 +350,71 @@
     "echo": "E4-03",
     "scope": "Croissance de la population du district de Porto.",
     "limit": "Le district inclut bien plus que le centre ancien."
+  },
+  {
+    "source": "PT-SXD",
+    "fragment": "PT-XR011",
+    "assertion": "PT-CXR011",
+    "pillar": "HIL-05",
+    "mechanism": "La langue de gouvernement circule plus loin que l’autorité du seigneur.",
+    "passage": "R01",
+    "echo": "D3-02",
+    "scope": "Héritage linguistique du Nord-Ouest et apports du Sud.",
+    "limit": "Ne dit pas quelle langue employait chaque plaignant."
+  },
+  {
+    "source": "PT-SXD",
+    "fragment": "PT-XR021",
+    "assertion": "PT-CXR021",
+    "pillar": "HIL-05",
+    "mechanism": "Changer le statut religieux sans laisser partir les familles.",
+    "passage": "R02",
+    "echo": "B2-04",
+    "scope": "Disney met l’accent sur la négociation du mariage.",
+    "limit": "Interprétation des motivations. Sa chronologie de l’édit diverge de l’étude de l’Olival, dont on conserve la date."
+  },
+  {
+    "source": "PT-SXD",
+    "fragment": "PT-XR022",
+    "assertion": "PT-CXR022",
+    "pillar": "HIL-05",
+    "mechanism": "Changer le statut religieux sans laisser partir les familles.",
+    "passage": "R02",
+    "echo": "B2-04",
+    "scope": "Baptêmes et départs entravés.",
+    "limit": "Le parcours de chaque famille reste inconnu."
+  },
+  {
+    "source": "PT-SXD",
+    "fragment": "PT-XR031",
+    "assertion": "PT-CXR031",
+    "pillar": "HIL-05",
+    "mechanism": "Distinguer massacre et juridiction inquisitoriale.",
+    "passage": "R03",
+    "echo": "C1-05",
+    "scope": "Massacre de Lisbonne en 1506.",
+    "limit": "Ne pas transposer les actes de ces religieux à tout l’ordre."
+  },
+  {
+    "source": "PT-SXD",
+    "fragment": "PT-XR032",
+    "assertion": "PT-CXR032",
+    "pillar": "HIL-05",
+    "mechanism": "Distinguer massacre et juridiction inquisitoriale.",
+    "passage": "R03",
+    "echo": "C1-05",
+    "scope": "Autorisation initialement limitée.",
+    "limit": "Les compétences évoluent."
+  },
+  {
+    "source": "PT-SXD",
+    "fragment": "PT-XR033",
+    "assertion": "PT-CXR033",
+    "pillar": "HIL-05",
+    "mechanism": "Distinguer massacre et juridiction inquisitoriale.",
+    "passage": "R03",
+    "echo": "C1-05",
+    "scope": "Interventions à Rome.",
+    "limit": "Poids relatif incertain."
   }
 ]
