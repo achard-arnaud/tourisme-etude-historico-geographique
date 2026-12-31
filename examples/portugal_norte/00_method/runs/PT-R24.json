@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "run_id": "PT-R24",
+  "status": "draft",
+  "mode": "research",
+  "project_roots": [
+    "examples/portugal_norte"
+  ],
+  "runtime_context_files": [],
+  "state_before": {
+    "research": "366 fiches, 216 fragments. Huit dossiers de rédaction privés des extraits et des questions.",
+    "canonical_markdown": "09_output/report.md",
+    "parallel": "09_output/porto_chronologique/recit.md"
+  },
+  "dispatched_skills": [
+    {
+      "skill": "capturing-field-evidence",
+      "status": "executed",
+      "reason": "Rendre les observations du terrain accessibles aux dossiers d’écriture.",
+      "outputs": [
+        "examples/portugal_norte/08_questions/question_register.json"
+      ]
+    },
+    {
+      "skill": "sourcing-historical-anchors",
+      "status": "executed",
+      "reason": "Ajouter 89 entrées documentaires avec localisation.",
+      "outputs": [
+        "examples/portugal_norte/05_sources/source_register_r24.json"
+      ]
+    },
+    {
+      "skill": "sanitizing-historical-claims",
+      "status": "executed",
+      "reason": "Borner les propositions et repérer sept ancrages à remplacer.",
+      "outputs": [
+        "examples/portugal_norte/05_sources/evidence_r24.json"
+      ]
+    },
+    {
+      "skill": "maintaining-wiki-and-graph",
+      "status": "executed",
+      "reason": "Vérifier la structure sur le corpus choisi.",
+      "outputs": [
+        "examples/portugal_norte/04_graph/result_r24.json"
+      ]
+    },
+    {
+      "skill": "building-causal-bridges",
+      "status": "executed",
+      "reason": "Comparer les mécanismes en délimitant les inférences.",
+      "outputs": [
+        "examples/portugal_norte/06_bridges/B26.json"
+      ]
+    }
+  ],
+  "skipped_skills": [],
+  "validations": [
+    "question_contract",
+    "audit_source_coverage",
+    "graph_loopback",
+    "qa_project"
+  ],
+  "state_after": {
+    "research": "455 fiches, 305 fragments, 14 questions, 20 carnets, 18 vues indexées et 26 rapprochements.",
+    "canonical_markdown": "09_output/report.md",
+    "candidate": "09_output/porto_traversees/recit.md"
+  },
+  "promotion_decision": "hold",
+  "next": [
+    "09_output/porto_traversees/README.md"
+  ]
+}

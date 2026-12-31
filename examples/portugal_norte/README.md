@@ -1,5 +1,7 @@
 # Portugal • Une frontière, plusieurs horizons
 
+**[Porto, la part du passage](09_output/porto_traversees/recit.md)** · 31 décembre 2026 · [Reprise et limites](09_output/porto_traversees/README.md) · [Du carnet aux cinq parties](09_output/porto_traversees/revue.md) · [Matrice](09_output/porto_traversees/matrice.csv)
+
 **[Porto, la ville à deux hauteurs](09_output/porto_chronologique/recit.md)** · 31 décembre 2026 · [Atelier des quatre versions](09_output/porto_chronologique/) · [Revue des preuves](04_graph/revue_r23.md)
 
 29 décembre 2026 · Première enquête, sans promotion au manuscrit.

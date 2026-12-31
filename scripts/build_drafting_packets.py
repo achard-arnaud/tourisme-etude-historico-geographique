@@ -324,6 +324,15 @@ def build_packet(project: Path, arc_dir: Path, shared: dict, ledger: ReadLedger,
     }
     if "routing" in shared:
         evidence_payload["recovery"] = [q for q in shared["routes"] if q["arc"] == arc_id]
+        for route in evidence_payload["recovery"]:
+            for name in route["inputs"]:
+                path = project / "08_questions" / name
+                evidence_payload["intakes"].append({
+                    "id": name, "path": path.relative_to(project).as_posix(),
+                    "intake_kind": "field_note", "question_id": route["id"],
+                    "evidence_role": "research_trigger_not_evidence",
+                    "text": ledger.text(path),
+                })
         other = sorted({x["claim_id"] for x in fragments if x.get("claim_id")} - claim_ids)
         evidence_payload["cross_arc_claims"] = [shared["source_claims"][k] for k in other]
     bootstrap = _iterative_bootstrap(project, ledger, journal) if mode=="iterative" else _from_scratch_bootstrap()

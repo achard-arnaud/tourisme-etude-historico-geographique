@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "run_id": "PT-R25",
+  "status": "draft",
+  "mode": "composition",
+  "project_roots": [
+    "examples/portugal_norte"
+  ],
+  "runtime_context_files": [],
+  "state_before": {
+    "research": "455 fiches, 305 fragments, 14 questions, 20 carnets, 18 vues indexées et 26 rapprochements.",
+    "canonical_markdown": "09_output/report.md",
+    "candidate": "09_output/porto_traversees/recit.md"
+  },
+  "dispatched_skills": [
+    {
+      "skill": "structuring-chronological-arcs",
+      "status": "executed",
+      "reason": "Retrouver les treize dossiers et les questions des carnets.",
+      "outputs": [
+        "examples/portugal_norte/09_output/story_scaffold.json"
+      ]
+    },
+    {
+      "skill": "storytelling-historical-travel",
+      "status": "executed",
+      "reason": "Déployer les cinq parties de lecture et les renvois.",
+      "outputs": [
+        "examples/portugal_norte/09_output/porto_traversees/recit.md"
+      ]
+    },
+    {
+      "skill": "composing-side-stories",
+      "status": "executed",
+      "reason": "Rattacher cinq détours au passage et au retour.",
+      "outputs": [
+        "examples/portugal_norte/09_output/porto_traversees/edition.json"
+      ]
+    },
+    {
+      "skill": "composing-arc-recaps",
+      "status": "executed",
+      "reason": "Conserver les transitions entre parties.",
+      "outputs": [
+        "examples/portugal_norte/09_output/porto_traversees/revue.md"
+      ]
+    },
+    {
+      "skill": "editing-historical-travel-output",
+      "status": "executed",
+      "reason": "Contrôler la contribution de chaque passage.",
+      "outputs": [
+        "examples/portugal_norte/09_output/porto_traversees/lectures.md"
+      ]
+    }
+  ],
+  "skipped_skills": [],
+  "validations": [
+    "qa_composition_pipeline",
+    "check_r19",
+    "check_r23",
+    "check_r24",
+    "test_porto_recovery"
+  ],
+  "state_after": {
+    "research": "455 fiches, 305 fragments, 14 questions, 20 carnets, 18 vues indexées et 26 rapprochements.",
+    "canonical_markdown": "09_output/report.md",
+    "candidate": "09_output/porto_traversees/recit.md",
+    "reader_export": "Porto_la_part_du_passage.pdf",
+    "reader_sha256": "5b09395b442155d908fe2422220a86dbb0da4795850ff6648d534fdd5617fda4",
+    "publication": "Version de lecture parallèle"
+  },
+  "promotion_decision": "hold",
+  "next": [
+    "09_output/porto_traversees/README.md"
+  ]
+}

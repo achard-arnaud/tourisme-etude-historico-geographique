@@ -31,6 +31,7 @@ def scaffold_gaps(project, questions):
           and routes.keys() == known.keys(), "missing or duplicate question route")
     for name in sorted(inputs):
         row = inputs[name]
+        check(not files[name].is_symlink(), "linked field note: " + name)
         check(sha(files[name]) == row["sha256"], "field note changed: " + name)
         check(row["target"] in routes, "unresolved field note: " + name)
         routes[row["target"]]["inputs"].append(name)

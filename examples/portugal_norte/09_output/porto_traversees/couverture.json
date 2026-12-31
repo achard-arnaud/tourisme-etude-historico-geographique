@@ -3919,10 +3919,11 @@
     },
     "claim:PT-C09": {
       "paragraph_ids": [
-        "P-b39eb6cfae8119c7"
+        "C3-04"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS16",
+      "status": "included_as_side_story",
       "unit_id": "PT-C09"
     },
     "claim:PT-C10": {
@@ -4046,10 +4047,11 @@
     },
     "claim:PT-C12": {
       "paragraph_ids": [
-        "P-3c2e7ffa498c8ce5"
+        "E3-05"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS18",
+      "status": "included_as_side_story",
       "unit_id": "PT-C12"
     },
     "claim:PT-C120": {
@@ -4074,10 +4076,11 @@
     },
     "claim:PT-C124": {
       "paragraph_ids": [
-        "P-b39eb6cfae8119c7"
+        "C3-04"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS16",
+      "status": "included_as_side_story",
       "unit_id": "PT-C124"
     },
     "claim:PT-C125": {
@@ -4092,11 +4095,12 @@
     },
     "claim:PT-C127": {
       "paragraph_ids": [
-        "P-b39eb6cfae8119c7",
-        "P-6cba936fef9c7401"
+        "C3-04",
+        "C3-05"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS16",
+      "status": "included_as_side_story",
       "unit_id": "PT-C127"
     },
     "claim:PT-C128": {
@@ -4131,10 +4135,11 @@
     },
     "claim:PT-C133": {
       "paragraph_ids": [
-        "P-b39eb6cfae8119c7"
+        "C3-04"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS16",
+      "status": "included_as_side_story",
       "unit_id": "PT-C133"
     },
     "claim:PT-C134": {
@@ -4314,11 +4319,12 @@
     },
     "claim:PT-C166": {
       "paragraph_ids": [
-        "P-b39eb6cfae8119c7",
-        "P-6cba936fef9c7401"
+        "C3-04",
+        "C3-05"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS16",
+      "status": "included_as_side_story",
       "unit_id": "PT-C166"
     },
     "claim:PT-C167": {
@@ -4361,10 +4367,11 @@
     },
     "claim:PT-C171": {
       "paragraph_ids": [
-        "P-9f4a045ae52e98ec"
+        "D2-04"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS17",
+      "status": "included_as_side_story",
       "unit_id": "PT-C171"
     },
     "claim:PT-C172": {
@@ -4489,26 +4496,29 @@
     },
     "claim:PT-C187": {
       "paragraph_ids": [
-        "P-b39eb6cfae8119c7"
+        "C3-04"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS16",
+      "status": "included_as_side_story",
       "unit_id": "PT-C187"
     },
     "claim:PT-C188": {
       "paragraph_ids": [
-        "P-b39eb6cfae8119c7"
+        "C3-04"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS16",
+      "status": "included_as_side_story",
       "unit_id": "PT-C188"
     },
     "claim:PT-C189": {
       "paragraph_ids": [
-        "P-b39eb6cfae8119c7"
+        "C3-04"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS16",
+      "status": "included_as_side_story",
       "unit_id": "PT-C189"
     },
     "claim:PT-C19": {
@@ -4576,27 +4586,30 @@
     },
     "claim:PT-C197": {
       "paragraph_ids": [
-        "P-7c37fd637f6eaf51",
-        "P-3e0cdc9e892b2c88"
+        "E3-01",
+        "E3-02"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS18",
+      "status": "included_as_side_story",
       "unit_id": "PT-C197"
     },
     "claim:PT-C198": {
       "paragraph_ids": [
-        "P-3e0cdc9e892b2c88"
+        "E3-02"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS18",
+      "status": "included_as_side_story",
       "unit_id": "PT-C198"
     },
     "claim:PT-C199": {
       "paragraph_ids": [
-        "P-3e0cdc9e892b2c88"
+        "E3-02"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS18",
+      "status": "included_as_side_story",
       "unit_id": "PT-C199"
     },
     "claim:PT-C20": {
@@ -4606,26 +4619,29 @@
     },
     "claim:PT-C200": {
       "paragraph_ids": [
-        "P-b9c4269e72e77edd"
+        "E3-03"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS18",
+      "status": "included_as_side_story",
       "unit_id": "PT-C200"
     },
     "claim:PT-C201": {
       "paragraph_ids": [
-        "P-b9c4269e72e77edd"
+        "E3-03"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS18",
+      "status": "included_as_side_story",
       "unit_id": "PT-C201"
     },
     "claim:PT-C202": {
       "paragraph_ids": [
-        "P-b9c4269e72e77edd"
+        "E3-03"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS18",
+      "status": "included_as_side_story",
       "unit_id": "PT-C202"
     },
     "claim:PT-C203": {
@@ -4639,18 +4655,20 @@
     },
     "claim:PT-C204": {
       "paragraph_ids": [
-        "P-3c2e7ffa498c8ce5"
+        "E3-05"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS18",
+      "status": "included_as_side_story",
       "unit_id": "PT-C204"
     },
     "claim:PT-C205": {
       "paragraph_ids": [
-        "P-3c2e7ffa498c8ce5"
+        "E3-05"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS18",
+      "status": "included_as_side_story",
       "unit_id": "PT-C205"
     },
     "claim:PT-C206": {
@@ -4660,26 +4678,29 @@
     },
     "claim:PT-C207": {
       "paragraph_ids": [
-        "P-3c2e7ffa498c8ce5"
+        "E3-05"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS18",
+      "status": "included_as_side_story",
       "unit_id": "PT-C207"
     },
     "claim:PT-C208": {
       "paragraph_ids": [
-        "P-06f68c94374eb85f"
+        "E3-06"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS18",
+      "status": "included_as_side_story",
       "unit_id": "PT-C208"
     },
     "claim:PT-C209": {
       "paragraph_ids": [
-        "P-06f68c94374eb85f"
+        "E3-06"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS18",
+      "status": "included_as_side_story",
       "unit_id": "PT-C209"
     },
     "claim:PT-C21": {
@@ -4689,18 +4710,20 @@
     },
     "claim:PT-C210": {
       "paragraph_ids": [
-        "P-3c2e7ffa498c8ce5"
+        "E3-05"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS18",
+      "status": "included_as_side_story",
       "unit_id": "PT-C210"
     },
     "claim:PT-C211": {
       "paragraph_ids": [
-        "P-c4b3ed85789d5be9"
+        "E3-04"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS18",
+      "status": "included_as_side_story",
       "unit_id": "PT-C211"
     },
     "claim:PT-C212": {
@@ -5133,10 +5156,11 @@
     },
     "claim:PT-C264": {
       "paragraph_ids": [
-        "P-7c37fd637f6eaf51"
+        "E3-01"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS18",
+      "status": "included_as_side_story",
       "unit_id": "PT-C264"
     },
     "claim:PT-C265": {
@@ -5252,10 +5276,11 @@
     },
     "claim:PT-C279": {
       "paragraph_ids": [
-        "P-3e0cdc9e892b2c88"
+        "E3-02"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS18",
+      "status": "included_as_side_story",
       "unit_id": "PT-C279"
     },
     "claim:PT-C28": {
@@ -5460,10 +5485,11 @@
     },
     "claim:PT-C305": {
       "paragraph_ids": [
-        "P-12d649e263414f9a"
+        "D2-01"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS17",
+      "status": "included_as_side_story",
       "unit_id": "PT-C305"
     },
     "claim:PT-C306": {
@@ -5729,10 +5755,11 @@
     },
     "claim:PT-C337": {
       "paragraph_ids": [
-        "P-46b09f660a9e9161"
+        "E3-07"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS18",
+      "status": "included_as_side_story",
       "unit_id": "PT-C337"
     },
     "claim:PT-C338": {
@@ -5869,10 +5896,11 @@
     },
     "claim:PT-C353": {
       "paragraph_ids": [
-        "P-b9c4269e72e77edd"
+        "E3-03"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS18",
+      "status": "included_as_side_story",
       "unit_id": "PT-C353"
     },
     "claim:PT-C354": {
@@ -5886,26 +5914,29 @@
     },
     "claim:PT-C355": {
       "paragraph_ids": [
-        "P-7c37fd637f6eaf51"
+        "E3-01"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS18",
+      "status": "included_as_side_story",
       "unit_id": "PT-C355"
     },
     "claim:PT-C356": {
       "paragraph_ids": [
-        "P-c4b3ed85789d5be9"
+        "E3-04"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS18",
+      "status": "included_as_side_story",
       "unit_id": "PT-C356"
     },
     "claim:PT-C357": {
       "paragraph_ids": [
-        "P-06f68c94374eb85f"
+        "E3-06"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS18",
+      "status": "included_as_side_story",
       "unit_id": "PT-C357"
     },
     "claim:PT-C358": {
@@ -6136,12 +6167,13 @@
     },
     "claim:PT-C383": {
       "paragraph_ids": [
-        "P-a36dd89af1198e91",
-        "P-057d66eefc3264d3",
-        "P-59d7155d48afe64d"
+        "A3-01",
+        "A3-02",
+        "A3-03"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS14",
+      "status": "included_as_side_story",
       "unit_id": "PT-C383"
     },
     "claim:PT-C384": {
@@ -6324,10 +6356,11 @@
     },
     "claim:PT-C401": {
       "paragraph_ids": [
-        "P-cb227d5b23799803"
+        "B3-04"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS15",
+      "status": "included_as_side_story",
       "unit_id": "PT-C401"
     },
     "claim:PT-C402": {
@@ -6451,33 +6484,36 @@
     },
     "claim:PT-C414": {
       "paragraph_ids": [
-        "P-63bc4e480d905715",
-        "P-ed91fa0b489ea139",
-        "P-b39eb6cfae8119c7",
-        "P-6cba936fef9c7401",
-        "P-df1fa4dd490c0752"
+        "C3-02",
+        "C3-03",
+        "C3-04",
+        "C3-05",
+        "C3-06"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS16",
+      "status": "included_as_side_story",
       "unit_id": "PT-C414"
     },
     "claim:PT-C415": {
       "paragraph_ids": [
-        "P-63bc4e480d905715",
-        "P-ed91fa0b489ea139",
-        "P-df1fa4dd490c0752"
+        "C3-02",
+        "C3-03",
+        "C3-06"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS16",
+      "status": "included_as_side_story",
       "unit_id": "PT-C415"
     },
     "claim:PT-C416": {
       "paragraph_ids": [
-        "P-baa9d7d27e3e649c",
-        "P-df1fa4dd490c0752"
+        "C3-01",
+        "C3-06"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS16",
+      "status": "included_as_side_story",
       "unit_id": "PT-C416"
     },
     "claim:PT-C417": {
@@ -6503,10 +6539,11 @@
     },
     "claim:PT-C419": {
       "paragraph_ids": [
-        "P-df1fa4dd490c0752"
+        "C3-06"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS16",
+      "status": "included_as_side_story",
       "unit_id": "PT-C419"
     },
     "claim:PT-C42": {
@@ -6565,36 +6602,40 @@
     },
     "claim:PT-C425": {
       "paragraph_ids": [
-        "P-12d649e263414f9a",
-        "P-f049d2f483688aa2"
+        "D2-01",
+        "D2-02"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS17",
+      "status": "included_as_side_story",
       "unit_id": "PT-C425"
     },
     "claim:PT-C426": {
       "paragraph_ids": [
-        "P-1c8fd117377bf661",
-        "P-9f4a045ae52e98ec"
+        "D2-03",
+        "D2-04"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS17",
+      "status": "included_as_side_story",
       "unit_id": "PT-C426"
     },
     "claim:PT-C427": {
       "paragraph_ids": [
-        "P-9f4a045ae52e98ec"
+        "D2-04"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS17",
+      "status": "included_as_side_story",
       "unit_id": "PT-C427"
     },
     "claim:PT-C428": {
       "paragraph_ids": [
-        "P-3409a8ca009b4b14"
+        "D2-05"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS17",
+      "status": "included_as_side_story",
       "unit_id": "PT-C428"
     },
     "claim:PT-C429": {
@@ -6696,11 +6737,12 @@
     },
     "claim:PT-C44": {
       "paragraph_ids": [
-        "P-9f4a045ae52e98ec",
-        "P-3409a8ca009b4b14"
+        "D2-04",
+        "D2-05"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS17",
+      "status": "included_as_side_story",
       "unit_id": "PT-C44"
     },
     "claim:PT-C440": {
@@ -6737,18 +6779,20 @@
     },
     "claim:PT-C444": {
       "paragraph_ids": [
-        "P-46b09f660a9e9161"
+        "E3-07"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS18",
+      "status": "included_as_side_story",
       "unit_id": "PT-C444"
     },
     "claim:PT-C445": {
       "paragraph_ids": [
-        "P-46b09f660a9e9161"
+        "E3-07"
       ],
-      "rationale": "Present in reviewed manuscript.",
-      "status": "included",
+      "rationale": "Contribution propre au détour.",
+      "side_story_id": "PT-SS18",
+      "status": "included_as_side_story",
       "unit_id": "PT-C445"
     },
     "claim:PT-C446": {
@@ -7125,8 +7169,8 @@
   "eligible_total": 455,
   "errors": [],
   "status_counts": {
-    "included": 278,
-    "included_as_side_story": 0,
+    "included": 234,
+    "included_as_side_story": 44,
     "not_selected_for_reader": 177
   },
   "thin_claim_coverage_signal": [

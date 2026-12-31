@@ -45,7 +45,7 @@ def draft_inputs(scaffold):
             decks = {Path(f).stem: read(path / f) for f in manifest["packet_paths"]}
             check(set(decks) == {a["arc"] for a in scaffold["arcs"]}, "missing packet")
             check(all(d["fragments"] for d in decks.values()), "empty packet")
-            current = {key: sha_payload({k: d[k] for k in ("fragments", "questions", "sources", "claims")})
+            current = {key: sha_payload({k: d["evidence"][k] for k in ("fragments", "questions", "sources", "claims", "intakes")})
                        for key, d in decks.items()}
             if packets:
                 check(current == result["from_scratch"]["digest"], "mode mismatch")
@@ -80,6 +80,11 @@ def compose():
     check({q["id"] for q in receipt["registered_questions"] if q["hil_in_focused_arc"]} == routes.keys(),
           "question outside graph focus")
     packets, summary = draft_inputs(scaffold)
+    inputs = [i for d in packets.values() for i in d["evidence"]["intakes"] if i["intake_kind"] == "field_note"]
+    check(len(inputs) == len(spec["field_notes"]) and {i["id"]: i["question_id"] for i in inputs} ==
+          {k: v["target"] for k, v in spec["field_notes"].items()}, "missing or duplicated field input")
+    check(all(i["text"].strip() and i["evidence_role"] == "research_trigger_not_evidence" for i in inputs),
+          "field material without attribution boundary")
     claims = index([c for d in packets.values() for c in d["claims"]])
     fragments = index(read(P / "05_sources" / spec["corpus"]["evidence"])["fragments"])
     sources = {s["id"]: s for d in packets.values() for s in d["sources"]}
@@ -217,6 +222,12 @@ def compose():
         cid = fragments[f]["claim_id"]
         if cid not in referred:
             report["dispositions"][cid]["rationale"] = why
+    for f, citations in used.items():
+        hosts = {sections[pid.split("-")[0]].get("side_story") for pid in citations}
+        if len(hosts) == 1 and None not in hosts:
+            report["dispositions"][fragments[f]["claim_id"]] = {
+                "status": "included_as_side_story", "side_story_id": next(iter(hosts)),
+                "paragraph_ids": citations, "rationale": "Contribution propre au détour."}
     coverage = coverage_completeness(P, "\n\n".join(tagged), report)
     check(not coverage["errors"], repr(coverage["errors"][:2]))
     check({c for c, v in coverage["claim_manifest"].items() if v["paragraph_count"]} == referred, "lost claim tags")
