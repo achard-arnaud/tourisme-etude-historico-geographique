@@ -647,5 +647,16 @@
     "echo": "C2-09",
     "scope": "La concession aux habitants de Santiago vise le peuplement et réserve notamment Arguim.",
     "limit": "Synthèse de la clause, sans décompte des captifs."
+  },
+  {
+    "source": "PT-SX1842",
+    "fragment": "PT-X1842",
+    "assertion": "PT-CX1842",
+    "pillar": "HIL-03",
+    "mechanism": "La faveur douanière ne dispense pas de porter du stock. Les taxes locales financent ensuite les ouvrages du port.",
+    "passage": "D2-05",
+    "echo": "D3-01",
+    "scope": "Stock jugé nécessaire pour un flux de référence. Valorisation des 130 000 pipes à 90 000 réis chacune.",
+    "limit": "Argument de négociants, pas durée moyenne ni inventaire vérifié."
   }
 ]

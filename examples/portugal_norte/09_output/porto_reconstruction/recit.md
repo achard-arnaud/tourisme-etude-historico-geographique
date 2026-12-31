@@ -12,6 +12,8 @@
 
 Plaçons-nous au bord de l’eau, dos à l’océan. Devant nous, le Douro vient d’Espagne. Sur la gauche, la rive de Porto monte vite, de la Ribeira à la Sé. À droite, sur la pente de Gaia, on est encore du côté de Lisbonne. Pour le voyageur qui gagne Braga, le courant coupe le chemin. Pour celui qui vient des vignobles de l’intérieur, il le trace. Le premier a intérêt à trouver les deux rives aussi proches que possible. Le second aimerait assez d’eau sous sa coque et une berge où poser le pied. Au même endroit, un rocher peut faire le bonheur du bâtisseur de ponts et le malheur du batelier.
 
+![Les deux axes du Douro](figures/douro.svg)
+
 <a id="A1-03"></a>
 
 En haut, autour de la cathédrale, la Sé, on a retrouvé deux maisons rondes au bord d’une voie empierrée et plus de dix tronçons de défenses de dates différentes. Les tessons les plus anciens ont fait espérer une occupation dès l’âge du Bronze. Il leur manque un sol de cet âge où on les aurait retrouvés en place. En bas, sous la future douane, une maison romaine avait des sols en mosaïque. Tout cela fait déjà beaucoup de ville sur la rive nord. Il reste pourtant de la place pour Gaia dans l’histoire du nom du Portugal. L’archéologue Jorge de Alarcão envisage qu’en face de Cale, à Porto, le débarcadère de Gaia ait porté le nom de la ville qu’il desservait. On aurait pu être à Portus Cale en ayant encore le fleuve à passer.
@@ -66,6 +68,12 @@ Regardons maintenant au-delà du Minho, vers Tui. L’influence de son évêque 
 
 Quelle date de naissance inscrire à côté du nom de Portugal ? À São Mamede, on a départagé deux prétendants au gouvernement du comté. À Zamora, Alphonse VII paraît s’être accommodé du titre de roi pris par son cousin. Le texte de l’accord nous manque. Un empereur pouvait fort bien se flatter d’avoir un roi parmi ses vassaux. En 1179, la reconnaissance vient cette fois de Rome. On comprend mieux pourquoi, dans Porto même, il faudra encore demander au pape de trancher une affaire de terrain.
 
+| Date | Qui intervient ? | Ce qui se décide |
+|---|---|---|
+| 1128 | Maison comtale et familles du Nord | Qui gouvernera le comté ? |
+| 1143 | Deux princes et un légat | Quel titre le voisin acceptera-t-il ? |
+| 1179 | Alexandre III | Quelle dignité Rome reconnaît-elle ? |
+
 <a id="B2-01"></a>
 
 À Porto, comment se faire une place quand celui qui a autorité sur les maisons ne veut guère de vous pour voisin ? En 1233, Rome recommande à l’Église de Porto de faciliter l’installation des franciscains sur le terrain qu’un fidèle leur a donné. L’évêque est encore seigneur de la ville. Un accord est signalé en 1241. Trois ans plus tard, il faut au pape Innocent IV une nouvelle intervention. C’est à Compostelle qu’il s’adresse.
@@ -91,6 +99,22 @@ Pourquoi ce détour par Bragança ? Du Minho à Trás-os-Montes, la montagne cha
 <a id="A4-02"></a>
 
 Le 16 février 1307, sous le porche de São Domingos, les cordonniers s’étaient vu donner l’hôpital des Palmeiros. Il existait déjà. Il était si pauvre qu’il n’avait pas de quoi se soutenir. Les artisans devaient le faire vivre, y recevoir les pèlerins pauvres qui allaient à Saint-Jacques ou qui en revenaient, et prier dans l’église pour les fondateurs et leurs proches. La confrérie, qui se réunissait jusque-là chez les religieux, y gagnait un toit pour ses propres assemblées. Quelle place restait aux voyageurs ? Pour cette maison, l’historien Geraldo Dias compte deux lits en 1307 et dix en 1521. Nous pouvons compter les lits. Nous ignorons combien de nuits ils ont été occupés.
+
+### Détour · Le passeur qu’on payait avec des vignes
+
+<a id="A3-01"></a>
+
+À Moledo, en amont de Porto, un homme est payé pour faire franchir le Douro. En 1352, quand un officier du roi veut y percevoir des droits de traversée et de péage, les gens de Lamego protestent. Il faut que le roi tranche. Il donne raison à Lamego. Comment le passeur va-t-il vivre ? Essayons le trajet un jour où personne ne se présente. Il faut tout de même que l’homme soit là et qu’il puisse mettre une embarcation à l’eau. S’il ne vit que de ce qu’on lui donne à chaque passage, le voyageur tardif risque de ne trouver personne le lendemain. Dans le litige porté devant le roi, la liberté de passer ne vaut donc que ce que vaut la garantie de trouver un passeur.
+
+<a id="A3-02"></a>
+
+La clef se trouve dans les champs et les vignes. Des biens ont été affectés au fonctionnement du bac et du gîte voisin. Leur produit doit rémunérer le passeur et permettre d’héberger des voyageurs. Les donations que les historiens retrouvent en 1258, 1273 et 1295 ont une contrepartie bien précise. Il faut que la barque soit toujours prête. Pour l’homme qui se présente au bord de l’eau, la traversée est gratuite. Le travail qui la paie a commencé ailleurs, à distance du fleuve, parfois des mois avant son arrivée. En échange d’un champ donné une fois, les voyageurs acquièrent une succession de journées de travail. C’est du moins le marché que les donateurs ont voulu conclure. Il suppose des récoltes, des bras pour les faire et quelqu’un pour réclamer le produit de la terre au nom de gens qui, pour la plupart, ne reviendront jamais.
+
+<a id="A3-03"></a>
+
+On comprend alors ce qui peut arrêter cette petite machine. En 1476, une enquête révèle que les administrateurs ont laissé une des exploitations à l’abandon. Elle ne rapporte plus rien. Le gîte où des pauvres et des pèlerins devaient trouver un lit aurait déjà disparu depuis cinquante ou soixante ans. On ignore si la barque a continué à traverser. Et rien n’oblige les pèlerins qui remontaient de Porto à être passés ici. Sur les deux rives, même difficulté pour qui voudrait compter les bénéficiaires. L’existence d’un bac ne laisse pas plus de noms que celle de deux lits à Porto. Plus au nord, le voyageur le plus facile à retrouver dans un acte du roi est parfois celui qui porte ses marchandises au marché.
+
+### Le jour de la foire
 
 <a id="M01"></a>
 
@@ -208,6 +232,34 @@ Le petit indice d’un voyage véritable nous vient d’une attaque. En 1518 des
 
 L’acheteur des sucres de Madère a vu arriver autre chose sur son marché. En 1499, le comptoir portugais des Flandres s’est déplacé de Bruges à Anvers. On y vend du poivre venu par le cap de Bonne-Espérance. Venise perd une partie du commerce qu’elle alimentait depuis la Méditerranée. Pour Lisbonne, l’intérêt d’Anvers tient aussi à ce qu’on peut y acheter, en particulier le cuivre et l’argent du centre de l’Europe dont on a besoin pour commercer en Asie. Dans ce circuit, la vente du poivre à une maison allemande peut préparer l’achat de la cargaison suivante. Reste à négocier, en Asie même, avec des souverains dont les priorités sont tout autres.
 
+### Détour · Le cuivre de la Santa Maria
+
+<a id="C3-01"></a>
+
+Le 30 janvier 1520, João Bonita, maître de la *Santa Maria*, reconnaît avoir reçu en Flandre du facteur royal Francisco Pessoa mille *centanais* de cuivre à remettre aux officiers de la Casa da Índia de Lisbonne. Ce petit document n’apparaît ici que par la notice de la Torre do Tombo. Il apporte une réponse inattendue à une question née sur la route de la cannelle, au Sri Lanka. Une fois les épices vendues en Europe, que pouvait-on bien charger pour le retour ? À lire le reçu à rebours on évite un piège de la carte. Pour dessiner une route de Ceylan aux Flandres et retour, il suffirait d’un trait. Le dernier lieu que nous promet le papier est Lisbonne. Même là, le maître vient de reconnaître ce qu’il doit remettre. Pour assurer qu’il s’est acquitté de son obligation, il faudrait changer de bureau et demander aux officiers leur quittance.
+
+<a id="C3-02"></a>
+
+À Anvers, la maison Höchstetter d’Augsbourg avait vendu du cuivre et du laiton au comptoir portugais en 1504 et acheté des épices de l’Inde. Rien ne dit que ce soit elle qui ait livré le cuivre de Bonita seize ans plus tard. Mais on peut suivre un envoyé portugais jusqu’à Augsbourg. À l’automne 1519, Rui Fernandes de Almada y négocie un contrat sur le cuivre et le poivre. Dans une lettre au roi, il presse son maître d’accepter. Il y va de la présence même des Allemands au Portugal.
+
+<a id="C3-03"></a>
+
+Les Höchstetter envisagent de quitter Lisbonne. Pour continuer à traiter avec la Couronne, ils peuvent se contenter d’Anvers, où leur comptoir est voisin de celui des Portugais. De Lisbonne, il faut armer des navires pour faire le tour de l’Afrique. À Anvers, quelques pas suffisent pour aller négocier le poivre. Quel argument reste-t-il au roi pour convaincre ces marchands d’entretenir deux maisons ? Imaginons une lettre partie de Lisbonne pendant que les deux voisins d’Anvers règlent de vive voix une difficulté. Quand la réponse arrivera, le prix sera peut-être fixé. Dans la demande pressante d’Almada, c’est aussi la distance qui sépare le roi de ceux qui traitent en son nom qu’on peut entendre.
+
+<a id="C3-04"></a>
+
+Reprenons les quatre bâtiments de Gama en 1497. Deux grandes *naus*, une caravelle et une unité de ravitaillement. On cherchera en vain le galion dans cette liste. Bien plus tard, le voyageur François Pyrard distingue les caraques du service régulier et les galions de Biscaye qu’il voit citer pour les départs extraordinaires. Un navire que l’on peut mobiliser en renfort n’est pas nécessairement celui qui entretient la ligne. À Lisbonne, une description du siècle suivant compte 227 charpentiers de marine et 100 calfats à la Ribeira das Naus. Pour comparer le chantier du roi et ceux du Douro, il nous faudrait à Porto le même état des métiers. Pour savoir qui avance le prix d’une expédition, il faut encore changer de document.
+
+<a id="C3-05"></a>
+
+En 1505, Lucas Rem rapporte un contrat conclu avec le roi pour armer trois navires. Jürgen Pohle évalue la mise à 65 400 cruzados. La même année, les Höchstetter participent pour 4 000 cruzados à l’expédition de Francisco de Almeida aux côtés d’autres maisons allemandes et italiennes. Diviser la seconde somme par la première donnerait un pourcentage d’une précision séduisante. Il faudrait commencer par s’assurer que les deux écritures concernent exactement les mêmes bâtiments et les mêmes charges. Pour l’homme qui a remis de l’argent, la flotte peut se décomposer en plusieurs affaires. La coque et les vivres, les marchandises à porter aux acheteurs, le droit de prendre une part du retour ne se paient pas nécessairement à la même personne. Le contrat qui répartit les charges a ici plus à nous apprendre que la silhouette des quatre bâtiments.
+
+<a id="C3-06"></a>
+
+En confiant de l’argent au roi, une maison peut espérer une part du bénéfice. Qui paie si la coque disparaît ? La clause de perte nous manque pour trancher l’idée d’une sous-traitance du risque aux Italiens. Rien, dans le reçu de Bonita, ne dit non plus si son cuivre a servi à fondre des armes. Et à Lagos, sur la côte de l’Algarve, on vendait déjà des captifs en 1444. La traite portugaise précédait de plus d’un demi-siècle le départ de Gama.
+
+### Les acheteurs du Deccan
+
 <a id="C4-01"></a>
 
 Vu d’Anvers, le poivre fait l’intérêt du voyage. Vu du plateau du Deccan, Goa vaut aussi pour les chevaux qu’on peut y débarquer. Plus de deux siècles séparent la fin de la puissance chola, en 1279, de la prise de Goa à Bijapur par les Portugais en 1510. Leur allié sur place s’appelle Timayya. Savoir qui l’avait mandaté est une autre affaire. En 1530, Goa remplacera Cochin comme capitale de l’Asie portugaise. Pour l’heure, le souverain de Vijayanagara voudrait que les chevaux qui arrivent au port lui soient réservés. Le récit de Sewell évoque aussi une offre de priorité faite à son rival de Bijapur.
@@ -308,6 +360,30 @@ Il faut être membre de l’ordre, habiter à l’intérieur des murailles et é
 
 Sur le chemin de Saint-Jacques, la qualité d’étranger pauvre pouvait valoir un lit. Au seuil de l’infirmerie des tertiaires, elle aurait joué contre le malade. Il fallait avoir fait ses preuves, au sens le plus littéral du terme, dès l’entrée dans l’ordre. Le malade du dehors et le confrère du dedans pouvaient prier dans la même église et compter sur des secours bien différents. La muraille de Porto, depuis longtemps débordée par la vie du port, retrouvait ainsi une fonction très précise à l’heure de porter le dîner.
 
+### Détour · Neuf femmes pour douze places
+
+<a id="B3-01"></a>
+
+Le premier « hôpital » des tertiaires avait pour lui une qualité qui l’empêchait de servir à leurs nouveaux projets. On pouvait y rester pour le restant de ses jours. Pour les administrateurs qui voulaient un jour accueillir des malades, les soigner et libérer des lits après guérison, c’était un sérieux obstacle. Pour Maria de Mattos et Margarida Francisca, c’était tout le prix de la maison.
+
+<a id="B3-02"></a>
+
+Revenons au 28 juin 1686. Les administrateurs se disent émus de voir des membres de leur ordre finir dans la misère. Ils ont aussi honte de les voir mendier sous l’habit de saint François. Ils décident de réserver à douze femmes invalides un refuge dans le petit jardin attenant à la chapelle. L’ordre a d’autres travaux en cours et fort peu d’argent. Le livre de fondation consacre alors près d’une page à des femmes qui pourraient passer inaperçues à côté des grands noms du négoce. Il y a dans cette décision deux urgences que l’on peut satisfaire séparément. Donner de quoi vivre à une femme qui n’a plus rien en est une. La soustraire aux regards dans la rue en est une autre. Le jardin permet de répondre tout de suite à la seconde, pour peu que l’on trouve de quoi y bâtir.
+
+<a id="B3-03"></a>
+
+Mariana da Costa, Izabel de Albuquerque, Dorothea de Jesus, Luiza Marques et Isabel Soares sont veuves. Ignez, Maria de Mesquita, Paula Pinta et Benta de Abreu sont mariées. Les neuf acceptent de payer la maison, à parts égales selon le registre. Le chantier s’achève le 19 novembre. Le dimanche 24, après la fête, deux autres veuves passent la porte. Maria de Mattos y devient Maria de Santa Isabel et Margarida Francisca prend le nom de Margarida do Sacramento. Le projet comptait douze places. Ce soir-là, il y a deux pensionnaires. Gardons un instant ces deux séries de noms séparées. Dans la première, il est important de savoir lesquelles de ces femmes sont mariées. Dans la seconde, ce que le livre ajoute au nom des deux veuves est un nom de religion. Le même scribe nous donne de quoi reconnaître les bienfaitrices dans leur famille et les pensionnaires dans la maison qui les reçoit.
+
+<a id="B3-04"></a>
+
+Les comptes résistent à une division trop simple. Une étude chiffre la part de chacune des fondatrices à 25 555 réis. Multipliez par neuf, vous trouvez 229 995 réis. Or le livre et l’étude s’accordent sur un coût de 250 000. D’où viennent les 20 005 réis de différence ? La transcription du livre donne le total et l’égalité des parts. Il faudrait les quittances ou les écritures du trésorier pour dire ce que chacune a réellement payé. Rien ne permet d’imputer ce trou dans notre calcul à la caisse des neuf femmes. Il reste une autre division à laquelle le registre se prête encore moins. Faudrait-il calculer le coût d’une place en comptant les douze femmes attendues ou les deux qui viennent de s’installer ? Le changement de dénominateur multiplierait le résultat par six. Les comptes du chantier s’arrêtent le jour où commencent ceux du ménage.
+
+<a id="B3-05"></a>
+
+Le livre est bien plus précis sur un autre point. Une fois la fête finie, la maison n’a aucun revenu pour faire vivre les pensionnaires. Les fondatrices se proposent de les entretenir à leurs frais, chacune à son tour, mois après mois, jusqu’à ce que le refuge ait de quoi s’en charger. Bien plus tard, à Rio de Onor, le tour de rôle amènera un voisin au troupeau. À Porto, il met à la charge d’une femme le prochain mois de deux autres. Une maison peut se donner en un jour. Il faut une autre invention pour y passer sa vieillesse.
+
+### Le terrain et la caisse
+
 <a id="B4-01"></a>
 
 Dans ce coin de Porto, que reste-t-il à qui perd son bâtiment ? En 1734, les frères de São Francisco cèdent aux tertiaires un terrain pour leur hôpital. En 1746, un incendie emporte l’hôpital et les ateliers. Sur l’emplacement sinistré, la Mesa prévoit entre autres un cimetière et un secrétariat plus grand. La Misericórdia, qui avait voulu absorber l’hôpital des cordonniers, a ses propres chantiers. Le 15 juillet 1770, on pose la première pierre de son hôpital de Santo António. Dans les deux cas, on parle volontiers de la charité de l’Église. Essayez pourtant de savoir qui dispose du terrain, qui tient la caisse et à qui il faut écrire. Il vous faudra changer d’adresse.
@@ -354,6 +430,30 @@ Le 10 septembre 1756, la Couronne institue une compagnie chargée entre autres d
 
 Pinto a pour lui, dit-il, les clients du Nord qui lui achetaient son vin. Les hommes consultés invoquent un argument qu’on peut encore aller examiner sur place. La propriété touche le Douro. Dans leur avis, l’aptitude du vin à voyager tient aussi à sa proximité de l’eau. Le 28 juin 1759 à Porto, la Junta recommande la réintégration de la quinta. La réponse du roi nous échappe. Ce jour-là du moins, le propriétaire a réussi à faire reconnaître à des gens assis à Porto la valeur de quelques pas entre sa vigne et un bateau.
 
+### Détour · Après Castillon, où acheter son vin ?
+
+<a id="D2-01"></a>
+
+Mettons-nous du côté des clients du Nord. Nous les avons quittés à Windsor, le 9 mai 1386, puis à la Sé de Porto pour le mariage de Jean et de Philippa. Près de sept décennies plus tard, l’Angleterre perd la Guyenne. Après Castillon, en 1453, où ses marchands vont-ils prendre le vin qu’ils achetaient à Bordeaux ?
+
+<a id="D2-02"></a>
+
+À Bordeaux, entre autres. Dans les livres de douane dépouillés par Flávio Miranda et Hilario Casado Alonso, les échanges de Bristol avec la ville passée au roi de France s’intensifient dès les années 1460. Les Anglais ont perdu une province. Ils peuvent encore acheter son vin. Entre 1461 et 1504, pour les années dont les deux chercheurs ont retrouvé les comptes, le Portugal représente pourtant 18 % des entrées de vin à Bristol. Les officiers de la douane nous donnent une bonne raison de naviguer plus au sud. Du côté du sucre, la part portugaise atteint 71 %. Et la grande affaire portugaise de Bristol se traite alors à Lisbonne. Essayons d’inverser la question. Un bâtiment venu de Bristol qui cherche du sucre à Lisbonne peut prendre du vin par la même occasion. Compter ce vin comme la preuve d’une préférence nouvelle pour son goût serait bien hardi. Le chargement qui a rendu le voyage intéressant est peut-être celui dont on ne cherchait pas le nom dans les comptes.
+
+<a id="D2-03"></a>
+
+Changeons d’échelle et d’unité. Cette fois, on mesure en hectolitres les achats de vin de la Grande-Bretagne. Le pays importe presque le même volume en 1677 et en 1713, 154 000 puis 152 200 hectolitres. En 1677, la France fournit 61 % du vin et le Portugal 1 %. En 1713, la France est tombée à 16 %, le Portugal atteint 37 %. Voilà une substitution de grande ampleur. Elle se dessine plus de deux cents ans après Castillon.
+
+<a id="D2-04"></a>
+
+Entre ces deux dates se sont interposées les guerres et les douanes. En 1703, le traité de Methuen rouvre le Portugal aux lainages britanniques. En échange, à quantité égale, le droit anglais sur le vin portugais ne pourra dépasser les deux tiers de celui que paierait le vin français. Même alors, pour atteindre Porto il faut faire un dernier détour. Une bonne part des premiers achats britanniques au Portugal s’était portée vers Viana do Castelo, plus au nord. L’expansion des plantations sur les coteaux du Douro donne à Porto davantage de vin à expédier.
+
+<a id="D2-05"></a>
+
+En 1817, David Ricardo fait tenir l’affaire dans quatre nombres. Imaginons deux lots, l’un de drap, l’autre de vin. Au Portugal, il faudrait pour les produire en un an respectivement 90 et 80 travailleurs. En Angleterre, 100 et 120. Échanger un lot contre l’autre permettrait au Portugal d’acquérir avec le travail de 80 personnes le drap qui lui en aurait demandé 90. L’Angleterre en économiserait 20. L’élégance du calcul tient à ce que même le pays le plus habile dans les deux métiers gagne à l’échange. Elle a son prix. Il faut laisser sur le quai la corde, le temps du retour, les droits de douane et le nom de celui qui a le droit de charger. En décembre 1842, les négociants de Porto présentent à leur gouvernement un tout autre calcul. Il leur faudrait en magasin à Porto et Vila Nova 130 000 pipes pour en exporter régulièrement 40 000 par an. Plus de trois années d’expéditions au rythme souhaité. Ils se plaignent pourtant que cette réserve soit démesurée pour leurs ventes du moment. Le chiffre ne donne pas l’âge moyen du vin. Il dit combien de temps une maison doit pouvoir se passer de l’argent qu’elle a mis dans ses fûts si la vente vient à ralentir. À 90 000 réis la pipe, les négociants estiment cette richesse immobile à 11,7 milliards de réis. Gardons en tête le destinataire de ce calcul. Pour obtenir l’oreille du gouvernement, mieux valait pouvoir lui montrer ce que le pays risquait de perdre.
+
+### Ce que paie une pipe
+
 <a id="D3-01"></a>
 
 Dans le bas de Porto, les négociants britanniques en vin se retrouvent à la Factory House, achevée en 1790. Remontons vers la tour des Clérigos. À son sommet, la confrérie des Clercs a fait poser en 1763 la croix de fer qui couronne l’œuvre de Nicolau Nasoni. L’architecte travaillait à l’église depuis 1732.
@@ -361,6 +461,8 @@ Dans le bas de Porto, les négociants britanniques en vin se retrouvent à la Fa
 <a id="D3-02"></a>
 
 Entre la maison des négociants et le clocher des Clercs, comment suivre l’argent du vin ? Ouvrons les comptes de la Compagnie. Deux sommes identiques y figurent pour des travaux différents. D’après les décrets de 1790, sur la vente du vin, 480 réis par pipe vont aux ouvrages de la barre, à l’entrée du fleuve. Un autre droit de 480 réis par pipe revient à la commission des travaux publics de Porto. Et dans les années 1828 à 1832, lorsque la Compagnie perçoit la canadagem, un droit de 1 300 réis par bateau chargé de certaines catégories de vin, on retrouve parmi les bénéficiaires le marquis d’Abrantes, l’évêque et le chapitre de la cathédrale. L’évêque a perdu la seigneurie de la ville en 1406. Des siècles plus tard, des bateaux qui entrent à Porto lui procurent encore des revenus.
+
+![Le vin et les droits](figures/vin.svg)
 
 <a id="D3-03"></a>
 
@@ -415,6 +517,12 @@ Pierre, empereur du Brésil, hérite en 1826 de la couronne portugaise. Il accor
 <a id="K05"></a>
 
 Les exilés savent ce qu’il en coûte de tenir Porto sans appui au large. Le 18 mai 1828, la garnison s’était déclarée pour Pierre, Marie et la Charte. La répression des soulèvements libéraux a jeté des milliers de gens en prison ou sur les routes de l’Espagne et de la Grande-Bretagne. Cette fois, après avoir abdiqué au Brésil, Pierre dispose d’une base dans les Açores aux mains des libéraux. Un homme qui aborde le Nord avec une flotte a derrière lui tout un autre pays que celui qui s’insurge dans sa caserne.
+
+| Depuis | Vers | Ce que permet la mer |
+|---|---|---|
+| Lisbonne, 1807 | Brésil | Soustraire la cour à l’invasion |
+| Açores, 1832 | Nord du Portugal | Ramener une force libérale |
+| Porto, 1833 | Algarve puis Lisbonne | Contourner les assiégeants |
 
 <a id="D3-09"></a>
 
@@ -550,6 +658,38 @@ En 1961, l’armée indienne met fin à la domination portugaise à Goa. Salazar
 
 En 1968, Marcelo Caetano succède à Salazar. Il reste à la tête du gouvernement jusqu’en 1974. Pour beaucoup de familles, la décision de partir se joue bien avant le changement d’homme à Lisbonne. Avec les guerres d’Angola, de Guinée et du Mozambique, le départ peut devenir une manière de se soustraire à la mobilisation. C’est le motif que donne Luís Rego de son passage en France. À la gare d’Hendaye, dès 1964, l’administration française organise la régularisation des arrivants. D’après le Musée national de l’histoire de l’immigration, de la fin des années cinquante au milieu des années soixante-dix, le nombre de Portugais en France passe d’environ vingt mille à sept cent cinquante mille. Chacun a son histoire. Remontons vers la frontière au nord de Bragança.
 
+### Détour · La fille qui en avait assez de la morue
+
+<a id="E3-01"></a>
+
+Une fille de bonne maison, à Vila Real, ne veut plus manger de morue. Elle a aussi pris le bœuf en dégoût. Qu’on lui serve de la volaille, des douceurs. La plainte vient de l’épouse du morgado de Mateus, dans une lettre du 20 septembre 1773 à son mari, alors gouverneur de São Paulo. Elle précise que la morue est le seul poisson qui leur parvienne. C’est une exaspération de table, à la mesure d’une maison. Mais quelle extraordinaire réussite de transport il faut pour qu’à l’intérieur du Trás-os-Montes une jeune fille puisse se lasser d’un poisson de l’Atlantique Nord. De la maison du gouverneur, il nous reste les deux extrémités d’une conversation. Il y a celle qui cherche de quoi faire manger une jeune fille, et celui auquel on peut confier cette contrariété à plusieurs semaines de mer. Une troisième voix manque au courrier, celle de la jeune fille. Et nous attendrons en vain le nom de la boutique qui a fourni le poisson.
+
+<a id="E3-02"></a>
+
+Les muletiers apportent de Porto et de Lisbonne du sel, du sucre, du riz, du bacalhau. Les jours où l’Église prescrit de s’abstenir de viande donnent des clients au marchand. Pour arriver jusqu’à eux, le poisson doit d’abord supporter le chemin de Terre-Neuve. Dès le début du XVIe siècle, les campagnes de printemps y réunissent Français, Espagnols et Portugais. Une méthode, celle de la morue verte, consiste à charger le poisson de sel pour le retour. Le séchage peut attendre la terre.
+
+<a id="E3-03"></a>
+
+À Fécamp, en mars 1903, soixante-treize morutiers appareillent. Le nombre impressionne. Il en manque pourtant une partie à l’image si l’on s’en tient aux grands voiliers. La prise voyage d’abord dans une petite embarcation, le doris. Le patron revient la livrer au voilier. À Ílhavo, au sud de Porto, le récit portugais de la pêche à la ligne rapproche encore le regard. Un homme se tient debout, seul à l’avant du dóri. Il porte des moufles de laine contre le froid. Pour protéger sa main du frottement de la ligne, il a une bague de caoutchouc creusée d’une rainure, la nepa. Si l’on rapproche les deux vitrines, la française et la portugaise, que faut-il donc compter ? Un voilier peut emmener plusieurs petites embarcations. Chacune revient à plusieurs reprises. Le geste du pêcheur se répète encore bien davantage. On peut connaître au navire près le mouvement d’un port et n’avoir qu’une idée très vague du nombre de journées qu’un homme a passées sur l’eau.
+
+<a id="E3-04"></a>
+
+À terre, le poisson change encore de mains. Dans la préparation traditionnelle portugaise, on sale avant de sécher. Lorsqu’on refait la pile, on prend les couches dans l’ordre inverse, celle du dessus passe dessous, puis on presse de nouveau. Pour voir qui retourne la morue aux séchoirs, il faut quitter la fiche de fabrication et retrouver les travailleuses auxquelles Ílhavo a consacré une exposition. Une saison aux séchoirs pouvait alterner avec des travaux agricoles. Pour la famille, l’année de salaire se composait par morceaux. Dans quelle colonne ranger celle qui retourne le poisson pendant une partie de l’année et qui, l’été venu, travaille aux champs ? Donner le seul métier exercé au jour du dénombrement ferait disparaître une partie du travail de la maison. Et le poids lui-même a changé depuis le temps où la prise a quitté le doris. Pour comparer le prix du poisson à bord et à Vila Real, il faudrait d’abord savoir combien de la première pesée il reste à vendre après le séchage.
+
+<a id="E3-05"></a>
+
+L’Estado Novo intervient dans ce commerce dès 1934 avec une commission de régulation. De la flotte blanche portugaise de Terre-Neuve, deux voiliers ont gardé des noms célèbres, le Creoula et le Santa Maria Manuela. À la génération suivante, la pêche elle-même est en péril. En juillet 1992, le Canada ferme la pêche de la morue du Nord. Sa réouverture commerciale en 2024 s’accompagne d’un plafond de dix-huit mille tonnes. Pour la campagne 2026–2027, il atteint cinquante-neuf mille tonnes. Ce que les bateaux ont effectivement rapporté est une autre question.
+
+<a id="E3-06"></a>
+
+À Porto, avant Noël 2024, les commerçants commencent à envelopper les tranches. D’où viennent-elles ? La Norvège livre un indice dont le sens mérite attention. En 2025, sur cent kilos de morue salée qu’elle exporte, quatre-vingt-quatorze partent pour le Portugal. La part norvégienne dans le panier des Portugais demanderait de compter aussi tous les autres fournisseurs. Pour les morceaux qu’on emballe ce jour-là, il faudrait l’étiquette.
+
+<a id="E3-07"></a>
+
+Prenons le métro à Trindade, sur la ligne qui rejoint Matosinhos depuis décembre 2002. Chez Pinhais, la sardine passe entre d’autres mains. En 2014, un reportage dans la conserverie décrit quatre-vingts femmes à des tables de marbre beige. Elles lavent, coupent, sèchent. Depuis le premier étage, un responsable peut observer le travail. L’usine vend désormais des billets pour entrer. Elle prévient que les limites de capture peuvent empêcher de voir les ouvrières manipuler le poisson. Le billet permet d’approcher la table de marbre. L’heure de la visite, elle, n’aura jamais le pouvoir de commander l’arrivage. De la morue à la sardine, nous avons changé de poisson, de côte de pêche et de procédé de conservation. Ce qui nous a ramenés ici, c’est une question d’emploi du temps. En entrant dans l’usine, le visiteur cherche à voir ce qui se passe quand le poisson arrive. Pour reconstituer le revenu d’une maison il faudrait revenir aussi les jours où il n’arrive pas.
+
+### Ceux qui restent au village
+
 <a id="S04"></a>
 
 Sur une photographie de départ, la séparation est nette. Les uns montent dans le train, les autres restent sur le quai. Dans les campagnes du Nord, une femme restée au pays peut prendre en main l’exploitation, tandis qu’une part du salaire gagné à l’étranger revient au village. D’autres femmes montent à leur tour dans le train. Qui, dans ces conditions, parlera pour la maison commune le jour où l’on distribuera le travail ? À Rio de Onor on a conservé un objet qui permet presque de regarder par-dessus l’épaule du scrutateur.
@@ -631,6 +771,14 @@ En 2021, la direction du Carmo se félicite que le chiffre d’affaires du circu
 <a id="E4-05"></a>
 
 Où dort ce monde ? Pour limiter l’ouverture de nouveaux hébergements, Porto a rapproché deux registres qu’on n’imaginerait guère trouver ensemble, celui des locations de courte durée et celui des compteurs d’eau. Les compteurs aident à dénombrer les logements destinés aux résidents ou loués pour de longues durées. Au 31 octobre 2022, pour cent de ces logements, on compte sept établissements de courte durée dans la ville entière. À Miragaia, près de vingt-deux. À la Sé, quarante-quatre. À São Nicolau, quarante-huit. À Vitória, plus de soixante. Le règlement publié en 2024 place le seuil de restriction à quinze.
+
+| Territoire | Établissements de courte durée pour 100 logements de référence | Écart au seuil de 15 |
+|---|---|---|
+| Porto entier | 7 environ | 8 en dessous |
+| Miragaia | 22 environ | 7 au-dessus |
+| Sé | 44 environ | 29 au-dessus |
+| São Nicolau | 48 environ | 33 au-dessus |
+| Vitória | 60,5 | 45,5 au-dessus |
 
 <a id="E4-06"></a>
 

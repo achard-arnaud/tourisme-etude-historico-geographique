@@ -34,6 +34,7 @@ def replay(out, until=8, core=False):
     original = project / cfg["base"]
     pieces = {}
     sides = {}
+    side_ids = {}
     for part in cfg["parts"]:
         for chapter in read(original / "parties" / part)["chapters"]:
             keys = []
@@ -44,6 +45,7 @@ def replay(out, until=8, core=False):
                 keys.append(key)
             if "side_story" in chapter:
                 sides[chapter["id"]] = keys
+                side_ids[chapter["id"]] = chapter["side_story"]
     evidence = index(read(project / cfg["evidence"])["fragments"])
     with (original / "matrice.csv").open(encoding="utf-8") as src:
         old = list(csv.DictReader(src))
@@ -122,10 +124,23 @@ def replay(out, until=8, core=False):
         check(layout["core"] == changes[-1]["sha256"], "core changed after freeze")
         check(layout["sides"].keys() == sides.keys(), "side inventory")
         for sid, story in layout["sides"].items():
+            check(story["id"] == side_ids[sid], "wrong side ID")
             anchor = story["after"]
             check(anchor in used and anchor not in side_at and used.index(story["return"]) == used.index(anchor)+1,
                   "lost landing")
             side_at[anchor] = (story, sides[sid])
+            for key in sides[sid]:
+                pieces[key].update(echo=story["return"], mechanism=story["mechanism"])
+            for key, atom in story.get("evidence", {}).items():
+                fid = atom["id"]
+                check(key in sides[sid] and fid not in evidence and digest(atom["excerpt"]) == atom["sha256"],
+                      "bad side evidence")
+                pieces[key]["refs"].append(fid)
+                pieces[key].update(question=atom["question"], pillar=atom["pillar"])
+                evidence[fid] = atom
+                graph.append(dict(source=atom["source_id"], fragment=fid, assertion=atom["claim_id"],
+                                  pillar=atom["pillar"], mechanism=story["mechanism"], passage=key,
+                                  echo=story["return"], scope=atom["scope"], limit=atom["limit"]))
             for key, text in story["texts"].items():
                 check(key in sides[sid], "wrong side")
                 pieces[key]["text"] = text
