@@ -1,0 +1,119 @@
+{
+  "gel": "4b029437e88baffdd8699fc8d3608948b92293204e771aeae0aa173fb99b310c",
+  "detours": {
+    "A3": {
+      "accueil": "A4-02",
+      "retour": "M01",
+      "choix": "La question du lit disponible mène au service du bac. Le voyageur attendu au bout de la route devient le marchand de la foire.",
+      "textes": {
+        "A3-01": "Une nuit sans voyageur, le lit des cordonniers reste vide. À Moledo, sur le Douro en amont de Porto, une journée sans voyageur coûte tout de même la journée d’un homme. Il faut que le passeur soit là, qu’il ait une barque en état de traverser et qu’il puisse la mettre à l’eau. En 1352, quand un officier du roi veut percevoir sur place des droits de traversée et de péage, les gens de Lamego protestent. Le roi leur donne raison. À qui le passeur ira-t-il demander son salaire ?",
+        "A3-03": "En 1476, les enquêteurs trouvent une des exploitations à l’abandon. Les administrateurs l’ont laissée se perdre et elle ne rapporte plus rien. Le gîte des pauvres et des pèlerins aurait déjà disparu depuis cinquante ou soixante ans. La barque traversait-elle encore ? Nous l’ignorons. Rien n’oblige les pèlerins partis de Porto à être passés par Moledo. On peut en revanche comparer les deux maisons. Ici le voyageur dépend de l’état d’une vigne, là du soin que prend une confrérie de tenir les lits disponibles. Pour suivre un homme de marché en marché, il nous reste un autre indice de la peine qu’on s’est donnée pour lui ménager une étape. C’est le jour de la semaine."
+      }
+    },
+    "B3": {
+      "accueil": "R04",
+      "retour": "B4-01",
+      "choix": "À la sélection des membres répond le travail des fondatrices. Distinguer une place viagère du futur lit de soins et revenir au terrain de 1734.",
+      "textes": {
+        "B3-01": "Mettons-nous sur le seuil avec Maria de Mattos et Margarida Francisca. Si les deux veuves entrent, elles pourront rester jusqu’à leur mort. C’est la promesse du premier « hôpital » des tertiaires. Pour ceux qui, plus tard, voudront y recevoir des malades et rendre les lits disponibles après guérison, ce droit de rester deviendra précisément l’obstacle.",
+        "B3-05": "Le livre est bien plus précis sur ce qui manque le lendemain de la fête. La maison n’a aucun revenu pour faire vivre les pensionnaires. Chacune des fondatrices propose de les entretenir un mois à ses frais, à tour de rôle, jusqu’au jour où le refuge pourra s’en charger. Nous retrouverons à Rio de Onor les entailles du bois qui donnent à chaque maison son tour de service. Ici c’est le calendrier qui fait passer la dépense d’un ménage à l’autre. Le dixième mois, si rien n’a changé, il faudra frapper de nouveau chez la première des neuf femmes. Pour ouvrir aussi des lits de soins, il reste aux tertiaires à se procurer un autre terrain."
+      }
+    },
+    "C3": {
+      "accueil": "N02",
+      "retour": "C4-01",
+      "choix": "Éviter le double récit des achats de 1504 et de la flotte de Gama. Opposer l’engagement sur le cuivre au débouché inconnu, puis reprendre la négociation du côté des acheteurs de Goa.",
+      "textes": {
+        "C3-02": "Les Höchstetter, que nous avons vus acheter des épices et vendre du cuivre et du laiton à Anvers en 1504, auraient-ils fourni celui de Bonita ? Seize ans séparent les deux opérations. Un autre papier, antérieur de quelques semaines au reçu, permet du moins de suivre un envoyé portugais jusqu’à Augsbourg. À l’automne 1519, Rui Fernandes de Almada y négocie un contrat sur le cuivre et le poivre. Dans une lettre au roi, il presse son maître d’accepter. Il y va de la présence même des Allemands au Portugal.",
+        "C3-04": "Que verrait-on, en revenant d’Anvers, dans le chantier de Lisbonne ? Parmi les quatre bâtiments de Gama dont la copie du journal du premier voyage nous aide à retrouver la trace, on chercherait en vain un galion. Bien plus tard, le voyageur François Pyrard distingue les caraques du service régulier et les galions de Biscaye mobilisables pour des départs extraordinaires. Même en retrouvant sur le Douro un décompte des charpentiers et des calfats comparable à celui de la Ribeira das Naus, il nous manquerait encore la commande. De quelle expédition s’agit-il, et qui en fait l’avance ?",
+        "C3-06": "À qui demander le prix de la coque si elle disparaît ? Pour savoir si les Italiens ont supporté une part particulière du risque, il faudrait retrouver la clause de perte. Le reçu de Bonita laisse, lui aussi, une question ouverte. Son cuivre a-t-il servi à fondre des armes ou à payer des achats ? On a quelque raison de se méfier des histoires qui font naître tout le commerce lointain du Portugal sur le quai de départ de Gama. À Lagos, dans l’Algarve, on vendait déjà des captifs en 1444. Et du côté de l’Inde, les hommes qui attendent les navires ont leurs propres idées sur ce qu’il faudrait y charger."
+      }
+    },
+    "D2": {
+      "accueil": "D1-07",
+      "retour": "D3-01",
+      "choix": "Mettre à l’épreuve les clients du Nord de la quinta. Retirer le doublon de Methuen, distinguer la portée du tarif et les droits locaux avant le retour aux comptes de Porto.",
+      "textes": {
+        "D2-01": "Pinto invoquait ses clients du Nord pour défendre sa vigne. Depuis quand y avait-il tant de clients à chercher du vin sur cette côte ? Nous avons quitté les Anglais à Windsor, le 9 mai 1386, puis à la Sé de Porto pour le mariage de Jean et de Philippa. Près de sept décennies plus tard, en 1453, ils perdent la Guyenne. Après Castillon, où leurs marchands vont-ils prendre le vin qu’ils achetaient à Bordeaux ?",
+        "D2-04": "Entre 1677 et 1713 se sont interposées les guerres et les douanes. Revenons à l’avantage accordé en 1703 en échange de la réadmission des lainages britanniques. Si le droit sur une quantité de vin français est de trois livres, il ne peut dépasser deux livres sur la même quantité de vin portugais. Le client qui choisit Viana do Castelo réalise la même économie de douane que celui qui commande à Porto. Le traité nous ramène jusqu’au Portugal. Pour retrouver le bateau devant la vigne de Pinto, il aura fallu descendre dans le détail des chemins et des plantations.",
+        "D2-05": "En 1817, David Ricardo fait tenir l’affaire dans quatre nombres. Imaginons deux lots, l’un de drap, l’autre de vin. Au Portugal, il faudrait pour les produire en un an respectivement 90 et 80 travailleurs. En Angleterre, 100 et 120. Échanger un lot contre l’autre permettrait au Portugal d’acquérir avec le travail de 80 personnes le drap qui lui en aurait demandé 90. L’Angleterre en économiserait 20. L’élégance du calcul tient à ce que même le pays le plus habile dans les deux métiers gagne à l’échange. Elle a son prix. Il faut laisser sur le quai la corde, le temps du retour, les droits de douane et le nom de celui qui a le droit de charger. En décembre 1842, les négociants de Porto présentent à leur gouvernement un tout autre calcul. Il leur faudrait en magasin à Porto et Vila Nova 130 000 pipes pour en exporter régulièrement 40 000 par an. Plus de trois années d’expéditions au rythme souhaité. Ils se plaignent pourtant que cette réserve soit démesurée pour leurs ventes du moment. Le chiffre ne donne pas l’âge moyen du vin. Il dit combien de temps une maison doit pouvoir se passer de l’argent qu’elle a mis dans ses fûts si la vente vient à ralentir. À 90 000 réis la pipe, les négociants estiment cette richesse immobile à 11,7 milliards de réis. Gardons en tête le destinataire de ce calcul. Pour obtenir l’oreille du gouvernement, mieux valait pouvoir lui montrer ce que le pays risquait de perdre. Redescendons maintenant jusqu’à la maison où se réunissaient leurs confrères britanniques. Pour savoir ce qu’une pipe rapportait à la ville, il faut rouvrir les comptes du siècle précédent."
+      }
+    },
+    "E3": {
+      "accueil": "E2-07",
+      "retour": "S04",
+      "choix": "Rattacher la lettre et les séchoirs à la séparation des familles. Écarter une provenance non démontrée, retrouver la ferme après les jours sans arrivage.",
+      "textes": {
+        "E3-01": "Avant de rejoindre les familles de la frontière, ouvrons à Vila Real une lettre de famille dont le destinataire a lui aussi quitté le pays. Le 20 septembre 1773, l’épouse du morgado de Mateus écrit à son mari, gouverneur de São Paulo. Une fille de bonne maison ne veut plus manger de morue. Elle a aussi pris le bœuf en dégoût. Qu’on lui serve de la volaille, des douceurs. La correspondante précise que la morue est le seul poisson qui leur parvienne. Quelle réussite de transport il faut pour qu’à l’intérieur du Trás-os-Montes une jeune fille puisse se lasser d’un poisson de l’Atlantique Nord ! Le courrier a conservé la voix de celle qui cherche de quoi la faire manger. Nous n’entendons ni la fille ni le marchand. Pour retrouver l’origine du poisson servi à cette table, il faudrait savoir chez qui on l’a acheté.",
+        "E3-02": "Les muletiers apportent de Porto et de Lisbonne du sel, du sucre, du riz, du bacalhau. Les jours où l’Église prescrit de s’abstenir de viande donnent des clients au marchand. Prenons une des routes possibles de cet approvisionnement, celle de Terre-Neuve. Dès le début du XVIe siècle, les campagnes de printemps y réunissent Français, Espagnols et Portugais. Une méthode, celle de la morue verte, consiste à charger le poisson de sel pour le retour. Le séchage peut attendre la terre.",
+        "E3-07": "Prenons le métro à Trindade, sur la ligne qui rejoint Matosinhos depuis décembre 2002. Chez Pinhais, la sardine passe entre d’autres mains. En 2014, un reportage dans la conserverie décrit quatre-vingts femmes à des tables de marbre beige. Elles lavent, coupent, sèchent. Depuis le premier étage, un responsable peut observer le travail. L’usine vend désormais des billets pour entrer. Elle prévient que les limites de capture peuvent empêcher de voir les ouvrières manipuler le poisson. Le billet permet d’approcher la table de marbre. L’heure de la visite, elle, n’aura jamais le pouvoir de commander l’arrivage. De la morue à la sardine, nous avons changé de poisson, de côte de pêche et de procédé de conservation. Ce qui nous a ramenés ici, c’est une question d’emploi du temps. En entrant dans l’usine, le visiteur cherche à voir ce qui se passe quand le poisson arrive. Pour reconstituer le revenu d’une maison il faudrait revenir aussi les jours où il n’arrive pas. Aux séchoirs d’Ílhavo, une partie de la réponse nous attendait aux champs. Revenons vers les montagnes du Nord, dans les familles que les départs ont séparées."
+      }
+    }
+  },
+  "emplois": {
+    "PT-F169/D3-09": {
+      "apport": "Les moines quittent le monastère en 1832 pendant le siège de Porto.",
+      "repère": "Enquadramento Urbano do Edifício da Reitoria, « altura em que os monges o abandonaram »"
+    },
+    "PT-F001/C3-04": {
+      "rappel": "C3-05",
+      "mécanisme": "Le récit du départ conduit au contrat pour trois navires de 1505."
+    },
+    "PT-F002/C3-04": {
+      "rappel": "C3-05",
+      "mécanisme": "Le récit du départ conduit au contrat pour trois navires de 1505."
+    },
+    "PT-F264/C3-04": {
+      "rappel": "C3-05",
+      "mécanisme": "Le récit du départ conduit au contrat pour trois navires de 1505."
+    },
+    "PT-F003/C3-04": {
+      "rappel": "M02",
+      "mécanisme": "Les métiers du chantier répondent aux besoins différents de chaque navire."
+    },
+    "PT-F004/C3-04": {
+      "rappel": "M02",
+      "mécanisme": "Les métiers du chantier répondent aux besoins différents de chaque navire."
+    },
+    "PT-F034/C3-04": {
+      "rappel": "M02",
+      "mécanisme": "Les métiers du chantier répondent aux besoins différents de chaque navire."
+    },
+    "PT-F033/C3-04": {
+      "rappel": "M02",
+      "mécanisme": "Les métiers du chantier répondent aux besoins différents de chaque navire."
+    },
+    "PT-F035/C3-04": {
+      "rappel": "M02",
+      "mécanisme": "Les métiers du chantier répondent aux besoins différents de chaque navire."
+    },
+    "PT-F036/C3-04": {
+      "rappel": "M02",
+      "mécanisme": "Les métiers du chantier répondent aux besoins différents de chaque navire."
+    },
+    "PT-F269/C3-06": {
+      "rappel": "C2-09",
+      "mécanisme": "Distinguer la vente de captifs à Lagos et le calcul des armateurs de Porto du siècle suivant."
+    },
+    "PT-F012/C4-05": {
+      "rappel": "C4-04",
+      "mécanisme": "Confronter la chronologie des investissements dans le sucre à deux scénarios économiques distincts."
+    },
+    "PT-F013/C4-05": {
+      "rappel": "C4-04",
+      "mécanisme": "Confronter la chronologie des investissements dans le sucre à deux scénarios économiques distincts."
+    },
+    "PT-F012/C4-04": {
+      "rappel": "C4-05",
+      "mécanisme": "Retirer l’or reçu et retirer les débouchés commerciaux ne produisent pas le même scénario."
+    },
+    "PT-F013/C4-04": {
+      "rappel": "C4-05",
+      "mécanisme": "Retirer l’or reçu et retirer les débouchés commerciaux ne produisent pas le même scénario."
+    },
+    "PT-F148/A2-02": {
+      "rappel": "A2-07",
+      "mécanisme": "La transmission de la charte épiscopale conduit à la chancellerie de Dinis."
+    }
+  }
+}

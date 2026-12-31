@@ -153,8 +153,18 @@ def assemble(out, until=8, *, final=False):
         contextualize(project, rows, objections)
     check(all(all(r.values()) and r["passage"] in ids for r in rows), "incomplete proof")
     if final:
+        # A landing is shared by the story. A specific fact may have a closer echo.
+        by_use = {(r["fragment"], r["passage"]): r for r in rows}
+        for key, edits in layout["emplois"].items():
+            pair = tuple(key.split("/"))
+            check(pair in by_use and edits.keys() <= {"rappel", "mécanisme", "apport", "repère"}
+                  and all(edits.values()), "invalid use review")
+            by_use[pair].update(edits)
         check(all(r["rappel"] in ids and r["rappel"] != r["passage"] for r in rows), "invalid echo")
-    return {"recit.md": text, "journal.json": encode(history), "matrice.csv": table(rows)}
+    outputs = {"recit.md": text, "journal.json": encode(history), "matrice.csv": table(rows)}
+    if final:
+        outputs["graphe.json"] = encode(proof)
+    return outputs
 
 
 if __name__ == "__main__":
@@ -163,9 +173,20 @@ if __name__ == "__main__":
     cli.add_argument("--until", type=int, choices=range(1, 9))
     cli.add_argument("--export", type=Path, help="new directory only")
     args = cli.parse_args()
-    outputs = assemble(args.edition.resolve(), args.until or 8, final=args.until is None)
+    edition = args.edition.resolve()
+    outputs = assemble(edition, args.until or 8, final=args.until is None)
+    if args.until is None:
+        project = edition.parents[1]
+        review = read(project / "00_method/review_r47.json")
+        check(edition == project / review["directory"], "wrong edition")
+        for name, signature in review["files"].items():
+            actual = digest(outputs[name]) if name in outputs else sha(edition / name)
+            check(actual == signature, "changed release file " + name)
     if args.export:
         args.export.mkdir()
+        if args.until is None:
+            import shutil
+            shutil.copytree(edition / "figures", args.export / "figures")
     for name, payload in outputs.items():
         if args.export:
             (args.export / name).write_bytes(payload.encode())
