@@ -1,0 +1,16 @@
+{
+  "id": "PT-C284",
+  "arc": "ARC-05",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Les travaux de 2009–2010 au Morro da Sé ont dégagé deux habitations circulaires au voisinage d’une voie empierrée.",
+  "claim": "Les travaux de 2009–2010 au Morro da Sé ont dégagé deux habitations circulaires au voisinage d’une voie empierrée.",
+  "bounded_by": "Dates de fouille. La forme des maisons ne permet de fixer ni leur année de construction ni la date d’un rempart.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S238"
+  ]
+}

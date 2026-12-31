@@ -1,0 +1,16 @@
+{
+  "id": "PT-C291",
+  "arc": "ARC-06",
+  "hil": "HIL-05",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Au concile de Braga de 572, Viator porte le titre de Magneto, associé à Meinedo.",
+  "claim": "Au concile de Braga de 572, Viator porte le titre de Magneto, associé à Meinedo.",
+  "bounded_by": "La localisation de sa résidence et la chronologie d’un éventuel transfert restent discutées. La division ecclésiastique attribuée à Lugo en 569 ne tranche pas.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S244"
+  ]
+}

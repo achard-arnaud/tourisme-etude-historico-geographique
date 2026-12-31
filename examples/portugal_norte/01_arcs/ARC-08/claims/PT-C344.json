@@ -1,0 +1,16 @@
+{
+  "id": "PT-C344",
+  "arc": "ARC-08",
+  "hil": "HIL-05",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le Cercle catholique ouvrier de Porto mène campagne dans O Grito do Povo contre le recours à la grève tout en jugeant la revendication juste.",
+  "claim": "Le Cercle catholique ouvrier de Porto mène campagne dans O Grito do Povo contre le recours à la grève tout en jugeant la revendication juste.",
+  "bounded_by": "Position publique du cercle, pas un vote des salariés.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S288"
+  ]
+}

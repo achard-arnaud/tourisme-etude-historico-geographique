@@ -1,0 +1,16 @@
+{
+  "id": "PT-C316",
+  "arc": "ARC-07",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Achevée en 1790, la Factory House sert de lieu de sociabilité aux négociants britanniques du vin de Porto.",
+  "claim": "Achevée en 1790, la Factory House sert de lieu de sociabilité aux négociants britanniques du vin de Porto.",
+  "bounded_by": "La date concerne l’édifice. Le réseau des négociants est antérieur.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S262"
+  ]
+}

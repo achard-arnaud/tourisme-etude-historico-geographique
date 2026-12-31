@@ -1,0 +1,16 @@
+{
+  "id": "PT-C292",
+  "arc": "ARC-06",
+  "hil": "HIL-05",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Après la conquête wisigothique du royaume suève en 585, les actes du concile de Tolède de 589 associent deux évêques à Portucale, le catholique Constâncio et l’arien Argiovito.",
+  "claim": "Après la conquête wisigothique du royaume suève en 585, les actes du concile de Tolède de 589 associent deux évêques à Portucale, le catholique Constâncio et l’arien Argiovito.",
+  "bounded_by": "Leur présence dans les actes ne permet pas de reconstituer le partage concret des fonctions entre les deux hommes.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S244"
+  ]
+}

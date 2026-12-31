@@ -1,0 +1,16 @@
+{
+  "id": "PT-C285",
+  "arc": "ARC-05",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Sur la colline de la Sé, Silva distingue plus de dix tronçons défensifs dont les datations proposées s’échelonnent de la fin de l’âge du Fer à l’Antiquité tardive.",
+  "claim": "Sur la colline de la Sé, Silva distingue plus de dix tronçons défensifs dont les datations proposées s’échelonnent de la fin de l’âge du Fer à l’Antiquité tardive.",
+  "bounded_by": "Fourchette indicative. Les fouilles de la rue D. Hugo remontent aux années 1980. Les réfections empêchent d’attribuer tous les tronçons à une construction préromaine unique.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S239"
+  ]
+}

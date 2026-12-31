@@ -1,0 +1,16 @@
+{
+  "id": "PT-C299",
+  "arc": "ARC-06",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le foral de 1123 encadre la vente d’une maison entre habitants et prévoit l’intervention de l’évêque ou de son représentant, le meirinho.",
+  "claim": "Le foral de 1123 encadre la vente d’une maison entre habitants et prévoit l’intervention de l’évêque ou de son représentant, le meirinho.",
+  "bounded_by": "Prescription normative. Le texte aménage aussi le cas du départ contraint. Il ne chiffre pas les ventes réalisées.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S246"
+  ]
+}

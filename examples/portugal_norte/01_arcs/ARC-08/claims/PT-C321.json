@@ -1,0 +1,16 @@
+{
+  "id": "PT-C321",
+  "arc": "ARC-08",
+  "hil": "HIL-02",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le pont suspendu Pênsil est en service sur le Douro dès 1843.",
+  "claim": "Le pont suspendu Pênsil est en service sur le Douro dès 1843.",
+  "bounded_by": "Cette date concerne l’ouvrage suspendu. Un pont de bateaux le précédait.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S267"
+  ]
+}

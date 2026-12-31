@@ -1,0 +1,16 @@
+{
+  "id": "PT-C329",
+  "arc": "ARC-08",
+  "hil": "HIL-02",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le bâtiment de São Bento inauguré le 5 octobre 1916 associe l’architecture de Marques da Silva et les azulejos historiques de Jorge Colaço.",
+  "claim": "Le bâtiment de São Bento inauguré le 5 octobre 1916 associe l’architecture de Marques da Silva et les azulejos historiques de Jorge Colaço.",
+  "bounded_by": "L’inauguration du bâtiment ne date pas la première circulation ferroviaire à cet endroit.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S274"
+  ]
+}

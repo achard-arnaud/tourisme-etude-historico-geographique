@@ -1,0 +1,16 @@
+{
+  "id": "PT-C311",
+  "arc": "ARC-07",
+  "hil": "HIL-02",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Porto ouvre la Rua de Santa Catarina das Flores en 1521 à l’initiative de Manuel Ier.",
+  "claim": "Porto ouvre la Rua de Santa Catarina das Flores en 1521 à l’initiative de Manuel Ier.",
+  "bounded_by": "L’ouverture précède l’Union ibérique. Elle ne date pas les façades actuelles.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S257"
+  ]
+}

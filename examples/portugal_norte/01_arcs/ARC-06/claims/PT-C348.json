@@ -1,0 +1,16 @@
+{
+  "id": "PT-C348",
+  "arc": "ARC-06",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le 23 mai 1179, Alexandre III confirme la dignité royale d’Afonso Henriques.",
+  "claim": "Le 23 mai 1179, Alexandre III confirme la dignité royale d’Afonso Henriques.",
+  "bounded_by": "Traduction citée. La reconnaissance pontificale ne date pas la première prise de titre.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S290"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C327",
+  "arc": "ARC-08",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le 4 juillet 1899, Ricardo Jorge, directeur du laboratoire municipal d’hygiène, est alerté de fièvres, de bubons et de morts successives dans la Ribeira.",
+  "claim": "Le 4 juillet 1899, Ricardo Jorge, directeur du laboratoire municipal d’hygiène, est alerté de fièvres, de bubons et de morts successives dans la Ribeira.",
+  "bounded_by": "L’alerte clinique et la confirmation de la peste sont deux moments distincts.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S273"
+  ]
+}

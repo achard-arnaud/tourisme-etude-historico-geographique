@@ -1,0 +1,16 @@
+{
+  "id": "PT-C335",
+  "arc": "ARC-08",
+  "hil": "HIL-08",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le centre historique de Porto est inscrit au patrimoine mondial en 1996 au titre du critère iv.",
+  "claim": "Le centre historique de Porto est inscrit au patrimoine mondial en 1996 au titre du critère iv.",
+  "bounded_by": "Le périmètre patrimonial ne se confond ni avec la commune ni avec l’ancienne freguesia de la Sé.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S280"
+  ]
+}

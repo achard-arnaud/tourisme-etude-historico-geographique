@@ -1,0 +1,16 @@
+{
+  "id": "PT-C304",
+  "arc": "ARC-07",
+  "hil": "HIL-05",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le 9 octobre 1386, la communauté juive de Porto donne procuration à Ananias.",
+  "claim": "Le 9 octobre 1386, la communauté juive de Porto donne procuration à Ananias.",
+  "bounded_by": "Regeste d’un acte inséré dans celui de 1388. Ce mandat ne date pas l’emménagement des familles.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S251"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C305",
+  "arc": "ARC-07",
+  "hil": "HIL-07",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Jean Ier et Philippa de Lancastre se marient à la cathédrale de Porto en 1387.",
+  "claim": "Jean Ier et Philippa de Lancastre se marient à la cathédrale de Porto en 1387.",
+  "bounded_by": "Cérémonie distincte de l’acte diplomatique de Windsor.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S252"
+  ]
+}

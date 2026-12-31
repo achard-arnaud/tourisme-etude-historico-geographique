@@ -1,0 +1,16 @@
+{
+  "id": "PT-C306",
+  "arc": "ARC-07",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le 2 juin 1388, la municipalité donne à bail le Campo do Olival pour le quartier juif moyennant 200 anciens maravédis par an.",
+  "claim": "Le 2 juin 1388, la municipalité donne à bail le Campo do Olival pour le quartier juif moyennant 200 anciens maravédis par an.",
+  "bounded_by": "Regeste d’un acte inséré en 1394. Le montant contractuel ne prouve aucun versement effectif.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S251"
+  ]
+}

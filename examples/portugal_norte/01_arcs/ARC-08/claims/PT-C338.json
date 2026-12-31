@@ -1,0 +1,16 @@
+{
+  "id": "PT-C338",
+  "arc": "ARC-08",
+  "hil": "HIL-08",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Imaginée à l’occasion de Porto capitale européenne de la culture en 2001, la Casa da Música ouvre le 15 avril 2005 à Boavista.",
+  "claim": "Imaginée à l’occasion de Porto capitale européenne de la culture en 2001, la Casa da Música ouvre le 15 avril 2005 à Boavista.",
+  "bounded_by": "Le millésime de l’événement culturel diffère de la date d’inauguration du bâtiment.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S283"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C346",
+  "arc": "ARC-08",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le 3 octobre 1909, les ouvriers de l’argent se déclarent en séance permanente face au projet de passer de dix à onze heures de travail par jour.",
+  "claim": "Le 3 octobre 1909, les ouvriers de l’argent se déclarent en séance permanente face au projet de passer de dix à onze heures de travail par jour.",
+  "bounded_by": "La décision ne prouve pas l’application de cet horaire.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S289"
+  ]
+}

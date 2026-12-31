@@ -1,0 +1,16 @@
+{
+  "id": "PT-C309",
+  "arc": "ARC-07",
+  "hil": "HIL-08",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Une légende locale rattache le surnom tripeiro à la prise de Ceuta de 1415.",
+  "claim": "Une légende locale rattache le surnom tripeiro à la prise de Ceuta de 1415.",
+  "bounded_by": "1415 est la date de l’épisode raconté. La première attestation du surnom reste à établir.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S255"
+  ]
+}

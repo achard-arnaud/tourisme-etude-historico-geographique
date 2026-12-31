@@ -1,0 +1,16 @@
+{
+  "id": "PT-C341",
+  "arc": "ARC-08",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La comparaison municipale publiée au Diário da República retient 6 279 499 nuitées à Porto en 2024.",
+  "claim": "La comparaison municipale publiée au Diário da República retient 6 279 499 nuitées à Porto en 2024.",
+  "bounded_by": "La ligne concerne la commune entière. Le rapprochement avec 2022 donne environ 4,8 puis 6,3 millions de nuitées, sans isoler le centre ni mesurer l’effet sur les loyers.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S286"
+  ]
+}

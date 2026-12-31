@@ -1,0 +1,16 @@
+{
+  "id": "PT-C351",
+  "arc": "ARC-07",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le tribunal inquisitorial local est supprimé en 1547.",
+  "claim": "Le tribunal inquisitorial local est supprimé en 1547.",
+  "bounded_by": "La juridiction inquisitoriale continue au Portugal.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S292"
+  ]
+}

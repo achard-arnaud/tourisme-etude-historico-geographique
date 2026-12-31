@@ -1,0 +1,16 @@
+{
+  "id": "PT-C303",
+  "arc": "ARC-07",
+  "hil": "HIL-07",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le 9 mai 1386, Richard II d’Angleterre et Jean Ier de Portugal scellent à Windsor une alliance entre leurs royaumes.",
+  "claim": "Le 9 mai 1386, Richard II d’Angleterre et Jean Ier de Portugal scellent à Windsor une alliance entre leurs royaumes.",
+  "bounded_by": "Des accords anglo-portugais existaient déjà. La notice ne mesure aucun effet sur les vins.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S250"
+  ]
+}

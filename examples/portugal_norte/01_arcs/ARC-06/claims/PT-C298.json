@@ -1,0 +1,16 @@
+{
+  "id": "PT-C298",
+  "arc": "ARC-06",
+  "hil": "HIL-08",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le foral accordé par Hugo en 1123 est conservé aux archives municipales sous forme d’une copie issue de la chancellerie de Dinis.",
+  "claim": "Le foral accordé par Hugo en 1123 est conservé aux archives municipales sous forme d’une copie issue de la chancellerie de Dinis.",
+  "bounded_by": "1123 date le texte transmis. Le support conservé est postérieur.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S247"
+  ]
+}

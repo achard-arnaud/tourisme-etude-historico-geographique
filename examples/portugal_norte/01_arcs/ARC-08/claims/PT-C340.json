@@ -1,0 +1,16 @@
+{
+  "id": "PT-C340",
+  "arc": "ARC-08",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Pour 2022, le rapport de l’université joint au budget municipal retient 4 819 168 nuitées à Porto.",
+  "claim": "Pour 2022, le rapport de l’université joint au budget municipal retient 4 819 168 nuitées à Porto.",
+  "bounded_by": "Ce sont des nuitées, pas des personnes. Les éditions statistiques varient, conserver les ordres de grandeur entre rapports.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S285"
+  ]
+}

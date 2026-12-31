@@ -1,0 +1,16 @@
+{
+  "id": "PT-C334",
+  "arc": "ARC-08",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le quartier de la Bouça, conçu par Álvaro Siza Vieira et António Madureira, relève du logement social du SAAL. Une seconde phase se construit entre 2000 et 2006.",
+  "claim": "Le quartier de la Bouça, conçu par Álvaro Siza Vieira et António Madureira, relève du logement social du SAAL. Une seconde phase se construit entre 2000 et 2006.",
+  "bounded_by": "La date du programme révolutionnaire ne vaut pas achèvement de l’ensemble.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S279"
+  ]
+}

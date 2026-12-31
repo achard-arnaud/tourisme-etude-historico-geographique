@@ -1,0 +1,16 @@
+{
+  "id": "PT-C333",
+  "arc": "ARC-08",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "En mai 1958, des milliers de personnes accueillent à Porto le candidat à la présidence Humberto Delgado.",
+  "claim": "En mai 1958, des milliers de personnes accueillent à Porto le candidat à la présidence Humberto Delgado.",
+  "bounded_by": "Ce récit de presse sur un documentaire ne donne ni comptage précis ni mesure des intentions de vote.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S278"
+  ]
+}

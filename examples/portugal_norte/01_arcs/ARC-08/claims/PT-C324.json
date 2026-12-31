@@ -1,0 +1,16 @@
+{
+  "id": "PT-C324",
+  "arc": "ARC-08",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Dans les premières ilhas ouvrières de Porto, des logements d’environ 20 m² ont une seule façade et aucune salle de bains privative.",
+  "claim": "Dans les premières ilhas ouvrières de Porto, des logements d’environ 20 m² ont une seule façade et aucune salle de bains privative.",
+  "bounded_by": "Il s’agit d’un type ancien, sans date de première construction ici. Ces dimensions ne décrivent pas chaque logement.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S270"
+  ]
+}

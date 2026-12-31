@@ -1,0 +1,16 @@
+{
+  "id": "PT-C326",
+  "arc": "ARC-08",
+  "hil": "HIL-08",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Composée après l’ultimatum britannique en 1890, la marche A Portuguesa devient officiellement l’hymne le 19 juin 1911.",
+  "claim": "Composée après l’ultimatum britannique en 1890, la marche A Portuguesa devient officiellement l’hymne le 19 juin 1911.",
+  "bounded_by": "La composition précède la révolte de Porto. Cette notice ne décrit pas l’exécution de la marche en janvier 1891.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S272"
+  ]
+}

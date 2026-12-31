@@ -1,0 +1,16 @@
+{
+  "id": "PT-C300",
+  "arc": "ARC-06",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La bourgeoisie en quête d’autonomie cherche appui auprès des rois dans des conflits récurrents avec la seigneurie épiscopale jusqu’en 1406.",
+  "claim": "La bourgeoisie en quête d’autonomie cherche appui auprès des rois dans des conflits récurrents avec la seigneurie épiscopale jusqu’en 1406.",
+  "bounded_by": "1123 marque le cadre ancien du foral. Les conflits sont discontinus et ponctués d’accords. Les acteurs ne se répartissent pas mécaniquement entre ville haute et basse.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S248"
+  ]
+}

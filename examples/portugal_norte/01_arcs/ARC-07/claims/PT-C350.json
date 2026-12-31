@@ -1,0 +1,16 @@
+{
+  "id": "PT-C350",
+  "arc": "ARC-07",
+  "hil": "HIL-05",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "L’étude situe deux autodafés au Campo do Olival, les 11 février 1543 et 27 avril 1544.",
+  "claim": "L’étude situe deux autodafés au Campo do Olival, les 11 février 1543 et 27 avril 1544.",
+  "bounded_by": "Cérémonies publiques. Aucun bilan des condamnations n’est déduit.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S292"
+  ]
+}
