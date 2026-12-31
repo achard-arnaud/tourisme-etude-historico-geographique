@@ -284,5 +284,71 @@
     "echo": "G05",
     "scope": "Travail domestique, ateliers à Chacim et amélioration du foyer.",
     "limit": "Aucun tonnage ni débouché à Porto déduit."
+  },
+  {
+    "source": "PT-SXD",
+    "fragment": "PT-XS011",
+    "assertion": "PT-CXS011",
+    "pillar": "HIL-04",
+    "mechanism": "La vente au détail et le filage font travailler les ménages entre les foires.",
+    "passage": "S01",
+    "echo": "M06",
+    "scope": "Les femmes participent à la vente et au travail textile urbain.",
+    "limit": "Tableau portugais, sans chiffre propre à Porto."
+  },
+  {
+    "source": "PT-SXD",
+    "fragment": "PT-XS021",
+    "assertion": "PT-CXS021",
+    "pillar": "HIL-04",
+    "mechanism": "L’agrandissement des villes attire travailleurs et vivres de l’intérieur.",
+    "passage": "S02",
+    "echo": "C2-08",
+    "scope": "Porto au deuxième rang. Ordres de grandeur estimés.",
+    "limit": "Dates non synchronisées. Ce ne sont pas deux recensements comparables."
+  },
+  {
+    "source": "PT-SXL",
+    "fragment": "PT-XS041",
+    "assertion": "PT-CXS041",
+    "pillar": "HIL-04",
+    "mechanism": "Le retour d’un émigré redistribue les tâches et la représentation du foyer.",
+    "passage": "S04",
+    "echo": "B1-06",
+    "scope": "Des femmes prennent en charge la ferme et des revenus reviennent au pays.",
+    "limit": "Les transferts nationaux ne documentent pas chaque ménage de Rio de Onor."
+  },
+  {
+    "source": "PT-SXL",
+    "fragment": "PT-XS042",
+    "assertion": "PT-CXS042",
+    "pillar": "HIL-04",
+    "mechanism": "Le retour d’un émigré redistribue les tâches et la représentation du foyer.",
+    "passage": "S04",
+    "echo": "B1-06",
+    "scope": "Participation féminine aux départs après guerre.",
+    "limit": "Ni série annuelle ni taux du village."
+  },
+  {
+    "source": "PT-SXL",
+    "fragment": "PT-XS051",
+    "assertion": "PT-CXS051",
+    "pillar": "HIL-04",
+    "mechanism": "Distinguer le déplacement vers la côte et la dépopulation des paroisses centrales.",
+    "passage": "S05",
+    "echo": "E4-03",
+    "scope": "Recul du district de Bragança dans la série 1911–1989.",
+    "limit": "Pas un solde migratoire."
+  },
+  {
+    "source": "PT-SXL",
+    "fragment": "PT-XS052",
+    "assertion": "PT-CXS052",
+    "pillar": "HIL-04",
+    "mechanism": "Distinguer le déplacement vers la côte et la dépopulation des paroisses centrales.",
+    "passage": "S05",
+    "echo": "E4-03",
+    "scope": "Croissance de la population du district de Porto.",
+    "limit": "Le district inclut bien plus que le centre ancien."
   }
 ]

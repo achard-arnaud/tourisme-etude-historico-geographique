@@ -88,6 +88,10 @@ Le 16 février 1307, sous le porche de São Domingos, les cordonniers s’étaie
 
 En avril 1315, à Valença, sur le Minho, le problème des voyageurs occupe jusqu’à la chancellerie de Dinis. Un jour de foire par mois, certes, mais lequel ? Il faut que le jour diffère de celui des foires voisines et que l’intervalle laisse aux gens le temps de se rendre de l’une à l’autre. Défense de saisir les bêtes de ceux qui viennent vendre ou acheter. Le premier avril, le roi donne ces instructions. Le quatre, il confirme le choix du mercredi. Une bête de somme est lente. En décalant deux dates, le roi vient d’élargir le marché où son maître pourra offrir le contenu des bâts.
 
+<a id="S01"></a>
+
+Le mercredi de foire a laissé deux actes royaux. Il est bien plus difficile de retrouver une matinée de travail ordinaire. Dans les villes du Portugal médiéval, des femmes tiennent un étal ou vont de porte en porte vendre de petites choses d’usage quotidien. D’autres nourrissent un enfant qu’on leur confie. Dans le travail des étoffes on les retrouve d’un bout à l’autre de la fabrication. Pour saisir ce que pouvait rapporter une pièce de drap avant même d’arriver au marché, il faudrait entrer dans toutes les maisons où elle a laissé quelques heures de travail.
+
 <a id="A2-05"></a>
 
 Deux siècles après les campagnes d’Afonso, sur une petite pièce de La Corogne frappée au nom d’un autre roi du Portugal, Fernando, on reconnaît la tour d’Hercule et trois lettres, CRU. En 1369, l’offensive d’Henri II de Trastamare oblige Fernando à rembarquer. Son autorité se maintient quelque temps encore à La Corogne et à Tui. Pour nourrir La Corogne, il a fallu ordonner de charger à Lisbonne du blé, de l’orge et du vin. L’expansion sur le continent prenait déjà la mer. Entre la valeur du port et le coût de sa défense, on cherche encore dans cette affaire la part qui aurait décidé un roi à se battre pour les revenus des pèlerins.
@@ -129,6 +133,10 @@ Revenons en bas de la pente, à l’ancienne douane et à la monnaie de Porto. A
 <a id="M02"></a>
 
 À la dépense d’un départ s’ajoute celle des métiers qu’il faut garder sur place entre deux armements. Le calfateur ferme les joints de la coque. Sans lui, le travail du charpentier ne suffira pas à mettre le navire à l’eau. La concentration de ces hommes à Lisbonne donne au roi une possibilité dont ne dispose guère un marchand isolé du Douro, celle d’entretenir ensemble des bâtiments de fonctions très différentes. En 1497, pour partir à la recherche des épices, Vasco de Gama emmène avec deux grandes nefs une caravelle et un navire de ravitaillement. L’un des quatre part pour que les autres puissent aller plus loin.
+
+<a id="S02"></a>
+
+Il faut aussi nourrir ceux qui restent à terre. Dans la première moitié du XVIᵉ siècle, des hommes et des femmes quittent les campagnes pour les bourgs. Porto se hisse au deuxième rang des villes du royaume. Peut-être quinze mille habitants, propose Disney. Lisbonne en aurait déjà quelque soixante-cinq mille en 1527. On peut être un port considérable dans le Nord et tenir tout entier dans la croissance de la capitale en une génération. Où un marchand de Porto trouvera-t-il des clients à l’échelle de ses ambitions ? Il en attend sur le quai même, à bord de navires qui lui apportent aussi des marchandises.
 
 <a id="C2-07"></a>
 
@@ -416,6 +424,10 @@ Sur le droit de cesser le travail, la solidarité se fissure. En 1903, le journa
 
 Le 3 octobre 1909, les orfèvres travaillant l’argent se déclarent en séance permanente. Leurs patrons veulent porter la journée de dix à onze heures. À la fin du mois, les ouvriers de la maison Correia sont encore en grève. Combien de temps peut-on tenir ? Les orfèvres disposent d’une société de secours mutuels. Leur association de métier réserve en outre trente pour cent de ses recettes à une caisse qui prévoit un secours pendant un mois sans travail. Le montant baisse de moitié au bout de quinze jours. Reste à savoir si les hommes de Correia ont pu y prétendre. À la porte de l’atelier, on se bat pour une heure. À la maison, on compte déjà en quinzaines.
 
+<a id="S03"></a>
+
+Faisons l’essai sur le calendrier des orfèvres. Pour une grève commencée le 3 octobre, une famille qui aurait touché le secours dès le premier jour en aurait déjà vu fondre la moitié vers le 18. Au début de novembre elle serait arrivée au bout de ses droits. L’effet d’une quinzaine de travail perdue dépend des autres salaires qui franchissent la porte de l’ilha, de la possibilité d’acheter à crédit, de la date où le propriétaire vient réclamer son loyer. Aucun de ces trois renseignements ne figure dans le barème de la caisse. Les ouvriers et leurs patrons peuvent attendre la même réponse et disposer de temps très différents.
+
 <a id="P09"></a>
 
 Un an après le conflit des orfèvres, le 5 octobre 1910, la République est proclamée. À Lisbonne, des navires de guerre ont tiré sur le palais royal. À Porto, la ville va donner à cette journée une seconde vie. Elle va en faire une date à retenir dans l’histoire du chemin de fer.
@@ -448,7 +460,11 @@ Dans la rue, d’autres choix se dessinent. En mai 1958, à Porto, des milliers 
 
 <a id="E2-07"></a>
 
-En 1968, Marcelo Caetano succède à Salazar. Il reste à la tête du gouvernement jusqu’en 1974. Pour beaucoup de familles, la décision de partir se joue bien avant le changement d’homme à Lisbonne. Avec les guerres d’Angola, de Guinée et du Mozambique, le départ peut devenir une manière de se soustraire à la mobilisation. C’est le motif que donne Luís Rego de son passage en France. À la gare d’Hendaye, dès 1964, l’administration française organise la régularisation des arrivants. De la fin des années cinquante au milieu des années soixante-dix, le nombre de Portugais en France passe d’environ vingt mille à sept cent cinquante mille. Chacun a son histoire. Que vaut encore la voix de celui qui quitte sa maison ? Pour le savoir, remontons vers la frontière au nord de Bragança.
+En 1968, Marcelo Caetano succède à Salazar. Il reste à la tête du gouvernement jusqu’en 1974. Pour beaucoup de familles, la décision de partir se joue bien avant le changement d’homme à Lisbonne. Avec les guerres d’Angola, de Guinée et du Mozambique, le départ peut devenir une manière de se soustraire à la mobilisation. C’est le motif que donne Luís Rego de son passage en France. À la gare d’Hendaye, dès 1964, l’administration française organise la régularisation des arrivants. De la fin des années cinquante au milieu des années soixante-dix, le nombre de Portugais en France passe d’environ vingt mille à sept cent cinquante mille. Chacun a son histoire. Remontons vers la frontière au nord de Bragança.
+
+<a id="S04"></a>
+
+Sur une photographie de départ, la séparation est nette. Les uns montent dans le train, les autres restent sur le quai. Dans les campagnes du Nord, une femme restée au pays peut prendre en main l’exploitation, tandis qu’une part du salaire gagné à l’étranger revient au village. D’autres femmes montent à leur tour dans le train. Qui, dans ces conditions, parlera pour la maison commune le jour où l’on distribuera le travail ? À Rio de Onor on a conservé un objet qui permet presque de regarder par-dessus l’épaule du scrutateur.
 
 <a id="B1-01"></a>
 
@@ -477,6 +493,10 @@ Les assemblées de voisins se retrouvent dans bien des villages de la Terra Fria
 <a id="B1-07"></a>
 
 D’où venait ce vin ? Au départ du sentier de Rio de Onor, on tient presque une réponse. Le panneau des moulins et des prés de fauche signale un pressoir communautaire. Il faut lire la troisième étape jusqu’au bout. Le pressoir est à Guadramil, le village où l’on arrive. Nous avons retrouvé le lieu où des voisins pouvaient presser ensemble. La provenance du vin de l’amende nous échappe toujours.
+
+<a id="S05"></a>
+
+Déplions la carte de 1911 à 1989. Le district de Bragança a perdu environ un habitant sur vingt. Celui de Porto a plus que doublé. Il serait facile de tracer une flèche du premier au second et d’y faire tenir l’histoire de ces familles. Nous venons pourtant d’en retrouver certaines en France et en Allemagne. Et quand le district de Porto grossit, rien ne dit encore si les fenêtres vont s’allumer le soir dans les vieilles rues de la Sé. Il faut une carte assez précise pour y retrouver une allée entre deux rangées de maisons.
 
 ## 13 · Le droit de rester
 
