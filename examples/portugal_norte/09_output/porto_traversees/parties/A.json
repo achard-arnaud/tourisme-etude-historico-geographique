@@ -1,0 +1,217 @@
+{
+  "title": "Le prix du passage",
+  "question": "Que gagnait Porto au passage des pèlerins, et à qui revenait la charge de les accueillir ?",
+  "gap": "Dans la version chronologique, le voyage d’une armée en 997 tient lieu d’histoire jacquaire. Les enquêtes PT-R13 et PT-R14 et le détour Du cloître à la Bourse restaient en dehors de ce parcours. Les extraits de PT-F136, PT-F143 et PT-F149 ne montraient respectivement que la datation proposée, l’expression du doute et le début de la clause de vente.",
+  "strategy": "Suivre la coquille de Bragança jusqu’aux deux rives, puis les hommes qui traversent la frontière des deux côtés. Tester l’idée de captation d’une rente en séparant une exemption de passage, une dépense de voyage et un prélèvement sur attelages. Finir à l’endroit où l’accueil se heurte au stockage des marchandises. La donation du 16 février 1307 remplace la fondation supposée à cette date.",
+  "hil": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "chapters": [
+    {
+      "title": "Une coquille à droite",
+      "kind": "chapter",
+      "bridge": "L’armée qui gagne Compostelle utilise le Douro. Dans l’autre sens, un chanoine vient à Porto et cherche à étendre son autorité au-delà du fleuve.",
+      "paragraphs": [
+        {
+          "text": "À Bragança, la flèche a perdu presque tout son jaune. Il en reste un peu à la queue et à la pointe. À côté, les rayons de la coquille Saint-Jacques se lisent encore très bien dans la pierre. Si nous tournons à droite, combien de ceux qui suivent la flèche retrouverons-nous à Porto ? Pour ceux qui se dirigent vers Compostelle par la branche portugaise de la Via de la Plata, passer par Porto serait un fameux détour. Entrés à Quintanilha, ils peuvent traverser le territoire de Vinhais et gagner Segirei, près de Chaves. Le premier chemin portugais que nous avons rencontré se passe très bien de la ville qui nous occupe.",
+          "refs": [
+            "PT-F224"
+          ]
+        },
+        {
+          "text": "À Porto, essayons de faire le chemin d’un voyageur qui remonte du sud. De l’autre côté du Douro, les maisons grimpent si haut que la question de l’endroit où s’arrêter pourrait attendre. Celle de la traversée se pose tout de suite. Dans un répertoire de routes romaines, l’Itinéraire d’Antonin, la dernière étape avant Braga, en venant de Lisbonne, s’appelle Calem. De quel côté nous faut-il la chercher ?",
+          "refs": [
+            "PT-F225"
+          ]
+        },
+        {
+          "text": "En haut, autour de la cathédrale, la Sé, on a retrouvé deux maisons rondes au bord d’une voie empierrée et plus de dix tronçons de défenses de dates différentes. Les tessons les plus anciens ont fait espérer une occupation dès l’âge du Bronze. Il leur manque un sol de cet âge où on les aurait retrouvés en place. En bas, sous la future douane, une maison romaine avait des sols en mosaïque. Tout cela fait déjà beaucoup de ville sur la rive nord. Il reste pourtant de la place pour Gaia dans l’histoire du nom du Portugal. L’archéologue Jorge de Alarcão envisage qu’en face de Cale, à Porto, le débarcadère de Gaia ait porté le nom de la ville qu’il desservait. On aurait pu être à Portus Cale en ayant encore le fleuve à passer.",
+          "refs": [
+            "PT-F133",
+            "PT-F134",
+            "PT-F135",
+            "PT-F138",
+            "PT-F137",
+            "PT-F030"
+          ]
+        },
+        {
+          "text": "Deux petites pièces d’argent trouvées dans la maison aux mosaïques ont, elles, un point de départ certain. Elles ont été frappées à Braga pour Requiário, roi des Suèves. Quand le roi vaincu s’enfuit en 456, l’évêque Hydace inscrit dans son récit le nom de Portumcalem. On serait tenté de mettre les pièces dans la bourse d’un fuyard. Il manque la date de leur arrivée. Pour voir apparaître à son tour le nom de la ville au bas d’un acte d’évêques, il faut changer de siècle et de ville. En 572, à Braga, Viator porte le titre de Magneto, associé à Meinedo. En 589, à Tolède, après la conquête wisigothique, Portucale a deux évêques à la fois, le catholique Constâncio et l’arien Argiovito.",
+          "refs": [
+            "PT-F139",
+            "PT-F140",
+            "PT-F141",
+            "PT-F142"
+          ]
+        },
+        {
+          "text": "Le fleuve allait-il tenir les conquérants à distance ? Au début du VIIIᵉ siècle, les armées musulmanes le franchissent. Une tradition latine date de 716 la prise de Portucale. Elle a pu se produire dès la campagne de 713–714 dans le Nord-Ouest. En 868, l’annaliste de Lorvão donne à la reprise de Portucale un nom, Vímara Peres. Dix ans plus tard, la progression chrétienne atteint Coimbra. Le front se déplace vers le sud. Entre 986 et 997, le repli chrétien le ramène pourtant au Douro.",
+          "refs": [
+            "PT-F226",
+            "PT-F144",
+            "PT-F145"
+          ]
+        },
+        {
+          "text": "En 997, la guerre revient par le sud. L’objectif d’Almanzor est Saint-Jacques-de-Compostelle. Dans le récit qu’en fera, trois siècles plus tard, le chroniqueur Ibn Idari, une flotte remonte le Douro au-devant des troupes. Les navires cherchent le bon endroit, s’arrêtent et deviennent le pont sur lequel l’armée passe. A-t-elle pris Porto ? Le chroniqueur permet de raconter la traversée sans donner la ville au vainqueur. Une armée qui a franchi le Douro une fois peut s’éloigner. Tenir ses deux rives demande de rester.",
+          "refs": [
+            "PT-F145",
+            "PT-F146"
+          ]
+        }
+      ],
+      "id": "A1"
+    },
+    {
+      "title": "Le chanoine qui descendait de Compostelle",
+      "kind": "chapter",
+      "bridge": "La monnaie de La Corogne implique un effort de ravitaillement. L’autre modèle, en amont sur le Douro, fait porter le coût du franchissement sur une dotation foncière.",
+      "paragraphs": [
+        {
+          "text": "De quel côté du Douro finissait l’autorité de l’évêque de Porto ? Après la reprise de Coimbra par les chrétiens en 1064, il restait à se partager les églises. Celles de la Terra de Santa Maria, au sud du fleuve, relevaient de Coimbra. Hugo, le nouvel évêque de Porto, les voulait dans son diocèse. En 1114, il profita d’une assemblée à Compostelle pour demander à Diego Gelmírez de faire pression sur son confrère de Coimbra. L’homme à qui il s’adressait était un proche. Hugo avait été chanoine à Saint-Jacques. L’année suivante, il porta sa cause jusqu’à Rome.",
+          "refs": [
+            "PT-F145",
+            "PT-F227"
+          ]
+        },
+        {
+          "text": "À qui s’adresserait-on, à Porto, pour vendre sa maison au voisin ? Au même homme. En 1120, la comtesse Thérèse a donné le bourg à l’église de Santa Maria de Porto, à Hugo et à ses successeurs. Trois ans plus tard, l’évêque en fixe les règles dans une charte, le foral. Le jeudi saint, une maison doit un sou. Pour la vendre, il faut l’accord de l’évêque ou de son officier, le meirinho. Si une nécessité pressante oblige l’habitant à quitter le bourg, l’un ou l’autre a même la priorité pour acheter. Le prix, en revanche, sera estimé par les hommes de la ville. Pour faire entrer les bourgeois dans l’histoire de la Sé, il suffit d’attendre qu’on leur demande ce que vaut la maison.",
+          "refs": [
+            "PT-F147",
+            "PT-F148",
+            "PT-F121",
+            "PT-F228"
+          ]
+        },
+        {
+          "text": "Le fils de Thérèse, Afonso Henriques, a pris le pouvoir en 1128. Pourquoi céderait-il volontiers, à son tour, une partie de ses droits à des religieux ? Autour de Braga et de Guimarães, les terres des grands et les monastères donnent au prince des hommes et de quoi les nourrir. Au printemps 1141, en guerre avec le León, il vient de recevoir du monastère de Paderne de l’argent et des vivres pour prendre le château de Castro Laboreiro. Il récompense ce secours par une charte qui concède des privilèges sur les terres de l’abbaye. La carte des droits auxquels il renonce nous apprend par quels moyens il parvient à tenir le pays.",
+          "refs": [
+            "PT-F229",
+            "PT-F230",
+            "PT-F231"
+          ]
+        },
+        {
+          "text": "Regardons maintenant au-delà du Minho, vers Tui. L’influence de son évêque s’étend aux terres qu’Afonso cherche à tenir en deçà du fleuve. En 1137, le prince occupe la ville puis traite avec son cousin Alphonse VII. En 1147, il prend Santarém et Lisbonne. On pourrait le croire définitivement attiré par le Tage. En 1158, il est de nouveau en campagne en Galice. Il réoccupe Tui en 1163. C’est très loin de là, à Badajoz, que Ferdinand II de León le bat en 1169 et exige des restitutions. Afonso abandonne Tui. Dix ans plus tard, le pape reconnaît sa dignité royale. Ce roi dont les frontières se dessinent a passé une bonne partie de sa vie à essayer de s’agrandir au nord.",
+          "refs": [
+            "PT-F229",
+            "PT-F230",
+            "PT-F198"
+          ]
+        },
+        {
+          "text": "Deux siècles plus tard, sur une petite pièce de La Corogne frappée au nom d’un autre roi du Portugal, Fernando, on reconnaît la tour d’Hercule et trois lettres, CRU. En 1369, l’offensive d’Henri II de Trastamare oblige Fernando à rembarquer. Son autorité se maintient quelque temps encore à La Corogne et à Tui. Pour nourrir La Corogne, il a fallu ordonner de charger à Lisbonne du blé, de l’orge et du vin. L’expansion sur le continent prenait déjà la mer. Entre la valeur du port et le coût de sa défense, on cherche encore dans cette affaire la part qui aurait décidé un roi à se battre pour les revenus des pèlerins.",
+          "refs": [
+            "PT-F232"
+          ]
+        },
+        {
+          "text": "Sur un bail de 1407, le chapitre de Tui a inscrit les noms de Constança Lourença et de Gonçalo Peres. De quel côté du fleuve faudrait-il les ranger si le nom du chapitre avait disparu ? Pour entendre la parenté des deux rives, on lit encore les cantigas, ces poèmes d’une tradition commune à la Galice et au Portugal. Pour observer leur séparation, mieux vaut entrer chez ceux qui tiennent la plume toute l’année.",
+          "refs": [
+            "PT-F122",
+            "PT-F070",
+            "PT-F073"
+          ]
+        },
+        {
+          "text": "Dans le deuxième registre de la chancellerie de Dinis, ouvert en 1291, il faut déjà chercher les actes en latin. Le royaume écrit de plus en plus dans sa langue. Au sud du vieux foyer galicien, Coimbra et Lisbonne gagnent en prestige. Au nord du Minho, dans les actes de Galice, le castillan gagne du terrain à la fin du XVe siècle. Un homme qui traverse la rivière peut encore se faire comprendre du passeur. Ce qui s’est éloigné, ce sont les bureaux où chacun va faire reconnaître ses droits.",
+          "refs": [
+            "PT-F101",
+            "PT-F071",
+            "PT-F072",
+            "PT-F073"
+          ]
+        }
+      ],
+      "id": "A2"
+    },
+    {
+      "title": "Le passeur qu’on payait avec des vignes",
+      "kind": "detour",
+      "bridge": "Le financement par les terres à Moledo et ses défaillances rendent intelligible le don d’un hôpital sans revenus suffisants aux cordonniers de Porto.",
+      "paragraphs": [
+        {
+          "text": "À Moledo, en amont de Porto, un homme est payé pour faire franchir le Douro. En 1352, quand un officier du roi veut y percevoir des droits de traversée et de péage, les gens de Lamego protestent. Il faut que le roi tranche. Il donne raison à Lamego. Comment le passeur va-t-il vivre ?",
+          "refs": [
+            "PT-F233"
+          ]
+        },
+        {
+          "text": "La clef se trouve dans les champs et les vignes. Des biens ont été affectés au fonctionnement du bac et du gîte voisin. Leur produit doit rémunérer le passeur et permettre d’héberger des voyageurs. Les donations que les historiens retrouvent en 1258, 1273 et 1295 ont une contrepartie bien précise. Il faut que la barque soit toujours prête. Pour l’homme qui se présente au bord de l’eau, la traversée est gratuite. Le travail qui la paie a commencé ailleurs, à distance du fleuve, parfois des mois avant son arrivée.",
+          "refs": [
+            "PT-F233"
+          ]
+        },
+        {
+          "text": "On comprend alors ce qui peut arrêter cette petite machine. En 1476, une enquête révèle que les administrateurs ont laissé une des exploitations à l’abandon. Elle ne rapporte plus rien. Le gîte où des pauvres et des pèlerins devaient trouver un lit aurait déjà disparu depuis cinquante ou soixante ans. On ignore si la barque a continué à traverser. Et rien n’oblige les pèlerins qui remontaient de Porto à être passés ici. Revenons à Porto. À deux pas du quai, les cordonniers savaient ce qu’il en coûtait de garder un lit disponible.",
+          "refs": [
+            "PT-F233",
+            "PT-F235"
+          ]
+        }
+      ],
+      "id": "A3",
+      "side_story": "PT-SS14"
+    },
+    {
+      "title": "Du sel à la place des pèlerins",
+      "kind": "chapter",
+      "bridge": "De l’hôpital ouvert à ceux qui passent à la définition de celui qui a droit aux biens et aux secours communs.",
+      "paragraphs": [
+        {
+          "text": "Que fait-on quand un marchand a déposé ses cuirs dans la pièce où vous deviez dormir ? En 1398, à Porto, des marchands encombrent une maison destinée à accueillir des pèlerins. L’historien António Cruz y signale du sel, des cuirs et d’autres marchandises. L’affaire remonte jusqu’au roi. Sur le quai, on veut que les affaires circulent. Il faut aussi de la place pour les laisser attendre. Cette place, on l’a prise à des voyageurs.",
+          "refs": [
+            "PT-F236",
+            "PT-F237"
+          ]
+        },
+        {
+          "text": "Le 16 février 1307, sous le porche de São Domingos, les cordonniers s’étaient vu donner l’hôpital des Palmeiros. Il existait déjà. Il était si pauvre qu’il n’avait pas de quoi se soutenir. Les artisans devaient le faire vivre, y recevoir les pèlerins pauvres qui allaient à Saint-Jacques ou qui en revenaient, et prier dans l’église pour les fondateurs et leurs proches. La confrérie, qui se réunissait jusque-là chez les religieux, y gagnait un toit pour ses propres assemblées. Quelle place restait aux voyageurs ? Pour cette maison, l’historien Geraldo Dias compte deux lits en 1307 et dix en 1521. Nous pouvons compter les lits. Nous ignorons combien de nuits ils ont été occupés.",
+          "refs": [
+            "PT-F235",
+            "PT-F240"
+          ]
+        },
+        {
+          "text": "À qui profitait donc la marche vers Compostelle ? Les Anglais pouvaient gagner la Galice directement par bateau. Pour 1434, les soixante et une licences anglaises de transport auraient permis d’embarquer près de trois mille pèlerins si chaque bateau avait fait le plein. Pour le jubilé de 1451, quinze licences n’autorisent plus qu’environ huit cents places. Les places ouvertes en mer ont donc diminué entre ces deux jubilés. À quelle date la route de Porto a-t-elle connu sa plus grande affluence ? Les registres anglais restent muets. En décembre 1494, Jerónimo Münzer quitte Porto après le déjeuner, rejoint Barcelos, puis Ponte de Lima et Valença. Il gagne Tui par eau. Le Minho lui rappelle le Rhin à Bâle. À Porto, le Douro lui avait fait exactement la même impression.",
+          "refs": [
+            "PT-F239",
+            "PT-F234"
+          ]
+        },
+        {
+          "text": "Sur le chemin du retour, en 1522, Sebald Örtel prend soin de noter ce que ses compagnons et lui dépensent à Ponte de Lima, puis à Barcelos. À Porto, ils veulent embarquer pour Lisbonne. Ils ne trouvent aucun bateau pour cette destination. Ces hommes ont de quoi payer et doivent encore compter avec les mouvements du port. Ce qu’ils ont laissé en chemin a pu faire vivre des aubergistes. Il faudrait une quittance d’une tout autre nature pour porter ces sommes au crédit du roi. Et beaucoup d’autres carnets pour fixer le moment où le flot a commencé à se tarir. Au XVIᵉ siècle, relève l’historienne Satoko Nakajima, la crainte de voir entrer des protestants d’au-delà des Pyrénées renforce la surveillance des frontières. Les voyageurs étrangers en pâtissent. Elle n’explique guère pourquoi, un siècle plus tôt, les licences anglaises de 1451 offraient déjà moins de places qu’en 1434.",
+          "refs": [
+            "PT-F234",
+            "PT-F241",
+            "PT-F239"
+          ]
+        },
+        {
+          "text": "La recette la plus trompeuse porte le nom même de saint Jacques. Pour savoir ce qu’un cultivateur du Nord doit au titre du Voto de Santiago, comptez ses attelages de bœufs. Il peut payer en grain, en vin ou en argent. Vers 1820, ce prélèvement représente 4 % des revenus affectés à l’évêque de Bragança et 1,8 % des rentes du chapitre de Porto. Deux caisses différentes, et aucun décompte de voyageurs. Le 23 juillet 1822, les Cortes abolissent cette contribution.",
+          "refs": [
+            "PT-F238"
+          ]
+        },
+        {
+          "text": "Laissons les bœufs au champ et revenons à la façon dont les cordonniers ont financé leur maison. Entre 1447 et 1624, des legs de maisons et de terres donnent à l’hôpital des revenus durables. S’y ajoutent les cotisations, les droits sur les certificats d’examen du métier et jusqu’aux amendes de ceux qui manquent les cérémonies. Quand la Misericórdia veut absorber la maison, les cordonniers font valoir la qualité de leur gestion et le service rendu aux pèlerins. En 1521, Manuel Ier leur laisse l’hôpital. Jean III fait de même en 1543. Voici ce que les artisans ont gagné à héberger des pauvres. Ils peuvent se réclamer de ceux qui passent pour garder la main sur ce qui leur appartient. Une ligne de ces comptes nous ramène à la montagne. Que doit à ses voisins celui qui manque à l’appel ?",
+          "refs": [
+            "PT-F236",
+            "PT-F235"
+          ]
+        }
+      ],
+      "id": "A4"
+    }
+  ],
+  "review": "Le détour par le bac distingue désormais le droit au passage du lieu où se constitue son financement. La vente forcée et la simple transaction sont dissociées. Le retour en Galice précède la question de la rente. Les voies de pèlerinage n’ont pas la même chronologie. La donation de 1307, les usages de 1398 et les recettes des siècles suivants restent datés. Traitement collectif des revenus, sans reconstituer de budget continu. Après lecture, raccord au chapitre suivant par les limites de l’appartenance.",
+  "arc": "ARC-09",
+  "recap": "PT-RC09"
+}

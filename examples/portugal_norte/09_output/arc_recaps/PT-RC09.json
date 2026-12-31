@@ -1,0 +1,56 @@
+{
+  "id": "PT-RC09",
+  "arc": "ARC-09",
+  "class": "arc_recap",
+  "schema_version": "1.0",
+  "status": "candidate",
+  "causal_schema": {
+    "drivers": [
+      {
+        "summary": "Hugo, ancien chanoine de Compostelle, sollicite en 1114 l’intervention de Diego Gelmírez dans sa dispute avec Coimbra pour les églises de la Terra de Santa Maria.",
+        "claim_id": "PT-C377"
+      }
+    ],
+    "amplifiers": [
+      {
+        "summary": "Le 16 février 1307 les cordonniers de Porto reçoivent par donation l’hôpital des Palmeiros destiné à accueillir les pèlerins pauvres de Saint-Jacques, à l’aller comme au retour.",
+        "claim_id": "PT-C385"
+      }
+    ],
+    "constraints": [
+      {
+        "summary": "Selon Cruz, le stockage de sel et de cuirs par des marchands gênait l’accueil des pèlerins dans une maison des cordonniers dont l’usage fut rétabli en 1398.",
+        "claim_id": "PT-C387"
+      }
+    ],
+    "consequences": [
+      {
+        "summary": "Dias donne deux lits pour l’hôpital des Palmeiros en 1307 et dix en 1521.",
+        "claim_id": "PT-C390"
+      }
+    ]
+  },
+  "protagonists": [
+    {
+      "name": "Cordonniers de Porto",
+      "objective": "Garder des lits disponibles pour ceux qui voyagent",
+      "claim_ids": [
+        "PT-C385",
+        "PT-C387"
+      ]
+    }
+  ],
+  "what_changed": [
+    "La traversée et le gîte mettent à contribution des propriétaires et des métiers de la ville."
+  ],
+  "prepares_next": [
+    {
+      "bullet": "Comment obtenir du travail, du vin ou de l’argent pour secourir un voisin, puis décider qui peut en bénéficier ?",
+      "bridge_ids": []
+    }
+  ],
+  "render": {
+    "marker": "[ARC-RECAP:PT-RC09]",
+    "required_in_reader": false
+  }
+}

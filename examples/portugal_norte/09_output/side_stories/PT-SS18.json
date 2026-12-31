@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.2",
+  "class": "side_story",
+  "id": "PT-SS18",
+  "kind": "detour",
+  "status": "candidate",
+  "lineage_quality": "full",
+  "title": "La fille qui en avait assez de la morue",
+  "arc": "ARC-13",
+  "related_arcs": [],
+  "purpose": "Descendre du bateau et suivre le poisson jusqu’à l’atelier.",
+  "reason_off_trunk": "Descendre du bateau et suivre le poisson jusqu’à l’atelier. Le droit d’entrer en visiteur contraste avec celui de rester à demeure.",
+  "payoff": "Le droit d’entrer en visiteur contraste avec celui de rester à demeure.",
+  "map_eligible": false,
+  "reader_policy": {
+    "min_age": 14,
+    "long_form": false
+  },
+  "lineage": {
+    "claim_ids": [
+      "PT-C12",
+      "PT-C197",
+      "PT-C198",
+      "PT-C199",
+      "PT-C200",
+      "PT-C201",
+      "PT-C202",
+      "PT-C203",
+      "PT-C204",
+      "PT-C205",
+      "PT-C207",
+      "PT-C208",
+      "PT-C209",
+      "PT-C210",
+      "PT-C211",
+      "PT-C264",
+      "PT-C279",
+      "PT-C337",
+      "PT-C353",
+      "PT-C354",
+      "PT-C355",
+      "PT-C356",
+      "PT-C357",
+      "PT-C444",
+      "PT-C445"
+    ],
+    "source_ids": [
+      "PT-S11",
+      "PT-S165",
+      "PT-S166",
+      "PT-S167",
+      "PT-S168",
+      "PT-S169",
+      "PT-S170",
+      "PT-S171",
+      "PT-S172",
+      "PT-S174",
+      "PT-S175",
+      "PT-S176",
+      "PT-S178",
+      "PT-S179",
+      "PT-S221",
+      "PT-S235",
+      "PT-S282",
+      "PT-S294",
+      "PT-S295",
+      "PT-S296",
+      "PT-S297",
+      "PT-S298",
+      "PT-S382",
+      "PT-S383"
+    ],
+    "bridge_ids": [],
+    "hil_ids": [
+      "HIL-01",
+      "HIL-02",
+      "HIL-03",
+      "HIL-04",
+      "HIL-05",
+      "HIL-06",
+      "HIL-07"
+    ],
+    "drift_paths": [],
+    "origin_paths": []
+  },
+  "placement": {
+    "section_anchor": "Le billet de São Bento",
+    "return_to": "anchor:Un billet pour entrer, une autorisation pour habiter."
+  },
+  "zoom_excursion": null,
+  "analysis": null,
+  "visual": null,
+  "content": {
+    "takeaway": "Le droit d’entrer en visiteur contraste avec celui de rester à demeure.",
+    "body_markdown": "Une fille de bonne maison, à Vila Real, ne veut plus manger de morue. Elle a aussi pris le bœuf en dégoût. Qu’on lui serve de la volaille, des douceurs. La plainte vient de l’épouse du morgado de Mateus, dans une lettre du 20 septembre 1773 à son mari, alors gouverneur de São Paulo. Elle précise que la morue est le seul poisson qui leur parvienne. C’est une exaspération de table, à la mesure d’une maison. Mais quelle extraordinaire réussite de transport il faut pour qu’à l’intérieur du Trás-os-Montes une jeune fille puisse se lasser d’un poisson de l’Atlantique Nord.\n\nLes muletiers apportent de Porto et de Lisbonne du sel, du sucre, du riz, du bacalhau. Les jours où l’Église prescrit de s’abstenir de viande donnent des clients au marchand. Pour arriver jusqu’à eux, le poisson doit d’abord supporter le chemin de Terre-Neuve. Dès le début du XVIe siècle, les campagnes de printemps y réunissent Français, Espagnols et Portugais. Une méthode, celle de la morue verte, consiste à charger le poisson de sel pour le retour. Le séchage peut attendre la terre.\n\nÀ Fécamp, en mars 1903, soixante-treize morutiers appareillent. Le nombre impressionne. Il en manque pourtant une partie à l’image si l’on s’en tient aux grands voiliers. La prise voyage d’abord dans une petite embarcation, le doris. Le patron revient la livrer au voilier. À Ílhavo, au sud de Porto, le récit portugais de la pêche à la ligne rapproche encore le regard. Un homme se tient debout, seul à l’avant du dóri. Il porte des moufles de laine contre le froid. Pour protéger sa main du frottement de la ligne, il a une bague de caoutchouc creusée d’une rainure, la nepa.\n\nÀ terre, le poisson change encore de mains. Dans la préparation traditionnelle portugaise, on sale avant de sécher. Lorsqu’on refait la pile, on prend les couches dans l’ordre inverse, celle du dessus passe dessous, puis on presse de nouveau. Pour voir qui retourne la morue aux séchoirs, il faut quitter la fiche de fabrication et retrouver les travailleuses auxquelles Ílhavo a consacré une exposition. Une saison aux séchoirs pouvait alterner avec des travaux agricoles. Pour la famille, l’année de salaire se composait par morceaux.\n\nL’Estado Novo intervient dans ce commerce dès 1934 avec une commission de régulation. De la flotte blanche portugaise de Terre-Neuve, deux voiliers ont gardé des noms célèbres, le Creoula et le Santa Maria Manuela. À la génération suivante, la pêche elle-même est en péril. En juillet 1992, le Canada ferme la pêche de la morue du Nord. Sa réouverture commerciale en 2024 s’accompagne d’un plafond de dix-huit mille tonnes. Pour la campagne 2026–2027, il atteint cinquante-neuf mille tonnes. Ce que les bateaux ont effectivement rapporté est une autre question.\n\nÀ Porto, avant Noël 2024, les commerçants commencent à envelopper les tranches. D’où viennent-elles ? La Norvège livre un indice dont le sens mérite attention. En 2025, sur cent kilos de morue salée qu’elle exporte, quatre-vingt-quatorze partent pour le Portugal. La part norvégienne dans le panier des Portugais demanderait de compter aussi tous les autres fournisseurs. Pour les morceaux qu’on emballe ce jour-là, il faudrait l’étiquette.\n\nPrenons le métro à Trindade, sur la ligne qui rejoint Matosinhos depuis décembre 2002. Chez Pinhais, la sardine passe entre d’autres mains. En 2014, un reportage dans la conserverie décrit quatre-vingts femmes à des tables de marbre beige. Elles lavent, coupent, sèchent. Depuis le premier étage, un responsable peut observer le travail. L’usine vend désormais des billets pour entrer. Elle prévient que les limites de capture peuvent empêcher de voir les ouvrières manipuler le poisson. Le billet permet d’approcher la table de marbre. L’heure de la visite, elle, n’aura jamais le pouvoir de commander l’arrivage."
+  },
+  "render": {
+    "label": "Petit détour",
+    "marker": "[SIDE-STORY:PT-SS18]",
+    "required_in_reader": false
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "PT-RC12",
+  "arc": "ARC-12",
+  "class": "arc_recap",
+  "schema_version": "1.0",
+  "status": "candidate",
+  "causal_schema": {
+    "drivers": [
+      {
+        "summary": "Au retour de Porto avec les pipes vides, une halte volontaire en route ne doit pas dépasser trois heures consécutives.",
+        "claim_id": "PT-C422"
+      }
+    ],
+    "amplifiers": [
+      {
+        "summary": "Deux contributions distinctes de 480 réis par pipe vendue sont affectées à la barre et aux travaux publics de Porto.",
+        "claim_id": "PT-C438"
+      }
+    ],
+    "constraints": [
+      {
+        "summary": "Rennie rapporte qu’une attente à la barre pouvait durer autant qu’un aller-retour au Brésil.",
+        "claim_id": "PT-C432"
+      }
+    ],
+    "consequences": [
+      {
+        "summary": "En 1986 le décret exempte de la réserve minimale de 150 000 litres les propriétaires exportant du vin embouteillé issu exclusivement de leurs vignes.",
+        "claim_id": "PT-C434"
+      }
+    ]
+  },
+  "protagonists": [
+    {
+      "name": "Bateliers du Douro",
+      "objective": "Revoir leurs proches pendant la remontée",
+      "claim_ids": [
+        "PT-C422"
+      ]
+    }
+  ],
+  "what_changed": [
+    "De la corde à la voie ferrée, le temps du voyage et le lieu de décision changent."
+  ],
+  "prepares_next": [
+    {
+      "bullet": "Qui peut demander un secours, arrêter le travail, choisir son quartier et y rester ?",
+      "bridge_ids": []
+    }
+  ],
+  "render": {
+    "marker": "[ARC-RECAP:PT-RC12]",
+    "required_in_reader": false
+  }
+}

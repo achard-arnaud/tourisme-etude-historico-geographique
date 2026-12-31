@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.2",
+  "class": "side_story",
+  "id": "PT-SS14",
+  "kind": "detour",
+  "status": "candidate",
+  "lineage_quality": "full",
+  "title": "Le passeur qu’on payait avec des vignes",
+  "arc": "ARC-09",
+  "related_arcs": [],
+  "purpose": "Changer de rive pour suivre le financement du bac de Moledo.",
+  "reason_off_trunk": "Changer de rive pour suivre le financement du bac de Moledo. Le passeur travaille hors de la ville. Les cordonniers affrontent le même problème de financement sur le quai.",
+  "payoff": "Le passeur travaille hors de la ville. Les cordonniers affrontent le même problème de financement sur le quai.",
+  "map_eligible": false,
+  "reader_policy": {
+    "min_age": 14,
+    "long_form": false
+  },
+  "lineage": {
+    "claim_ids": [
+      "PT-C383",
+      "PT-C385"
+    ],
+    "source_ids": [
+      "PT-S321",
+      "PT-S323"
+    ],
+    "bridge_ids": [],
+    "hil_ids": [
+      "HIL-03",
+      "HIL-04"
+    ],
+    "drift_paths": [],
+    "origin_paths": []
+  },
+  "placement": {
+    "section_anchor": "Le chanoine qui descendait de Compostelle",
+    "return_to": "anchor:Que fait-on quand un marchand a déposé ses"
+  },
+  "zoom_excursion": null,
+  "analysis": null,
+  "visual": null,
+  "content": {
+    "takeaway": "Le passeur travaille hors de la ville. Les cordonniers affrontent le même problème de financement sur le quai.",
+    "body_markdown": "À Moledo, en amont de Porto, un homme est payé pour faire franchir le Douro. En 1352, quand un officier du roi veut y percevoir des droits de traversée et de péage, les gens de Lamego protestent. Il faut que le roi tranche. Il donne raison à Lamego. Comment le passeur va-t-il vivre ?\n\nLa clef se trouve dans les champs et les vignes. Des biens ont été affectés au fonctionnement du bac et du gîte voisin. Leur produit doit rémunérer le passeur et permettre d’héberger des voyageurs. Les donations que les historiens retrouvent en 1258, 1273 et 1295 ont une contrepartie bien précise. Il faut que la barque soit toujours prête. Pour l’homme qui se présente au bord de l’eau, la traversée est gratuite. Le travail qui la paie a commencé ailleurs, à distance du fleuve, parfois des mois avant son arrivée.\n\nOn comprend alors ce qui peut arrêter cette petite machine. En 1476, une enquête révèle que les administrateurs ont laissé une des exploitations à l’abandon. Elle ne rapporte plus rien. Le gîte où des pauvres et des pèlerins devaient trouver un lit aurait déjà disparu depuis cinquante ou soixante ans. On ignore si la barque a continué à traverser. Et rien n’oblige les pèlerins qui remontaient de Porto à être passés ici. Revenons à Porto. À deux pas du quai, les cordonniers savaient ce qu’il en coûtait de garder un lit disponible."
+  },
+  "render": {
+    "label": "Petit détour",
+    "marker": "[SIDE-STORY:PT-SS14]",
+    "required_in_reader": false
+  }
+}

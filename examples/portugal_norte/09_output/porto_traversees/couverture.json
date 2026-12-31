@@ -1,0 +1,7248 @@
+{
+  "accounted_for": 455,
+  "claim_manifest": {
+    "PT-C01": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C01",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C02": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C02",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C03": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C03",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C04": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C04",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C05": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C05",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C06": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C06",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C07": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C07",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C08": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C08",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C09": {
+      "apportioned_word_count": 14.1,
+      "claim_id": "PT-C09",
+      "gross_word_count": 127,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-b39eb6cfae8119c7"
+      ]
+    },
+    "PT-C10": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C10",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C100": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C100",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C101": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C101",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C102": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C102",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C103": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C103",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C104": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C104",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C105": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C105",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C106": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C106",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C107": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C107",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C108": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C108",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C109": {
+      "apportioned_word_count": 18.8,
+      "claim_id": "PT-C109",
+      "gross_word_count": 94,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-26a7259f248faf67"
+      ]
+    },
+    "PT-C11": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C11",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C110": {
+      "apportioned_word_count": 18.3,
+      "claim_id": "PT-C110",
+      "gross_word_count": 128,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-dd15a6b84c72fa27"
+      ]
+    },
+    "PT-C111": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C111",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C112": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C112",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C113": {
+      "apportioned_word_count": 18.3,
+      "claim_id": "PT-C113",
+      "gross_word_count": 128,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-dd15a6b84c72fa27"
+      ]
+    },
+    "PT-C114": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C114",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C115": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C115",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C116": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C116",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C117": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C117",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C118": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C118",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C119": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C119",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C12": {
+      "apportioned_word_count": 18.0,
+      "claim_id": "PT-C12",
+      "gross_word_count": 90,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-3c2e7ffa498c8ce5"
+      ]
+    },
+    "PT-C120": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C120",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C121": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C121",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C122": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C122",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C123": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C123",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C124": {
+      "apportioned_word_count": 14.1,
+      "claim_id": "PT-C124",
+      "gross_word_count": 127,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-b39eb6cfae8119c7"
+      ]
+    },
+    "PT-C125": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C125",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C126": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C126",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C127": {
+      "apportioned_word_count": 40.1,
+      "claim_id": "PT-C127",
+      "gross_word_count": 205,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-b39eb6cfae8119c7",
+        "P-6cba936fef9c7401"
+      ]
+    },
+    "PT-C128": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C128",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C129": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C129",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C13": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C13",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C130": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C130",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C131": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C131",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C132": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C132",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C133": {
+      "apportioned_word_count": 14.1,
+      "claim_id": "PT-C133",
+      "gross_word_count": 127,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-b39eb6cfae8119c7"
+      ]
+    },
+    "PT-C134": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C134",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C135": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C135",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C136": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C136",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C137": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C137",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C138": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C138",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C139": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C139",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C14": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C14",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C140": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C140",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C141": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C141",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C142": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C142",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C143": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C143",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C144": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C144",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C145": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C145",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C146": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C146",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C147": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C147",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C148": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C148",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C149": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C149",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C15": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C15",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C150": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C150",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C151": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C151",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C152": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C152",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C153": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C153",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C154": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C154",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C155": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C155",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C156": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C156",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C157": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C157",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C158": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C158",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C159": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C159",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C16": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C16",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C160": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C160",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C161": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C161",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C162": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C162",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C163": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C163",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C164": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C164",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C165": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C165",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C166": {
+      "apportioned_word_count": 40.1,
+      "claim_id": "PT-C166",
+      "gross_word_count": 205,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-b39eb6cfae8119c7",
+        "P-6cba936fef9c7401"
+      ]
+    },
+    "PT-C167": {
+      "apportioned_word_count": 81.0,
+      "claim_id": "PT-C167",
+      "gross_word_count": 194,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-2fc0b5bf966981ad",
+        "P-21851645072f998b"
+      ]
+    },
+    "PT-C168": {
+      "apportioned_word_count": 25.5,
+      "claim_id": "PT-C168",
+      "gross_word_count": 102,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-dbf7c1e8aa4cbbba"
+      ]
+    },
+    "PT-C169": {
+      "apportioned_word_count": 25.5,
+      "claim_id": "PT-C169",
+      "gross_word_count": 102,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-dbf7c1e8aa4cbbba"
+      ]
+    },
+    "PT-C17": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C17",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C170": {
+      "apportioned_word_count": 25.5,
+      "claim_id": "PT-C170",
+      "gross_word_count": 102,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-dbf7c1e8aa4cbbba"
+      ]
+    },
+    "PT-C171": {
+      "apportioned_word_count": 23.5,
+      "claim_id": "PT-C171",
+      "gross_word_count": 94,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-9f4a045ae52e98ec"
+      ]
+    },
+    "PT-C172": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C172",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C173": {
+      "apportioned_word_count": 24.0,
+      "claim_id": "PT-C173",
+      "gross_word_count": 72,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-cae7955e68d514d6"
+      ]
+    },
+    "PT-C174": {
+      "apportioned_word_count": 18.8,
+      "claim_id": "PT-C174",
+      "gross_word_count": 94,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-26a7259f248faf67"
+      ]
+    },
+    "PT-C175": {
+      "apportioned_word_count": 21.8,
+      "claim_id": "PT-C175",
+      "gross_word_count": 109,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-16544821011a99e1"
+      ]
+    },
+    "PT-C176": {
+      "apportioned_word_count": 21.8,
+      "claim_id": "PT-C176",
+      "gross_word_count": 109,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-16544821011a99e1"
+      ]
+    },
+    "PT-C177": {
+      "apportioned_word_count": 21.8,
+      "claim_id": "PT-C177",
+      "gross_word_count": 109,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-16544821011a99e1"
+      ]
+    },
+    "PT-C178": {
+      "apportioned_word_count": 21.8,
+      "claim_id": "PT-C178",
+      "gross_word_count": 109,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-16544821011a99e1"
+      ]
+    },
+    "PT-C179": {
+      "apportioned_word_count": 34.4,
+      "claim_id": "PT-C179",
+      "gross_word_count": 172,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-e40dd16dc0921e6d",
+        "P-402e7ccb999bc051"
+      ]
+    },
+    "PT-C18": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C18",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C180": {
+      "apportioned_word_count": 17.2,
+      "claim_id": "PT-C180",
+      "gross_word_count": 86,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-e40dd16dc0921e6d"
+      ]
+    },
+    "PT-C181": {
+      "apportioned_word_count": 33.0,
+      "claim_id": "PT-C181",
+      "gross_word_count": 99,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-51e3c0d7007a4b36"
+      ]
+    },
+    "PT-C182": {
+      "apportioned_word_count": 33.0,
+      "claim_id": "PT-C182",
+      "gross_word_count": 99,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-51e3c0d7007a4b36"
+      ]
+    },
+    "PT-C183": {
+      "apportioned_word_count": 24.0,
+      "claim_id": "PT-C183",
+      "gross_word_count": 96,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-61378a02929d9b71"
+      ]
+    },
+    "PT-C184": {
+      "apportioned_word_count": 22.5,
+      "claim_id": "PT-C184",
+      "gross_word_count": 135,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-175c60af83f6b89d"
+      ]
+    },
+    "PT-C185": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C185",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C186": {
+      "apportioned_word_count": 19.6,
+      "claim_id": "PT-C186",
+      "gross_word_count": 98,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-e6e7110c5ec39e6d"
+      ]
+    },
+    "PT-C187": {
+      "apportioned_word_count": 14.1,
+      "claim_id": "PT-C187",
+      "gross_word_count": 127,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-b39eb6cfae8119c7"
+      ]
+    },
+    "PT-C188": {
+      "apportioned_word_count": 14.1,
+      "claim_id": "PT-C188",
+      "gross_word_count": 127,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-b39eb6cfae8119c7"
+      ]
+    },
+    "PT-C189": {
+      "apportioned_word_count": 14.1,
+      "claim_id": "PT-C189",
+      "gross_word_count": 127,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-b39eb6cfae8119c7"
+      ]
+    },
+    "PT-C19": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C19",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C190": {
+      "apportioned_word_count": 22.2,
+      "claim_id": "PT-C190",
+      "gross_word_count": 89,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-2ad6ce0542a79838"
+      ]
+    },
+    "PT-C191": {
+      "apportioned_word_count": 22.2,
+      "claim_id": "PT-C191",
+      "gross_word_count": 89,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-2ad6ce0542a79838"
+      ]
+    },
+    "PT-C192": {
+      "apportioned_word_count": 18.6,
+      "claim_id": "PT-C192",
+      "gross_word_count": 93,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-5a2f1af10612f553"
+      ]
+    },
+    "PT-C193": {
+      "apportioned_word_count": 18.6,
+      "claim_id": "PT-C193",
+      "gross_word_count": 93,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-5a2f1af10612f553"
+      ]
+    },
+    "PT-C194": {
+      "apportioned_word_count": 42.6,
+      "claim_id": "PT-C194",
+      "gross_word_count": 165,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-5a2f1af10612f553",
+        "P-cae7955e68d514d6"
+      ]
+    },
+    "PT-C195": {
+      "apportioned_word_count": 42.6,
+      "claim_id": "PT-C195",
+      "gross_word_count": 165,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-5a2f1af10612f553",
+        "P-cae7955e68d514d6"
+      ]
+    },
+    "PT-C196": {
+      "apportioned_word_count": 18.6,
+      "claim_id": "PT-C196",
+      "gross_word_count": 93,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-5a2f1af10612f553"
+      ]
+    },
+    "PT-C197": {
+      "apportioned_word_count": 53.8,
+      "claim_id": "PT-C197",
+      "gross_word_count": 182,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-7c37fd637f6eaf51",
+        "P-3e0cdc9e892b2c88"
+      ]
+    },
+    "PT-C198": {
+      "apportioned_word_count": 20.5,
+      "claim_id": "PT-C198",
+      "gross_word_count": 82,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-3e0cdc9e892b2c88"
+      ]
+    },
+    "PT-C199": {
+      "apportioned_word_count": 20.5,
+      "claim_id": "PT-C199",
+      "gross_word_count": 82,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-3e0cdc9e892b2c88"
+      ]
+    },
+    "PT-C20": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C20",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C200": {
+      "apportioned_word_count": 25.2,
+      "claim_id": "PT-C200",
+      "gross_word_count": 101,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-b9c4269e72e77edd"
+      ]
+    },
+    "PT-C201": {
+      "apportioned_word_count": 25.2,
+      "claim_id": "PT-C201",
+      "gross_word_count": 101,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-b9c4269e72e77edd"
+      ]
+    },
+    "PT-C202": {
+      "apportioned_word_count": 25.2,
+      "claim_id": "PT-C202",
+      "gross_word_count": 101,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-b9c4269e72e77edd"
+      ]
+    },
+    "PT-C203": {
+      "apportioned_word_count": 38.0,
+      "claim_id": "PT-C203",
+      "gross_word_count": 220,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-8ad2c4a763170722",
+        "P-c4b3ed85789d5be9"
+      ]
+    },
+    "PT-C204": {
+      "apportioned_word_count": 18.0,
+      "claim_id": "PT-C204",
+      "gross_word_count": 90,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-3c2e7ffa498c8ce5"
+      ]
+    },
+    "PT-C205": {
+      "apportioned_word_count": 18.0,
+      "claim_id": "PT-C205",
+      "gross_word_count": 90,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-3c2e7ffa498c8ce5"
+      ]
+    },
+    "PT-C206": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C206",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C207": {
+      "apportioned_word_count": 18.0,
+      "claim_id": "PT-C207",
+      "gross_word_count": 90,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-3c2e7ffa498c8ce5"
+      ]
+    },
+    "PT-C208": {
+      "apportioned_word_count": 21.7,
+      "claim_id": "PT-C208",
+      "gross_word_count": 65,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-06f68c94374eb85f"
+      ]
+    },
+    "PT-C209": {
+      "apportioned_word_count": 21.7,
+      "claim_id": "PT-C209",
+      "gross_word_count": 65,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-06f68c94374eb85f"
+      ]
+    },
+    "PT-C21": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C21",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C210": {
+      "apportioned_word_count": 18.0,
+      "claim_id": "PT-C210",
+      "gross_word_count": 90,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-3c2e7ffa498c8ce5"
+      ]
+    },
+    "PT-C211": {
+      "apportioned_word_count": 21.0,
+      "claim_id": "PT-C211",
+      "gross_word_count": 84,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-c4b3ed85789d5be9"
+      ]
+    },
+    "PT-C212": {
+      "apportioned_word_count": 21.8,
+      "claim_id": "PT-C212",
+      "gross_word_count": 109,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-16544821011a99e1"
+      ]
+    },
+    "PT-C213": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C213",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C214": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C214",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C215": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C215",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C216": {
+      "apportioned_word_count": 17.7,
+      "claim_id": "PT-C216",
+      "gross_word_count": 53,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-5f96a09cff22654b"
+      ]
+    },
+    "PT-C217": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C217",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C218": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C218",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C219": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C219",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C22": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C22",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C220": {
+      "apportioned_word_count": 24.3,
+      "claim_id": "PT-C220",
+      "gross_word_count": 73,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-c8f2022feafaa6d1"
+      ]
+    },
+    "PT-C221": {
+      "apportioned_word_count": 22.5,
+      "claim_id": "PT-C221",
+      "gross_word_count": 90,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-87ab18a6394755bd"
+      ]
+    },
+    "PT-C222": {
+      "apportioned_word_count": 22.5,
+      "claim_id": "PT-C222",
+      "gross_word_count": 90,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-87ab18a6394755bd"
+      ]
+    },
+    "PT-C223": {
+      "apportioned_word_count": 46.8,
+      "claim_id": "PT-C223",
+      "gross_word_count": 163,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-c8f2022feafaa6d1",
+        "P-87ab18a6394755bd"
+      ]
+    },
+    "PT-C224": {
+      "apportioned_word_count": 18.3,
+      "claim_id": "PT-C224",
+      "gross_word_count": 128,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-dd15a6b84c72fa27"
+      ]
+    },
+    "PT-C225": {
+      "apportioned_word_count": 18.8,
+      "claim_id": "PT-C225",
+      "gross_word_count": 94,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-26a7259f248faf67"
+      ]
+    },
+    "PT-C226": {
+      "apportioned_word_count": 18.3,
+      "claim_id": "PT-C226",
+      "gross_word_count": 128,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-dd15a6b84c72fa27"
+      ]
+    },
+    "PT-C227": {
+      "apportioned_word_count": 21.1,
+      "claim_id": "PT-C227",
+      "gross_word_count": 148,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-f37b9bd9c41592d6",
+        "P-f40deae3b7e70f88"
+      ]
+    },
+    "PT-C228": {
+      "apportioned_word_count": 21.1,
+      "claim_id": "PT-C228",
+      "gross_word_count": 148,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-f37b9bd9c41592d6",
+        "P-f40deae3b7e70f88"
+      ]
+    },
+    "PT-C229": {
+      "apportioned_word_count": 21.1,
+      "claim_id": "PT-C229",
+      "gross_word_count": 148,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-f37b9bd9c41592d6",
+        "P-f40deae3b7e70f88"
+      ]
+    },
+    "PT-C23": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C23",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C230": {
+      "apportioned_word_count": 62.1,
+      "claim_id": "PT-C230",
+      "gross_word_count": 288,
+      "paragraph_count": 3,
+      "paragraph_ids": [
+        "P-f37b9bd9c41592d6",
+        "P-967607d758000d2c",
+        "P-97049e26842acef3"
+      ]
+    },
+    "PT-C231": {
+      "apportioned_word_count": 11.6,
+      "claim_id": "PT-C231",
+      "gross_word_count": 81,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-f40deae3b7e70f88"
+      ]
+    },
+    "PT-C232": {
+      "apportioned_word_count": 11.6,
+      "claim_id": "PT-C232",
+      "gross_word_count": 81,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-f40deae3b7e70f88"
+      ]
+    },
+    "PT-C233": {
+      "apportioned_word_count": 11.6,
+      "claim_id": "PT-C233",
+      "gross_word_count": 81,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-f40deae3b7e70f88"
+      ]
+    },
+    "PT-C234": {
+      "apportioned_word_count": 30.5,
+      "claim_id": "PT-C234",
+      "gross_word_count": 122,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-a131d8ce48645902"
+      ]
+    },
+    "PT-C235": {
+      "apportioned_word_count": 11.6,
+      "claim_id": "PT-C235",
+      "gross_word_count": 81,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-f40deae3b7e70f88"
+      ]
+    },
+    "PT-C236": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C236",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C237": {
+      "apportioned_word_count": 30.7,
+      "claim_id": "PT-C237",
+      "gross_word_count": 194,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-f37b9bd9c41592d6",
+        "P-97049e26842acef3"
+      ]
+    },
+    "PT-C238": {
+      "apportioned_word_count": 30.7,
+      "claim_id": "PT-C238",
+      "gross_word_count": 194,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-f37b9bd9c41592d6",
+        "P-97049e26842acef3"
+      ]
+    },
+    "PT-C239": {
+      "apportioned_word_count": 14.5,
+      "claim_id": "PT-C239",
+      "gross_word_count": 116,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-351ddcd463880287"
+      ]
+    },
+    "PT-C24": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C24",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C240": {
+      "apportioned_word_count": 27.8,
+      "claim_id": "PT-C240",
+      "gross_word_count": 139,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-d2cdad153933bea2"
+      ]
+    },
+    "PT-C241": {
+      "apportioned_word_count": 29.0,
+      "claim_id": "PT-C241",
+      "gross_word_count": 208,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-b5b408a5bc77819b",
+        "P-8ad2c4a763170722"
+      ]
+    },
+    "PT-C242": {
+      "apportioned_word_count": 17.0,
+      "claim_id": "PT-C242",
+      "gross_word_count": 136,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-8ad2c4a763170722"
+      ]
+    },
+    "PT-C243": {
+      "apportioned_word_count": 12.0,
+      "claim_id": "PT-C243",
+      "gross_word_count": 72,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-b5b408a5bc77819b"
+      ]
+    },
+    "PT-C244": {
+      "apportioned_word_count": 37.8,
+      "claim_id": "PT-C244",
+      "gross_word_count": 175,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-b5b408a5bc77819b",
+        "P-3c453259fa13c7af"
+      ]
+    },
+    "PT-C245": {
+      "apportioned_word_count": 12.0,
+      "claim_id": "PT-C245",
+      "gross_word_count": 72,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-b5b408a5bc77819b"
+      ]
+    },
+    "PT-C246": {
+      "apportioned_word_count": 41.0,
+      "claim_id": "PT-C246",
+      "gross_word_count": 82,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-4fce1e2d60b80ba1"
+      ]
+    },
+    "PT-C247": {
+      "apportioned_word_count": 41.0,
+      "claim_id": "PT-C247",
+      "gross_word_count": 82,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-4fce1e2d60b80ba1"
+      ]
+    },
+    "PT-C248": {
+      "apportioned_word_count": 17.0,
+      "claim_id": "PT-C248",
+      "gross_word_count": 136,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-8ad2c4a763170722"
+      ]
+    },
+    "PT-C249": {
+      "apportioned_word_count": 48.0,
+      "claim_id": "PT-C249",
+      "gross_word_count": 96,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-d2c0911ad7eba54f"
+      ]
+    },
+    "PT-C25": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C25",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C250": {
+      "apportioned_word_count": 12.0,
+      "claim_id": "PT-C250",
+      "gross_word_count": 72,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-b5b408a5bc77819b"
+      ]
+    },
+    "PT-C251": {
+      "apportioned_word_count": 22.5,
+      "claim_id": "PT-C251",
+      "gross_word_count": 90,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-87ab18a6394755bd"
+      ]
+    },
+    "PT-C252": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C252",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C253": {
+      "apportioned_word_count": 48.6,
+      "claim_id": "PT-C253",
+      "gross_word_count": 187,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-e6efca3293644dd0",
+        "P-ac3de777af3b3c4c"
+      ]
+    },
+    "PT-C254": {
+      "apportioned_word_count": 18.3,
+      "claim_id": "PT-C254",
+      "gross_word_count": 128,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-dd15a6b84c72fa27"
+      ]
+    },
+    "PT-C255": {
+      "apportioned_word_count": 18.3,
+      "claim_id": "PT-C255",
+      "gross_word_count": 128,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-dd15a6b84c72fa27"
+      ]
+    },
+    "PT-C256": {
+      "apportioned_word_count": 18.3,
+      "claim_id": "PT-C256",
+      "gross_word_count": 128,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-dd15a6b84c72fa27"
+      ]
+    },
+    "PT-C257": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C257",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C258": {
+      "apportioned_word_count": 28.5,
+      "claim_id": "PT-C258",
+      "gross_word_count": 114,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-37842c8eabcd90ca"
+      ]
+    },
+    "PT-C259": {
+      "apportioned_word_count": 23.5,
+      "claim_id": "PT-C259",
+      "gross_word_count": 94,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-3b12e794aeb5a02e"
+      ]
+    },
+    "PT-C26": {
+      "apportioned_word_count": 49.0,
+      "claim_id": "PT-C26",
+      "gross_word_count": 98,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-96f76c4da85897f8"
+      ]
+    },
+    "PT-C260": {
+      "apportioned_word_count": 23.5,
+      "claim_id": "PT-C260",
+      "gross_word_count": 94,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-3b12e794aeb5a02e"
+      ]
+    },
+    "PT-C261": {
+      "apportioned_word_count": 21.2,
+      "claim_id": "PT-C261",
+      "gross_word_count": 127,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-97049e26842acef3"
+      ]
+    },
+    "PT-C262": {
+      "apportioned_word_count": 14.5,
+      "claim_id": "PT-C262",
+      "gross_word_count": 116,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-351ddcd463880287"
+      ]
+    },
+    "PT-C263": {
+      "apportioned_word_count": 14.5,
+      "claim_id": "PT-C263",
+      "gross_word_count": 116,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-351ddcd463880287"
+      ]
+    },
+    "PT-C264": {
+      "apportioned_word_count": 33.3,
+      "claim_id": "PT-C264",
+      "gross_word_count": 100,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-7c37fd637f6eaf51"
+      ]
+    },
+    "PT-C265": {
+      "apportioned_word_count": 25.6,
+      "claim_id": "PT-C265",
+      "gross_word_count": 128,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-4d6af193c3e6b4ec"
+      ]
+    },
+    "PT-C266": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C266",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C267": {
+      "apportioned_word_count": 25.8,
+      "claim_id": "PT-C267",
+      "gross_word_count": 103,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-3c453259fa13c7af"
+      ]
+    },
+    "PT-C268": {
+      "apportioned_word_count": 22.0,
+      "claim_id": "PT-C268",
+      "gross_word_count": 66,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-6b23176120d6007a"
+      ]
+    },
+    "PT-C269": {
+      "apportioned_word_count": 17.0,
+      "claim_id": "PT-C269",
+      "gross_word_count": 136,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-8ad2c4a763170722"
+      ]
+    },
+    "PT-C27": {
+      "apportioned_word_count": 49.0,
+      "claim_id": "PT-C27",
+      "gross_word_count": 98,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-96f76c4da85897f8"
+      ]
+    },
+    "PT-C270": {
+      "apportioned_word_count": 18.8,
+      "claim_id": "PT-C270",
+      "gross_word_count": 94,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-4a95b1c0b002c06a"
+      ]
+    },
+    "PT-C271": {
+      "apportioned_word_count": 31.0,
+      "claim_id": "PT-C271",
+      "gross_word_count": 124,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-75fcf03cd3a3569f"
+      ]
+    },
+    "PT-C272": {
+      "apportioned_word_count": 24.3,
+      "claim_id": "PT-C272",
+      "gross_word_count": 73,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-c8f2022feafaa6d1"
+      ]
+    },
+    "PT-C273": {
+      "apportioned_word_count": 18.8,
+      "claim_id": "PT-C273",
+      "gross_word_count": 94,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-26a7259f248faf67"
+      ]
+    },
+    "PT-C274": {
+      "apportioned_word_count": 18.8,
+      "claim_id": "PT-C274",
+      "gross_word_count": 94,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-26a7259f248faf67"
+      ]
+    },
+    "PT-C275": {
+      "apportioned_word_count": 22.2,
+      "claim_id": "PT-C275",
+      "gross_word_count": 89,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-2ad6ce0542a79838"
+      ]
+    },
+    "PT-C276": {
+      "apportioned_word_count": 22.2,
+      "claim_id": "PT-C276",
+      "gross_word_count": 89,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-2ad6ce0542a79838"
+      ]
+    },
+    "PT-C277": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C277",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C278": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C278",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C279": {
+      "apportioned_word_count": 20.5,
+      "claim_id": "PT-C279",
+      "gross_word_count": 82,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-3e0cdc9e892b2c88"
+      ]
+    },
+    "PT-C28": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C28",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C280": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C280",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C281": {
+      "apportioned_word_count": 17.0,
+      "claim_id": "PT-C281",
+      "gross_word_count": 136,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-8ad2c4a763170722"
+      ]
+    },
+    "PT-C282": {
+      "apportioned_word_count": 17.0,
+      "claim_id": "PT-C282",
+      "gross_word_count": 136,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-8ad2c4a763170722"
+      ]
+    },
+    "PT-C283": {
+      "apportioned_word_count": 22.5,
+      "claim_id": "PT-C283",
+      "gross_word_count": 135,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-175c60af83f6b89d"
+      ]
+    },
+    "PT-C284": {
+      "apportioned_word_count": 22.5,
+      "claim_id": "PT-C284",
+      "gross_word_count": 135,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-175c60af83f6b89d"
+      ]
+    },
+    "PT-C285": {
+      "apportioned_word_count": 22.5,
+      "claim_id": "PT-C285",
+      "gross_word_count": 135,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-175c60af83f6b89d"
+      ]
+    },
+    "PT-C286": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C286",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C287": {
+      "apportioned_word_count": 22.5,
+      "claim_id": "PT-C287",
+      "gross_word_count": 135,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-175c60af83f6b89d"
+      ]
+    },
+    "PT-C288": {
+      "apportioned_word_count": 22.5,
+      "claim_id": "PT-C288",
+      "gross_word_count": 135,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-175c60af83f6b89d"
+      ]
+    },
+    "PT-C289": {
+      "apportioned_word_count": 30.5,
+      "claim_id": "PT-C289",
+      "gross_word_count": 122,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-2e2ecc2befdc8675"
+      ]
+    },
+    "PT-C29": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C29",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C290": {
+      "apportioned_word_count": 30.5,
+      "claim_id": "PT-C290",
+      "gross_word_count": 122,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-2e2ecc2befdc8675"
+      ]
+    },
+    "PT-C291": {
+      "apportioned_word_count": 30.5,
+      "claim_id": "PT-C291",
+      "gross_word_count": 122,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-2e2ecc2befdc8675"
+      ]
+    },
+    "PT-C292": {
+      "apportioned_word_count": 30.5,
+      "claim_id": "PT-C292",
+      "gross_word_count": 122,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-2e2ecc2befdc8675"
+      ]
+    },
+    "PT-C293": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C293",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C294": {
+      "apportioned_word_count": 28.3,
+      "claim_id": "PT-C294",
+      "gross_word_count": 85,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-a4b776cdff9452ab"
+      ]
+    },
+    "PT-C295": {
+      "apportioned_word_count": 117.3,
+      "claim_id": "PT-C295",
+      "gross_word_count": 263,
+      "paragraph_count": 3,
+      "paragraph_ids": [
+        "P-a4b776cdff9452ab",
+        "P-ec8716382554d8ad",
+        "P-357174b8aa1d975f"
+      ]
+    },
+    "PT-C296": {
+      "apportioned_word_count": 41.0,
+      "claim_id": "PT-C296",
+      "gross_word_count": 82,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-ec8716382554d8ad"
+      ]
+    },
+    "PT-C297": {
+      "apportioned_word_count": 31.0,
+      "claim_id": "PT-C297",
+      "gross_word_count": 124,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-75fcf03cd3a3569f"
+      ]
+    },
+    "PT-C298": {
+      "apportioned_word_count": 31.0,
+      "claim_id": "PT-C298",
+      "gross_word_count": 124,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-75fcf03cd3a3569f"
+      ]
+    },
+    "PT-C299": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C299",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C30": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C30",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C300": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C300",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C301": {
+      "apportioned_word_count": 19.6,
+      "claim_id": "PT-C301",
+      "gross_word_count": 98,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-e6e7110c5ec39e6d"
+      ]
+    },
+    "PT-C302": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C302",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C303": {
+      "apportioned_word_count": 47.0,
+      "claim_id": "PT-C303",
+      "gross_word_count": 118,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-41e9db7458ac336e",
+        "P-12d649e263414f9a"
+      ]
+    },
+    "PT-C304": {
+      "apportioned_word_count": 23.0,
+      "claim_id": "PT-C304",
+      "gross_word_count": 46,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-41e9db7458ac336e"
+      ]
+    },
+    "PT-C305": {
+      "apportioned_word_count": 24.0,
+      "claim_id": "PT-C305",
+      "gross_word_count": 72,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-12d649e263414f9a"
+      ]
+    },
+    "PT-C306": {
+      "apportioned_word_count": 38.2,
+      "claim_id": "PT-C306",
+      "gross_word_count": 187,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-823f4afdab98ea01",
+        "P-351ddcd463880287"
+      ]
+    },
+    "PT-C307": {
+      "apportioned_word_count": 90.3,
+      "claim_id": "PT-C307",
+      "gross_word_count": 310,
+      "paragraph_count": 3,
+      "paragraph_ids": [
+        "P-eafe71cdcc2cc91b",
+        "P-e6e7110c5ec39e6d",
+        "P-a00a38c0a3bf74ae"
+      ]
+    },
+    "PT-C308": {
+      "apportioned_word_count": 19.6,
+      "claim_id": "PT-C308",
+      "gross_word_count": 98,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-e6e7110c5ec39e6d"
+      ]
+    },
+    "PT-C309": {
+      "apportioned_word_count": 19.6,
+      "claim_id": "PT-C309",
+      "gross_word_count": 98,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-e6e7110c5ec39e6d"
+      ]
+    },
+    "PT-C31": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C31",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C310": {
+      "apportioned_word_count": 46.2,
+      "claim_id": "PT-C310",
+      "gross_word_count": 161,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-823f4afdab98ea01",
+        "P-a6abe7adfc169f54"
+      ]
+    },
+    "PT-C311": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C311",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C312": {
+      "apportioned_word_count": 49.9,
+      "claim_id": "PT-C312",
+      "gross_word_count": 171,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-c7141ef4eed412e9",
+        "P-c19c31434d4c8a49"
+      ]
+    },
+    "PT-C313": {
+      "apportioned_word_count": 24.0,
+      "claim_id": "PT-C313",
+      "gross_word_count": 96,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-61378a02929d9b71"
+      ]
+    },
+    "PT-C314": {
+      "apportioned_word_count": 24.0,
+      "claim_id": "PT-C314",
+      "gross_word_count": 96,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-61378a02929d9b71"
+      ]
+    },
+    "PT-C315": {
+      "apportioned_word_count": 17.7,
+      "claim_id": "PT-C315",
+      "gross_word_count": 53,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-5f96a09cff22654b"
+      ]
+    },
+    "PT-C316": {
+      "apportioned_word_count": 41.2,
+      "claim_id": "PT-C316",
+      "gross_word_count": 147,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-5f96a09cff22654b",
+        "P-3b12e794aeb5a02e"
+      ]
+    },
+    "PT-C317": {
+      "apportioned_word_count": 30.5,
+      "claim_id": "PT-C317",
+      "gross_word_count": 122,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-a131d8ce48645902"
+      ]
+    },
+    "PT-C318": {
+      "apportioned_word_count": 14.5,
+      "claim_id": "PT-C318",
+      "gross_word_count": 116,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-351ddcd463880287"
+      ]
+    },
+    "PT-C319": {
+      "apportioned_word_count": 14.5,
+      "claim_id": "PT-C319",
+      "gross_word_count": 116,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-351ddcd463880287"
+      ]
+    },
+    "PT-C32": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C32",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C320": {
+      "apportioned_word_count": 27.8,
+      "claim_id": "PT-C320",
+      "gross_word_count": 139,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-d2cdad153933bea2"
+      ]
+    },
+    "PT-C321": {
+      "apportioned_word_count": 25.6,
+      "claim_id": "PT-C321",
+      "gross_word_count": 128,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-4d6af193c3e6b4ec"
+      ]
+    },
+    "PT-C322": {
+      "apportioned_word_count": 25.6,
+      "claim_id": "PT-C322",
+      "gross_word_count": 128,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-4d6af193c3e6b4ec"
+      ]
+    },
+    "PT-C323": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C323",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C324": {
+      "apportioned_word_count": 110.2,
+      "claim_id": "PT-C324",
+      "gross_word_count": 395,
+      "paragraph_count": 4,
+      "paragraph_ids": [
+        "P-f768ae9391aa41c2",
+        "P-3c453259fa13c7af",
+        "P-6babc719ab7dcdb3",
+        "P-2e5bd3d9e707b579"
+      ]
+    },
+    "PT-C325": {
+      "apportioned_word_count": 17.0,
+      "claim_id": "PT-C325",
+      "gross_word_count": 85,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-dd9f84eda1ecf320"
+      ]
+    },
+    "PT-C326": {
+      "apportioned_word_count": 17.0,
+      "claim_id": "PT-C326",
+      "gross_word_count": 85,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-dd9f84eda1ecf320"
+      ]
+    },
+    "PT-C327": {
+      "apportioned_word_count": 29.3,
+      "claim_id": "PT-C327",
+      "gross_word_count": 88,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-91bdf82576e03f8c"
+      ]
+    },
+    "PT-C328": {
+      "apportioned_word_count": 29.3,
+      "claim_id": "PT-C328",
+      "gross_word_count": 88,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-91bdf82576e03f8c"
+      ]
+    },
+    "PT-C329": {
+      "apportioned_word_count": 23.5,
+      "claim_id": "PT-C329",
+      "gross_word_count": 94,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-0982470c28b4e547"
+      ]
+    },
+    "PT-C33": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C33",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C330": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C330",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C331": {
+      "apportioned_word_count": 17.0,
+      "claim_id": "PT-C331",
+      "gross_word_count": 85,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-dd9f84eda1ecf320"
+      ]
+    },
+    "PT-C332": {
+      "apportioned_word_count": 35.2,
+      "claim_id": "PT-C332",
+      "gross_word_count": 165,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-b5b408a5bc77819b",
+        "P-6babc719ab7dcdb3"
+      ]
+    },
+    "PT-C333": {
+      "apportioned_word_count": 22.0,
+      "claim_id": "PT-C333",
+      "gross_word_count": 66,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-6b23176120d6007a"
+      ]
+    },
+    "PT-C334": {
+      "apportioned_word_count": 31.0,
+      "claim_id": "PT-C334",
+      "gross_word_count": 93,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-5f57b0b79a130304"
+      ]
+    },
+    "PT-C335": {
+      "apportioned_word_count": 46.5,
+      "claim_id": "PT-C335",
+      "gross_word_count": 93,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-a902e092ed67a097"
+      ]
+    },
+    "PT-C336": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C336",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C337": {
+      "apportioned_word_count": 31.7,
+      "claim_id": "PT-C337",
+      "gross_word_count": 95,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-46b09f660a9e9161"
+      ]
+    },
+    "PT-C338": {
+      "apportioned_word_count": 18.8,
+      "claim_id": "PT-C338",
+      "gross_word_count": 94,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-4a95b1c0b002c06a"
+      ]
+    },
+    "PT-C339": {
+      "apportioned_word_count": 46.5,
+      "claim_id": "PT-C339",
+      "gross_word_count": 93,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-a902e092ed67a097"
+      ]
+    },
+    "PT-C34": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C34",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C340": {
+      "apportioned_word_count": 18.8,
+      "claim_id": "PT-C340",
+      "gross_word_count": 94,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-4a95b1c0b002c06a"
+      ]
+    },
+    "PT-C341": {
+      "apportioned_word_count": 18.8,
+      "claim_id": "PT-C341",
+      "gross_word_count": 94,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-4a95b1c0b002c06a"
+      ]
+    },
+    "PT-C342": {
+      "apportioned_word_count": 35.0,
+      "claim_id": "PT-C342",
+      "gross_word_count": 70,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-f28dbe6ec2f8c1dc"
+      ]
+    },
+    "PT-C343": {
+      "apportioned_word_count": 29.3,
+      "claim_id": "PT-C343",
+      "gross_word_count": 88,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-91bdf82576e03f8c"
+      ]
+    },
+    "PT-C344": {
+      "apportioned_word_count": 37.0,
+      "claim_id": "PT-C344",
+      "gross_word_count": 111,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-ae10b4d18d322e79"
+      ]
+    },
+    "PT-C345": {
+      "apportioned_word_count": 37.0,
+      "claim_id": "PT-C345",
+      "gross_word_count": 111,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-ae10b4d18d322e79"
+      ]
+    },
+    "PT-C346": {
+      "apportioned_word_count": 39.3,
+      "claim_id": "PT-C346",
+      "gross_word_count": 118,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-77d9c019c16de092"
+      ]
+    },
+    "PT-C347": {
+      "apportioned_word_count": 39.3,
+      "claim_id": "PT-C347",
+      "gross_word_count": 118,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-77d9c019c16de092"
+      ]
+    },
+    "PT-C348": {
+      "apportioned_word_count": 40.3,
+      "claim_id": "PT-C348",
+      "gross_word_count": 121,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-16176cd8144b67cc"
+      ]
+    },
+    "PT-C349": {
+      "apportioned_word_count": 74.2,
+      "claim_id": "PT-C349",
+      "gross_word_count": 245,
+      "paragraph_count": 3,
+      "paragraph_ids": [
+        "P-d55c2a39fb6750c3",
+        "P-823f4afdab98ea01",
+        "P-a6abe7adfc169f54"
+      ]
+    },
+    "PT-C35": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C35",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C350": {
+      "apportioned_word_count": 22.5,
+      "claim_id": "PT-C350",
+      "gross_word_count": 90,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-a6abe7adfc169f54"
+      ]
+    },
+    "PT-C351": {
+      "apportioned_word_count": 22.5,
+      "claim_id": "PT-C351",
+      "gross_word_count": 90,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-a6abe7adfc169f54"
+      ]
+    },
+    "PT-C352": {
+      "apportioned_word_count": 20.6,
+      "claim_id": "PT-C352",
+      "gross_word_count": 103,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-e6efca3293644dd0"
+      ]
+    },
+    "PT-C353": {
+      "apportioned_word_count": 25.2,
+      "claim_id": "PT-C353",
+      "gross_word_count": 101,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-b9c4269e72e77edd"
+      ]
+    },
+    "PT-C354": {
+      "apportioned_word_count": 38.0,
+      "claim_id": "PT-C354",
+      "gross_word_count": 220,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-8ad2c4a763170722",
+        "P-c4b3ed85789d5be9"
+      ]
+    },
+    "PT-C355": {
+      "apportioned_word_count": 33.3,
+      "claim_id": "PT-C355",
+      "gross_word_count": 100,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-7c37fd637f6eaf51"
+      ]
+    },
+    "PT-C356": {
+      "apportioned_word_count": 21.0,
+      "claim_id": "PT-C356",
+      "gross_word_count": 84,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-c4b3ed85789d5be9"
+      ]
+    },
+    "PT-C357": {
+      "apportioned_word_count": 21.7,
+      "claim_id": "PT-C357",
+      "gross_word_count": 65,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-06f68c94374eb85f"
+      ]
+    },
+    "PT-C358": {
+      "apportioned_word_count": 63.0,
+      "claim_id": "PT-C358",
+      "gross_word_count": 221,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-94b87b76874f6dd7",
+        "P-b5e129f181d91b53"
+      ]
+    },
+    "PT-C359": {
+      "apportioned_word_count": 32.0,
+      "claim_id": "PT-C359",
+      "gross_word_count": 128,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-b5e129f181d91b53"
+      ]
+    },
+    "PT-C36": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C36",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C360": {
+      "apportioned_word_count": 32.0,
+      "claim_id": "PT-C360",
+      "gross_word_count": 128,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-b5e129f181d91b53"
+      ]
+    },
+    "PT-C361": {
+      "apportioned_word_count": 20.6,
+      "claim_id": "PT-C361",
+      "gross_word_count": 103,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-e6efca3293644dd0"
+      ]
+    },
+    "PT-C362": {
+      "apportioned_word_count": 24.1,
+      "claim_id": "PT-C362",
+      "gross_word_count": 183,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-f37b9bd9c41592d6",
+        "P-351ddcd463880287"
+      ]
+    },
+    "PT-C363": {
+      "apportioned_word_count": 14.5,
+      "claim_id": "PT-C363",
+      "gross_word_count": 116,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-351ddcd463880287"
+      ]
+    },
+    "PT-C364": {
+      "apportioned_word_count": 27.8,
+      "claim_id": "PT-C364",
+      "gross_word_count": 139,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-d2cdad153933bea2"
+      ]
+    },
+    "PT-C365": {
+      "apportioned_word_count": 17.0,
+      "claim_id": "PT-C365",
+      "gross_word_count": 85,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-dd9f84eda1ecf320"
+      ]
+    },
+    "PT-C366": {
+      "apportioned_word_count": 40.5,
+      "claim_id": "PT-C366",
+      "gross_word_count": 179,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-0982470c28b4e547",
+        "P-dd9f84eda1ecf320"
+      ]
+    },
+    "PT-C367": {
+      "apportioned_word_count": 68.7,
+      "claim_id": "PT-C367",
+      "gross_word_count": 206,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-939008309444a5c7",
+        "P-e972c6862fedf4d6"
+      ]
+    },
+    "PT-C368": {
+      "apportioned_word_count": 68.7,
+      "claim_id": "PT-C368",
+      "gross_word_count": 206,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-939008309444a5c7",
+        "P-e972c6862fedf4d6"
+      ]
+    },
+    "PT-C369": {
+      "apportioned_word_count": 48.6,
+      "claim_id": "PT-C369",
+      "gross_word_count": 187,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-e6efca3293644dd0",
+        "P-ac3de777af3b3c4c"
+      ]
+    },
+    "PT-C37": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C37",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C370": {
+      "apportioned_word_count": 31.3,
+      "claim_id": "PT-C370",
+      "gross_word_count": 94,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-967607d758000d2c"
+      ]
+    },
+    "PT-C371": {
+      "apportioned_word_count": 34.0,
+      "claim_id": "PT-C371",
+      "gross_word_count": 68,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-ae45fb9ee1271f40"
+      ]
+    },
+    "PT-C372": {
+      "apportioned_word_count": 44.4,
+      "claim_id": "PT-C372",
+      "gross_word_count": 152,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-35d2f385ce9556da",
+        "P-aa8243819a8522be"
+      ]
+    },
+    "PT-C373": {
+      "apportioned_word_count": 45.5,
+      "claim_id": "PT-C373",
+      "gross_word_count": 91,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-bb5027b8644260c0"
+      ]
+    },
+    "PT-C374": {
+      "apportioned_word_count": 111.0,
+      "claim_id": "PT-C374",
+      "gross_word_count": 111,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-6cc358b592271775"
+      ]
+    },
+    "PT-C375": {
+      "apportioned_word_count": 67.0,
+      "claim_id": "PT-C375",
+      "gross_word_count": 67,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-a4b546b268573f23"
+      ]
+    },
+    "PT-C376": {
+      "apportioned_word_count": 28.3,
+      "claim_id": "PT-C376",
+      "gross_word_count": 85,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-a4b776cdff9452ab"
+      ]
+    },
+    "PT-C377": {
+      "apportioned_word_count": 102.0,
+      "claim_id": "PT-C377",
+      "gross_word_count": 204,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-357174b8aa1d975f",
+        "P-11caa9ae5b623846"
+      ]
+    },
+    "PT-C378": {
+      "apportioned_word_count": 55.7,
+      "claim_id": "PT-C378",
+      "gross_word_count": 198,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-75fcf03cd3a3569f",
+        "P-eafe71cdcc2cc91b"
+      ]
+    },
+    "PT-C379": {
+      "apportioned_word_count": 77.3,
+      "claim_id": "PT-C379",
+      "gross_word_count": 232,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-08544f9c318900a7",
+        "P-16176cd8144b67cc"
+      ]
+    },
+    "PT-C38": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C38",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C380": {
+      "apportioned_word_count": 77.3,
+      "claim_id": "PT-C380",
+      "gross_word_count": 232,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-08544f9c318900a7",
+        "P-16176cd8144b67cc"
+      ]
+    },
+    "PT-C381": {
+      "apportioned_word_count": 37.0,
+      "claim_id": "PT-C381",
+      "gross_word_count": 111,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-08544f9c318900a7"
+      ]
+    },
+    "PT-C382": {
+      "apportioned_word_count": 112.0,
+      "claim_id": "PT-C382",
+      "gross_word_count": 112,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-17876c5584d0f457"
+      ]
+    },
+    "PT-C383": {
+      "apportioned_word_count": 188.0,
+      "claim_id": "PT-C383",
+      "gross_word_count": 234,
+      "paragraph_count": 3,
+      "paragraph_ids": [
+        "P-a36dd89af1198e91",
+        "P-057d66eefc3264d3",
+        "P-59d7155d48afe64d"
+      ]
+    },
+    "PT-C384": {
+      "apportioned_word_count": 112.8,
+      "claim_id": "PT-C384",
+      "gross_word_count": 275,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-d8b218d9ad1882ed",
+        "P-e4cdae846121814f"
+      ]
+    },
+    "PT-C385": {
+      "apportioned_word_count": 190.7,
+      "claim_id": "PT-C385",
+      "gross_word_count": 458,
+      "paragraph_count": 4,
+      "paragraph_ids": [
+        "P-59d7155d48afe64d",
+        "P-aa13b9eae81bcef9",
+        "P-466f1428673ee530",
+        "P-2e5bd3d9e707b579"
+      ]
+    },
+    "PT-C386": {
+      "apportioned_word_count": 161.5,
+      "claim_id": "PT-C386",
+      "gross_word_count": 407,
+      "paragraph_count": 4,
+      "paragraph_ids": [
+        "P-59d6f4e229f04e03",
+        "P-466f1428673ee530",
+        "P-760f6b57d1e413c7",
+        "P-37842c8eabcd90ca"
+      ]
+    },
+    "PT-C387": {
+      "apportioned_word_count": 55.7,
+      "claim_id": "PT-C387",
+      "gross_word_count": 188,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-59d6f4e229f04e03",
+        "P-2e5bd3d9e707b579"
+      ]
+    },
+    "PT-C388": {
+      "apportioned_word_count": 80.0,
+      "claim_id": "PT-C388",
+      "gross_word_count": 80,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-52db798ec37bee06"
+      ]
+    },
+    "PT-C389": {
+      "apportioned_word_count": 112.8,
+      "claim_id": "PT-C389",
+      "gross_word_count": 275,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-d8b218d9ad1882ed",
+        "P-e4cdae846121814f"
+      ]
+    },
+    "PT-C39": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C39",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C390": {
+      "apportioned_word_count": 56.0,
+      "claim_id": "PT-C390",
+      "gross_word_count": 112,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-aa13b9eae81bcef9"
+      ]
+    },
+    "PT-C391": {
+      "apportioned_word_count": 49.3,
+      "claim_id": "PT-C391",
+      "gross_word_count": 148,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-e4cdae846121814f"
+      ]
+    },
+    "PT-C392": {
+      "apportioned_word_count": 303.1,
+      "claim_id": "PT-C392",
+      "gross_word_count": 783,
+      "paragraph_count": 7,
+      "paragraph_ids": [
+        "P-760f6b57d1e413c7",
+        "P-7b5c70ff346b3a66",
+        "P-2c7923e5ea551d5f",
+        "P-21851645072f998b",
+        "P-29f1b529f22c0f47",
+        "P-6fdb20d74918b368",
+        "P-2e5bd3d9e707b579"
+      ]
+    },
+    "PT-C393": {
+      "apportioned_word_count": 180.4,
+      "claim_id": "PT-C393",
+      "gross_word_count": 563,
+      "paragraph_count": 5,
+      "paragraph_ids": [
+        "P-760f6b57d1e413c7",
+        "P-2c7923e5ea551d5f",
+        "P-29f1b529f22c0f47",
+        "P-ae45fb9ee1271f40",
+        "P-2e5bd3d9e707b579"
+      ]
+    },
+    "PT-C394": {
+      "apportioned_word_count": 68.4,
+      "claim_id": "PT-C394",
+      "gross_word_count": 312,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-29f1b529f22c0f47",
+        "P-2e5bd3d9e707b579"
+      ]
+    },
+    "PT-C395": {
+      "apportioned_word_count": 114.7,
+      "claim_id": "PT-C395",
+      "gross_word_count": 295,
+      "paragraph_count": 3,
+      "paragraph_ids": [
+        "P-2fc0b5bf966981ad",
+        "P-21851645072f998b",
+        "P-6fdb20d74918b368"
+      ]
+    },
+    "PT-C396": {
+      "apportioned_word_count": 25.5,
+      "claim_id": "PT-C396",
+      "gross_word_count": 102,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-dbf7c1e8aa4cbbba"
+      ]
+    },
+    "PT-C397": {
+      "apportioned_word_count": 109.3,
+      "claim_id": "PT-C397",
+      "gross_word_count": 274,
+      "paragraph_count": 3,
+      "paragraph_ids": [
+        "P-eafe71cdcc2cc91b",
+        "P-11caa9ae5b623846",
+        "P-8b469a44b9ebd787"
+      ]
+    },
+    "PT-C398": {
+      "apportioned_word_count": 79.9,
+      "claim_id": "PT-C398",
+      "gross_word_count": 261,
+      "paragraph_count": 3,
+      "paragraph_ids": [
+        "P-8b469a44b9ebd787",
+        "P-d55c2a39fb6750c3",
+        "P-c7141ef4eed412e9"
+      ]
+    },
+    "PT-C399": {
+      "apportioned_word_count": 71.0,
+      "claim_id": "PT-C399",
+      "gross_word_count": 170,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-d55c2a39fb6750c3",
+        "P-b6bc4ad906fd23c5"
+      ]
+    },
+    "PT-C40": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C40",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C400": {
+      "apportioned_word_count": 307.9,
+      "claim_id": "PT-C400",
+      "gross_word_count": 517,
+      "paragraph_count": 6,
+      "paragraph_ids": [
+        "P-9041d73a9378683b",
+        "P-ab908280a671bee3",
+        "P-1d0d60b771869589",
+        "P-cb227d5b23799803",
+        "P-6fdb20d74918b368",
+        "P-c7141ef4eed412e9"
+      ]
+    },
+    "PT-C401": {
+      "apportioned_word_count": 46.0,
+      "claim_id": "PT-C401",
+      "gross_word_count": 92,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-cb227d5b23799803"
+      ]
+    },
+    "PT-C402": {
+      "apportioned_word_count": 172.2,
+      "claim_id": "PT-C402",
+      "gross_word_count": 470,
+      "paragraph_count": 5,
+      "paragraph_ids": [
+        "P-b6bc4ad906fd23c5",
+        "P-939008309444a5c7",
+        "P-9041d73a9378683b",
+        "P-37842c8eabcd90ca",
+        "P-e972c6862fedf4d6"
+      ]
+    },
+    "PT-C403": {
+      "apportioned_word_count": 37.5,
+      "claim_id": "PT-C403",
+      "gross_word_count": 75,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-ed5bb814fb7d660f"
+      ]
+    },
+    "PT-C404": {
+      "apportioned_word_count": 136.5,
+      "claim_id": "PT-C404",
+      "gross_word_count": 174,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-ed5bb814fb7d660f",
+        "P-9dca695f420abfde"
+      ]
+    },
+    "PT-C405": {
+      "apportioned_word_count": 126.0,
+      "claim_id": "PT-C405",
+      "gross_word_count": 365,
+      "paragraph_count": 4,
+      "paragraph_ids": [
+        "P-8b469a44b9ebd787",
+        "P-37842c8eabcd90ca",
+        "P-fc29d0f08a3f03c0",
+        "P-14c80a8b47ba500a"
+      ]
+    },
+    "PT-C406": {
+      "apportioned_word_count": 109.1,
+      "claim_id": "PT-C406",
+      "gross_word_count": 328,
+      "paragraph_count": 4,
+      "paragraph_ids": [
+        "P-fc29d0f08a3f03c0",
+        "P-14c80a8b47ba500a",
+        "P-aa8243819a8522be",
+        "P-0982470c28b4e547"
+      ]
+    },
+    "PT-C407": {
+      "apportioned_word_count": 91.0,
+      "claim_id": "PT-C407",
+      "gross_word_count": 313,
+      "paragraph_count": 4,
+      "paragraph_ids": [
+        "P-14c80a8b47ba500a",
+        "P-c7141ef4eed412e9",
+        "P-35d2f385ce9556da",
+        "P-aa8243819a8522be"
+      ]
+    },
+    "PT-C408": {
+      "apportioned_word_count": 49.2,
+      "claim_id": "PT-C408",
+      "gross_word_count": 197,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-29f1b529f22c0f47"
+      ]
+    },
+    "PT-C409": {
+      "apportioned_word_count": 44.4,
+      "claim_id": "PT-C409",
+      "gross_word_count": 152,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-35d2f385ce9556da",
+        "P-aa8243819a8522be"
+      ]
+    },
+    "PT-C41": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C41",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C410": {
+      "apportioned_word_count": 107.9,
+      "claim_id": "PT-C410",
+      "gross_word_count": 365,
+      "paragraph_count": 4,
+      "paragraph_ids": [
+        "P-e6efca3293644dd0",
+        "P-ac3de777af3b3c4c",
+        "P-b5985780d9c6519d",
+        "P-c19c31434d4c8a49"
+      ]
+    },
+    "PT-C411": {
+      "apportioned_word_count": 30.7,
+      "claim_id": "PT-C411",
+      "gross_word_count": 92,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-b5985780d9c6519d"
+      ]
+    },
+    "PT-C412": {
+      "apportioned_word_count": 30.7,
+      "claim_id": "PT-C412",
+      "gross_word_count": 92,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-b5985780d9c6519d"
+      ]
+    },
+    "PT-C413": {
+      "apportioned_word_count": 28.7,
+      "claim_id": "PT-C413",
+      "gross_word_count": 86,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-c19c31434d4c8a49"
+      ]
+    },
+    "PT-C414": {
+      "apportioned_word_count": 135.9,
+      "claim_id": "PT-C414",
+      "gross_word_count": 437,
+      "paragraph_count": 5,
+      "paragraph_ids": [
+        "P-63bc4e480d905715",
+        "P-ed91fa0b489ea139",
+        "P-b39eb6cfae8119c7",
+        "P-6cba936fef9c7401",
+        "P-df1fa4dd490c0752"
+      ]
+    },
+    "PT-C415": {
+      "apportioned_word_count": 95.8,
+      "claim_id": "PT-C415",
+      "gross_word_count": 232,
+      "paragraph_count": 3,
+      "paragraph_ids": [
+        "P-63bc4e480d905715",
+        "P-ed91fa0b489ea139",
+        "P-df1fa4dd490c0752"
+      ]
+    },
+    "PT-C416": {
+      "apportioned_word_count": 102.2,
+      "claim_id": "PT-C416",
+      "gross_word_count": 163,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-baa9d7d27e3e649c",
+        "P-df1fa4dd490c0752"
+      ]
+    },
+    "PT-C417": {
+      "apportioned_word_count": 120.4,
+      "claim_id": "PT-C417",
+      "gross_word_count": 344,
+      "paragraph_count": 4,
+      "paragraph_ids": [
+        "P-3f81bf1ebc821f7a",
+        "P-5786c5ba06e8e8ae",
+        "P-e40dd16dc0921e6d",
+        "P-402e7ccb999bc051"
+      ]
+    },
+    "PT-C418": {
+      "apportioned_word_count": 103.2,
+      "claim_id": "PT-C418",
+      "gross_word_count": 258,
+      "paragraph_count": 3,
+      "paragraph_ids": [
+        "P-3f81bf1ebc821f7a",
+        "P-5786c5ba06e8e8ae",
+        "P-402e7ccb999bc051"
+      ]
+    },
+    "PT-C419": {
+      "apportioned_word_count": 20.2,
+      "claim_id": "PT-C419",
+      "gross_word_count": 81,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-df1fa4dd490c0752"
+      ]
+    },
+    "PT-C42": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C42",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C420": {
+      "apportioned_word_count": 45.5,
+      "claim_id": "PT-C420",
+      "gross_word_count": 91,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-bb5027b8644260c0"
+      ]
+    },
+    "PT-C421": {
+      "apportioned_word_count": 151.8,
+      "claim_id": "PT-C421",
+      "gross_word_count": 393,
+      "paragraph_count": 4,
+      "paragraph_ids": [
+        "P-d9bab6af17d2c5ff",
+        "P-94b87b76874f6dd7",
+        "P-3409a8ca009b4b14",
+        "P-baa837f5469f97c9"
+      ]
+    },
+    "PT-C422": {
+      "apportioned_word_count": 243.1,
+      "claim_id": "PT-C422",
+      "gross_word_count": 581,
+      "paragraph_count": 6,
+      "paragraph_ids": [
+        "P-967607d758000d2c",
+        "P-d9bab6af17d2c5ff",
+        "P-94b87b76874f6dd7",
+        "P-71851674ae80239a",
+        "P-3409a8ca009b4b14",
+        "P-a131d8ce48645902"
+      ]
+    },
+    "PT-C423": {
+      "apportioned_word_count": 119.0,
+      "claim_id": "PT-C423",
+      "gross_word_count": 191,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-61378a02929d9b71",
+        "P-352bf5235af4812c"
+      ]
+    },
+    "PT-C424": {
+      "apportioned_word_count": 57.5,
+      "claim_id": "PT-C424",
+      "gross_word_count": 115,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-baa837f5469f97c9"
+      ]
+    },
+    "PT-C425": {
+      "apportioned_word_count": 132.0,
+      "claim_id": "PT-C425",
+      "gross_word_count": 180,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-12d649e263414f9a",
+        "P-f049d2f483688aa2"
+      ]
+    },
+    "PT-C426": {
+      "apportioned_word_count": 98.5,
+      "claim_id": "PT-C426",
+      "gross_word_count": 169,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-1c8fd117377bf661",
+        "P-9f4a045ae52e98ec"
+      ]
+    },
+    "PT-C427": {
+      "apportioned_word_count": 23.5,
+      "claim_id": "PT-C427",
+      "gross_word_count": 94,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-9f4a045ae52e98ec"
+      ]
+    },
+    "PT-C428": {
+      "apportioned_word_count": 29.2,
+      "claim_id": "PT-C428",
+      "gross_word_count": 117,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-3409a8ca009b4b14"
+      ]
+    },
+    "PT-C429": {
+      "apportioned_word_count": 44.7,
+      "claim_id": "PT-C429",
+      "gross_word_count": 221,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-3b12e794aeb5a02e",
+        "P-97049e26842acef3"
+      ]
+    },
+    "PT-C43": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C43",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C430": {
+      "apportioned_word_count": 30.5,
+      "claim_id": "PT-C430",
+      "gross_word_count": 122,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-a131d8ce48645902"
+      ]
+    },
+    "PT-C431": {
+      "apportioned_word_count": 27.8,
+      "claim_id": "PT-C431",
+      "gross_word_count": 139,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-d2cdad153933bea2"
+      ]
+    },
+    "PT-C432": {
+      "apportioned_word_count": 161.5,
+      "claim_id": "PT-C432",
+      "gross_word_count": 217,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-db0ee61ba3443730",
+        "P-b44b4e9663f5c8df"
+      ]
+    },
+    "PT-C433": {
+      "apportioned_word_count": 129.1,
+      "claim_id": "PT-C433",
+      "gross_word_count": 335,
+      "paragraph_count": 3,
+      "paragraph_ids": [
+        "P-b44b4e9663f5c8df",
+        "P-d2c0911ad7eba54f",
+        "P-4d6af193c3e6b4ec"
+      ]
+    },
+    "PT-C434": {
+      "apportioned_word_count": 32.0,
+      "claim_id": "PT-C434",
+      "gross_word_count": 128,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-b5e129f181d91b53"
+      ]
+    },
+    "PT-C435": {
+      "apportioned_word_count": 25.6,
+      "claim_id": "PT-C435",
+      "gross_word_count": 128,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-4d6af193c3e6b4ec"
+      ]
+    },
+    "PT-C436": {
+      "apportioned_word_count": 79.0,
+      "claim_id": "PT-C436",
+      "gross_word_count": 79,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-051bd3a57ea7aaa4"
+      ]
+    },
+    "PT-C437": {
+      "apportioned_word_count": 46.0,
+      "claim_id": "PT-C437",
+      "gross_word_count": 138,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-a00a38c0a3bf74ae"
+      ]
+    },
+    "PT-C438": {
+      "apportioned_word_count": 46.0,
+      "claim_id": "PT-C438",
+      "gross_word_count": 138,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-a00a38c0a3bf74ae"
+      ]
+    },
+    "PT-C439": {
+      "apportioned_word_count": 27.8,
+      "claim_id": "PT-C439",
+      "gross_word_count": 139,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-d2cdad153933bea2"
+      ]
+    },
+    "PT-C44": {
+      "apportioned_word_count": 52.8,
+      "claim_id": "PT-C44",
+      "gross_word_count": 211,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-9f4a045ae52e98ec",
+        "P-3409a8ca009b4b14"
+      ]
+    },
+    "PT-C440": {
+      "apportioned_word_count": 21.2,
+      "claim_id": "PT-C440",
+      "gross_word_count": 127,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-97049e26842acef3"
+      ]
+    },
+    "PT-C441": {
+      "apportioned_word_count": 50.0,
+      "claim_id": "PT-C441",
+      "gross_word_count": 50,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-03bd1cfc9ad31ede"
+      ]
+    },
+    "PT-C442": {
+      "apportioned_word_count": 33.0,
+      "claim_id": "PT-C442",
+      "gross_word_count": 99,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-51e3c0d7007a4b36"
+      ]
+    },
+    "PT-C443": {
+      "apportioned_word_count": 23.5,
+      "claim_id": "PT-C443",
+      "gross_word_count": 94,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-0982470c28b4e547"
+      ]
+    },
+    "PT-C444": {
+      "apportioned_word_count": 31.7,
+      "claim_id": "PT-C444",
+      "gross_word_count": 95,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-46b09f660a9e9161"
+      ]
+    },
+    "PT-C445": {
+      "apportioned_word_count": 31.7,
+      "claim_id": "PT-C445",
+      "gross_word_count": 95,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-46b09f660a9e9161"
+      ]
+    },
+    "PT-C446": {
+      "apportioned_word_count": 54.2,
+      "claim_id": "PT-C446",
+      "gross_word_count": 186,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-6babc719ab7dcdb3",
+        "P-5f57b0b79a130304"
+      ]
+    },
+    "PT-C447": {
+      "apportioned_word_count": 51.0,
+      "claim_id": "PT-C447",
+      "gross_word_count": 102,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-544c478c0a6d040f"
+      ]
+    },
+    "PT-C448": {
+      "apportioned_word_count": 73.0,
+      "claim_id": "PT-C448",
+      "gross_word_count": 168,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-544c478c0a6d040f",
+        "P-6b23176120d6007a"
+      ]
+    },
+    "PT-C449": {
+      "apportioned_word_count": 37.0,
+      "claim_id": "PT-C449",
+      "gross_word_count": 111,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-ae10b4d18d322e79"
+      ]
+    },
+    "PT-C45": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C45",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C450": {
+      "apportioned_word_count": 39.3,
+      "claim_id": "PT-C450",
+      "gross_word_count": 118,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-77d9c019c16de092"
+      ]
+    },
+    "PT-C451": {
+      "apportioned_word_count": 25.8,
+      "claim_id": "PT-C451",
+      "gross_word_count": 103,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-3c453259fa13c7af"
+      ]
+    },
+    "PT-C452": {
+      "apportioned_word_count": 96.2,
+      "claim_id": "PT-C452",
+      "gross_word_count": 270,
+      "paragraph_count": 3,
+      "paragraph_ids": [
+        "P-f768ae9391aa41c2",
+        "P-6babc719ab7dcdb3",
+        "P-5f57b0b79a130304"
+      ]
+    },
+    "PT-C453": {
+      "apportioned_word_count": 48.5,
+      "claim_id": "PT-C453",
+      "gross_word_count": 97,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-e8cec29cec9dc58b"
+      ]
+    },
+    "PT-C454": {
+      "apportioned_word_count": 83.5,
+      "claim_id": "PT-C454",
+      "gross_word_count": 167,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-e8cec29cec9dc58b",
+        "P-f28dbe6ec2f8c1dc"
+      ]
+    },
+    "PT-C455": {
+      "apportioned_word_count": 18.8,
+      "claim_id": "PT-C455",
+      "gross_word_count": 94,
+      "paragraph_count": 1,
+      "paragraph_ids": [
+        "P-4a95b1c0b002c06a"
+      ]
+    },
+    "PT-C46": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C46",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C47": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C47",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C48": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C48",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C49": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C49",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C50": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C50",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C51": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C51",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C52": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C52",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C53": {
+      "apportioned_word_count": 34.4,
+      "claim_id": "PT-C53",
+      "gross_word_count": 172,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-e40dd16dc0921e6d",
+        "P-402e7ccb999bc051"
+      ]
+    },
+    "PT-C54": {
+      "apportioned_word_count": 34.4,
+      "claim_id": "PT-C54",
+      "gross_word_count": 172,
+      "paragraph_count": 2,
+      "paragraph_ids": [
+        "P-e40dd16dc0921e6d",
+        "P-402e7ccb999bc051"
+      ]
+    },
+    "PT-C55": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C55",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C56": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C56",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C57": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C57",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C58": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C58",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C59": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C59",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C60": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C60",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C61": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C61",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C62": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C62",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C63": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C63",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C64": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C64",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C65": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C65",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C66": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C66",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C67": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C67",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C68": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C68",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C69": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C69",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C70": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C70",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C71": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C71",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C72": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C72",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C73": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C73",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C74": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C74",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C75": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C75",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C76": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C76",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C77": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C77",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C78": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C78",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C79": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C79",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C80": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C80",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C81": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C81",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C82": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C82",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C83": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C83",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C84": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C84",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C85": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C85",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C86": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C86",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C87": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C87",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C88": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C88",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C89": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C89",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C90": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C90",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C91": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C91",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C92": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C92",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C93": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C93",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C94": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C94",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C95": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C95",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C96": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C96",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C97": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C97",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C98": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C98",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    },
+    "PT-C99": {
+      "apportioned_word_count": 0.0,
+      "claim_id": "PT-C99",
+      "gross_word_count": 0,
+      "paragraph_count": 0,
+      "paragraph_ids": []
+    }
+  },
+  "dispositions": {
+    "claim:PT-C01": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C01"
+    },
+    "claim:PT-C02": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C02"
+    },
+    "claim:PT-C03": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C03"
+    },
+    "claim:PT-C04": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C04"
+    },
+    "claim:PT-C05": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C05"
+    },
+    "claim:PT-C06": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C06"
+    },
+    "claim:PT-C07": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C07"
+    },
+    "claim:PT-C08": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C08"
+    },
+    "claim:PT-C09": {
+      "paragraph_ids": [
+        "P-b39eb6cfae8119c7"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C09"
+    },
+    "claim:PT-C10": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C10"
+    },
+    "claim:PT-C100": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C100"
+    },
+    "claim:PT-C101": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C101"
+    },
+    "claim:PT-C102": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C102"
+    },
+    "claim:PT-C103": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C103"
+    },
+    "claim:PT-C104": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C104"
+    },
+    "claim:PT-C105": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C105"
+    },
+    "claim:PT-C106": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C106"
+    },
+    "claim:PT-C107": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C107"
+    },
+    "claim:PT-C108": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C108"
+    },
+    "claim:PT-C109": {
+      "paragraph_ids": [
+        "P-26a7259f248faf67"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C109"
+    },
+    "claim:PT-C11": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C11"
+    },
+    "claim:PT-C110": {
+      "paragraph_ids": [
+        "P-dd15a6b84c72fa27"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C110"
+    },
+    "claim:PT-C111": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C111"
+    },
+    "claim:PT-C112": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C112"
+    },
+    "claim:PT-C113": {
+      "paragraph_ids": [
+        "P-dd15a6b84c72fa27"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C113"
+    },
+    "claim:PT-C114": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C114"
+    },
+    "claim:PT-C115": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C115"
+    },
+    "claim:PT-C116": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C116"
+    },
+    "claim:PT-C117": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C117"
+    },
+    "claim:PT-C118": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C118"
+    },
+    "claim:PT-C119": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C119"
+    },
+    "claim:PT-C12": {
+      "paragraph_ids": [
+        "P-3c2e7ffa498c8ce5"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C12"
+    },
+    "claim:PT-C120": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C120"
+    },
+    "claim:PT-C121": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C121"
+    },
+    "claim:PT-C122": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C122"
+    },
+    "claim:PT-C123": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C123"
+    },
+    "claim:PT-C124": {
+      "paragraph_ids": [
+        "P-b39eb6cfae8119c7"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C124"
+    },
+    "claim:PT-C125": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C125"
+    },
+    "claim:PT-C126": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C126"
+    },
+    "claim:PT-C127": {
+      "paragraph_ids": [
+        "P-b39eb6cfae8119c7",
+        "P-6cba936fef9c7401"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C127"
+    },
+    "claim:PT-C128": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C128"
+    },
+    "claim:PT-C129": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C129"
+    },
+    "claim:PT-C13": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C13"
+    },
+    "claim:PT-C130": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C130"
+    },
+    "claim:PT-C131": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C131"
+    },
+    "claim:PT-C132": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C132"
+    },
+    "claim:PT-C133": {
+      "paragraph_ids": [
+        "P-b39eb6cfae8119c7"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C133"
+    },
+    "claim:PT-C134": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C134"
+    },
+    "claim:PT-C135": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C135"
+    },
+    "claim:PT-C136": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C136"
+    },
+    "claim:PT-C137": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C137"
+    },
+    "claim:PT-C138": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C138"
+    },
+    "claim:PT-C139": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C139"
+    },
+    "claim:PT-C14": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C14"
+    },
+    "claim:PT-C140": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C140"
+    },
+    "claim:PT-C141": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C141"
+    },
+    "claim:PT-C142": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C142"
+    },
+    "claim:PT-C143": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C143"
+    },
+    "claim:PT-C144": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C144"
+    },
+    "claim:PT-C145": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C145"
+    },
+    "claim:PT-C146": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C146"
+    },
+    "claim:PT-C147": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C147"
+    },
+    "claim:PT-C148": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C148"
+    },
+    "claim:PT-C149": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C149"
+    },
+    "claim:PT-C15": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C15"
+    },
+    "claim:PT-C150": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C150"
+    },
+    "claim:PT-C151": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C151"
+    },
+    "claim:PT-C152": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C152"
+    },
+    "claim:PT-C153": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C153"
+    },
+    "claim:PT-C154": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C154"
+    },
+    "claim:PT-C155": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C155"
+    },
+    "claim:PT-C156": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C156"
+    },
+    "claim:PT-C157": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C157"
+    },
+    "claim:PT-C158": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C158"
+    },
+    "claim:PT-C159": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C159"
+    },
+    "claim:PT-C16": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C16"
+    },
+    "claim:PT-C160": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C160"
+    },
+    "claim:PT-C161": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C161"
+    },
+    "claim:PT-C162": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C162"
+    },
+    "claim:PT-C163": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C163"
+    },
+    "claim:PT-C164": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C164"
+    },
+    "claim:PT-C165": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C165"
+    },
+    "claim:PT-C166": {
+      "paragraph_ids": [
+        "P-b39eb6cfae8119c7",
+        "P-6cba936fef9c7401"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C166"
+    },
+    "claim:PT-C167": {
+      "paragraph_ids": [
+        "P-2fc0b5bf966981ad",
+        "P-21851645072f998b"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C167"
+    },
+    "claim:PT-C168": {
+      "paragraph_ids": [
+        "P-dbf7c1e8aa4cbbba"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C168"
+    },
+    "claim:PT-C169": {
+      "paragraph_ids": [
+        "P-dbf7c1e8aa4cbbba"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C169"
+    },
+    "claim:PT-C17": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C17"
+    },
+    "claim:PT-C170": {
+      "paragraph_ids": [
+        "P-dbf7c1e8aa4cbbba"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C170"
+    },
+    "claim:PT-C171": {
+      "paragraph_ids": [
+        "P-9f4a045ae52e98ec"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C171"
+    },
+    "claim:PT-C172": {
+      "rationale": "La confirmation du privilège ne reconstitue pas la route des troupeaux.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C172"
+    },
+    "claim:PT-C173": {
+      "paragraph_ids": [
+        "P-cae7955e68d514d6"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C173"
+    },
+    "claim:PT-C174": {
+      "paragraph_ids": [
+        "P-26a7259f248faf67"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C174"
+    },
+    "claim:PT-C175": {
+      "paragraph_ids": [
+        "P-16544821011a99e1"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C175"
+    },
+    "claim:PT-C176": {
+      "paragraph_ids": [
+        "P-16544821011a99e1"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C176"
+    },
+    "claim:PT-C177": {
+      "paragraph_ids": [
+        "P-16544821011a99e1"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C177"
+    },
+    "claim:PT-C178": {
+      "paragraph_ids": [
+        "P-16544821011a99e1"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C178"
+    },
+    "claim:PT-C179": {
+      "paragraph_ids": [
+        "P-e40dd16dc0921e6d",
+        "P-402e7ccb999bc051"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C179"
+    },
+    "claim:PT-C18": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C18"
+    },
+    "claim:PT-C180": {
+      "paragraph_ids": [
+        "P-e40dd16dc0921e6d"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C180"
+    },
+    "claim:PT-C181": {
+      "paragraph_ids": [
+        "P-51e3c0d7007a4b36"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C181"
+    },
+    "claim:PT-C182": {
+      "paragraph_ids": [
+        "P-51e3c0d7007a4b36"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C182"
+    },
+    "claim:PT-C183": {
+      "paragraph_ids": [
+        "P-61378a02929d9b71"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C183"
+    },
+    "claim:PT-C184": {
+      "paragraph_ids": [
+        "P-175c60af83f6b89d"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C184"
+    },
+    "claim:PT-C185": {
+      "rationale": "La charte et sa juridiction sont traitées avec la clause de vente.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C185"
+    },
+    "claim:PT-C186": {
+      "paragraph_ids": [
+        "P-e6e7110c5ec39e6d"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C186"
+    },
+    "claim:PT-C187": {
+      "paragraph_ids": [
+        "P-b39eb6cfae8119c7"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C187"
+    },
+    "claim:PT-C188": {
+      "paragraph_ids": [
+        "P-b39eb6cfae8119c7"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C188"
+    },
+    "claim:PT-C189": {
+      "paragraph_ids": [
+        "P-b39eb6cfae8119c7"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C189"
+    },
+    "claim:PT-C19": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C19"
+    },
+    "claim:PT-C190": {
+      "paragraph_ids": [
+        "P-2ad6ce0542a79838"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C190"
+    },
+    "claim:PT-C191": {
+      "paragraph_ids": [
+        "P-2ad6ce0542a79838"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C191"
+    },
+    "claim:PT-C192": {
+      "paragraph_ids": [
+        "P-5a2f1af10612f553"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C192"
+    },
+    "claim:PT-C193": {
+      "paragraph_ids": [
+        "P-5a2f1af10612f553"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C193"
+    },
+    "claim:PT-C194": {
+      "paragraph_ids": [
+        "P-5a2f1af10612f553",
+        "P-cae7955e68d514d6"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C194"
+    },
+    "claim:PT-C195": {
+      "paragraph_ids": [
+        "P-5a2f1af10612f553",
+        "P-cae7955e68d514d6"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C195"
+    },
+    "claim:PT-C196": {
+      "paragraph_ids": [
+        "P-5a2f1af10612f553"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C196"
+    },
+    "claim:PT-C197": {
+      "paragraph_ids": [
+        "P-7c37fd637f6eaf51",
+        "P-3e0cdc9e892b2c88"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C197"
+    },
+    "claim:PT-C198": {
+      "paragraph_ids": [
+        "P-3e0cdc9e892b2c88"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C198"
+    },
+    "claim:PT-C199": {
+      "paragraph_ids": [
+        "P-3e0cdc9e892b2c88"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C199"
+    },
+    "claim:PT-C20": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C20"
+    },
+    "claim:PT-C200": {
+      "paragraph_ids": [
+        "P-b9c4269e72e77edd"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C200"
+    },
+    "claim:PT-C201": {
+      "paragraph_ids": [
+        "P-b9c4269e72e77edd"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C201"
+    },
+    "claim:PT-C202": {
+      "paragraph_ids": [
+        "P-b9c4269e72e77edd"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C202"
+    },
+    "claim:PT-C203": {
+      "paragraph_ids": [
+        "P-8ad2c4a763170722",
+        "P-c4b3ed85789d5be9"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C203"
+    },
+    "claim:PT-C204": {
+      "paragraph_ids": [
+        "P-3c2e7ffa498c8ce5"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C204"
+    },
+    "claim:PT-C205": {
+      "paragraph_ids": [
+        "P-3c2e7ffa498c8ce5"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C205"
+    },
+    "claim:PT-C206": {
+      "rationale": "Un plafond annuel isolé ne mesure pas la pêche débarquée.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C206"
+    },
+    "claim:PT-C207": {
+      "paragraph_ids": [
+        "P-3c2e7ffa498c8ce5"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C207"
+    },
+    "claim:PT-C208": {
+      "paragraph_ids": [
+        "P-06f68c94374eb85f"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C208"
+    },
+    "claim:PT-C209": {
+      "paragraph_ids": [
+        "P-06f68c94374eb85f"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C209"
+    },
+    "claim:PT-C21": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C21"
+    },
+    "claim:PT-C210": {
+      "paragraph_ids": [
+        "P-3c2e7ffa498c8ce5"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C210"
+    },
+    "claim:PT-C211": {
+      "paragraph_ids": [
+        "P-c4b3ed85789d5be9"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C211"
+    },
+    "claim:PT-C212": {
+      "paragraph_ids": [
+        "P-16544821011a99e1"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C212"
+    },
+    "claim:PT-C213": {
+      "rationale": "Garder le détail de gréement pour la comparaison illustrée avec Fécamp.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C213"
+    },
+    "claim:PT-C214": {
+      "rationale": "Ne pas déduire une stratégie de peuplement de la seule exemption.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C214"
+    },
+    "claim:PT-C215": {
+      "rationale": "Le changement de seigneurie est déjà daté par la pièce du dossier C.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C215"
+    },
+    "claim:PT-C216": {
+      "paragraph_ids": [
+        "P-5f96a09cff22654b"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C216"
+    },
+    "claim:PT-C217": {
+      "rationale": "Une date de création ne prouve pas une recette.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C217"
+    },
+    "claim:PT-C218": {
+      "rationale": "Ancrage trop étroit, voir PT-F291",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C218"
+    },
+    "claim:PT-C219": {
+      "rationale": "Confirmation en doublon avec la charte au chapitre D1.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C219"
+    },
+    "claim:PT-C22": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C22"
+    },
+    "claim:PT-C220": {
+      "paragraph_ids": [
+        "P-c8f2022feafaa6d1"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C220"
+    },
+    "claim:PT-C221": {
+      "paragraph_ids": [
+        "P-87ab18a6394755bd"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C221"
+    },
+    "claim:PT-C222": {
+      "paragraph_ids": [
+        "P-87ab18a6394755bd"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C222"
+    },
+    "claim:PT-C223": {
+      "paragraph_ids": [
+        "P-c8f2022feafaa6d1",
+        "P-87ab18a6394755bd"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C223"
+    },
+    "claim:PT-C224": {
+      "paragraph_ids": [
+        "P-dd15a6b84c72fa27"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C224"
+    },
+    "claim:PT-C225": {
+      "paragraph_ids": [
+        "P-26a7259f248faf67"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C225"
+    },
+    "claim:PT-C226": {
+      "paragraph_ids": [
+        "P-dd15a6b84c72fa27"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C226"
+    },
+    "claim:PT-C227": {
+      "paragraph_ids": [
+        "P-f37b9bd9c41592d6",
+        "P-f40deae3b7e70f88"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C227"
+    },
+    "claim:PT-C228": {
+      "paragraph_ids": [
+        "P-f37b9bd9c41592d6",
+        "P-f40deae3b7e70f88"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C228"
+    },
+    "claim:PT-C229": {
+      "paragraph_ids": [
+        "P-f37b9bd9c41592d6",
+        "P-f40deae3b7e70f88"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C229"
+    },
+    "claim:PT-C23": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C23"
+    },
+    "claim:PT-C230": {
+      "paragraph_ids": [
+        "P-f37b9bd9c41592d6",
+        "P-967607d758000d2c",
+        "P-97049e26842acef3"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C230"
+    },
+    "claim:PT-C231": {
+      "paragraph_ids": [
+        "P-f40deae3b7e70f88"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C231"
+    },
+    "claim:PT-C232": {
+      "paragraph_ids": [
+        "P-f40deae3b7e70f88"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C232"
+    },
+    "claim:PT-C233": {
+      "paragraph_ids": [
+        "P-f40deae3b7e70f88"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C233"
+    },
+    "claim:PT-C234": {
+      "paragraph_ids": [
+        "P-a131d8ce48645902"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C234"
+    },
+    "claim:PT-C235": {
+      "paragraph_ids": [
+        "P-f40deae3b7e70f88"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C235"
+    },
+    "claim:PT-C236": {
+      "rationale": "Le dispositif de Lisbonne appelle une carte distincte.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C236"
+    },
+    "claim:PT-C237": {
+      "paragraph_ids": [
+        "P-f37b9bd9c41592d6",
+        "P-97049e26842acef3"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C237"
+    },
+    "claim:PT-C238": {
+      "paragraph_ids": [
+        "P-f37b9bd9c41592d6",
+        "P-97049e26842acef3"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C238"
+    },
+    "claim:PT-C239": {
+      "paragraph_ids": [
+        "P-351ddcd463880287"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C239"
+    },
+    "claim:PT-C24": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C24"
+    },
+    "claim:PT-C240": {
+      "paragraph_ids": [
+        "P-d2cdad153933bea2"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C240"
+    },
+    "claim:PT-C241": {
+      "paragraph_ids": [
+        "P-b5b408a5bc77819b",
+        "P-8ad2c4a763170722"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C241"
+    },
+    "claim:PT-C242": {
+      "paragraph_ids": [
+        "P-8ad2c4a763170722"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C242"
+    },
+    "claim:PT-C243": {
+      "paragraph_ids": [
+        "P-b5b408a5bc77819b"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C243"
+    },
+    "claim:PT-C244": {
+      "paragraph_ids": [
+        "P-b5b408a5bc77819b",
+        "P-3c453259fa13c7af"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C244"
+    },
+    "claim:PT-C245": {
+      "paragraph_ids": [
+        "P-b5b408a5bc77819b"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C245"
+    },
+    "claim:PT-C246": {
+      "paragraph_ids": [
+        "P-4fce1e2d60b80ba1"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C246"
+    },
+    "claim:PT-C247": {
+      "paragraph_ids": [
+        "P-4fce1e2d60b80ba1"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C247"
+    },
+    "claim:PT-C248": {
+      "paragraph_ids": [
+        "P-8ad2c4a763170722"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C248"
+    },
+    "claim:PT-C249": {
+      "paragraph_ids": [
+        "P-d2c0911ad7eba54f"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C249"
+    },
+    "claim:PT-C25": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C25"
+    },
+    "claim:PT-C250": {
+      "paragraph_ids": [
+        "P-b5b408a5bc77819b"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C250"
+    },
+    "claim:PT-C251": {
+      "paragraph_ids": [
+        "P-87ab18a6394755bd"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C251"
+    },
+    "claim:PT-C252": {
+      "rationale": "Le registre de Dinis permet un test plus proche de la question linguistique.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C252"
+    },
+    "claim:PT-C253": {
+      "paragraph_ids": [
+        "P-e6efca3293644dd0",
+        "P-ac3de777af3b3c4c"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C253"
+    },
+    "claim:PT-C254": {
+      "paragraph_ids": [
+        "P-dd15a6b84c72fa27"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C254"
+    },
+    "claim:PT-C255": {
+      "paragraph_ids": [
+        "P-dd15a6b84c72fa27"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C255"
+    },
+    "claim:PT-C256": {
+      "paragraph_ids": [
+        "P-dd15a6b84c72fa27"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C256"
+    },
+    "claim:PT-C257": {
+      "rationale": "Ancrage trop étroit, voir PT-F292",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C257"
+    },
+    "claim:PT-C258": {
+      "paragraph_ids": [
+        "P-37842c8eabcd90ca"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C258"
+    },
+    "claim:PT-C259": {
+      "paragraph_ids": [
+        "P-3b12e794aeb5a02e"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C259"
+    },
+    "claim:PT-C26": {
+      "paragraph_ids": [
+        "P-96f76c4da85897f8"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C26"
+    },
+    "claim:PT-C260": {
+      "paragraph_ids": [
+        "P-3b12e794aeb5a02e"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C260"
+    },
+    "claim:PT-C261": {
+      "paragraph_ids": [
+        "P-97049e26842acef3"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C261"
+    },
+    "claim:PT-C262": {
+      "paragraph_ids": [
+        "P-351ddcd463880287"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C262"
+    },
+    "claim:PT-C263": {
+      "paragraph_ids": [
+        "P-351ddcd463880287"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C263"
+    },
+    "claim:PT-C264": {
+      "paragraph_ids": [
+        "P-7c37fd637f6eaf51"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C264"
+    },
+    "claim:PT-C265": {
+      "paragraph_ids": [
+        "P-4d6af193c3e6b4ec"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C265"
+    },
+    "claim:PT-C266": {
+      "rationale": "La scène de Barqueiros suit une autre ligne.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C266"
+    },
+    "claim:PT-C267": {
+      "paragraph_ids": [
+        "P-3c453259fa13c7af"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C267"
+    },
+    "claim:PT-C268": {
+      "paragraph_ids": [
+        "P-6b23176120d6007a"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C268"
+    },
+    "claim:PT-C269": {
+      "paragraph_ids": [
+        "P-8ad2c4a763170722"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C269"
+    },
+    "claim:PT-C27": {
+      "paragraph_ids": [
+        "P-96f76c4da85897f8"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C27"
+    },
+    "claim:PT-C270": {
+      "paragraph_ids": [
+        "P-4a95b1c0b002c06a"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C270"
+    },
+    "claim:PT-C271": {
+      "paragraph_ids": [
+        "P-75fcf03cd3a3569f"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C271"
+    },
+    "claim:PT-C272": {
+      "paragraph_ids": [
+        "P-c8f2022feafaa6d1"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C272"
+    },
+    "claim:PT-C273": {
+      "paragraph_ids": [
+        "P-26a7259f248faf67"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C273"
+    },
+    "claim:PT-C274": {
+      "paragraph_ids": [
+        "P-26a7259f248faf67"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C274"
+    },
+    "claim:PT-C275": {
+      "paragraph_ids": [
+        "P-2ad6ce0542a79838"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C275"
+    },
+    "claim:PT-C276": {
+      "paragraph_ids": [
+        "P-2ad6ce0542a79838"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C276"
+    },
+    "claim:PT-C277": {
+      "rationale": "Estimation de prix incertaine sans série comparable.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C277"
+    },
+    "claim:PT-C278": {
+      "rationale": "Les départs de Lisbonne ne mesurent pas les profits de Porto.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C278"
+    },
+    "claim:PT-C279": {
+      "paragraph_ids": [
+        "P-3e0cdc9e892b2c88"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C279"
+    },
+    "claim:PT-C28": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C28"
+    },
+    "claim:PT-C280": {
+      "rationale": "La procédure d’admission éclaire mieux le droit de rester que le seul périmètre.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C280"
+    },
+    "claim:PT-C281": {
+      "paragraph_ids": [
+        "P-8ad2c4a763170722"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C281"
+    },
+    "claim:PT-C282": {
+      "paragraph_ids": [
+        "P-8ad2c4a763170722"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C282"
+    },
+    "claim:PT-C283": {
+      "paragraph_ids": [
+        "P-175c60af83f6b89d"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C283"
+    },
+    "claim:PT-C284": {
+      "paragraph_ids": [
+        "P-175c60af83f6b89d"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C284"
+    },
+    "claim:PT-C285": {
+      "paragraph_ids": [
+        "P-175c60af83f6b89d"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C285"
+    },
+    "claim:PT-C286": {
+      "rationale": "Ancrage trop étroit, voir PT-F225",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C286"
+    },
+    "claim:PT-C287": {
+      "paragraph_ids": [
+        "P-175c60af83f6b89d"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C287"
+    },
+    "claim:PT-C288": {
+      "paragraph_ids": [
+        "P-175c60af83f6b89d"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C288"
+    },
+    "claim:PT-C289": {
+      "paragraph_ids": [
+        "P-2e2ecc2befdc8675"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C289"
+    },
+    "claim:PT-C29": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C29"
+    },
+    "claim:PT-C290": {
+      "paragraph_ids": [
+        "P-2e2ecc2befdc8675"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C290"
+    },
+    "claim:PT-C291": {
+      "paragraph_ids": [
+        "P-2e2ecc2befdc8675"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C291"
+    },
+    "claim:PT-C292": {
+      "paragraph_ids": [
+        "P-2e2ecc2befdc8675"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C292"
+    },
+    "claim:PT-C293": {
+      "rationale": "Ancrage trop étroit, voir PT-F226",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C293"
+    },
+    "claim:PT-C294": {
+      "paragraph_ids": [
+        "P-a4b776cdff9452ab"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C294"
+    },
+    "claim:PT-C295": {
+      "paragraph_ids": [
+        "P-a4b776cdff9452ab",
+        "P-ec8716382554d8ad",
+        "P-357174b8aa1d975f"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C295"
+    },
+    "claim:PT-C296": {
+      "paragraph_ids": [
+        "P-ec8716382554d8ad"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C296"
+    },
+    "claim:PT-C297": {
+      "paragraph_ids": [
+        "P-75fcf03cd3a3569f"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C297"
+    },
+    "claim:PT-C298": {
+      "paragraph_ids": [
+        "P-75fcf03cd3a3569f"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C298"
+    },
+    "claim:PT-C299": {
+      "rationale": "Ancrage trop étroit, voir PT-F228",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C299"
+    },
+    "claim:PT-C30": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C30"
+    },
+    "claim:PT-C300": {
+      "rationale": "La catégorie bourgeoisie recouvre des intérêts divergents.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C300"
+    },
+    "claim:PT-C301": {
+      "paragraph_ids": [
+        "P-e6e7110c5ec39e6d"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C301"
+    },
+    "claim:PT-C302": {
+      "rationale": "Le chantier du mur ne suffit pas à documenter le bail.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C302"
+    },
+    "claim:PT-C303": {
+      "paragraph_ids": [
+        "P-41e9db7458ac336e",
+        "P-12d649e263414f9a"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C303"
+    },
+    "claim:PT-C304": {
+      "paragraph_ids": [
+        "P-41e9db7458ac336e"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C304"
+    },
+    "claim:PT-C305": {
+      "paragraph_ids": [
+        "P-12d649e263414f9a"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C305"
+    },
+    "claim:PT-C306": {
+      "paragraph_ids": [
+        "P-823f4afdab98ea01",
+        "P-351ddcd463880287"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C306"
+    },
+    "claim:PT-C307": {
+      "paragraph_ids": [
+        "P-eafe71cdcc2cc91b",
+        "P-e6e7110c5ec39e6d",
+        "P-a00a38c0a3bf74ae"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C307"
+    },
+    "claim:PT-C308": {
+      "paragraph_ids": [
+        "P-e6e7110c5ec39e6d"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C308"
+    },
+    "claim:PT-C309": {
+      "paragraph_ids": [
+        "P-e6e7110c5ec39e6d"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C309"
+    },
+    "claim:PT-C31": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C31"
+    },
+    "claim:PT-C310": {
+      "paragraph_ids": [
+        "P-823f4afdab98ea01",
+        "P-a6abe7adfc169f54"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C310"
+    },
+    "claim:PT-C311": {
+      "rationale": "L’ouverture de la rue seule ne renseigne pas sur ses résidents.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C311"
+    },
+    "claim:PT-C312": {
+      "paragraph_ids": [
+        "P-c7141ef4eed412e9",
+        "P-c19c31434d4c8a49"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C312"
+    },
+    "claim:PT-C313": {
+      "paragraph_ids": [
+        "P-61378a02929d9b71"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C313"
+    },
+    "claim:PT-C314": {
+      "paragraph_ids": [
+        "P-61378a02929d9b71"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C314"
+    },
+    "claim:PT-C315": {
+      "paragraph_ids": [
+        "P-5f96a09cff22654b"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C315"
+    },
+    "claim:PT-C316": {
+      "paragraph_ids": [
+        "P-5f96a09cff22654b",
+        "P-3b12e794aeb5a02e"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C316"
+    },
+    "claim:PT-C317": {
+      "paragraph_ids": [
+        "P-a131d8ce48645902"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C317"
+    },
+    "claim:PT-C318": {
+      "paragraph_ids": [
+        "P-351ddcd463880287"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C318"
+    },
+    "claim:PT-C319": {
+      "paragraph_ids": [
+        "P-351ddcd463880287"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C319"
+    },
+    "claim:PT-C32": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C32"
+    },
+    "claim:PT-C320": {
+      "paragraph_ids": [
+        "P-d2cdad153933bea2"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C320"
+    },
+    "claim:PT-C321": {
+      "paragraph_ids": [
+        "P-4d6af193c3e6b4ec"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C321"
+    },
+    "claim:PT-C322": {
+      "paragraph_ids": [
+        "P-4d6af193c3e6b4ec"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C322"
+    },
+    "claim:PT-C323": {
+      "rationale": "Ancrage trop étroit, voir PT-F285",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C323"
+    },
+    "claim:PT-C324": {
+      "paragraph_ids": [
+        "P-f768ae9391aa41c2",
+        "P-3c453259fa13c7af",
+        "P-6babc719ab7dcdb3",
+        "P-2e5bd3d9e707b579"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C324"
+    },
+    "claim:PT-C325": {
+      "paragraph_ids": [
+        "P-dd9f84eda1ecf320"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C325"
+    },
+    "claim:PT-C326": {
+      "paragraph_ids": [
+        "P-dd9f84eda1ecf320"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C326"
+    },
+    "claim:PT-C327": {
+      "paragraph_ids": [
+        "P-91bdf82576e03f8c"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C327"
+    },
+    "claim:PT-C328": {
+      "paragraph_ids": [
+        "P-91bdf82576e03f8c"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C328"
+    },
+    "claim:PT-C329": {
+      "paragraph_ids": [
+        "P-0982470c28b4e547"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C329"
+    },
+    "claim:PT-C33": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C33"
+    },
+    "claim:PT-C330": {
+      "rationale": "Réserver la percée des Aliados à un plan avant et après.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C330"
+    },
+    "claim:PT-C331": {
+      "paragraph_ids": [
+        "P-dd9f84eda1ecf320"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C331"
+    },
+    "claim:PT-C332": {
+      "paragraph_ids": [
+        "P-b5b408a5bc77819b",
+        "P-6babc719ab7dcdb3"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C332"
+    },
+    "claim:PT-C333": {
+      "paragraph_ids": [
+        "P-6b23176120d6007a"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C333"
+    },
+    "claim:PT-C334": {
+      "paragraph_ids": [
+        "P-5f57b0b79a130304"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C334"
+    },
+    "claim:PT-C335": {
+      "paragraph_ids": [
+        "P-a902e092ed67a097"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C335"
+    },
+    "claim:PT-C336": {
+      "rationale": "Événement en amont à distinguer du pont de bateaux de 1809.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C336"
+    },
+    "claim:PT-C337": {
+      "paragraph_ids": [
+        "P-46b09f660a9e9161"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C337"
+    },
+    "claim:PT-C338": {
+      "paragraph_ids": [
+        "P-4a95b1c0b002c06a"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C338"
+    },
+    "claim:PT-C339": {
+      "paragraph_ids": [
+        "P-a902e092ed67a097"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C339"
+    },
+    "claim:PT-C34": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C34"
+    },
+    "claim:PT-C340": {
+      "paragraph_ids": [
+        "P-4a95b1c0b002c06a"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C340"
+    },
+    "claim:PT-C341": {
+      "paragraph_ids": [
+        "P-4a95b1c0b002c06a"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C341"
+    },
+    "claim:PT-C342": {
+      "paragraph_ids": [
+        "P-f28dbe6ec2f8c1dc"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C342"
+    },
+    "claim:PT-C343": {
+      "paragraph_ids": [
+        "P-91bdf82576e03f8c"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C343"
+    },
+    "claim:PT-C344": {
+      "paragraph_ids": [
+        "P-ae10b4d18d322e79"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C344"
+    },
+    "claim:PT-C345": {
+      "paragraph_ids": [
+        "P-ae10b4d18d322e79"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C345"
+    },
+    "claim:PT-C346": {
+      "paragraph_ids": [
+        "P-77d9c019c16de092"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C346"
+    },
+    "claim:PT-C347": {
+      "paragraph_ids": [
+        "P-77d9c019c16de092"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C347"
+    },
+    "claim:PT-C348": {
+      "paragraph_ids": [
+        "P-16176cd8144b67cc"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C348"
+    },
+    "claim:PT-C349": {
+      "paragraph_ids": [
+        "P-d55c2a39fb6750c3",
+        "P-823f4afdab98ea01",
+        "P-a6abe7adfc169f54"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C349"
+    },
+    "claim:PT-C35": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C35"
+    },
+    "claim:PT-C350": {
+      "paragraph_ids": [
+        "P-a6abe7adfc169f54"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C350"
+    },
+    "claim:PT-C351": {
+      "paragraph_ids": [
+        "P-a6abe7adfc169f54"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C351"
+    },
+    "claim:PT-C352": {
+      "paragraph_ids": [
+        "P-e6efca3293644dd0"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C352"
+    },
+    "claim:PT-C353": {
+      "paragraph_ids": [
+        "P-b9c4269e72e77edd"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C353"
+    },
+    "claim:PT-C354": {
+      "paragraph_ids": [
+        "P-8ad2c4a763170722",
+        "P-c4b3ed85789d5be9"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C354"
+    },
+    "claim:PT-C355": {
+      "paragraph_ids": [
+        "P-7c37fd637f6eaf51"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C355"
+    },
+    "claim:PT-C356": {
+      "paragraph_ids": [
+        "P-c4b3ed85789d5be9"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C356"
+    },
+    "claim:PT-C357": {
+      "paragraph_ids": [
+        "P-06f68c94374eb85f"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C357"
+    },
+    "claim:PT-C358": {
+      "paragraph_ids": [
+        "P-94b87b76874f6dd7",
+        "P-b5e129f181d91b53"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C358"
+    },
+    "claim:PT-C359": {
+      "paragraph_ids": [
+        "P-b5e129f181d91b53"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C359"
+    },
+    "claim:PT-C36": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C36"
+    },
+    "claim:PT-C360": {
+      "paragraph_ids": [
+        "P-b5e129f181d91b53"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C360"
+    },
+    "claim:PT-C361": {
+      "paragraph_ids": [
+        "P-e6efca3293644dd0"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C361"
+    },
+    "claim:PT-C362": {
+      "paragraph_ids": [
+        "P-f37b9bd9c41592d6",
+        "P-351ddcd463880287"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C362"
+    },
+    "claim:PT-C363": {
+      "paragraph_ids": [
+        "P-351ddcd463880287"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C363"
+    },
+    "claim:PT-C364": {
+      "paragraph_ids": [
+        "P-d2cdad153933bea2"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C364"
+    },
+    "claim:PT-C365": {
+      "paragraph_ids": [
+        "P-dd9f84eda1ecf320"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C365"
+    },
+    "claim:PT-C366": {
+      "paragraph_ids": [
+        "P-0982470c28b4e547",
+        "P-dd9f84eda1ecf320"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C366"
+    },
+    "claim:PT-C367": {
+      "paragraph_ids": [
+        "P-939008309444a5c7",
+        "P-e972c6862fedf4d6"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C367"
+    },
+    "claim:PT-C368": {
+      "paragraph_ids": [
+        "P-939008309444a5c7",
+        "P-e972c6862fedf4d6"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C368"
+    },
+    "claim:PT-C369": {
+      "paragraph_ids": [
+        "P-e6efca3293644dd0",
+        "P-ac3de777af3b3c4c"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C369"
+    },
+    "claim:PT-C37": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C37"
+    },
+    "claim:PT-C370": {
+      "paragraph_ids": [
+        "P-967607d758000d2c"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C370"
+    },
+    "claim:PT-C371": {
+      "paragraph_ids": [
+        "P-ae45fb9ee1271f40"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C371"
+    },
+    "claim:PT-C372": {
+      "paragraph_ids": [
+        "P-35d2f385ce9556da",
+        "P-aa8243819a8522be"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C372"
+    },
+    "claim:PT-C373": {
+      "paragraph_ids": [
+        "P-bb5027b8644260c0"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C373"
+    },
+    "claim:PT-C374": {
+      "paragraph_ids": [
+        "P-6cc358b592271775"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C374"
+    },
+    "claim:PT-C375": {
+      "paragraph_ids": [
+        "P-a4b546b268573f23"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C375"
+    },
+    "claim:PT-C376": {
+      "paragraph_ids": [
+        "P-a4b776cdff9452ab"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C376"
+    },
+    "claim:PT-C377": {
+      "paragraph_ids": [
+        "P-357174b8aa1d975f",
+        "P-11caa9ae5b623846"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C377"
+    },
+    "claim:PT-C378": {
+      "paragraph_ids": [
+        "P-75fcf03cd3a3569f",
+        "P-eafe71cdcc2cc91b"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C378"
+    },
+    "claim:PT-C379": {
+      "paragraph_ids": [
+        "P-08544f9c318900a7",
+        "P-16176cd8144b67cc"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C379"
+    },
+    "claim:PT-C38": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C38"
+    },
+    "claim:PT-C380": {
+      "paragraph_ids": [
+        "P-08544f9c318900a7",
+        "P-16176cd8144b67cc"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C380"
+    },
+    "claim:PT-C381": {
+      "paragraph_ids": [
+        "P-08544f9c318900a7"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C381"
+    },
+    "claim:PT-C382": {
+      "paragraph_ids": [
+        "P-17876c5584d0f457"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C382"
+    },
+    "claim:PT-C383": {
+      "paragraph_ids": [
+        "P-a36dd89af1198e91",
+        "P-057d66eefc3264d3",
+        "P-59d7155d48afe64d"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C383"
+    },
+    "claim:PT-C384": {
+      "paragraph_ids": [
+        "P-d8b218d9ad1882ed",
+        "P-e4cdae846121814f"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C384"
+    },
+    "claim:PT-C385": {
+      "paragraph_ids": [
+        "P-59d7155d48afe64d",
+        "P-aa13b9eae81bcef9",
+        "P-466f1428673ee530",
+        "P-2e5bd3d9e707b579"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C385"
+    },
+    "claim:PT-C386": {
+      "paragraph_ids": [
+        "P-59d6f4e229f04e03",
+        "P-466f1428673ee530",
+        "P-760f6b57d1e413c7",
+        "P-37842c8eabcd90ca"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C386"
+    },
+    "claim:PT-C387": {
+      "paragraph_ids": [
+        "P-59d6f4e229f04e03",
+        "P-2e5bd3d9e707b579"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C387"
+    },
+    "claim:PT-C388": {
+      "paragraph_ids": [
+        "P-52db798ec37bee06"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C388"
+    },
+    "claim:PT-C389": {
+      "paragraph_ids": [
+        "P-d8b218d9ad1882ed",
+        "P-e4cdae846121814f"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C389"
+    },
+    "claim:PT-C39": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C39"
+    },
+    "claim:PT-C390": {
+      "paragraph_ids": [
+        "P-aa13b9eae81bcef9"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C390"
+    },
+    "claim:PT-C391": {
+      "paragraph_ids": [
+        "P-e4cdae846121814f"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C391"
+    },
+    "claim:PT-C392": {
+      "paragraph_ids": [
+        "P-760f6b57d1e413c7",
+        "P-7b5c70ff346b3a66",
+        "P-2c7923e5ea551d5f",
+        "P-21851645072f998b",
+        "P-29f1b529f22c0f47",
+        "P-6fdb20d74918b368",
+        "P-2e5bd3d9e707b579"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C392"
+    },
+    "claim:PT-C393": {
+      "paragraph_ids": [
+        "P-760f6b57d1e413c7",
+        "P-2c7923e5ea551d5f",
+        "P-29f1b529f22c0f47",
+        "P-ae45fb9ee1271f40",
+        "P-2e5bd3d9e707b579"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C393"
+    },
+    "claim:PT-C394": {
+      "paragraph_ids": [
+        "P-29f1b529f22c0f47",
+        "P-2e5bd3d9e707b579"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C394"
+    },
+    "claim:PT-C395": {
+      "paragraph_ids": [
+        "P-2fc0b5bf966981ad",
+        "P-21851645072f998b",
+        "P-6fdb20d74918b368"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C395"
+    },
+    "claim:PT-C396": {
+      "paragraph_ids": [
+        "P-dbf7c1e8aa4cbbba"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C396"
+    },
+    "claim:PT-C397": {
+      "paragraph_ids": [
+        "P-eafe71cdcc2cc91b",
+        "P-11caa9ae5b623846",
+        "P-8b469a44b9ebd787"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C397"
+    },
+    "claim:PT-C398": {
+      "paragraph_ids": [
+        "P-8b469a44b9ebd787",
+        "P-d55c2a39fb6750c3",
+        "P-c7141ef4eed412e9"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C398"
+    },
+    "claim:PT-C399": {
+      "paragraph_ids": [
+        "P-d55c2a39fb6750c3",
+        "P-b6bc4ad906fd23c5"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C399"
+    },
+    "claim:PT-C40": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C40"
+    },
+    "claim:PT-C400": {
+      "paragraph_ids": [
+        "P-9041d73a9378683b",
+        "P-ab908280a671bee3",
+        "P-1d0d60b771869589",
+        "P-cb227d5b23799803",
+        "P-6fdb20d74918b368",
+        "P-c7141ef4eed412e9"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C400"
+    },
+    "claim:PT-C401": {
+      "paragraph_ids": [
+        "P-cb227d5b23799803"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C401"
+    },
+    "claim:PT-C402": {
+      "paragraph_ids": [
+        "P-b6bc4ad906fd23c5",
+        "P-939008309444a5c7",
+        "P-9041d73a9378683b",
+        "P-37842c8eabcd90ca",
+        "P-e972c6862fedf4d6"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C402"
+    },
+    "claim:PT-C403": {
+      "paragraph_ids": [
+        "P-ed5bb814fb7d660f"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C403"
+    },
+    "claim:PT-C404": {
+      "paragraph_ids": [
+        "P-ed5bb814fb7d660f",
+        "P-9dca695f420abfde"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C404"
+    },
+    "claim:PT-C405": {
+      "paragraph_ids": [
+        "P-8b469a44b9ebd787",
+        "P-37842c8eabcd90ca",
+        "P-fc29d0f08a3f03c0",
+        "P-14c80a8b47ba500a"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C405"
+    },
+    "claim:PT-C406": {
+      "paragraph_ids": [
+        "P-fc29d0f08a3f03c0",
+        "P-14c80a8b47ba500a",
+        "P-aa8243819a8522be",
+        "P-0982470c28b4e547"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C406"
+    },
+    "claim:PT-C407": {
+      "paragraph_ids": [
+        "P-14c80a8b47ba500a",
+        "P-c7141ef4eed412e9",
+        "P-35d2f385ce9556da",
+        "P-aa8243819a8522be"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C407"
+    },
+    "claim:PT-C408": {
+      "paragraph_ids": [
+        "P-29f1b529f22c0f47"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C408"
+    },
+    "claim:PT-C409": {
+      "paragraph_ids": [
+        "P-35d2f385ce9556da",
+        "P-aa8243819a8522be"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C409"
+    },
+    "claim:PT-C41": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C41"
+    },
+    "claim:PT-C410": {
+      "paragraph_ids": [
+        "P-e6efca3293644dd0",
+        "P-ac3de777af3b3c4c",
+        "P-b5985780d9c6519d",
+        "P-c19c31434d4c8a49"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C410"
+    },
+    "claim:PT-C411": {
+      "paragraph_ids": [
+        "P-b5985780d9c6519d"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C411"
+    },
+    "claim:PT-C412": {
+      "paragraph_ids": [
+        "P-b5985780d9c6519d"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C412"
+    },
+    "claim:PT-C413": {
+      "paragraph_ids": [
+        "P-c19c31434d4c8a49"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C413"
+    },
+    "claim:PT-C414": {
+      "paragraph_ids": [
+        "P-63bc4e480d905715",
+        "P-ed91fa0b489ea139",
+        "P-b39eb6cfae8119c7",
+        "P-6cba936fef9c7401",
+        "P-df1fa4dd490c0752"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C414"
+    },
+    "claim:PT-C415": {
+      "paragraph_ids": [
+        "P-63bc4e480d905715",
+        "P-ed91fa0b489ea139",
+        "P-df1fa4dd490c0752"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C415"
+    },
+    "claim:PT-C416": {
+      "paragraph_ids": [
+        "P-baa9d7d27e3e649c",
+        "P-df1fa4dd490c0752"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C416"
+    },
+    "claim:PT-C417": {
+      "paragraph_ids": [
+        "P-3f81bf1ebc821f7a",
+        "P-5786c5ba06e8e8ae",
+        "P-e40dd16dc0921e6d",
+        "P-402e7ccb999bc051"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C417"
+    },
+    "claim:PT-C418": {
+      "paragraph_ids": [
+        "P-3f81bf1ebc821f7a",
+        "P-5786c5ba06e8e8ae",
+        "P-402e7ccb999bc051"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C418"
+    },
+    "claim:PT-C419": {
+      "paragraph_ids": [
+        "P-df1fa4dd490c0752"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C419"
+    },
+    "claim:PT-C42": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C42"
+    },
+    "claim:PT-C420": {
+      "paragraph_ids": [
+        "P-bb5027b8644260c0"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C420"
+    },
+    "claim:PT-C421": {
+      "paragraph_ids": [
+        "P-d9bab6af17d2c5ff",
+        "P-94b87b76874f6dd7",
+        "P-3409a8ca009b4b14",
+        "P-baa837f5469f97c9"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C421"
+    },
+    "claim:PT-C422": {
+      "paragraph_ids": [
+        "P-967607d758000d2c",
+        "P-d9bab6af17d2c5ff",
+        "P-94b87b76874f6dd7",
+        "P-71851674ae80239a",
+        "P-3409a8ca009b4b14",
+        "P-a131d8ce48645902"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C422"
+    },
+    "claim:PT-C423": {
+      "paragraph_ids": [
+        "P-61378a02929d9b71",
+        "P-352bf5235af4812c"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C423"
+    },
+    "claim:PT-C424": {
+      "paragraph_ids": [
+        "P-baa837f5469f97c9"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C424"
+    },
+    "claim:PT-C425": {
+      "paragraph_ids": [
+        "P-12d649e263414f9a",
+        "P-f049d2f483688aa2"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C425"
+    },
+    "claim:PT-C426": {
+      "paragraph_ids": [
+        "P-1c8fd117377bf661",
+        "P-9f4a045ae52e98ec"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C426"
+    },
+    "claim:PT-C427": {
+      "paragraph_ids": [
+        "P-9f4a045ae52e98ec"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C427"
+    },
+    "claim:PT-C428": {
+      "paragraph_ids": [
+        "P-3409a8ca009b4b14"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C428"
+    },
+    "claim:PT-C429": {
+      "paragraph_ids": [
+        "P-3b12e794aeb5a02e",
+        "P-97049e26842acef3"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C429"
+    },
+    "claim:PT-C43": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C43"
+    },
+    "claim:PT-C430": {
+      "paragraph_ids": [
+        "P-a131d8ce48645902"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C430"
+    },
+    "claim:PT-C431": {
+      "paragraph_ids": [
+        "P-d2cdad153933bea2"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C431"
+    },
+    "claim:PT-C432": {
+      "paragraph_ids": [
+        "P-db0ee61ba3443730",
+        "P-b44b4e9663f5c8df"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C432"
+    },
+    "claim:PT-C433": {
+      "paragraph_ids": [
+        "P-b44b4e9663f5c8df",
+        "P-d2c0911ad7eba54f",
+        "P-4d6af193c3e6b4ec"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C433"
+    },
+    "claim:PT-C434": {
+      "paragraph_ids": [
+        "P-b5e129f181d91b53"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C434"
+    },
+    "claim:PT-C435": {
+      "paragraph_ids": [
+        "P-4d6af193c3e6b4ec"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C435"
+    },
+    "claim:PT-C436": {
+      "paragraph_ids": [
+        "P-051bd3a57ea7aaa4"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C436"
+    },
+    "claim:PT-C437": {
+      "paragraph_ids": [
+        "P-a00a38c0a3bf74ae"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C437"
+    },
+    "claim:PT-C438": {
+      "paragraph_ids": [
+        "P-a00a38c0a3bf74ae"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C438"
+    },
+    "claim:PT-C439": {
+      "paragraph_ids": [
+        "P-d2cdad153933bea2"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C439"
+    },
+    "claim:PT-C44": {
+      "paragraph_ids": [
+        "P-9f4a045ae52e98ec",
+        "P-3409a8ca009b4b14"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C44"
+    },
+    "claim:PT-C440": {
+      "paragraph_ids": [
+        "P-97049e26842acef3"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C440"
+    },
+    "claim:PT-C441": {
+      "paragraph_ids": [
+        "P-03bd1cfc9ad31ede"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C441"
+    },
+    "claim:PT-C442": {
+      "paragraph_ids": [
+        "P-51e3c0d7007a4b36"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C442"
+    },
+    "claim:PT-C443": {
+      "paragraph_ids": [
+        "P-0982470c28b4e547"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C443"
+    },
+    "claim:PT-C444": {
+      "paragraph_ids": [
+        "P-46b09f660a9e9161"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C444"
+    },
+    "claim:PT-C445": {
+      "paragraph_ids": [
+        "P-46b09f660a9e9161"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C445"
+    },
+    "claim:PT-C446": {
+      "paragraph_ids": [
+        "P-6babc719ab7dcdb3",
+        "P-5f57b0b79a130304"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C446"
+    },
+    "claim:PT-C447": {
+      "paragraph_ids": [
+        "P-544c478c0a6d040f"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C447"
+    },
+    "claim:PT-C448": {
+      "paragraph_ids": [
+        "P-544c478c0a6d040f",
+        "P-6b23176120d6007a"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C448"
+    },
+    "claim:PT-C449": {
+      "paragraph_ids": [
+        "P-ae10b4d18d322e79"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C449"
+    },
+    "claim:PT-C45": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C45"
+    },
+    "claim:PT-C450": {
+      "paragraph_ids": [
+        "P-77d9c019c16de092"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C450"
+    },
+    "claim:PT-C451": {
+      "paragraph_ids": [
+        "P-3c453259fa13c7af"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C451"
+    },
+    "claim:PT-C452": {
+      "paragraph_ids": [
+        "P-f768ae9391aa41c2",
+        "P-6babc719ab7dcdb3",
+        "P-5f57b0b79a130304"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C452"
+    },
+    "claim:PT-C453": {
+      "paragraph_ids": [
+        "P-e8cec29cec9dc58b"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C453"
+    },
+    "claim:PT-C454": {
+      "paragraph_ids": [
+        "P-e8cec29cec9dc58b",
+        "P-f28dbe6ec2f8c1dc"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C454"
+    },
+    "claim:PT-C455": {
+      "paragraph_ids": [
+        "P-4a95b1c0b002c06a"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C455"
+    },
+    "claim:PT-C46": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C46"
+    },
+    "claim:PT-C47": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C47"
+    },
+    "claim:PT-C48": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C48"
+    },
+    "claim:PT-C49": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C49"
+    },
+    "claim:PT-C50": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C50"
+    },
+    "claim:PT-C51": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C51"
+    },
+    "claim:PT-C52": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C52"
+    },
+    "claim:PT-C53": {
+      "paragraph_ids": [
+        "P-e40dd16dc0921e6d",
+        "P-402e7ccb999bc051"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C53"
+    },
+    "claim:PT-C54": {
+      "paragraph_ids": [
+        "P-e40dd16dc0921e6d",
+        "P-402e7ccb999bc051"
+      ],
+      "rationale": "Present in reviewed manuscript.",
+      "status": "included",
+      "unit_id": "PT-C54"
+    },
+    "claim:PT-C55": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C55"
+    },
+    "claim:PT-C56": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C56"
+    },
+    "claim:PT-C57": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C57"
+    },
+    "claim:PT-C58": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C58"
+    },
+    "claim:PT-C59": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C59"
+    },
+    "claim:PT-C60": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C60"
+    },
+    "claim:PT-C61": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C61"
+    },
+    "claim:PT-C62": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C62"
+    },
+    "claim:PT-C63": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C63"
+    },
+    "claim:PT-C64": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C64"
+    },
+    "claim:PT-C65": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C65"
+    },
+    "claim:PT-C66": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C66"
+    },
+    "claim:PT-C67": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C67"
+    },
+    "claim:PT-C68": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C68"
+    },
+    "claim:PT-C69": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C69"
+    },
+    "claim:PT-C70": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C70"
+    },
+    "claim:PT-C71": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C71"
+    },
+    "claim:PT-C72": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C72"
+    },
+    "claim:PT-C73": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C73"
+    },
+    "claim:PT-C74": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C74"
+    },
+    "claim:PT-C75": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C75"
+    },
+    "claim:PT-C76": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C76"
+    },
+    "claim:PT-C77": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C77"
+    },
+    "claim:PT-C78": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C78"
+    },
+    "claim:PT-C79": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C79"
+    },
+    "claim:PT-C80": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C80"
+    },
+    "claim:PT-C81": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C81"
+    },
+    "claim:PT-C82": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C82"
+    },
+    "claim:PT-C83": {
+      "rationale": "Ancrage trop étroit, voir PT-F245",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C83"
+    },
+    "claim:PT-C84": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C84"
+    },
+    "claim:PT-C85": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C85"
+    },
+    "claim:PT-C86": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C86"
+    },
+    "claim:PT-C87": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C87"
+    },
+    "claim:PT-C88": {
+      "rationale": "Inscription d’une fête distincte du système d’amendes.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C88"
+    },
+    "claim:PT-C89": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C89"
+    },
+    "claim:PT-C90": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C90"
+    },
+    "claim:PT-C91": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C91"
+    },
+    "claim:PT-C92": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C92"
+    },
+    "claim:PT-C93": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C93"
+    },
+    "claim:PT-C94": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C94"
+    },
+    "claim:PT-C95": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C95"
+    },
+    "claim:PT-C96": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C96"
+    },
+    "claim:PT-C97": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C97"
+    },
+    "claim:PT-C98": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C98"
+    },
+    "claim:PT-C99": {
+      "rationale": "Aucun fragment associé dans le corpus choisi.",
+      "status": "not_selected_for_reader",
+      "unit_id": "PT-C99"
+    }
+  },
+  "eligible_claims": 455,
+  "eligible_promoted_fragments": 0,
+  "eligible_total": 455,
+  "errors": [],
+  "status_counts": {
+    "included": 278,
+    "included_as_side_story": 0,
+    "not_selected_for_reader": 177
+  },
+  "thin_claim_coverage_signal": [
+    "PT-C09",
+    "PT-C109",
+    "PT-C110",
+    "PT-C113",
+    "PT-C12",
+    "PT-C124",
+    "PT-C133",
+    "PT-C171",
+    "PT-C173",
+    "PT-C174",
+    "PT-C175",
+    "PT-C176",
+    "PT-C177",
+    "PT-C178",
+    "PT-C180",
+    "PT-C183",
+    "PT-C184",
+    "PT-C186",
+    "PT-C187",
+    "PT-C188",
+    "PT-C189",
+    "PT-C190",
+    "PT-C191",
+    "PT-C192",
+    "PT-C193",
+    "PT-C196",
+    "PT-C198",
+    "PT-C199",
+    "PT-C204",
+    "PT-C205",
+    "PT-C207",
+    "PT-C208",
+    "PT-C209",
+    "PT-C210",
+    "PT-C211",
+    "PT-C212",
+    "PT-C216",
+    "PT-C220",
+    "PT-C221",
+    "PT-C222",
+    "PT-C224",
+    "PT-C225",
+    "PT-C226",
+    "PT-C227",
+    "PT-C228",
+    "PT-C229",
+    "PT-C231",
+    "PT-C232",
+    "PT-C233",
+    "PT-C235",
+    "PT-C239",
+    "PT-C242",
+    "PT-C243",
+    "PT-C245",
+    "PT-C248",
+    "PT-C250",
+    "PT-C251",
+    "PT-C254",
+    "PT-C255",
+    "PT-C256",
+    "PT-C259",
+    "PT-C260",
+    "PT-C261",
+    "PT-C262",
+    "PT-C263",
+    "PT-C268",
+    "PT-C269",
+    "PT-C270",
+    "PT-C272",
+    "PT-C273",
+    "PT-C274",
+    "PT-C275",
+    "PT-C276",
+    "PT-C279",
+    "PT-C281",
+    "PT-C282",
+    "PT-C283",
+    "PT-C284",
+    "PT-C285",
+    "PT-C287",
+    "PT-C288",
+    "PT-C301",
+    "PT-C304",
+    "PT-C305",
+    "PT-C308",
+    "PT-C309",
+    "PT-C313",
+    "PT-C314",
+    "PT-C315",
+    "PT-C318",
+    "PT-C319",
+    "PT-C325",
+    "PT-C326",
+    "PT-C329",
+    "PT-C331",
+    "PT-C333",
+    "PT-C338",
+    "PT-C340",
+    "PT-C341",
+    "PT-C350",
+    "PT-C351",
+    "PT-C352",
+    "PT-C356",
+    "PT-C357",
+    "PT-C361",
+    "PT-C362",
+    "PT-C363",
+    "PT-C365",
+    "PT-C419",
+    "PT-C427",
+    "PT-C440",
+    "PT-C443",
+    "PT-C455"
+  ],
+  "unaccounted": []
+}

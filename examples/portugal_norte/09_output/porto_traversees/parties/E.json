@@ -1,0 +1,286 @@
+{
+  "title": "Ceux qui restent derrière la porte",
+  "question": "Qui peut demander un secours, arrêter le travail, choisir son quartier et y rester ?",
+  "gap": "Les fragments sur les secours de 1899, les grèves de 1903 et 1909 et le travail à terre des femmes restent sans lien avec le récit des ponts, de la gare et du classement de la ville. L’histoire du logement appelle une échelle plus fine que les totaux de voyageurs.",
+  "strategy": "Partir du meuble où l’on déposait les requêtes. En regard, reconstituer les moyens dont disposent les ouvriers pour prendre la parole, la décision de partir ou de se loger et le choix du lieu. Mettre à l’épreuve l’explication de la dépopulation par le tourisme avec deux dates et quatre anciennes paroisses.",
+  "hil": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8
+  ],
+  "chapters": [
+    {
+      "title": "La requête et la onzième heure",
+      "kind": "chapter",
+      "bridge": "Du papier confié à un secrétariat au pouvoir de suspendre soi-même le travail. La caisse des orfèvres ramène à la durée qu’un ménage peut tenir sans salaire.",
+      "paragraphs": [
+        {
+          "text": "Voici la porte. Elle est étroite, ménagée dans la façade d’une maison bourgeoise de Porto. Deux rangées de logements se font face au fond de la parcelle, le long d’une allée. Dans les premières de ces ilhas ouvrières, il faut parfois faire tenir le ménage dans une vingtaine de mètres carrés. Toute la lumière entre du même côté. La famille ne dispose d’aucune salle de bains à elle. De la rue, on pourrait passer devant tant de maisons en croyant n’en avoir vu qu’une.",
+          "refs": [
+            "PT-F174",
+            "PT-F302"
+          ]
+        },
+        {
+          "text": "Qu’arrive-t-il à cette famille si le travail vient à manquer ? À São Francisco, un meuble nous avait arrêtés. Sur la photographie, les lettres disparaissent en partie derrière une serrure. On déchiffre encore deux mots, pela secretaria, par le secrétariat. Le cartel date le coffre de 1766. On y déposait des requêtes, des pétitions, des papiers dans l’attente d’une approbation. Il est tentant de soulever le couvercle pour y chercher les noms des pauvres du tiers-ordre. Pourtant, des gens dont nous savons qu’ils devaient établir leur indigence pour obtenir des soins chez eux, aucun n’a laissé ici de réponse lisible.",
+          "refs": [
+            "PT-F217",
+            "PT-F218",
+            "PT-F252"
+          ]
+        },
+        {
+          "text": "En 1899, la crise commence pour les services d’hygiène de Porto par un signalement. Le 4 juillet, le docteur Ricardo Jorge apprend qu’à la Ribeira des malades ont de la fièvre, des bubons, et que certains sont morts. La lutte contre la peste entre jusque dans les lits. On désinfecte les matelas. On isole les malades, on surveille les gares et les ports. Les familles privées de travail ont aussi besoin de manger. Des associations ouvrières jugent le secours du gouvernement civil insuffisant. Les catholiques appuient leur réclamation.",
+          "refs": [
+            "PT-F177",
+            "PT-F178",
+            "PT-F193"
+          ]
+        },
+        {
+          "text": "Parmi les adresses où s’organise le monde ouvrier catholique, il y a depuis juillet 1898 le 192 de la Rua dos Mártires da Liberdade. Le Cercle a pour protecteur l’évêque de Porto, le cardinal Américo. Son père João a présidé l’Association commerciale de la ville. Son frère Carlos est parti comme commis chez un oncle au Pará, au Brésil. Devenu associé, il est rentré quatorze ans plus tard et a fait carrière dans la banque à Lisbonne. Entre les fauteuils de la Bourse et le palais épiscopal, il y a parfois la distance d’une génération. Les ouvriers eux-mêmes sont nombreux au Cercle.",
+          "refs": [
+            "PT-F297",
+            "PT-F298"
+          ]
+        },
+        {
+          "text": "Sur le droit de cesser le travail, la solidarité se fissure. En 1903, le journal du Cercle, O Grito do Povo, reconnaît le bien-fondé d’une revendication et combat la grève destinée à la faire aboutir. Il recommande de s’adresser à l’industriel, puis à l’État en cas de refus. En mars, les ouvriers catholiques portent au Parlement une pétition pour le repos dominical. Le paternalisme se loge dans la procédure. Qui a le pouvoir d’arrêter les machines pendant que la réponse se fait attendre ? Et les rôles peuvent changer. En 1905, sur proposition du président, José Martins Gonçalves Viana, ancien militant socialiste et anarchiste, devient premier secrétaire de la direction du Cercle.",
+          "refs": [
+            "PT-F194",
+            "PT-F195",
+            "PT-F299"
+          ]
+        },
+        {
+          "text": "Le 3 octobre 1909, les orfèvres travaillant l’argent se déclarent en séance permanente. Leurs patrons veulent porter la journée de dix à onze heures. À la fin du mois, les ouvriers de la maison Correia sont encore en grève. Combien de temps peut-on tenir ? Les orfèvres disposent d’une société de secours mutuels. Leur association de métier réserve en outre trente pour cent de ses recettes à une caisse qui prévoit un secours pendant un mois sans travail. Le montant baisse de moitié au bout de quinze jours. Reste à savoir si les hommes de Correia ont pu y prétendre. À la porte de l’atelier, on se bat pour une heure. À la maison, on compte déjà en quinzaines.",
+          "refs": [
+            "PT-F196",
+            "PT-F197",
+            "PT-F300"
+          ]
+        }
+      ],
+      "id": "E1"
+    },
+    {
+      "title": "Le billet de São Bento",
+      "kind": "chapter",
+      "bridge": "L’emprise du couvent devenue gare fait reparaître l’usage politique du sol. Le choix de rester, de se taire ou de partir se joue jusque dans la cuisine.",
+      "paragraphs": [
+        {
+          "text": "Pour voir ce qu’on a fait d’un autre morceau de la ville religieuse, il suffit d’acheter un billet. Le nom imprimé sur les panneaux de la gare, São Bento, est celui du couvent de São Bento de Avé-Maria qui se trouvait là. Aux ruines des franciscains, les négociants avaient trouvé un emploi pour leurs assemblées. Sur ce terrain-ci, la foule entre et ressort au rythme des trains. L’édifice de Marques da Silva, avec les azulejos de Jorge Colaço, est inauguré le 5 octobre 1916. Le calendrier lui donne pour anniversaire celui de la République.",
+          "refs": [
+            "PT-F293",
+            "PT-F179",
+            "PT-F256",
+            "PT-F216"
+          ]
+        },
+        {
+          "text": "Quel régime tient Porto ? La question avait déjà reçu plusieurs réponses dans ses rues. Le 31 janvier 1891, les républicains avaient tenté sans succès de soulever la ville, dans le sillage de l’ultimatum britannique qui contrariait les ambitions portugaises en Afrique. Le chant A Portuguesa, composé en 1890, était devenu en 1911 l’hymne du nouveau régime. En janvier 1919, le drapeau bleu et blanc de la monarchie flotte de nouveau au gouvernement civil de Porto. La Monarchie du Nord a moins d’un mois devant elle.",
+          "refs": [
+            "PT-F175",
+            "PT-F176",
+            "PT-F181",
+            "PT-F215",
+            "PT-F216"
+          ]
+        },
+        {
+          "text": "Un coup d’État militaire ouvre en 1926 une longue période de dictature. Salazar prend la présidence du Conseil en 1932. La Constitution de 1933 organise l’Estado Novo. À Porto, la Rua do Heroísmo garde une adresse de la police politique, la PIDE, où l’on emprisonne. Hors des prisons, la censure décide de ce qui pourra circuler. Et dans les ilhas, la municipalité se prépare à décider de l’adresse de milliers de familles.",
+          "refs": [
+            "PT-F182",
+            "PT-F095",
+            "PT-F093",
+            "PT-F100",
+            "PT-F094",
+            "PT-F091"
+          ]
+        },
+        {
+          "text": "Il suffit pourtant d’aller jusqu’aux Açores pour mesurer combien la géographie de la vieille route des îles compte encore. En 1939, Salazar proclame la neutralité du Portugal. Pendant la guerre, les Alliés obtiennent l’usage de la base de Lajes. Les navires de Gama et les avions des Alliés appartiennent à deux histoires très éloignées. Les uns et les autres obligent à se demander ce que peut négocier un gouvernement qui dispose, entre deux continents, du droit de laisser les voyageurs faire escale.",
+          "refs": [
+            "PT-F096",
+            "PT-F097"
+          ]
+        },
+        {
+          "text": "Le plan de 1956 promet au moins six mille logements en dix ans. La cible sera atteinte fin 1966. Mesurons le changement depuis la petite maison à façade unique. On offre un loyer modique aux familles des bâtiments à démolir. Pour entrer, elles reçoivent une autorisation municipale à titre précaire. Ce dernier mot survivra au régime. En 2007, une femme titulaire d’une de ces autorisations réclame la remise du logement qu’occupe une autre personne. En 2013, les juges ont encore à décider devant quel tribunal elle peut se présenter. Ils l’envoient devant la juridiction administrative. On ignore qui a finalement tourné la clé.",
+          "refs": [
+            "PT-F094",
+            "PT-F117",
+            "PT-F301",
+            "PT-F174"
+          ]
+        },
+        {
+          "text": "Dans la rue, d’autres choix se dessinent. En mai 1958, à Porto, des milliers de personnes accueillent le candidat d’opposition Humberto Delgado. L’année suivante commence pour l’évêque António Ferreira Gomes un exil forcé de dix ans. Le prédécesseur qui avait patronné le Cercle catholique disposait d’une autorité sur les affaires de la ville. Son lointain successeur pouvait désormais être tenu à distance de sa propre cathédrale.",
+          "refs": [
+            "PT-F183",
+            "PT-F118",
+            "PT-F298"
+          ]
+        },
+        {
+          "text": "En 1968, Marcelo Caetano succède à Salazar. Il reste à la tête du gouvernement jusqu’en 1974. Pour beaucoup de familles, la décision de partir se joue bien avant le changement d’homme à Lisbonne. Avec les guerres d’Angola, de Guinée et du Mozambique, le départ peut devenir une manière de se soustraire à la mobilisation. C’est le motif que donne Luís Rego de son passage en France. À la gare d’Hendaye, dès 1964, l’administration française organise la régularisation des arrivants. De la fin des années cinquante au milieu des années soixante-dix, le nombre de Portugais en France passe d’environ vingt mille à sept cent cinquante mille. Chacun a son histoire. De ceux qui sont restés à terre et ont fait vivre le ménage, on trouve parfois la trace dans un geste aussi ordinaire que retourner un poisson.",
+          "refs": [
+            "PT-F098",
+            "PT-F119",
+            "PT-F131",
+            "PT-F132",
+            "PT-F050",
+            "PT-F204",
+            "PT-F091",
+            "PT-F092"
+          ]
+        }
+      ],
+      "id": "E2"
+    },
+    {
+      "title": "La fille qui en avait assez de la morue",
+      "kind": "detour",
+      "bridge": "Le travail s’observe du dóri jusqu’aux tables en marbre de Matosinhos. L’usine se visite aujourd’hui, ce qui conduit à demander qui habite la ville visitée.",
+      "paragraphs": [
+        {
+          "text": "Une fille de bonne maison, à Vila Real, ne veut plus manger de morue. Elle a aussi pris le bœuf en dégoût. Qu’on lui serve de la volaille, des douceurs. La plainte vient de l’épouse du morgado de Mateus, dans une lettre du 20 septembre 1773 à son mari, alors gouverneur de São Paulo. Elle précise que la morue est le seul poisson qui leur parvienne. C’est une exaspération de table, à la mesure d’une maison. Mais quelle extraordinaire réussite de transport il faut pour qu’à l’intérieur du Trás-os-Montes une jeune fille puisse se lasser d’un poisson de l’Atlantique Nord.",
+          "refs": [
+            "PT-F114",
+            "PT-F205",
+            "PT-F044"
+          ]
+        },
+        {
+          "text": "Les muletiers apportent de Porto et de Lisbonne du sel, du sucre, du riz, du bacalhau. Les jours où l’Église prescrit de s’abstenir de viande donnent des clients au marchand. Pour arriver jusqu’à eux, le poisson doit d’abord supporter le chemin de Terre-Neuve. Dès le début du XVIe siècle, les campagnes de printemps y réunissent Français, Espagnols et Portugais. Une méthode, celle de la morue verte, consiste à charger le poisson de sel pour le retour. Le séchage peut attendre la terre.",
+          "refs": [
+            "PT-F129",
+            "PT-F045",
+            "PT-F044",
+            "PT-F046"
+          ]
+        },
+        {
+          "text": "À Fécamp, en mars 1903, soixante-treize morutiers appareillent. Le nombre impressionne. Il en manque pourtant une partie à l’image si l’on s’en tient aux grands voiliers. La prise voyage d’abord dans une petite embarcation, le doris. Le patron revient la livrer au voilier. À Ílhavo, au sud de Porto, le récit portugais de la pêche à la ligne rapproche encore le regard. Un homme se tient debout, seul à l’avant du dóri. Il porte des moufles de laine contre le froid. Pour protéger sa main du frottement de la ligne, il a une bague de caoutchouc creusée d’une rainure, la nepa.",
+          "refs": [
+            "PT-F047",
+            "PT-F048",
+            "PT-F049",
+            "PT-F203"
+          ]
+        },
+        {
+          "text": "À terre, le poisson change encore de mains. Dans la préparation traditionnelle portugaise, on sale avant de sécher. Lorsqu’on refait la pile, on prend les couches dans l’ordre inverse, celle du dessus passe dessous, puis on presse de nouveau. Pour voir qui retourne la morue aux séchoirs, il faut quitter la fiche de fabrication et retrouver les travailleuses auxquelles Ílhavo a consacré une exposition. Une saison aux séchoirs pouvait alterner avec des travaux agricoles. Pour la famille, l’année de salaire se composait par morceaux.",
+          "refs": [
+            "PT-F061",
+            "PT-F206",
+            "PT-F050",
+            "PT-F204"
+          ]
+        },
+        {
+          "text": "L’Estado Novo intervient dans ce commerce dès 1934 avec une commission de régulation. De la flotte blanche portugaise de Terre-Neuve, deux voiliers ont gardé des noms célèbres, le Creoula et le Santa Maria Manuela. À la génération suivante, la pêche elle-même est en péril. En juillet 1992, le Canada ferme la pêche de la morue du Nord. Sa réouverture commerciale en 2024 s’accompagne d’un plafond de dix-huit mille tonnes. Pour la campagne 2026–2027, il atteint cinquante-neuf mille tonnes. Ce que les bateaux ont effectivement rapporté est une autre question.",
+          "refs": [
+            "PT-F051",
+            "PT-F060",
+            "PT-F052",
+            "PT-F053",
+            "PT-F055"
+          ]
+        },
+        {
+          "text": "À Porto, avant Noël 2024, les commerçants commencent à envelopper les tranches. D’où viennent-elles ? La Norvège livre un indice dont le sens mérite attention. En 2025, sur cent kilos de morue salée qu’elle exporte, quatre-vingt-quatorze partent pour le Portugal. La part norvégienne dans le panier des Portugais demanderait de compter aussi tous les autres fournisseurs. Pour les morceaux qu’on emballe ce jour-là, il faudrait l’étiquette.",
+          "refs": [
+            "PT-F057",
+            "PT-F207",
+            "PT-F056"
+          ]
+        },
+        {
+          "text": "Prenons le métro à Trindade, sur la ligne qui rejoint Matosinhos depuis décembre 2002. Chez Pinhais, la sardine passe entre d’autres mains. En 2014, un reportage dans la conserverie décrit quatre-vingts femmes à des tables de marbre beige. Elles lavent, coupent, sèchent. Depuis le premier étage, un responsable peut observer le travail. L’usine vend désormais des billets pour entrer. Elle prévient que les limites de capture peuvent empêcher de voir les ouvrières manipuler le poisson. Le billet permet d’approcher la table de marbre. L’heure de la visite, elle, n’aura jamais le pouvoir de commander l’arrivage.",
+          "refs": [
+            "PT-F187",
+            "PT-F294",
+            "PT-F295"
+          ]
+        }
+      ],
+      "id": "E3",
+      "side_story": "PT-SS18"
+    },
+    {
+      "title": "Le droit de garder sa rue",
+      "kind": "chapter",
+      "bridge": "De la maison attribuée au quartier choisi, puis à la nuitée vendue. Revenir aux rôles de Rio de Onor et à l’hôpital des voyageurs de Porto.",
+      "paragraphs": [
+        {
+          "text": "Un billet pour entrer, une autorisation pour habiter. Entre les deux, les habitants de Porto ont voulu conquérir un droit bien plus précis que celui d’obtenir un logement décent. Celui de ne pas perdre leur rue en échange d’une salle de bains. Au lendemain du 25 avril 1974, le renversement de la dictature de Marcelo Caetano ouvre le chantier. Les brigades du Serviço de Apoio Ambulatório Local, le SAAL, travaillent avec les habitants. Beaucoup viennent des ilhas. De là une décision géographique décisive pour Porto. On travaillera au centre même de la ville.",
+          "refs": [
+            "PT-F174",
+            "PT-F182",
+            "PT-F296",
+            "PT-F302"
+          ]
+        },
+        {
+          "text": "Si le terrain est trop exigu ou trop mauvais, qui choisit le suivant ? Le programme confie ce choix aux associations d’habitants. À São Victor et à la Bouça, l’architecte Álvaro Siza travaille dans cette aventure collective. À la Bouça, qu’il conçoit avec António Madureira, la seconde phase du chantier court de 2000 à 2006. Une génération sépare l’élan des premiers travaux des dernières maisons. Pour savoir si les enfants des ilhas ont pu grandir dans le quartier, il faudrait retrouver ensemble les adresses de départ et les noms sur les portes à l’arrivée.",
+          "refs": [
+            "PT-F302",
+            "PT-F296",
+            "PT-F184"
+          ]
+        },
+        {
+          "text": "Au tournant du siècle, le centre que l’on avait voulu conserver pour ses habitants s’est déjà vidé de beaucoup d’entre eux. Retenons quatre anciennes paroisses, Miragaia, São Nicolau, Vitória et Sé. Elles comptent près de vingt-huit mille habitants en 1981. En 2001 il en reste treize mille deux cent dix-huit. Plus de la moitié a disparu du compte. L’inscription du centre historique au patrimoine mondial, en 1996, tombe dans les cinq dernières années de cet intervalle. Imputer les deux décennies de départs aux visiteurs des années 2020 ferait commencer l’histoire par sa fin.",
+          "refs": [
+            "PT-F189",
+            "PT-F185"
+          ]
+        },
+        {
+          "text": "Pendant ce temps, la ville donne de nouvelles raisons de venir. Le Portugal a accès dès 1986 aux instruments financiers des Communautés européennes. Porto, capitale européenne de la culture en 2001, imagine pour l’occasion une Casa da Música qui ouvrira à Boavista en 2005. Deux décomptes municipaux donnent l’échelle de l’accueil dans la ville entière, 4,8 millions de nuitées en 2022 et près de 6,3 millions en 2024. Un voyageur qui passe cinq nuits en fournit cinq à la statistique. Depuis décembre 2024, chaque nuitée imposable rapporte trois euros à la ville.",
+          "refs": [
+            "PT-F120",
+            "PT-F188",
+            "PT-F190",
+            "PT-F191",
+            "PT-F305"
+          ]
+        },
+        {
+          "text": "Où dort ce monde ? Pour limiter l’ouverture de nouveaux hébergements, Porto a rapproché deux registres qu’on n’imaginerait guère trouver ensemble, celui des locations de courte durée et celui des compteurs d’eau. Les compteurs aident à dénombrer les logements destinés aux résidents ou loués pour de longues durées. Au 31 octobre 2022, pour cent de ces logements, on compte sept établissements de courte durée dans la ville entière. À Miragaia, près de vingt-deux. À la Sé, quarante-quatre. À São Nicolau, quarante-huit. À Vitória, plus de soixante. Le règlement publié en 2024 place le seuil de restriction à quinze.",
+          "refs": [
+            "PT-F303",
+            "PT-F304"
+          ]
+        },
+        {
+          "text": "À Vitória, cela fait mille neuf établissements face à mille six cent soixante-huit logements de référence. Combien de ces établissements étaient auparavant le domicile d’une famille ? Les deux registres ne le disent pas. Et le loyer médian des nouveaux baux, 8,85 euros le mètre carré en 2024 dans l’aire métropolitaine, nous emmène bien trop loin de Vitória pour dire ce qu’un ménage devrait payer pour revenir dans sa rue.",
+          "refs": [
+            "PT-F304",
+            "PT-F192"
+          ]
+        },
+        {
+          "text": "À Rio de Onor, une entaille sur le bâton de la communauté réservait une place dans le compte à chaque maison. Les absents aux travaux communs pouvaient devoir du vin aux autres. Le premier jour de 1976, deux émigrés revenus au village arrivaient en tête du vote pour désigner les responsables. À Porto, sur le chemin de Compostelle, les cordonniers avaient eu à défendre les lits des pèlerins contre les marchands qui y mettaient leur sel et leurs cuirs. Il fallait alors faire une place à celui qui passerait une nuit. Au fond de l’allée, derrière l’étroite porte de l’ilha, la question s’est retournée. Quelle place laisse-t-on à celui qui voudrait y passer sa vie ?",
+          "refs": [
+            "PT-F242",
+            "PT-F243",
+            "PT-F244",
+            "PT-F235",
+            "PT-F237",
+            "PT-F174"
+          ]
+        }
+      ],
+      "id": "E4"
+    }
+  ],
+  "review": "La première passe reliait trop vite secours et grève. La seconde distingue le mois d’aide prévu par les orfèvres du droit éventuel des hommes de Correia et sépare patronage, direction, pétition et arrêt de travail. Le détour rapproche des gestes attestés à Fécamp, Ílhavo et Matosinhos sans donner la même profession aux travailleuses. La fin soumet le récit de la ville touristique à deux épreuves, les dates de la perte démographique et le sens des ratios de 2022. La décision administrative de 2013 porte sur la compétence du juge. Le sort de la titulaire de la licence reste inconnu.",
+  "arc": "ARC-13",
+  "recap": "PT-RC13"
+}

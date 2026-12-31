@@ -189,7 +189,7 @@
     "catalog": "catalog_r24.json",
     "catalog_sha256": "1db4b376943af3e92908d5b2e3cd527e33c3e0fc5948c63d4f32e50fcd60a3c9",
     "evidence": "evidence_r24.json",
-    "evidence_sha256": "774b3b3f136dcf5dc523b315ba9145278fac2aec45b3890152516efaeadb00d2"
+    "evidence_sha256": "d6e353882f33c1dc3bfff46244ab8ae6403a77e523ffd657d3e92c811e20a532"
   },
   "exceptions": {
     "PT-F136": "Ancrage trop étroit, voir PT-F225",
@@ -223,6 +223,7 @@
     ],
     "PT-Q02": [
       "PT-F225",
+      "PT-F122",
       "PT-F226",
       "PT-F227",
       "PT-F228",
@@ -241,7 +242,6 @@
       "PT-F101",
       "PT-F102",
       "PT-F121",
-      "PT-F122",
       "PT-F133",
       "PT-F134",
       "PT-F135",
@@ -272,9 +272,9 @@
       "PT-F006",
       "PT-F108",
       "PT-F149",
+      "PT-F228",
       "PT-F162",
       "PT-F199",
-      "PT-F228",
       "PT-F235",
       "PT-F236",
       "PT-F221",
@@ -342,6 +342,7 @@
       "PT-F265",
       "PT-F266",
       "PT-F259",
+      "PT-F272",
       "PT-F222",
       "PT-F220",
       "PT-F256",

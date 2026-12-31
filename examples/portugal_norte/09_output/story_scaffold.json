@@ -188,8 +188,8 @@
     "claims": 455,
     "bridges": 26,
     "graph_edges": 902,
-    "side_stories": 13,
-    "arc_recaps": 4,
+    "side_stories": 18,
+    "arc_recaps": 9,
     "maps": 0,
     "illustrations": 18,
     "open_questions": 14
@@ -855,6 +855,401 @@
   },
   "arcs": [
     {
+      "arc": "ARC-01",
+      "title": "Un royaume entre plusieurs pouvoirs",
+      "subsections": [
+        {
+          "level": 2,
+          "title": "Quand le Douro cesse-t-il de faire frontière ?"
+        },
+        {
+          "level": 2,
+          "title": "Qui commande les passages ?"
+        },
+        {
+          "level": 2,
+          "title": "Que peut une alliance en temps de guerre ?"
+        }
+      ],
+      "evidence_status": "researched",
+      "spine_claim_ids": [
+        "PT-C23",
+        "PT-C01",
+        "PT-C02",
+        "PT-C102",
+        "PT-C103",
+        "PT-C105",
+        "PT-C109",
+        "PT-C110",
+        "PT-C112",
+        "PT-C113",
+        "PT-C115",
+        "PT-C116",
+        "PT-C117",
+        "PT-C133",
+        "PT-C134",
+        "PT-C139",
+        "PT-C167",
+        "PT-C169",
+        "PT-C178",
+        "PT-C180",
+        "PT-C181",
+        "PT-C185",
+        "PT-C186",
+        "PT-C189",
+        "PT-C190",
+        "PT-C191",
+        "PT-C193",
+        "PT-C196",
+        "PT-C204",
+        "PT-C205",
+        "PT-C206",
+        "PT-C207",
+        "PT-C210",
+        "PT-C215",
+        "PT-C217",
+        "PT-C224",
+        "PT-C227",
+        "PT-C228",
+        "PT-C229",
+        "PT-C231",
+        "PT-C232",
+        "PT-C233",
+        "PT-C234",
+        "PT-C235",
+        "PT-C236",
+        "PT-C239",
+        "PT-C240",
+        "PT-C241",
+        "PT-C242",
+        "PT-C243",
+        "PT-C245",
+        "PT-C246",
+        "PT-C247",
+        "PT-C248",
+        "PT-C250",
+        "PT-C252",
+        "PT-C253",
+        "PT-C256",
+        "PT-C262",
+        "PT-C263",
+        "PT-C271",
+        "PT-C275",
+        "PT-C56",
+        "PT-C80",
+        "PT-C94",
+        "PT-C95",
+        "PT-C96",
+        "PT-C98"
+      ],
+      "claim_count": 76,
+      "causal_roles": {
+        "context": 68,
+        "none": 8
+      },
+      "bridge_ids": [
+        "PT-B9"
+      ],
+      "side_story_ids": [],
+      "candidate_side_story_ids": [
+        "PT-SS02",
+        "PT-SS05",
+        "PT-SS06"
+      ],
+      "arc_recap_ids": [],
+      "illustration_ids": [],
+      "illustration_review_queue_ids": [],
+      "open_question_ids": []
+    },
+    {
+      "arc": "ARC-02",
+      "title": "De Tolède à Bragança et aux rues de Porto",
+      "subsections": [
+        {
+          "level": 2,
+          "title": "Qui avait sa place dans la ville avant les expulsions ?"
+        },
+        {
+          "level": 2,
+          "title": "Que peut-on savoir des pratiques d’une famille poursuivie ?"
+        },
+        {
+          "level": 2,
+          "title": "À qui s’ouvrent les portes de l’hôpital ?"
+        }
+      ],
+      "evidence_status": "researched",
+      "spine_claim_ids": [
+        "PT-C24",
+        "PT-C25",
+        "PT-C26",
+        "PT-C27",
+        "PT-C35",
+        "PT-C42",
+        "PT-C47",
+        "PT-C07",
+        "PT-C09",
+        "PT-C10",
+        "PT-C107",
+        "PT-C111",
+        "PT-C114",
+        "PT-C118",
+        "PT-C119",
+        "PT-C120",
+        "PT-C135",
+        "PT-C15",
+        "PT-C168",
+        "PT-C170",
+        "PT-C184",
+        "PT-C198",
+        "PT-C214",
+        "PT-C216",
+        "PT-C220",
+        "PT-C221",
+        "PT-C222",
+        "PT-C223",
+        "PT-C251",
+        "PT-C258",
+        "PT-C268",
+        "PT-C272",
+        "PT-C32",
+        "PT-C33",
+        "PT-C34",
+        "PT-C36",
+        "PT-C37",
+        "PT-C38",
+        "PT-C39",
+        "PT-C46",
+        "PT-C49",
+        "PT-C88",
+        "PT-C90",
+        "PT-C93"
+      ],
+      "claim_count": 48,
+      "causal_roles": {
+        "context": 44,
+        "none": 4
+      },
+      "bridge_ids": [
+        "PT-B2",
+        "PT-B3"
+      ],
+      "side_story_ids": [],
+      "candidate_side_story_ids": [
+        "PT-SS01"
+      ],
+      "arc_recap_ids": [],
+      "illustration_ids": [],
+      "illustration_review_queue_ids": [],
+      "open_question_ids": []
+    },
+    {
+      "arc": "ARC-03",
+      "title": "Les couronnes et le prix des traversées",
+      "subsections": [
+        {
+          "level": 2,
+          "title": "Que gouverne Madrid après les engagements de Tomar ?"
+        },
+        {
+          "level": 2,
+          "title": "Qui paie le voyage des épices ?"
+        },
+        {
+          "level": 2,
+          "title": "Qui reçoit le prix du vin livré à Porto ?"
+        }
+      ],
+      "evidence_status": "researched",
+      "spine_claim_ids": [
+        "PT-C29",
+        "PT-C30",
+        "PT-C43",
+        "PT-C48",
+        "PT-C03",
+        "PT-C04",
+        "PT-C05",
+        "PT-C101",
+        "PT-C108",
+        "PT-C121",
+        "PT-C122",
+        "PT-C123",
+        "PT-C126",
+        "PT-C127",
+        "PT-C128",
+        "PT-C166",
+        "PT-C171",
+        "PT-C173",
+        "PT-C177",
+        "PT-C179",
+        "PT-C182",
+        "PT-C183",
+        "PT-C187",
+        "PT-C199",
+        "PT-C200",
+        "PT-C201",
+        "PT-C202",
+        "PT-C213",
+        "PT-C218",
+        "PT-C219",
+        "PT-C225",
+        "PT-C230",
+        "PT-C237",
+        "PT-C238",
+        "PT-C249",
+        "PT-C257",
+        "PT-C259",
+        "PT-C260",
+        "PT-C261",
+        "PT-C265",
+        "PT-C266",
+        "PT-C273",
+        "PT-C276",
+        "PT-C277",
+        "PT-C278",
+        "PT-C279",
+        "PT-C28",
+        "PT-C31",
+        "PT-C40",
+        "PT-C41",
+        "PT-C44",
+        "PT-C55",
+        "PT-C57",
+        "PT-C99"
+      ],
+      "claim_count": 70,
+      "causal_roles": {
+        "context": 54,
+        "none": 16
+      },
+      "bridge_ids": [
+        "PT-B1",
+        "PT-B22",
+        "PT-B23"
+      ],
+      "side_story_ids": [],
+      "candidate_side_story_ids": [
+        "PT-SS03",
+        "PT-SS04"
+      ],
+      "arc_recap_ids": [],
+      "illustration_ids": [],
+      "illustration_review_queue_ids": [],
+      "open_question_ids": []
+    },
+    {
+      "arc": "ARC-04",
+      "title": "Ce que les départs changent au pays",
+      "subsections": [
+        {
+          "level": 2,
+          "title": "Une ville de commerce est-elle une terre de refuge ?"
+        },
+        {
+          "level": 2,
+          "title": "Qui travaille à terre pendant la campagne de pêche ?"
+        },
+        {
+          "level": 2,
+          "title": "Pourquoi quitte-t-on sa maison ?"
+        }
+      ],
+      "evidence_status": "researched",
+      "spine_claim_ids": [
+        "PT-C13",
+        "PT-C17",
+        "PT-C18",
+        "PT-C19",
+        "PT-C20",
+        "PT-C21",
+        "PT-C22",
+        "PT-C53",
+        "PT-C62",
+        "PT-C06",
+        "PT-C08",
+        "PT-C104",
+        "PT-C11",
+        "PT-C12",
+        "PT-C124",
+        "PT-C129",
+        "PT-C130",
+        "PT-C132",
+        "PT-C136",
+        "PT-C137",
+        "PT-C138",
+        "PT-C14",
+        "PT-C16",
+        "PT-C172",
+        "PT-C174",
+        "PT-C175",
+        "PT-C176",
+        "PT-C188",
+        "PT-C192",
+        "PT-C194",
+        "PT-C195",
+        "PT-C197",
+        "PT-C203",
+        "PT-C208",
+        "PT-C209",
+        "PT-C211",
+        "PT-C212",
+        "PT-C226",
+        "PT-C244",
+        "PT-C254",
+        "PT-C255",
+        "PT-C264",
+        "PT-C267",
+        "PT-C269",
+        "PT-C270",
+        "PT-C274",
+        "PT-C280",
+        "PT-C281",
+        "PT-C282",
+        "PT-C45",
+        "PT-C50",
+        "PT-C51",
+        "PT-C52",
+        "PT-C54",
+        "PT-C58",
+        "PT-C59",
+        "PT-C60",
+        "PT-C61",
+        "PT-C63",
+        "PT-C64",
+        "PT-C65",
+        "PT-C66",
+        "PT-C67",
+        "PT-C68",
+        "PT-C69",
+        "PT-C70",
+        "PT-C71",
+        "PT-C72",
+        "PT-C82",
+        "PT-C83",
+        "PT-C87",
+        "PT-C89",
+        "PT-C92"
+      ],
+      "claim_count": 88,
+      "causal_roles": {
+        "context": 73,
+        "none": 15
+      },
+      "bridge_ids": [
+        "PT-B18",
+        "PT-B2",
+        "PT-B25",
+        "PT-B3",
+        "PT-B4"
+      ],
+      "side_story_ids": [],
+      "candidate_side_story_ids": [],
+      "arc_recap_ids": [],
+      "illustration_ids": [],
+      "illustration_review_queue_ids": [],
+      "open_question_ids": []
+    },
+    {
       "arc": "ARC-05",
       "title": "La colline et le quai",
       "subsections": [
@@ -1134,7 +1529,9 @@
         "PT-B7"
       ],
       "side_story_ids": [],
-      "candidate_side_story_ids": [],
+      "candidate_side_story_ids": [
+        "PT-SS14"
+      ],
       "arc_recap_ids": [],
       "illustration_ids": [],
       "illustration_review_queue_ids": [],
@@ -1200,7 +1597,9 @@
         "PT-B9"
       ],
       "side_story_ids": [],
-      "candidate_side_story_ids": [],
+      "candidate_side_story_ids": [
+        "PT-SS15"
+      ],
       "arc_recap_ids": [],
       "illustration_ids": [],
       "illustration_review_queue_ids": [
@@ -1265,7 +1664,9 @@
         "PT-B19"
       ],
       "side_story_ids": [],
-      "candidate_side_story_ids": [],
+      "candidate_side_story_ids": [
+        "PT-SS16"
+      ],
       "arc_recap_ids": [],
       "illustration_ids": [],
       "illustration_review_queue_ids": [
@@ -1336,7 +1737,9 @@
         "PT-B22"
       ],
       "side_story_ids": [],
-      "candidate_side_story_ids": [],
+      "candidate_side_story_ids": [
+        "PT-SS17"
+      ],
       "arc_recap_ids": [],
       "illustration_ids": [],
       "illustration_review_queue_ids": [
@@ -1385,12 +1788,13 @@
         "PT-C451",
         "PT-C452",
         "PT-C453",
-        "PT-C454",
-        "PT-C455"
+        "PT-C455",
+        "PT-C454"
       ],
       "claim_count": 13,
       "causal_roles": {
-        "mechanism": 13
+        "context": 1,
+        "mechanism": 12
       },
       "bridge_ids": [
         "PT-B23",
@@ -1398,7 +1802,9 @@
         "PT-B26"
       ],
       "side_story_ids": [],
-      "candidate_side_story_ids": [],
+      "candidate_side_story_ids": [
+        "PT-SS18"
+      ],
       "arc_recap_ids": [],
       "illustration_ids": [],
       "illustration_review_queue_ids": [],

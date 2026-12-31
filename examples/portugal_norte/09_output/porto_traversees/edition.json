@@ -1,0 +1,1447 @@
+{
+  "candidate": "porto_traversees",
+  "inputs": {
+    "00_method/reprise.json": "77715654e516dd7ecefe990b617281e5982b99ac97515ef766e0f455adf82152",
+    "04_graph/result_r24.json": "a566b98ea1266c858e16e438ed41685a2a0edf1ef505c09ccda5d00f7365bc91",
+    "09_output/porto_traversees/lectures.json": "2bf03b783f614a1a09297d72f553a4f1146d02234285ed83a25eeb86b3cb835e",
+    "09_output/porto_traversees/montage.json": "5bd8cb01002cf1ac1e40c055b5c5301ee362898d1737676261bbe50e6a5b50fe",
+    "09_output/porto_traversees/parties/A.json": "867685ba6899f7e1ada61711ac412e0b806f69cf4c149c62c434a9da8620d762",
+    "09_output/porto_traversees/parties/B.json": "58a5ea481955c775e4b69b271a7c326b2d8014de217486912dd68427505f104a",
+    "09_output/porto_traversees/parties/C.json": "bb11e3fbe200f8ff32d11fc98de910fc860d8356e93d7656ced0dc34b6fd288e",
+    "09_output/porto_traversees/parties/D.json": "9a0f33b50d1a3c1c216a91c7504f8b0f0ab45f8b7d280ed1b2e2a59feeb64455",
+    "09_output/porto_traversees/parties/E.json": "5eee54b99f488b2854c515f9ef82d7b06b43f4a771d7618bcccc21fef4637229",
+    "09_output/story_scaffold.json": "8b7c0a9e0229513bbf124b92e39015e0c5296d833260d6a4c641db16b3c58440"
+  },
+  "metrics": {
+    "available": 305,
+    "chapters": 15,
+    "cited": 278,
+    "claims": 278,
+    "detours": 5,
+    "held_out": 27,
+    "paragraphs": 131,
+    "parts": 5,
+    "pillars": 8,
+    "questions": 14,
+    "thin": 113,
+    "words": 12480
+  },
+  "occurrences": {
+    "PT-F001": [
+      "C3-04",
+      "C3-05"
+    ],
+    "PT-F002": [
+      "C3-04",
+      "C3-05"
+    ],
+    "PT-F003": [
+      "C3-04"
+    ],
+    "PT-F004": [
+      "C3-04"
+    ],
+    "PT-F005": [
+      "B1-04",
+      "B1-05"
+    ],
+    "PT-F007": [
+      "B1-08"
+    ],
+    "PT-F008": [
+      "B1-08"
+    ],
+    "PT-F009": [
+      "B1-08"
+    ],
+    "PT-F010": [
+      "D2-04"
+    ],
+    "PT-F011": [
+      "D2-04",
+      "D2-05"
+    ],
+    "PT-F012": [
+      "C4-04",
+      "C4-05"
+    ],
+    "PT-F013": [
+      "C4-04",
+      "C4-05"
+    ],
+    "PT-F015": [
+      "C2-03"
+    ],
+    "PT-F016": [
+      "C2-03"
+    ],
+    "PT-F017": [
+      "C4-02"
+    ],
+    "PT-F018": [
+      "C2-06"
+    ],
+    "PT-F019": [
+      "C2-06"
+    ],
+    "PT-F020": [
+      "C2-07"
+    ],
+    "PT-F021": [
+      "C4-03"
+    ],
+    "PT-F022": [
+      "C4-03"
+    ],
+    "PT-F023": [
+      "C4-03"
+    ],
+    "PT-F024": [
+      "C4-03"
+    ],
+    "PT-F025": [
+      "C4-04",
+      "C4-05"
+    ],
+    "PT-F026": [
+      "C4-04"
+    ],
+    "PT-F027": [
+      "D1-05"
+    ],
+    "PT-F028": [
+      "D1-05"
+    ],
+    "PT-F029": [
+      "D1-06"
+    ],
+    "PT-F030": [
+      "A1-03"
+    ],
+    "PT-F032": [
+      "C2-04"
+    ],
+    "PT-F033": [
+      "C3-04"
+    ],
+    "PT-F034": [
+      "C3-04"
+    ],
+    "PT-F035": [
+      "C3-04"
+    ],
+    "PT-F036": [
+      "C3-04"
+    ],
+    "PT-F037": [
+      "C2-05"
+    ],
+    "PT-F038": [
+      "C2-05"
+    ],
+    "PT-F039": [
+      "C4-01"
+    ],
+    "PT-F040": [
+      "C4-01"
+    ],
+    "PT-F041": [
+      "C4-01",
+      "C4-02"
+    ],
+    "PT-F042": [
+      "C4-01",
+      "C4-02"
+    ],
+    "PT-F043": [
+      "C4-01"
+    ],
+    "PT-F044": [
+      "E3-01",
+      "E3-02"
+    ],
+    "PT-F045": [
+      "E3-02"
+    ],
+    "PT-F046": [
+      "E3-02"
+    ],
+    "PT-F047": [
+      "E3-03"
+    ],
+    "PT-F048": [
+      "E3-03"
+    ],
+    "PT-F049": [
+      "E3-03"
+    ],
+    "PT-F050": [
+      "E2-07",
+      "E3-04"
+    ],
+    "PT-F051": [
+      "E3-05"
+    ],
+    "PT-F052": [
+      "E3-05"
+    ],
+    "PT-F053": [
+      "E3-05"
+    ],
+    "PT-F055": [
+      "E3-05"
+    ],
+    "PT-F056": [
+      "E3-06"
+    ],
+    "PT-F057": [
+      "E3-06"
+    ],
+    "PT-F058": [
+      "C2-07"
+    ],
+    "PT-F060": [
+      "E3-05"
+    ],
+    "PT-F061": [
+      "E3-04"
+    ],
+    "PT-F062": [
+      "C4-03"
+    ],
+    "PT-F066": [
+      "D3-01"
+    ],
+    "PT-F070": [
+      "A2-06"
+    ],
+    "PT-F071": [
+      "A2-07"
+    ],
+    "PT-F072": [
+      "A2-07"
+    ],
+    "PT-F073": [
+      "A2-06",
+      "A2-07"
+    ],
+    "PT-F074": [
+      "C2-07"
+    ],
+    "PT-F075": [
+      "C2-06"
+    ],
+    "PT-F076": [
+      "C2-07"
+    ],
+    "PT-F077": [
+      "C4-06",
+      "D3-05"
+    ],
+    "PT-F078": [
+      "C4-06",
+      "D3-05"
+    ],
+    "PT-F079": [
+      "C4-06",
+      "D3-05"
+    ],
+    "PT-F080": [
+      "C4-06",
+      "C4-07",
+      "D3-07"
+    ],
+    "PT-F081": [
+      "D3-05"
+    ],
+    "PT-F082": [
+      "D3-05"
+    ],
+    "PT-F083": [
+      "D3-05"
+    ],
+    "PT-F084": [
+      "D3-06"
+    ],
+    "PT-F085": [
+      "D3-05"
+    ],
+    "PT-F087": [
+      "C4-06",
+      "D3-07"
+    ],
+    "PT-F088": [
+      "C4-06",
+      "D3-07"
+    ],
+    "PT-F089": [
+      "D3-08"
+    ],
+    "PT-F090": [
+      "D3-09"
+    ],
+    "PT-F091": [
+      "E2-03",
+      "E2-07"
+    ],
+    "PT-F092": [
+      "E2-07"
+    ],
+    "PT-F093": [
+      "E2-03"
+    ],
+    "PT-F094": [
+      "E2-03",
+      "E2-05"
+    ],
+    "PT-F095": [
+      "E2-03"
+    ],
+    "PT-F096": [
+      "E2-04"
+    ],
+    "PT-F097": [
+      "E2-04"
+    ],
+    "PT-F098": [
+      "E2-07"
+    ],
+    "PT-F099": [
+      "D4-03"
+    ],
+    "PT-F100": [
+      "E2-03"
+    ],
+    "PT-F101": [
+      "A2-07"
+    ],
+    "PT-F103": [
+      "C1-06",
+      "C1-07"
+    ],
+    "PT-F104": [
+      "C2-07"
+    ],
+    "PT-F105": [
+      "C2-07"
+    ],
+    "PT-F106": [
+      "C2-07"
+    ],
+    "PT-F108": [
+      "B4-01"
+    ],
+    "PT-F109": [
+      "D3-04"
+    ],
+    "PT-F110": [
+      "D3-04"
+    ],
+    "PT-F111": [
+      "D3-07"
+    ],
+    "PT-F112": [
+      "D3-08"
+    ],
+    "PT-F113": [
+      "D3-08"
+    ],
+    "PT-F114": [
+      "E3-01"
+    ],
+    "PT-F115": [
+      "D4-04"
+    ],
+    "PT-F117": [
+      "E2-05"
+    ],
+    "PT-F118": [
+      "E2-06"
+    ],
+    "PT-F119": [
+      "E2-07"
+    ],
+    "PT-F120": [
+      "E4-04"
+    ],
+    "PT-F121": [
+      "A2-02"
+    ],
+    "PT-F122": [
+      "A2-06"
+    ],
+    "PT-F123": [
+      "C2-06"
+    ],
+    "PT-F124": [
+      "C2-06"
+    ],
+    "PT-F125": [
+      "C2-05"
+    ],
+    "PT-F126": [
+      "C2-05"
+    ],
+    "PT-F129": [
+      "E3-02"
+    ],
+    "PT-F131": [
+      "E2-07"
+    ],
+    "PT-F132": [
+      "E2-07"
+    ],
+    "PT-F133": [
+      "A1-03"
+    ],
+    "PT-F134": [
+      "A1-03"
+    ],
+    "PT-F135": [
+      "A1-03"
+    ],
+    "PT-F137": [
+      "A1-03"
+    ],
+    "PT-F138": [
+      "A1-03"
+    ],
+    "PT-F139": [
+      "A1-04"
+    ],
+    "PT-F140": [
+      "A1-04"
+    ],
+    "PT-F141": [
+      "A1-04"
+    ],
+    "PT-F142": [
+      "A1-04"
+    ],
+    "PT-F144": [
+      "A1-05"
+    ],
+    "PT-F145": [
+      "A1-05",
+      "A1-06",
+      "A2-01"
+    ],
+    "PT-F146": [
+      "A1-06"
+    ],
+    "PT-F147": [
+      "A2-02"
+    ],
+    "PT-F148": [
+      "A2-02"
+    ],
+    "PT-F151": [
+      "C2-04"
+    ],
+    "PT-F153": [
+      "C1-03",
+      "D2-01"
+    ],
+    "PT-F154": [
+      "C1-03"
+    ],
+    "PT-F155": [
+      "D2-01"
+    ],
+    "PT-F156": [
+      "C1-04",
+      "D3-08"
+    ],
+    "PT-F157": [
+      "B2-01",
+      "C2-04",
+      "D3-02"
+    ],
+    "PT-F158": [
+      "C2-04"
+    ],
+    "PT-F159": [
+      "C2-04"
+    ],
+    "PT-F160": [
+      "C1-04",
+      "C1-05"
+    ],
+    "PT-F162": [
+      "B4-06",
+      "C2-02"
+    ],
+    "PT-F163": [
+      "D1-06"
+    ],
+    "PT-F164": [
+      "D1-06"
+    ],
+    "PT-F165": [
+      "D3-01"
+    ],
+    "PT-F166": [
+      "D3-01",
+      "D3-04"
+    ],
+    "PT-F167": [
+      "D3-06"
+    ],
+    "PT-F168": [
+      "D3-08"
+    ],
+    "PT-F169": [
+      "D3-08"
+    ],
+    "PT-F170": [
+      "D3-09"
+    ],
+    "PT-F171": [
+      "D4-04"
+    ],
+    "PT-F172": [
+      "D4-04"
+    ],
+    "PT-F174": [
+      "E1-01",
+      "E2-05",
+      "E4-01",
+      "E4-07"
+    ],
+    "PT-F175": [
+      "E2-02"
+    ],
+    "PT-F176": [
+      "E2-02"
+    ],
+    "PT-F177": [
+      "E1-03"
+    ],
+    "PT-F178": [
+      "E1-03"
+    ],
+    "PT-F179": [
+      "E2-01"
+    ],
+    "PT-F181": [
+      "E2-02"
+    ],
+    "PT-F182": [
+      "E2-03",
+      "E4-01"
+    ],
+    "PT-F183": [
+      "E2-06"
+    ],
+    "PT-F184": [
+      "E4-02"
+    ],
+    "PT-F185": [
+      "E4-03"
+    ],
+    "PT-F187": [
+      "E3-07"
+    ],
+    "PT-F188": [
+      "E4-04"
+    ],
+    "PT-F189": [
+      "E4-03"
+    ],
+    "PT-F190": [
+      "E4-04"
+    ],
+    "PT-F191": [
+      "E4-04"
+    ],
+    "PT-F192": [
+      "E4-06"
+    ],
+    "PT-F193": [
+      "E1-03"
+    ],
+    "PT-F194": [
+      "E1-05"
+    ],
+    "PT-F195": [
+      "E1-05"
+    ],
+    "PT-F196": [
+      "E1-06"
+    ],
+    "PT-F197": [
+      "E1-06"
+    ],
+    "PT-F198": [
+      "A2-04"
+    ],
+    "PT-F199": [
+      "B2-04",
+      "C1-04",
+      "C1-05"
+    ],
+    "PT-F200": [
+      "C1-05"
+    ],
+    "PT-F201": [
+      "C1-05"
+    ],
+    "PT-F202": [
+      "C1-06"
+    ],
+    "PT-F203": [
+      "E3-03"
+    ],
+    "PT-F204": [
+      "E2-07",
+      "E3-04"
+    ],
+    "PT-F205": [
+      "E3-01"
+    ],
+    "PT-F206": [
+      "E3-04"
+    ],
+    "PT-F207": [
+      "E3-06"
+    ],
+    "PT-F208": [
+      "D1-02",
+      "D4-05"
+    ],
+    "PT-F209": [
+      "D4-05"
+    ],
+    "PT-F210": [
+      "D4-05"
+    ],
+    "PT-F211": [
+      "C1-06"
+    ],
+    "PT-F212": [
+      "C4-06",
+      "D3-08"
+    ],
+    "PT-F213": [
+      "D3-08"
+    ],
+    "PT-F214": [
+      "D3-09"
+    ],
+    "PT-F215": [
+      "E2-02"
+    ],
+    "PT-F216": [
+      "E2-01",
+      "E2-02"
+    ],
+    "PT-F217": [
+      "B2-06",
+      "E1-02"
+    ],
+    "PT-F218": [
+      "B2-06",
+      "E1-02"
+    ],
+    "PT-F219": [
+      "C1-06",
+      "C1-07"
+    ],
+    "PT-F220": [
+      "C4-07"
+    ],
+    "PT-F221": [
+      "B1-07"
+    ],
+    "PT-F222": [
+      "C1-01",
+      "C1-02"
+    ],
+    "PT-F223": [
+      "D4-06"
+    ],
+    "PT-F224": [
+      "A1-01"
+    ],
+    "PT-F225": [
+      "A1-02"
+    ],
+    "PT-F226": [
+      "A1-05"
+    ],
+    "PT-F227": [
+      "A2-01",
+      "B2-02"
+    ],
+    "PT-F228": [
+      "A2-02",
+      "B2-01"
+    ],
+    "PT-F229": [
+      "A2-03",
+      "A2-04"
+    ],
+    "PT-F230": [
+      "A2-03",
+      "A2-04"
+    ],
+    "PT-F231": [
+      "A2-03"
+    ],
+    "PT-F232": [
+      "A2-05"
+    ],
+    "PT-F233": [
+      "A3-01",
+      "A3-02",
+      "A3-03"
+    ],
+    "PT-F234": [
+      "A4-03",
+      "A4-04"
+    ],
+    "PT-F235": [
+      "A3-03",
+      "A4-02",
+      "A4-06",
+      "E4-07"
+    ],
+    "PT-F236": [
+      "A4-01",
+      "A4-06",
+      "B1-01",
+      "B4-01"
+    ],
+    "PT-F237": [
+      "A4-01",
+      "E4-07"
+    ],
+    "PT-F238": [
+      "A4-05"
+    ],
+    "PT-F239": [
+      "A4-03",
+      "A4-04"
+    ],
+    "PT-F240": [
+      "A4-02"
+    ],
+    "PT-F241": [
+      "A4-04"
+    ],
+    "PT-F242": [
+      "B1-01",
+      "B1-02",
+      "B1-03",
+      "B1-05",
+      "B1-06",
+      "B3-05",
+      "E4-07"
+    ],
+    "PT-F243": [
+      "B1-01",
+      "B1-03",
+      "B1-06",
+      "B1-07",
+      "E4-07"
+    ],
+    "PT-F244": [
+      "B1-06",
+      "E4-07"
+    ],
+    "PT-F245": [
+      "B1-04",
+      "B1-05",
+      "B3-05"
+    ],
+    "PT-F246": [
+      "B1-08"
+    ],
+    "PT-F247": [
+      "B2-01",
+      "B2-02",
+      "B2-03"
+    ],
+    "PT-F248": [
+      "B2-03",
+      "B2-04",
+      "B4-06"
+    ],
+    "PT-F249": [
+      "B2-04",
+      "B2-05"
+    ],
+    "PT-F250": [
+      "B3-01",
+      "B3-02",
+      "B3-03",
+      "B3-04",
+      "B3-05",
+      "B4-06"
+    ],
+    "PT-F251": [
+      "B3-04"
+    ],
+    "PT-F252": [
+      "B2-05",
+      "B2-06",
+      "B3-01",
+      "B4-01",
+      "E1-02"
+    ],
+    "PT-F253": [
+      "B4-02"
+    ],
+    "PT-F254": [
+      "B4-02",
+      "B4-03"
+    ],
+    "PT-F255": [
+      "B2-03",
+      "B4-01",
+      "B4-04",
+      "B4-05"
+    ],
+    "PT-F256": [
+      "B4-04",
+      "B4-05",
+      "C1-02",
+      "E2-01"
+    ],
+    "PT-F257": [
+      "B4-05",
+      "B4-06",
+      "C1-01",
+      "C1-02"
+    ],
+    "PT-F258": [
+      "B1-06"
+    ],
+    "PT-F259": [
+      "C1-01",
+      "C1-02"
+    ],
+    "PT-F260": [
+      "C1-06",
+      "C1-07",
+      "C2-01",
+      "C2-02"
+    ],
+    "PT-F261": [
+      "C2-01"
+    ],
+    "PT-F262": [
+      "C2-01"
+    ],
+    "PT-F263": [
+      "C2-02"
+    ],
+    "PT-F264": [
+      "C3-02",
+      "C3-03",
+      "C3-04",
+      "C3-05",
+      "C3-06"
+    ],
+    "PT-F265": [
+      "C3-02",
+      "C3-03",
+      "C3-06"
+    ],
+    "PT-F266": [
+      "C3-01",
+      "C3-06"
+    ],
+    "PT-F267": [
+      "C2-08",
+      "C2-09",
+      "C4-04",
+      "C4-05"
+    ],
+    "PT-F268": [
+      "C2-08",
+      "C2-09",
+      "C4-05"
+    ],
+    "PT-F269": [
+      "C3-06"
+    ],
+    "PT-F270": [
+      "D4-06"
+    ],
+    "PT-F271": [
+      "D1-01",
+      "D1-02",
+      "D2-05",
+      "D4-07"
+    ],
+    "PT-F272": [
+      "C4-07",
+      "D1-01",
+      "D1-02",
+      "D1-03",
+      "D2-05",
+      "D3-06"
+    ],
+    "PT-F273": [
+      "D1-06",
+      "D1-07"
+    ],
+    "PT-F274": [
+      "D4-07"
+    ],
+    "PT-F275": [
+      "D2-01",
+      "D2-02"
+    ],
+    "PT-F276": [
+      "D2-03",
+      "D2-04"
+    ],
+    "PT-F277": [
+      "D2-04"
+    ],
+    "PT-F278": [
+      "D2-05"
+    ],
+    "PT-F279": [
+      "D3-04",
+      "D3-07"
+    ],
+    "PT-F280": [
+      "D3-06"
+    ],
+    "PT-F281": [
+      "D3-09"
+    ],
+    "PT-F282": [
+      "D4-01",
+      "D4-02"
+    ],
+    "PT-F283": [
+      "D4-02",
+      "D4-03",
+      "D4-04"
+    ],
+    "PT-F284": [
+      "D4-05"
+    ],
+    "PT-F285": [
+      "D4-04"
+    ],
+    "PT-F286": [
+      "D3-03"
+    ],
+    "PT-F287": [
+      "D3-02"
+    ],
+    "PT-F288": [
+      "D3-02"
+    ],
+    "PT-F289": [
+      "D3-09"
+    ],
+    "PT-F290": [
+      "D3-07"
+    ],
+    "PT-F291": [
+      "D1-04"
+    ],
+    "PT-F292": [
+      "D1-05"
+    ],
+    "PT-F293": [
+      "E2-01"
+    ],
+    "PT-F294": [
+      "E3-07"
+    ],
+    "PT-F295": [
+      "E3-07"
+    ],
+    "PT-F296": [
+      "E4-01",
+      "E4-02"
+    ],
+    "PT-F297": [
+      "E1-04"
+    ],
+    "PT-F298": [
+      "E1-04",
+      "E2-06"
+    ],
+    "PT-F299": [
+      "E1-05"
+    ],
+    "PT-F300": [
+      "E1-06"
+    ],
+    "PT-F301": [
+      "E2-05"
+    ],
+    "PT-F302": [
+      "E1-01",
+      "E4-01",
+      "E4-02"
+    ],
+    "PT-F303": [
+      "E4-05"
+    ],
+    "PT-F304": [
+      "E4-05",
+      "E4-06"
+    ],
+    "PT-F305": [
+      "E4-04"
+    ]
+  },
+  "outputs": {
+    "couverture.json": "865deac38e0150b6736f2ef19d9a73c8fc43df711650e750f43d1c0fa5b6afde",
+    "lectures.md": "9b1433fb0dc84c83f77e6aeea5b887108f26b4582df6bd5351fc41053db64abe",
+    "matrice.csv": "c17572efe84b2f147e4519ae929cba4d5874957adf69ffbc7829122883c669bb",
+    "notes.md": "f3db431b3348c0384a3ef3fb9802e68893fa07582310d9ea9dd1a6178e739fbe",
+    "recit.md": "946f735537016e2f368627c6488d59cd4620f5159ca7dbcd28f874d56bd69690",
+    "revue.md": "e0dd22ae1dfdf2d7d5794fb07f419ea085275fa44e671316d44a592c8de6f090"
+  },
+  "packets": {
+    "from_scratch": {
+      "counts": [
+        {
+          "arc": "ARC-01",
+          "bridges": 1,
+          "claims": 76,
+          "fragments": 50,
+          "hils": 8,
+          "intakes": 0,
+          "legacy_virtual_claims": 0,
+          "persisted_claims": 76,
+          "questions": 0,
+          "side_stories": 11,
+          "sources": 116,
+          "unlinked_arc_fragments": 0
+        },
+        {
+          "arc": "ARC-02",
+          "bridges": 2,
+          "claims": 48,
+          "fragments": 18,
+          "hils": 8,
+          "intakes": 0,
+          "legacy_virtual_claims": 0,
+          "persisted_claims": 48,
+          "questions": 0,
+          "side_stories": 9,
+          "sources": 97,
+          "unlinked_arc_fragments": 0
+        },
+        {
+          "arc": "ARC-03",
+          "bridges": 3,
+          "claims": 70,
+          "fragments": 33,
+          "hils": 8,
+          "intakes": 0,
+          "legacy_virtual_claims": 0,
+          "persisted_claims": 70,
+          "questions": 0,
+          "side_stories": 9,
+          "sources": 106,
+          "unlinked_arc_fragments": 0
+        },
+        {
+          "arc": "ARC-04",
+          "bridges": 5,
+          "claims": 88,
+          "fragments": 31,
+          "hils": 8,
+          "intakes": 0,
+          "legacy_virtual_claims": 0,
+          "persisted_claims": 88,
+          "questions": 0,
+          "side_stories": 9,
+          "sources": 117,
+          "unlinked_arc_fragments": 0
+        },
+        {
+          "arc": "ARC-05",
+          "bridges": 0,
+          "claims": 6,
+          "fragments": 6,
+          "hils": 4,
+          "intakes": 0,
+          "legacy_virtual_claims": 0,
+          "persisted_claims": 6,
+          "questions": 0,
+          "side_stories": 0,
+          "sources": 5,
+          "unlinked_arc_fragments": 0
+        },
+        {
+          "arc": "ARC-06",
+          "bridges": 1,
+          "claims": 13,
+          "fragments": 13,
+          "hils": 5,
+          "intakes": 0,
+          "legacy_virtual_claims": 0,
+          "persisted_claims": 13,
+          "questions": 0,
+          "side_stories": 1,
+          "sources": 15,
+          "unlinked_arc_fragments": 0
+        },
+        {
+          "arc": "ARC-07",
+          "bridges": 1,
+          "claims": 28,
+          "fragments": 28,
+          "hils": 8,
+          "intakes": 0,
+          "legacy_virtual_claims": 0,
+          "persisted_claims": 28,
+          "questions": 0,
+          "side_stories": 6,
+          "sources": 66,
+          "unlinked_arc_fragments": 0
+        },
+        {
+          "arc": "ARC-08",
+          "bridges": 1,
+          "claims": 37,
+          "fragments": 37,
+          "hils": 8,
+          "intakes": 0,
+          "legacy_virtual_claims": 0,
+          "persisted_claims": 37,
+          "questions": 0,
+          "side_stories": 2,
+          "sources": 52,
+          "unlinked_arc_fragments": 0
+        },
+        {
+          "arc": "ARC-09",
+          "bridges": 4,
+          "claims": 18,
+          "fragments": 57,
+          "hils": 8,
+          "intakes": 0,
+          "legacy_virtual_claims": 0,
+          "persisted_claims": 18,
+          "questions": 2,
+          "side_stories": 1,
+          "sources": 50,
+          "unlinked_arc_fragments": 0
+        },
+        {
+          "arc": "ARC-10",
+          "bridges": 9,
+          "claims": 20,
+          "fragments": 46,
+          "hils": 7,
+          "intakes": 0,
+          "legacy_virtual_claims": 0,
+          "persisted_claims": 20,
+          "questions": 3,
+          "side_stories": 1,
+          "sources": 43,
+          "unlinked_arc_fragments": 0
+        },
+        {
+          "arc": "ARC-11",
+          "bridges": 7,
+          "claims": 14,
+          "fragments": 87,
+          "hils": 6,
+          "intakes": 0,
+          "legacy_virtual_claims": 0,
+          "persisted_claims": 14,
+          "questions": 3,
+          "side_stories": 1,
+          "sources": 81,
+          "unlinked_arc_fragments": 0
+        },
+        {
+          "arc": "ARC-12",
+          "bridges": 4,
+          "claims": 24,
+          "fragments": 80,
+          "hils": 7,
+          "intakes": 0,
+          "legacy_virtual_claims": 0,
+          "persisted_claims": 24,
+          "questions": 3,
+          "side_stories": 1,
+          "sources": 72,
+          "unlinked_arc_fragments": 0
+        },
+        {
+          "arc": "ARC-13",
+          "bridges": 3,
+          "claims": 13,
+          "fragments": 89,
+          "hils": 7,
+          "intakes": 0,
+          "legacy_virtual_claims": 0,
+          "persisted_claims": 13,
+          "questions": 3,
+          "side_stories": 1,
+          "sources": 82,
+          "unlinked_arc_fragments": 0
+        }
+      ],
+      "digest": {
+        "ARC-01": "a06d7e06bda07b6181601605b3b9a23bd9e9dbe25bea309d3fb547dc0ef69511",
+        "ARC-02": "8bd93710cb9b9a38d17f8b89ca3279fc3338d665db8ae92b4a6aa8049900baae",
+        "ARC-03": "888c9eda5fa6c36050237af1b48cf18cedc8b59cf9a581c2662e5df38a6b5673",
+        "ARC-04": "4e9f9d3b91697754b71cb84d62a19e0d953e78d0f57064549caf9bb354b0cb6f",
+        "ARC-05": "cc562be4b51f8b1ae92eea8f35f28bc46955f8133fb53bbd353a057634dfc4ae",
+        "ARC-06": "569631962b39725c4546fba8bab43a3093a7922384b733a9edadd575078b49b8",
+        "ARC-07": "646e9a78b018ef267b19bef7bc7ee4f69cd6dd0f04d10ee0f72e302716d39f09",
+        "ARC-08": "a97a22890d88590b81c2b28b77f6dde606c8f2d1d38a5ef9c3cee540a5b64ddf",
+        "ARC-09": "4cc3ace4f21e78e9b1890970cb528b62b4633d29dd26ac10cbab438210ebe653",
+        "ARC-10": "7c9b387246ff2635ed475722a6d29439b29af4b8ba1815083e5ca7b7b97f9b02",
+        "ARC-11": "b073ce26644327ce5433ad75e9b57fe284566172f900abf5356d1771dd132afe",
+        "ARC-12": "187a564258c71a0701592b298a8b0967eb4b8c228f351ad5fcc93505f83705e7",
+        "ARC-13": "22a016ab60b5bb2224b4a979173a6941b8aa351ca3766a33435fca926d42ef98"
+      }
+    },
+    "iterative": {
+      "counts": [
+        {
+          "arc": "ARC-01",
+          "bridges": 1,
+          "claims": 76,
+          "fragments": 50,
+          "hils": 8,
+          "intakes": 0,
+          "legacy_virtual_claims": 0,
+          "persisted_claims": 76,
+          "questions": 0,
+          "side_stories": 11,
+          "sources": 116,
+          "unlinked_arc_fragments": 0
+        },
+        {
+          "arc": "ARC-02",
+          "bridges": 2,
+          "claims": 48,
+          "fragments": 18,
+          "hils": 8,
+          "intakes": 0,
+          "legacy_virtual_claims": 0,
+          "persisted_claims": 48,
+          "questions": 0,
+          "side_stories": 9,
+          "sources": 97,
+          "unlinked_arc_fragments": 0
+        },
+        {
+          "arc": "ARC-03",
+          "bridges": 3,
+          "claims": 70,
+          "fragments": 33,
+          "hils": 8,
+          "intakes": 0,
+          "legacy_virtual_claims": 0,
+          "persisted_claims": 70,
+          "questions": 0,
+          "side_stories": 9,
+          "sources": 106,
+          "unlinked_arc_fragments": 0
+        },
+        {
+          "arc": "ARC-04",
+          "bridges": 5,
+          "claims": 88,
+          "fragments": 31,
+          "hils": 8,
+          "intakes": 0,
+          "legacy_virtual_claims": 0,
+          "persisted_claims": 88,
+          "questions": 0,
+          "side_stories": 9,
+          "sources": 117,
+          "unlinked_arc_fragments": 0
+        },
+        {
+          "arc": "ARC-05",
+          "bridges": 0,
+          "claims": 6,
+          "fragments": 6,
+          "hils": 4,
+          "intakes": 0,
+          "legacy_virtual_claims": 0,
+          "persisted_claims": 6,
+          "questions": 0,
+          "side_stories": 0,
+          "sources": 5,
+          "unlinked_arc_fragments": 0
+        },
+        {
+          "arc": "ARC-06",
+          "bridges": 1,
+          "claims": 13,
+          "fragments": 13,
+          "hils": 5,
+          "intakes": 0,
+          "legacy_virtual_claims": 0,
+          "persisted_claims": 13,
+          "questions": 0,
+          "side_stories": 1,
+          "sources": 15,
+          "unlinked_arc_fragments": 0
+        },
+        {
+          "arc": "ARC-07",
+          "bridges": 1,
+          "claims": 28,
+          "fragments": 28,
+          "hils": 8,
+          "intakes": 0,
+          "legacy_virtual_claims": 0,
+          "persisted_claims": 28,
+          "questions": 0,
+          "side_stories": 6,
+          "sources": 66,
+          "unlinked_arc_fragments": 0
+        },
+        {
+          "arc": "ARC-08",
+          "bridges": 1,
+          "claims": 37,
+          "fragments": 37,
+          "hils": 8,
+          "intakes": 0,
+          "legacy_virtual_claims": 0,
+          "persisted_claims": 37,
+          "questions": 0,
+          "side_stories": 2,
+          "sources": 52,
+          "unlinked_arc_fragments": 0
+        },
+        {
+          "arc": "ARC-09",
+          "bridges": 4,
+          "claims": 18,
+          "fragments": 57,
+          "hils": 8,
+          "intakes": 0,
+          "legacy_virtual_claims": 0,
+          "persisted_claims": 18,
+          "questions": 2,
+          "side_stories": 1,
+          "sources": 50,
+          "unlinked_arc_fragments": 0
+        },
+        {
+          "arc": "ARC-10",
+          "bridges": 9,
+          "claims": 20,
+          "fragments": 46,
+          "hils": 7,
+          "intakes": 0,
+          "legacy_virtual_claims": 0,
+          "persisted_claims": 20,
+          "questions": 3,
+          "side_stories": 1,
+          "sources": 43,
+          "unlinked_arc_fragments": 0
+        },
+        {
+          "arc": "ARC-11",
+          "bridges": 7,
+          "claims": 14,
+          "fragments": 87,
+          "hils": 6,
+          "intakes": 0,
+          "legacy_virtual_claims": 0,
+          "persisted_claims": 14,
+          "questions": 3,
+          "side_stories": 1,
+          "sources": 81,
+          "unlinked_arc_fragments": 0
+        },
+        {
+          "arc": "ARC-12",
+          "bridges": 4,
+          "claims": 24,
+          "fragments": 80,
+          "hils": 7,
+          "intakes": 0,
+          "legacy_virtual_claims": 0,
+          "persisted_claims": 24,
+          "questions": 3,
+          "side_stories": 1,
+          "sources": 72,
+          "unlinked_arc_fragments": 0
+        },
+        {
+          "arc": "ARC-13",
+          "bridges": 3,
+          "claims": 13,
+          "fragments": 89,
+          "hils": 7,
+          "intakes": 0,
+          "legacy_virtual_claims": 0,
+          "persisted_claims": 13,
+          "questions": 3,
+          "side_stories": 1,
+          "sources": 82,
+          "unlinked_arc_fragments": 0
+        }
+      ],
+      "digest": {
+        "ARC-01": "a06d7e06bda07b6181601605b3b9a23bd9e9dbe25bea309d3fb547dc0ef69511",
+        "ARC-02": "8bd93710cb9b9a38d17f8b89ca3279fc3338d665db8ae92b4a6aa8049900baae",
+        "ARC-03": "888c9eda5fa6c36050237af1b48cf18cedc8b59cf9a581c2662e5df38a6b5673",
+        "ARC-04": "4e9f9d3b91697754b71cb84d62a19e0d953e78d0f57064549caf9bb354b0cb6f",
+        "ARC-05": "cc562be4b51f8b1ae92eea8f35f28bc46955f8133fb53bbd353a057634dfc4ae",
+        "ARC-06": "569631962b39725c4546fba8bab43a3093a7922384b733a9edadd575078b49b8",
+        "ARC-07": "646e9a78b018ef267b19bef7bc7ee4f69cd6dd0f04d10ee0f72e302716d39f09",
+        "ARC-08": "a97a22890d88590b81c2b28b77f6dde606c8f2d1d38a5ef9c3cee540a5b64ddf",
+        "ARC-09": "4cc3ace4f21e78e9b1890970cb528b62b4633d29dd26ac10cbab438210ebe653",
+        "ARC-10": "7c9b387246ff2635ed475722a6d29439b29af4b8ba1815083e5ca7b7b97f9b02",
+        "ARC-11": "b073ce26644327ce5433ad75e9b57fe284566172f900abf5356d1771dd132afe",
+        "ARC-12": "187a564258c71a0701592b298a8b0967eb4b8c228f351ad5fcc93505f83705e7",
+        "ARC-13": "22a016ab60b5bb2224b4a979173a6941b8aa351ca3766a33435fca926d42ef98"
+      }
+    }
+  },
+  "promotion": "hold",
+  "reserve": {
+    "PT-F006": "Ancrage trop étroit, voir PT-F245",
+    "PT-F014": "La confirmation du privilège ne reconstitue pas la route des troupeaux.",
+    "PT-F031": "La charte et sa juridiction sont traitées avec la clause de vente.",
+    "PT-F054": "Un plafond annuel isolé ne mesure pas la pêche débarquée.",
+    "PT-F059": "Inscription d’une fête distincte du système d’amendes.",
+    "PT-F063": "Garder le détail de gréement pour la comparaison illustrée avec Fécamp.",
+    "PT-F064": "Ne pas déduire une stratégie de peuplement de la seule exemption.",
+    "PT-F065": "Le changement de seigneurie est déjà daté par la pièce du dossier C.",
+    "PT-F067": "Une date de création ne prouve pas une recette.",
+    "PT-F068": "Ancrage trop étroit, voir PT-F291",
+    "PT-F069": "Confirmation en doublon avec la charte au chapitre D1.",
+    "PT-F086": "Le dispositif de Lisbonne appelle une carte distincte.",
+    "PT-F102": "Le registre de Dinis permet un test plus proche de la question linguistique.",
+    "PT-F107": "Ancrage trop étroit, voir PT-F292",
+    "PT-F116": "La scène de Barqueiros suit une autre ligne.",
+    "PT-F127": "Estimation de prix incertaine sans série comparable.",
+    "PT-F128": "Les départs de Lisbonne ne mesurent pas les profits de Porto.",
+    "PT-F130": "La procédure d’admission éclaire mieux le droit de rester que le seul périmètre.",
+    "PT-F136": "Ancrage trop étroit, voir PT-F225",
+    "PT-F143": "Ancrage trop étroit, voir PT-F226",
+    "PT-F149": "Ancrage trop étroit, voir PT-F228",
+    "PT-F150": "La catégorie bourgeoisie recouvre des intérêts divergents.",
+    "PT-F152": "Le chantier du mur ne suffit pas à documenter le bail.",
+    "PT-F161": "L’ouverture de la rue seule ne renseigne pas sur ses résidents.",
+    "PT-F173": "Ancrage trop étroit, voir PT-F285",
+    "PT-F180": "Réserver la percée des Aliados à un plan avant et après.",
+    "PT-F186": "Événement en amont à distinguer du pont de bateaux de 1809."
+  },
+  "side_stories": [
+    "PT-SS14",
+    "PT-SS15",
+    "PT-SS16",
+    "PT-SS17",
+    "PT-SS18"
+  ]
+}

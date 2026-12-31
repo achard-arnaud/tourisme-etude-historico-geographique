@@ -89,6 +89,9 @@ def build_scaffold(project:Path)->dict:
         arc=arc_md.parent.name;arc_claims=by_arc_claims[arc];title,subsections=_arc_outline(arc_md)
         spine=sorted((c for c in arc_claims if c.get("type") not in {"question","discarded_lead"}),key=lambda c:(ROLE_ORDER.get(c.get("causal_role"),9),CONFIDENCE_ORDER.get(c.get("confidence"),9),c["id"]))
         arcs.append({"arc":arc,"title":title,"subsections":subsections,"evidence_status":_arc_status(arc_md),"spine_claim_ids":[c["id"] for c in spine],"claim_count":len(arc_claims),"causal_roles":dict(sorted(Counter(c.get("causal_role","none") for c in arc_claims).items())),"bridge_ids":sorted(set(bridge_by_arc[arc])),"side_story_ids":[s["id"] for s in by_arc_stories[arc] if s.get("status") in {"validated","promoted"}],"candidate_side_story_ids":[s["id"] for s in by_arc_stories[arc] if s.get("status")=="candidate"],"arc_recap_ids":[r["id"] for r in by_arc_recaps[arc] if r.get("status") in {"validated","promoted"}],"illustration_ids":[x["id"] for x in by_arc_illustrations[arc] if x.get("status")=="reader_eligible"],"illustration_review_queue_ids":[x["id"] for x in by_arc_illustrations[arc] if x.get("status") in {"candidate","vision_validated"}],"open_question_ids":[q["id"] for q in by_arc_questions[arc] if q.get("status") in {"open","bounded","pending_external"}]})
+    if recovery and sum(row["claim_count"] for row in arcs) != len(claims):
+        missing = set(by_arc_claims) - {row["arc"] for row in arcs}
+        raise ValueError(f"omitted claim arcs without ARC.md: {sorted(missing)}")
     all_linked=set()
     for edge in edges:
         all_linked.update((edge.get("from"), edge.get("to")))

@@ -1,10 +1,10 @@
 {
   "id": "PT-C454",
   "arc": "ARC-13",
-  "hil": "HIL-04",
+  "hil": "HIL-02",
   "type": "source_fact",
   "confidence": "C",
-  "causal_role": "mechanism",
+  "causal_role": "context",
   "zoom": "Z3",
   "statement": "Le rapport va de 21,8 à 60,5 établissements pour 100 logements dans les quatre anciennes paroisses, contre 7 à Porto.",
   "claim": "Le rapport va de 21,8 à 60,5 établissements pour 100 logements dans les quatre anciennes paroisses, contre 7 à Porto.",

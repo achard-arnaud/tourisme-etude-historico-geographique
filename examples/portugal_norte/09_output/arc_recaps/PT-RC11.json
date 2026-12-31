@@ -1,0 +1,55 @@
+{
+  "id": "PT-RC11",
+  "arc": "ARC-11",
+  "class": "arc_recap",
+  "schema_version": "1.0",
+  "status": "candidate",
+  "causal_schema": {
+    "drivers": [
+      {
+        "summary": "Des marchands de Porto possèdent des sucreries au Brésil. Des navires du Nord attendent le sucre dans le Douro.",
+        "claim_id": "PT-C417"
+      }
+    ],
+    "amplifiers": [
+      {
+        "summary": "La maison d’Augsbourg vend du cuivre et du laiton et achète des épices à Anvers en 1504. Elle participe aussi au financement de 1505.",
+        "claim_id": "PT-C414"
+      }
+    ],
+    "constraints": [
+      {
+        "summary": "Barros décrit le partage du risque entre navires dans la traite et donne l’exemple de Simão Vaz.",
+        "claim_id": "PT-C418"
+      }
+    ],
+    "consequences": [
+      {
+        "summary": "Montesinos, né à Vila Flor en 1588, meurt à Anvers en 1659.",
+        "claim_id": "PT-C410"
+      }
+    ]
+  },
+  "protagonists": [
+    {
+      "name": "Maison d’Augsbourg",
+      "objective": "Vendre des métaux et se procurer des épices",
+      "claim_ids": [
+        "PT-C414"
+      ]
+    }
+  ],
+  "what_changed": [
+    "Auprès du comptoir, la dispersion du risque par le marchand entraîne la séparation forcée des captifs."
+  ],
+  "prepares_next": [
+    {
+      "bullet": "Qui peut retarder une barque, refuser une récolte ou faire entrer une armée dans Porto ?",
+      "bridge_ids": []
+    }
+  ],
+  "render": {
+    "marker": "[ARC-RECAP:PT-RC11]",
+    "required_in_reader": false
+  }
+}
