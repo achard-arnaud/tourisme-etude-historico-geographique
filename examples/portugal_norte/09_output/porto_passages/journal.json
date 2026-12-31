@@ -1,0 +1,36 @@
+[
+  {
+    "run": "PT-R39",
+    "hil": 1,
+    "avant": "82738ef8e9907010d59e4efe4acba4e76c7605bfbe1feb72fa3ae7d38acb778f",
+    "apres": "f7cf4564c7ba723ef8ad6468c29969dc7123e35b2b9e1d92648b565f850b38af",
+    "passages": [
+      "P01",
+      "A2-02",
+      "P02",
+      "P03",
+      "P04",
+      "P06",
+      "C1-04",
+      "A4-01",
+      "C2-04",
+      "C2-07",
+      "C1-05",
+      "C2-05",
+      "P07",
+      "D1-01",
+      "D3-05",
+      "D3-08",
+      "P08",
+      "V02",
+      "B4-04",
+      "C1-02",
+      "P09",
+      "E2-02",
+      "B1-06",
+      "P10",
+      "D4-05"
+    ],
+    "bilan": "J’ai lu dans l’ordre les 653 lignes du récit sans détours, soit 156 paragraphes en 13 chapitres, puis les 243 lignes du dossier HIL-01, y compris les 84 entrées de sources, 80 lignes d’assertions et 79 lignes de fragments et d’extraits avec leurs localisateurs et limites disponibles. Les rapprochements vont de l’autorisation de vendre une maison à celle d’exporter son vin et au choix du lieu de résidence. La question décisive devient celle de la personne encore en mesure d’agir après la décision. Certaines notices sont vides ou ne reprennent qu’un extrait indexé. Cette lecture intégrale du corpus fourni ne vaut pas consultation des originaux web."
+  }
+]
