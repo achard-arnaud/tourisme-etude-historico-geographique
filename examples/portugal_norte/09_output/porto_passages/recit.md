@@ -18,7 +18,7 @@ De Gaia, on voit bien la cathédrale sur la hauteur. Pour apercevoir les maisons
 
 <a id="A1-04"></a>
 
-Dans la maison aux mosaïques, deux petites pièces d’argent ont fait une partie de notre chemin en sens inverse. On les a frappées à Braga entre 453 et 456, au nom de Requiário, roi des Suèves. En 456, dans le récit que fait l’évêque Hydace de la fuite du roi vaincu, on lit le nom de Portumcalem. Les pièces étaient-elles déjà là en 456 ? Nous savons dater le travail du monnayeur. Nous ignorons quand l’argent est arrivé au bord du Douro. Pour retrouver le nom de la ville parmi les signatures des évêques, il faut attendre plus d’un siècle. Au concile de Braga, en 572, Viator porte le titre de Magneto, associé à Meinedo. À Tolède en 589, après la conquête wisigothique, deux évêques se réclament de Portucale, le catholique Constâncio et l’arien Argiovito.
+Dans la maison aux mosaïques, deux petites pièces d’argent ont fait une partie de notre chemin en sens inverse. On les a frappées à Braga entre 453 et 456, au nom de Requiário, roi des Suèves. L’évêque Hydace, en racontant la fuite du roi vaincu en 456, écrit le nom de Portumcalem. Les pièces étaient-elles déjà là ? Nous savons dater le travail du monnayeur. Nous ignorons quand l’argent est arrivé au bord du Douro. Plus d’un siècle après Hydace, cherchons le nom de la ville à côté de celui d’un évêque. Au concile de Braga, en 572, Viator porte le titre de Magneto, qu’on associe à Meinedo. Où habitait-il ? Les historiens en discutent encore. En 585, les Wisigoths conquièrent le royaume suève. Dans les actes du concile de Tolède de 589, nous trouvons pour Portucale deux évêques, le catholique Constâncio et l’arien Argiovito. Comment se partageaient-ils les églises de la ville ?
 
 <a id="A1-05"></a>
 
@@ -142,7 +142,7 @@ Dans le deuxième registre de la chancellerie de Dinis, ouvert en 1291, il faut 
 
 <a id="R01"></a>
 
-En quelle langue écrire au roi pour se plaindre de l’évêque ? Le galaïco-portugais de la péninsule du Nord-Ouest a fourni une grande partie de son vocabulaire à la langue des actes royaux. Elle a aussi accueilli, à mesure que le royaume s’étendait, des mots d’origine arabe passés par les parlers des chrétiens du Sud. Cette langue d’écriture commune rend d’autant plus frappante la diversité des droits qu’on y défend. À Porto, les bourgeois en conflit avec le prélat cherchent à plusieurs reprises un appui auprès du roi. Tous n’ont pas les mêmes intérêts. On négocie, on s’accorde, on se querelle de nouveau. En 1406, un contrat fait passer la prépondérance dans la ville à la Couronne. Le roi vient de gagner à l’embouchure du fleuve ce qu’aucune campagne victorieuse à la frontière ne pouvait lui donner.
+Un bourgeois de Porto qui s’adresse au roi pour se plaindre de l’évêque a tout intérêt à savoir ce qu’on écrit dans ces bureaux. Il y retrouverait beaucoup de mots du vieux fonds galaïco-portugais du Nord-Ouest. D’autres, d’origine arabe, sont entrés dans la langue du royaume à mesure qu’il s’étendait vers le sud, par les parlers des chrétiens qui y vivaient. À Porto, depuis le temps où Hugo avait réglé par écrit jusqu’à la vente d’une maison, les bourgeois ont appris à chercher auprès des rois de quoi se donner plus de liberté. Ils sont loin de s’entendre tous entre eux. Avec l’évêque, on se querelle, on passe un accord, une autre affaire ranime la querelle. Pour le roi qu’on appelle à l’aide, chaque différend est une occasion de se mêler des affaires du bourg. Le contrat de 1406 lui donne le premier rang dans la ville.
 
 ## 4 · Armer une flotte, garder un lit
 
@@ -188,17 +188,17 @@ Revenons à la façon dont les cordonniers ont financé leur maison. Entre 1447 
 
 <a id="R02"></a>
 
-La douane de Freixo pouvait mettre un prix au franchissement de la frontière. Pour les familles juives de l’Olival, à la fin du siècle précédent, la question avait été de savoir si on les laisserait partir. Manuel Ier veut épouser Isabelle, la fille des Rois Catholiques. Selon l’historien A. R. Disney, l’exigence des parents de la princesse pèse lourd dans la décision d’expulser les Juifs. Mais le départ des familles inquiète le pouvoir. On oblige des enfants à recevoir le baptême, on entrave les départs, on impose aussi le baptême à des adultes. Des voisins qui auraient dû quitter le royaume y demeurent, désormais appelés nouveaux-chrétiens. Ce que le souverain exige d’eux a changé jusque dans leur maison.
+Pour João Esteves, le droit à payer était fixé d’avance, même si les draps restaient de l’autre côté de la frontière. Vingt ans plus tôt, à l’Olival, comment préparer un départ quand le roi qui l’ordonne va lui-même y faire obstacle ? Manuel Ier veut épouser Isabelle, la fille des Rois Catholiques. Selon l’historien A. R. Disney, les parents d’Isabelle font de l’expulsion des Juifs une condition du mariage. L’édit du 5 décembre 1496 met fin à l’existence officielle du quartier juif. À l’idée de voir partir les familles, le pouvoir s’inquiète. En 1497, dans le royaume, on baptise des enfants de force, on entrave les départs et l’on impose aussi le baptême à des adultes. Des gens qu’on avait sommés de s’en aller restent ainsi chez eux sous un nom qui les suivra longtemps, celui de nouveaux-chrétiens.
 
 <a id="R03"></a>
 
-À Lisbonne en avril 1506, des frères dominicains excitent contre les nouveaux-chrétiens une foule qui en massacre un grand nombre au Rossio. Trente ans séparent cette tuerie de l’autorisation donnée par Rome, en 1536, à une Inquisition portugaise aux pouvoirs d’abord restreints. Des nouveaux-chrétiens avaient tenté d’en empêcher la création en intervenant eux aussi à Rome. Avec le tribunal apparaît un danger durable. Puisque le baptême a fait d’eux des chrétiens, on peut examiner leur manière de vivre en chrétiens et les poursuivre si on les soupçonne de judaïser.
+À Lisbonne, le 19 avril 1506, dans l’église de São Domingos, un homme aurait payé de sa vie l’explication qu’il donnait d’une lumière aperçue sur un crucifix. Là où d’autres voyaient un signe de la miséricorde divine, il aurait vu un reflet du soleil. Tel est le récit que reprend la journaliste Lígia Veríssimo. La foule tue cet homme désigné comme nouveau-chrétien. Des dominicains excitent les meurtriers. Au Rossio, on brûle des victimes du massacre. Il faudra l’intervention des troupes royales pour l’arrêter. Les nouveaux-chrétiens qui vont ensuite tenter d’empêcher la création d’une Inquisition au Portugal interviennent à Rome. C’est de là que vient en 1536 l’autorisation d’établir le tribunal, avec des pouvoirs encore restreints. Trente ans ont passé depuis la tuerie. Le danger prend une autre forme. Aux yeux de l’Église, le baptême a fait des nouveaux-chrétiens des fidèles soumis à sa juridiction. Désormais on peut les poursuivre sur le soupçon qu’ils pratiquent le judaïsme.
 
 ## 5 · Les quais du sucre et les portes de l’Olival
 
 <a id="C1-05"></a>
 
-À Porto, où montrer à tous le sort réservé à ceux que poursuit l’Inquisition ? Les 11 février 1543 et 27 avril 1544, les autodafés ont lieu au Campo do Olival, sur le terrain que la ville avait jadis donné à bail à la communauté juive. Dans la maison hébraïque de Tolède, nous nous étions demandé ce qu’on pouvait garder de ses pratiques religieuses une fois rentré chez soi. Ici, pour le savoir, il faudrait encore distinguer le geste accompli à la maison de ce qu’un dénonciateur croyait y reconnaître. En 1547, le tribunal de Porto disparaît. Ailleurs dans le royaume, l’Inquisition peut toujours poursuivre les baptisés.
+À Tolède, à la suite de l’expulsion de 1492, les Rois Catholiques avaient cédé à l’ordre de Calatrava la synagogue du Tránsito. Dans la grande salle de prière on célébra la messe et on enterra des morts. Pour voir à Porto tout un quartier changer de sens, il suffit de suivre les pas de ceux qui vont assister à un jugement. Remontons au Campo do Olival. La procuration d’Ananias nous avait conduits au bail de ce terrain où la communauté juive avait obtenu de bâtir son quartier. Les 11 février 1543 et 27 avril 1544, c’est sur ce terrain que l’Inquisition de Porto tient ses autodafés. On peut en donner les dates et conduire le visiteur à l’endroit où les sentences étaient rendues publiques. Dans la maison hébraïque de Tolède, nous nous étions demandé ce qu’une famille avait pu garder de ses pratiques religieuses une fois la porte fermée. À Porto aussi, entre le geste accompli chez soi et l’accusation portée au grand jour, il y a ce qu’un dénonciateur a cru voir ou voulu faire entendre. En 1547, le tribunal de Porto disparaît. Pour les baptisés du royaume, le risque de poursuites demeure.
 
 <a id="C2-06"></a>
 
@@ -272,7 +272,7 @@ Cette ville était-elle un refuge ? Le dossier de Montesinos nous conduit à Anv
 
 <a id="C2-02"></a>
 
-À Amsterdam, les archives montrent une synagogue portugaise en 1675. Dans les documents du XVIIe siècle dépouillés par une chercheuse, on retrouve dix-sept personnes venues de Porto. Avec un acte de décès, une liste et un édifice, on répond à trois questions différentes. Où un homme a-t-il fini ses jours ? D’où venaient certains membres d’un groupe ? Où ce groupe pouvait-il bâtir un lieu de prière ? Pour reconstituer le trajet d’une seule famille de Bragança, il faut résister à l’envie de prendre une réponse pour les trois.
+À Amsterdam, on peut encore situer sur le plan de la ville la synagogue portugaise que les archives datent de 1675. De quelle rue de Porto étaient partis ceux qui allaient y prier ? Dans les documents du XVIIᵉ siècle qu’elle a étudiés à Amsterdam, Cláudia Sofia Nunes Duarte a retrouvé dix-sept personnes venues de Porto. Leur lieu d’origine ne nous apprend ni combien d’autres ont fait le voyage ni qui, parmi ces dix-sept personnes, a franchi le seuil de la synagogue. Quant à Fernando Montesinos, l’homme qui nous a fait quitter Bragança pour les Flandres, il était mort à Anvers en 1659, seize ans avant cette date.
 
 <a id="N04"></a>
 
@@ -310,7 +310,7 @@ Si le médecin prescrit une poule tous les deux jours, à quelle porte viendra-t
 
 <a id="R04"></a>
 
-Sur le chemin de Saint-Jacques, la qualité d’étranger pauvre pouvait valoir un lit. Pour recevoir chez soi les soins des tertiaires, il fallait au contraire être du lieu et de l’ordre. Il fallait avoir fait ses preuves, au sens le plus littéral du terme, dès l’entrée dans l’ordre. Le malade du dehors et le confrère du dedans pouvaient prier dans la même église et compter sur des secours bien différents. La muraille de Porto, depuis longtemps débordée par la vie du port, retrouvait ainsi une fonction très précise à l’heure de porter le dîner.
+Au temps où les cordonniers reçurent l’hôpital des Palmeiros, en 1307, ils avaient à faire entrer chez eux le pauvre qui passait par Porto à l’aller ou au retour de Saint-Jacques. En 1731, à São Francisco, c’est à celui qui porte le dîner du malade de se mettre en chemin. Jusqu’où ira-t-il ? La muraille qui descend de la ville haute jusqu’au fleuve lui donne une première réponse. Un confrère pourrait habiter tout près, de l’autre côté du mur, et se trouver hors d’atteinte du secours. Pour celui qui vit du bon côté, il a fallu, dès son admission dans l’ordre, remonter bien plus loin que son adresse, jusque dans l’histoire de sa famille.
 
 <a id="B4-01"></a>
 
@@ -406,7 +406,7 @@ Entre 1808 et 1811, à Lisbonne, le nombre des navires qui sortent du port augme
 
 <a id="A4-05"></a>
 
-Dans le Nord, la recette la plus trompeuse porte le nom même de saint Jacques. Pour savoir ce qu’un cultivateur du Nord doit au titre du Voto de Santiago, comptez ses attelages de bœufs. Il peut payer en grain, en vin ou en argent. Vers 1820, ce prélèvement représente 4 % des revenus affectés à l’évêque de Bragança et 1,8 % des rentes du chapitre de Porto. Deux caisses différentes, et aucun décompte de voyageurs. Le 23 juillet 1822, les Cortes abolissent cette contribution.
+Dans la grange, cherchons ce qu’un cultivateur a dû mettre de côté pour saint Jacques. Pour savoir ce qu’il doit, il faut passer à l’étable et compter ses attelages de bœufs. Il peut s’acquitter du *Voto de Santiago* en grain, en vin ou en argent. Vers 1820, on retrouve cette contribution dans les comptes de deux maisons du Nord. Elle procure 4 % des revenus affectés à l’évêque de Bragança et 1,8 % des rentes du chapitre de Porto. Que les lits des cordonniers aient été vides ou occupés, le cultivateur devait sa part. Le 23 juillet 1822, les Cortes abolissent le *Voto*.
 
 <a id="C4-06"></a>
 
@@ -498,7 +498,7 @@ Parmi les adresses où s’organise le monde ouvrier catholique, il y a depuis j
 
 <a id="E1-05"></a>
 
-Sur le droit de cesser le travail, la solidarité se fissure. En 1903, le journal du Cercle, O Grito do Povo, reconnaît le bien-fondé d’une revendication et combat la grève destinée à la faire aboutir. Il recommande de s’adresser à l’industriel, puis à l’État en cas de refus. En mars, les ouvriers catholiques portent au Parlement une pétition pour le repos dominical. Le paternalisme se loge dans la procédure. Qui a le pouvoir d’arrêter les machines pendant que la réponse se fait attendre ? Et les rôles peuvent changer. En 1905, sur proposition du président, José Martins Gonçalves Viana, ancien militant socialiste et anarchiste, devient premier secrétaire de la direction du Cercle.
+Ce qu’aurait répondu chacun de ces hommes, le registre ne le dit pas. Pour entendre le conseil du Cercle, ouvrons son journal, *O Grito do Povo*. En 1903, on y lit qu’une revendication peut être juste et l’on y mène campagne contre la grève engagée pour la faire aboutir. Que doit faire l’ouvrier ? Porter sa réclamation à l’industriel et, si celui-ci refuse, s’adresser à l’État. En mars, les ouvriers catholiques réclament ainsi le repos du dimanche par une pétition au Parlement. On mesure le paternalisme de la démarche à une question toute simple. En attendant la réponse, qui décide si les machines tourneront dimanche prochain ? On aimerait entendre sur ce point les hommes qui entrent à la direction du Cercle. En 1905, sur proposition du président, ils ont pour premier secrétaire José Martins Gonçalves Viana, un ancien militant socialiste et anarchiste.
 
 <a id="E1-06"></a>
 
@@ -618,7 +618,7 @@ Dans les salles de l’Institut des vins du Douro et de Porto, à côté du text
 
 <a id="G05"></a>
 
-À Barqueiros, les hommes attelés au câble devaient, en remontant le Douro, hisser peu à peu leur bateau au-dessus du niveau de la mer. Un ingénieur qui cherche où installer une turbine s’intéresse de près à la hauteur ainsi gagnée. Il compte ce que la même eau peut fournir de travail en les redescendant. Au début des années 1990, d’après l’étude dirigée par Eric Solsten, les centrales hydrauliques produisent près de la moitié de l’électricité du Portugal. Pour retrouver dans cet ensemble la part du Douro, il faudrait avoir les chiffres de ses centrales. Pour savoir ce que consomme un chai de Gaia, il faudrait encore aller lire le compteur.
+À Barqueiros, les hommes attelés au câble devaient, en remontant le Douro, hisser peu à peu leur bateau au-dessus du niveau de la mer. Un ingénieur qui cherche où installer une turbine s’intéresse de près à la hauteur ainsi gagnée. Il calcule le travail que cette même eau peut fournir en redescendant vers la mer. Au début des années 1990, d’après l’étude dirigée par Eric Solsten, les centrales hydrauliques produisent près de la moitié de l’électricité du Portugal. Pour retrouver dans cet ensemble la part du Douro, il faudrait avoir les chiffres de ses centrales. Pour savoir ce que consomme un chai de Gaia, il faudrait encore aller lire le compteur.
 
 <a id="E4-03"></a>
 
@@ -630,7 +630,7 @@ Pendant ce temps, la ville donne de nouvelles raisons de venir. Le Portugal a ac
 
 <a id="B4-02"></a>
 
-À quoi sert l’argent des visiteurs ? Au Carmo, derrière la façade d’azulejos, les comptes permettent de poser la question à l’échelle d’une seule maison. Le tiers-ordre du lieu inaugure en 1801 un hôpital destiné à ses membres pauvres. Pendant les invasions, dit-il, on y soigne des soldats français et portugais. L’ordre décide de le fermer en 2012. Il invoque des années de pertes et la concurrence des grands groupes privés. Les comptes d’une institution qui survit à son hôpital méritent une visite.
+Le voyageur qui a payé ses trois euros à la ville et qui prend un billet pour visiter le Carmo a versé de l’argent dans deux caisses différentes. Suivons le prix du billet derrière la façade d’azulejos. Le tiers-ordre du Carmo a longtemps eu, comme les tertiaires de São Francisco, des malades à soigner. En 1801, il inaugure un hôpital destiné à ses membres pauvres. Pendant les invasions, raconte l’ordre, on y a soigné des soldats français et portugais. Les hommes qui se battaient pour le passage du Douro pouvaient donc, une fois blessés, se retrouver dans la même maison. En 2012, l’ordre décide de le fermer. Il invoque des années de pertes et la concurrence des grands groupes privés. Neuf ans plus tard, à qui le Carmo offre-t-il encore un lit ?
 
 <a id="B4-03"></a>
 

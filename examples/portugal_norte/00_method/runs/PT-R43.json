@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "run_id": "PT-R43",
+  "status": "draft",
+  "mode": "composition",
+  "project_roots": [
+    "examples/portugal_norte"
+  ],
+  "runtime_context_files": [],
+  "state_before": {
+    "run": "PT-R42"
+  },
+  "dispatched_skills": [
+    {
+      "skill": "analyzing-religion-culture-legitimacy",
+      "status": "executed",
+      "reason": "La lecture suit le pouvoir de nommer une communauté, de parler pour elle et d’y admettre quelqu’un. Ce que changent une signature d’évêque, un baptême imposé, une admission au tiers-ordre ou une pétition se vérifie dans des lieux précis, à la porte de l’Olival, dans une maison au bord des murs, à l’atelier. J’ai relu en entier le récit après les quatre premières passes, les notices, assertions, localisateurs, extraits et limites du dossier HIL-05, puis les renvois des neuf paragraphes dans la matrice. Je n’ai pas collationné les originaux en ligne. Les notices et extraits ne permettent ni de reconstituer les convictions privées ni d’attribuer un trajet individuel à partir d’une liste de noms.",
+      "outputs": [
+        "examples/portugal_norte/09_output/porto_passages/passes/05.json"
+      ]
+    }
+  ],
+  "skipped_skills": [],
+  "validations": [
+    "audit_workflow",
+    "revise_narrative"
+  ],
+  "state_after": {
+    "checkpoint": "09_output/porto_passages/passes/05.json"
+  },
+  "promotion_decision": "hold",
+  "next": [
+    "PT-R44"
+  ]
+}
