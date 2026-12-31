@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.2",
+  "class": "side_story",
+  "id": "PT-SS12",
+  "kind": "false_lead",
+  "status": "candidate",
+  "lineage_quality": "full",
+  "title": "Huit draps qui ont peut-être passé la frontière",
+  "arc": "ARC-07",
+  "related_arcs": [],
+  "purpose": "Distinguer ce que la douane peut exiger et ce qui a franchi la frontière.",
+  "reason_off_trunk": "Le changement de lieu, de période ou d’échelle demande un détour. Distinguer ce que la douane peut exiger et ce qui a franchi la frontière.",
+  "payoff": "Distinguer ce que la douane peut exiger et ce qui a franchi la frontière.",
+  "map_eligible": false,
+  "reader_policy": {
+    "min_age": 14,
+    "long_form": false
+  },
+  "lineage": {
+    "claim_ids": [
+      "PT-C26",
+      "PT-C27",
+      "PT-C275"
+    ],
+    "source_ids": [
+      "PT-S141",
+      "PT-S232"
+    ],
+    "bridge_ids": [],
+    "hil_ids": [
+      "HIL-01",
+      "HIL-03"
+    ],
+    "drift_paths": [],
+    "origin_paths": []
+  },
+  "placement": {
+    "section_anchor": "9. La licence des cent pipes",
+    "return_to": "anchor:Quatre mois plus tard, le 27 mai"
+  },
+  "zoom_excursion": null,
+  "analysis": null,
+  "visual": null,
+  "content": {
+    "takeaway": "Distinguer ce que la douane peut exiger et ce qui a franchi la frontière.",
+    "body_markdown": "Quittons le fleuve à Porto pour retrouver bien en amont la frontière de Trás-os-Montes. À Freixo, le 28 décembre 1517, un compte porte sur deux charges évaluées à 9 000 réis. La *dízima* due s’élève à 900 réis. Voici une opération où le nom du droit se laisse vérifier en faisant la division. La somme due vaut le dixième de la valeur déclarée.\n\nUne autre clause réserve une surprise. Huit draps, 300 réis par drap. On pourrait inscrire huit pièces de tissu sur une carte des marchandises qui passent. Or la fin de la phrase oblige le marchand à payer, qu’il fasse entrer les draps ou qu’il les laisse dehors. Notre carte pourrait bien avoir huit draps de trop. Les cent pipes de 1588 invitent à la même prudence, pour une tout autre raison.",
+    "legacy_titles": []
+  },
+  "render": {
+    "label": "Fausse piste",
+    "marker": "[SIDE-STORY:PT-SS12]",
+    "required_in_reader": false
+  }
+}

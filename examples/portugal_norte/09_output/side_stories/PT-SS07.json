@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.2",
+  "class": "side_story",
+  "id": "PT-SS07",
+  "kind": "detour",
+  "status": "candidate",
+  "lineage_quality": "full",
+  "title": "À quel moment faut-il un traducteur ?",
+  "arc": "ARC-06",
+  "related_arcs": [],
+  "purpose": "Suivre la séparation des usages écrits de part et d’autre du Minho.",
+  "reason_off_trunk": "Le changement de lieu, de période ou d’échelle demande un détour. Suivre la séparation des usages écrits de part et d’autre du Minho.",
+  "payoff": "Suivre la séparation des usages écrits de part et d’autre du Minho.",
+  "map_eligible": false,
+  "reader_policy": {
+    "min_age": 14,
+    "long_form": false
+  },
+  "lineage": {
+    "claim_ids": [
+      "PT-C220",
+      "PT-C221",
+      "PT-C222",
+      "PT-C223",
+      "PT-C251",
+      "PT-C272",
+      "PT-C298"
+    ],
+    "source_ids": [
+      "PT-S188",
+      "PT-S189",
+      "PT-S190",
+      "PT-S191",
+      "PT-S210",
+      "PT-S229",
+      "PT-S247"
+    ],
+    "bridge_ids": [],
+    "hil_ids": [
+      "HIL-05",
+      "HIL-08"
+    ],
+    "drift_paths": [],
+    "origin_paths": []
+  },
+  "placement": {
+    "section_anchor": "5. Un sou le jeudi saint",
+    "return_to": "anchor:Un autre revenu du bourg apparaît déjà"
+  },
+  "zoom_excursion": null,
+  "analysis": null,
+  "visual": null,
+  "content": {
+    "takeaway": "Suivre la séparation des usages écrits de part et d’autre du Minho.",
+    "body_markdown": "Le commis qui recopie une charte ne parle pas comme le poète qui compose une chanson. Pourtant, tous deux laissent une trace écrite et c’est souvent à eux que l’on demande quand le portugais a cessé d’être du galicien. Difficile de se mettre d’accord sur un jour de séparation. Les *cantigas*, chansons de la lyrique médiévale, appartiennent à une tradition commune aux deux côtés du Minho.\n\nOuvrons plutôt un registre du roi Dinis, le deuxième, commencé en 1291. Ce qui frappe, c’est la rareté du latin. La langue qu’on entend dans le pays se fait une place dans le travail de gouvernement. Et le prestige culturel se déplace vers le sud, vers Coimbra et Lisbonne. En Galice, à la fin du XVe siècle, le castillan gagne du terrain dans les documents.\n\nÀ Tui, sur la rive galicienne, un bail de 1407 a gardé les noms de ses preneurs, Constança Lourença et Gonçalo Peres. Vous les avez peut-être lus en portugais. Leur sonorité est un piège délicieux. Pour connaître la langue dans laquelle le chapitre de Tui a rédigé le contrat, il faut retrouver les phrases du scribe.\n\nPour l’habitant qui traverse le Minho, la distance entre deux manières de parler peut rester faible longtemps après que les chancelleries ont pris des habitudes différentes. La frontière se lit plus facilement au bas d’un acte qu’elle ne s’entend sur les deux berges.",
+    "legacy_titles": []
+  },
+  "render": {
+    "label": "Petit détour",
+    "marker": "[SIDE-STORY:PT-SS07]",
+    "required_in_reader": false
+  }
+}

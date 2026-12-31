@@ -1,0 +1,16 @@
+{
+  "id": "PT-C288",
+  "arc": "ARC-05",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Sur le site de la future douane, la Casa do Infante conserve des sols en mosaïque que le musée associe à une demeure romaine aisée.",
+  "claim": "Sur le site de la future douane, la Casa do Infante conserve des sols en mosaïque que le musée associe à une demeure romaine aisée.",
+  "bounded_by": "Fourchette romaine indicative. L’identification résidentielle relève de l’interprétation du musée. La profession du propriétaire reste inconnue.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S242"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C301",
+  "arc": "ARC-07",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le complexe de la Casa do Infante, dont le musée date la construction de 1325, a abrité la douane et l’atelier monétaire.",
+  "claim": "Le complexe de la Casa do Infante, dont le musée date la construction de 1325, a abrité la douane et l’atelier monétaire.",
+  "bounded_by": "1325 date le bâtiment. Les deux services ont pu arriver à des dates différentes. La naissance d’Henri sur place reste présumée.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S242"
+  ]
+}

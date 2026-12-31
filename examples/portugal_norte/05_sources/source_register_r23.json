@@ -1,0 +1,170 @@
+[
+  {
+    "id": "PT-S294",
+    "title": "Município de Ílhavo • agenda 229",
+    "url": "https://www.cm-ilhavo.pt/cmilhavo2020/uploads/document/file/6851/agendamaio_2018.pdf",
+    "date": "2018",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Município de Ílhavo • agenda 229",
+    "scope": "Município de Ílhavo • agenda 229",
+    "limitations": "Description technique publiée en 2018. La pratique décrite pour ce pêcheur ne vaut pas pour tous les équipages.",
+    "claims_supported": [
+      "PT-C353"
+    ]
+  },
+  {
+    "id": "PT-S295",
+    "title": "Município de Ílhavo • agenda 316",
+    "url": "https://www.cm-ilhavo.pt/cmilhavo2020/uploads/document/file/9815/agenda_ago2025.pdf",
+    "date": "2025",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Município de Ílhavo • agenda 316",
+    "scope": "Município de Ílhavo • agenda 316",
+    "limitations": "Retour historique publié en 2025. Les revenus et la proportion de saisonnières restent inconnus.",
+    "claims_supported": [
+      "PT-C354"
+    ]
+  },
+  {
+    "id": "PT-S296",
+    "title": "O fiel amigo • lettre citée via Bellotto",
+    "url": "https://scielo.pt/scielo.php?pid=S0873-65612013000300010&script=sci_arttext",
+    "date": "1773",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "O fiel amigo • lettre citée via Bellotto",
+    "scope": "O fiel amigo • lettre citée via Bellotto",
+    "limitations": "Lettre connue par citation indirecte. La jeune fille n’exprime pas elle-même ses goûts dans cet extrait.",
+    "claims_supported": [
+      "PT-C355"
+    ]
+  },
+  {
+    "id": "PT-S297",
+    "title": "DGADR • Cura tradicional portuguesa",
+    "url": "https://tradicional.dgadr.gov.pt/pt/cat/peixe-e-produtos-do-mar-rio/423-bacalhau-de-cura-tradicional-portuguesa-etg",
+    "date": "2026",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "DGADR • Cura tradicional portuguesa",
+    "scope": "DGADR • Cura tradicional portuguesa",
+    "limitations": "Procédé défini pour cette spécialité dans la fiche contemporaine. Aucun lien établi avec le poisson de Vila Real en 1773.",
+    "claims_supported": [
+      "PT-C356"
+    ]
+  },
+  {
+    "id": "PT-S298",
+    "title": "JPN Universidade do Porto • reportage",
+    "url": "https://www.jpn.up.pt/2024/12/12/o-segredo-de-um-bom-bacalhau-tem-de-ser-amarelinho/",
+    "date": "2024",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "JPN Universidade do Porto • reportage",
+    "scope": "JPN Universidade do Porto • reportage",
+    "limitations": "Le geste est documenté. Le pays d’origine de ces morceaux n’est pas établi.",
+    "claims_supported": [
+      "PT-C357"
+    ]
+  },
+  {
+    "id": "PT-S299",
+    "title": "Diário da República, Decreto-Lei 86/86",
+    "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-1986-227450",
+    "date": "1926",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Diário da República",
+    "scope": "Diário da República, Decreto-Lei 86/86",
+    "limitations": "Rappel historique de 1986. Les caves existaient avant la contrainte.",
+    "claims_supported": [
+      "PT-C358",
+      "PT-C359",
+      "PT-C360"
+    ]
+  },
+  {
+    "id": "PT-S300",
+    "title": "RTP Ensina, A Batalha de Alcântara",
+    "url": "https://ensina.rtp.pt/artigo/a-batalha-de-alcantara-e-o-exilio-de-dom-antonio/",
+    "date": "1580",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "RTP Ensina",
+    "scope": "RTP Ensina, A Batalha de Alcântara",
+    "limitations": "Distinguer opération militaire et reconnaissance aux Cortes.",
+    "claims_supported": [
+      "PT-C361"
+    ]
+  },
+  {
+    "id": "PT-S301",
+    "title": "Assembleia da República, A Independência do Brasil",
+    "url": "https://www.parlamento.pt/Parlamento/Paginas/independencia-brasil-mostra-documental.aspx",
+    "date": "1822",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Assembleia da República",
+    "scope": "Assembleia da República, A Independência do Brasil",
+    "limitations": "À distinguer de la reconnaissance diplomatique.",
+    "claims_supported": [
+      "PT-C362"
+    ]
+  },
+  {
+    "id": "PT-S302",
+    "title": "RTP Ensina, A guerra civil entre liberais e absolutistas",
+    "url": "https://ensina.rtp.pt/explicador/a-guerra-civil-entre-liberais-e-absolutistas-h65/",
+    "date": "1832",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "RTP Ensina",
+    "scope": "RTP Ensina, A guerra civil entre liberais e absolutistas",
+    "limitations": "Mindelo désigne usuellement l’opération. Le lieu de débarquement précis est laissé ouvert.",
+    "claims_supported": [
+      "PT-C363",
+      "PT-C364"
+    ]
+  },
+  {
+    "id": "PT-S303",
+    "title": "RTP Ensina, O Mapa Cor-de-Rosa e o Ultimato Inglês",
+    "url": "https://ensina.rtp.pt/artigo/ultimato-ingles/",
+    "date": "1890",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "RTP Ensina",
+    "scope": "RTP Ensina, O Mapa Cor-de-Rosa e o Ultimato Inglês",
+    "limitations": "Distinguer prétentions et contrôle du territoire.",
+    "claims_supported": [
+      "PT-C365"
+    ]
+  },
+  {
+    "id": "PT-S304",
+    "title": "Assembleia da República, As Constituições",
+    "url": "https://www.parlamento.pt/Parlamento/Paginas/PercursosConstituicao.aspx",
+    "date": "1910",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Assembleia da República",
+    "scope": "Assembleia da República, As Constituições",
+    "limitations": "Date distincte de l’adoption de la Constitution.",
+    "claims_supported": [
+      "PT-C366"
+    ]
+  }
+]

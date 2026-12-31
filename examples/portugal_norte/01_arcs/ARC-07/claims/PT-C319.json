@@ -1,0 +1,16 @@
+{
+  "id": "PT-C319",
+  "arc": "ARC-07",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le monastère de São Bento da Vitória, à l’Olival, sert d’hôpital pendant le siège en 1832, quand les moines le quittent.",
+  "claim": "Le monastère de São Bento da Vitória, à l’Olival, sert d’hôpital pendant le siège en 1832, quand les moines le quittent.",
+  "bounded_by": "La notice situe le monastère près de la judiaria. Elle n’établit pas de continuité de parcelle.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S265"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C286",
+  "arc": "ARC-05",
+  "hil": "HIL-02",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Sur la route d’Olisipo à Bracara, l’Itinéraire d’Antonin place Calem au dernier relais avant Braga.",
+  "claim": "Sur la route d’Olisipo à Bracara, l’Itinéraire d’Antonin place Calem au dernier relais avant Braga.",
+  "bounded_by": "La datation de la compilation sous Dioclétien est proposée. Ce relevé ne prouve aucune cérémonie de dénomination par Brutus.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S240"
+  ]
+}

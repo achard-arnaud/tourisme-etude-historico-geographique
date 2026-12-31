@@ -1,0 +1,16 @@
+{
+  "id": "PT-C363",
+  "arc": "ARC-07",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "En 1832, Pierre débarque au nord du Portugal avec une force libérale et l’appui anglais. Les libéraux sont assiégés à Porto par les partisans de Michel.",
+  "claim": "En 1832, Pierre débarque au nord du Portugal avec une force libérale et l’appui anglais. Les libéraux sont assiégés à Porto par les partisans de Michel.",
+  "bounded_by": "Mindelo désigne usuellement l’opération. Le lieu de débarquement précis est laissé ouvert.",
+  "run": "PT-R23",
+  "source_ids": [
+    "PT-S302"
+  ]
+}

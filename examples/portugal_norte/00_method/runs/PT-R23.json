@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "run_id": "PT-R23",
+  "status": "draft",
+  "mode": "research",
+  "project_roots": [
+    "examples/portugal_norte"
+  ],
+  "runtime_context_files": [],
+  "state_before": {
+    "research": "352 fiches, 763 arêtes, 202 fragments candidats.",
+    "canonical_markdown": "09_output/report.md",
+    "reader_export": ""
+  },
+  "dispatched_skills": [
+    "dc-atomize-evidence",
+    "dc-review-knowledge-graph",
+    "dc-compose-side-stories",
+    "dc-revise-iteratively"
+  ],
+  "skipped_skills": [],
+  "validations": [
+    "qa_project",
+    "qa_composition_pipeline",
+    "audit_source_coverage",
+    "graph_loopback"
+  ],
+  "state_after": {
+    "research": "366 fiches, 791 arêtes, 216 fragments candidats.",
+    "canonical_markdown": "09_output/report.md",
+    "reader_export": ""
+  },
+  "promotion_decision": "hold",
+  "next": [
+    "04_graph/revue_r23.md"
+  ],
+  "claim_ids": [
+    "PT-C353",
+    "PT-C354",
+    "PT-C355",
+    "PT-C356",
+    "PT-C357",
+    "PT-C358",
+    "PT-C359",
+    "PT-C360",
+    "PT-C361",
+    "PT-C362",
+    "PT-C363",
+    "PT-C364",
+    "PT-C365",
+    "PT-C366"
+  ],
+  "scope": "Trois révisions de la nouvelle histoire, sept détours, arbitrage des pièces restantes",
+  "parallel_story": "09_output/porto_chronologique/recit.md"
+}

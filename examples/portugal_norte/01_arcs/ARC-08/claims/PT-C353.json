@@ -1,0 +1,16 @@
+{
+  "id": "PT-C353",
+  "arc": "ARC-08",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Dans le récit d’Ílhavo, le pêcheur debout et seul à l’avant du dóri protège ses mains du froid par des moufles de laine et du frottement de la ligne par une bague de caoutchouc rainurée, la nepa.",
+  "claim": "Dans le récit d’Ílhavo, le pêcheur debout et seul à l’avant du dóri protège ses mains du froid par des moufles de laine et du frottement de la ligne par une bague de caoutchouc rainurée, la nepa.",
+  "bounded_by": "Description technique publiée en 2018. La pratique décrite pour ce pêcheur ne vaut pas pour tous les équipages.",
+  "run": "PT-R23",
+  "source_ids": [
+    "PT-S294"
+  ]
+}

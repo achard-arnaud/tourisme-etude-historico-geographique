@@ -1,0 +1,16 @@
+{
+  "id": "PT-C352",
+  "arc": "ARC-07",
+  "hil": "HIL-07",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Aux Cortes de Tomar de 1581, Philippe Ier du Portugal accepte le maintien de la langue, de la monnaie, des frontières et des institutions du royaume.",
+  "claim": "Aux Cortes de Tomar de 1581, Philippe Ier du Portugal accepte le maintien de la langue, de la monnaie, des frontières et des institutions du royaume.",
+  "bounded_by": "Engagements, non bilan de leur application.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S293"
+  ]
+}

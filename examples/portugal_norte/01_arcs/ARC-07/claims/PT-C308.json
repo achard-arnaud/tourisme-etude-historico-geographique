@@ -1,0 +1,16 @@
+{
+  "id": "PT-C308",
+  "arc": "ARC-07",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Porto mobilise et équipe une partie de la flotte engagée contre Ceuta en 1415.",
+  "claim": "Porto mobilise et équipe une partie de la flotte engagée contre Ceuta en 1415.",
+  "bounded_by": "L’étude évoque aussi des réquisitions. L’armement ne prouve ni l’unanimité des marchands ni un menu.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S254"
+  ]
+}

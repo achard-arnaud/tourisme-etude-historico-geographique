@@ -1,0 +1,16 @@
+{
+  "id": "PT-C332",
+  "arc": "ARC-08",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Après la dictature militaire commencée en mai 1926, Salazar préside le Conseil de 1932 à 1968. Marcelo Caetano lui succède jusqu’à la chute du régime le 25 avril 1974.",
+  "claim": "Après la dictature militaire commencée en mai 1926, Salazar préside le Conseil de 1932 à 1968. Marcelo Caetano lui succède jusqu’à la chute du régime le 25 avril 1974.",
+  "bounded_by": "La date d’arrivée de Salazar à la présidence du Conseil n’est pas celle de la mise en place constitutionnelle de l’Estado Novo.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S277"
+  ]
+}

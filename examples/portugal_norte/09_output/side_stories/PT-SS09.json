@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.2",
+  "class": "side_story",
+  "id": "PT-SS09",
+  "kind": "detour",
+  "status": "candidate",
+  "lineage_quality": "full",
+  "title": "À Bragança, la pierre et la sentence",
+  "arc": "ARC-07",
+  "related_arcs": [],
+  "purpose": "Distinguer le pilori municipal, le Saint-Office et les usages communautaires.",
+  "reason_off_trunk": "Le changement de lieu, de période ou d’échelle demande un détour. Distinguer le pilori municipal, le Saint-Office et les usages communautaires.",
+  "payoff": "Distinguer le pilori municipal, le Saint-Office et les usages communautaires.",
+  "map_eligible": false,
+  "reader_policy": {
+    "min_age": 14,
+    "long_form": false
+  },
+  "lineage": {
+    "claim_ids": [
+      "PT-C167",
+      "PT-C168",
+      "PT-C169",
+      "PT-C170",
+      "PT-C83"
+    ],
+    "source_ids": [
+      "PT-S05",
+      "PT-S137",
+      "PT-S77"
+    ],
+    "bridge_ids": [],
+    "hil_ids": [
+      "HIL-01",
+      "HIL-04",
+      "HIL-05",
+      "HIL-08"
+    ],
+    "drift_paths": [],
+    "origin_paths": []
+  },
+  "placement": {
+    "section_anchor": "9. La licence des cent pipes",
+    "return_to": "anchor:À Porto, le Campo do Olival avait"
+  },
+  "zoom_excursion": null,
+  "analysis": null,
+  "visual": null,
+  "content": {
+    "takeaway": "Distinguer le pilori municipal, le Saint-Office et les usages communautaires.",
+    "body_markdown": "Près de la Domus Municipalis de Bragança, on pouvait autrefois voir le pilori. Le monument a changé de place en 1860. Son attribution au XIIIe siècle demeure prudente. Qu’apprenons-nous du condamné en tournant autour de cette pierre ? Bien peu. Pour savoir ce qu’il risque, mieux vaut ouvrir un dossier.\n\nLe 18 novembre 1708, le boutiquier Francisco de Sá Carrança, de Bragança, est frappé de trois années de bannissement hors du royaume. C’est l’Inquisition de Coimbra qui apparaît dans sa notice. Rien ici ne le conduit au pilori.\n\nÀ Rio de Onor, bien plus tard, un témoignage publié en 1950 décrit un moyen de pression qu’on ne voit sur aucune place. Celui qui refuse de payer risque de ne plus pouvoir mener ses bêtes au pâturage avec le troupeau commun. Le même récit mentionne une amende de dix escudos. La menace prend son poids dans la dépendance de chacun envers ses voisins.",
+    "legacy_titles": []
+  },
+  "render": {
+    "label": "Petit détour",
+    "marker": "[SIDE-STORY:PT-SS09]",
+    "required_in_reader": false
+  }
+}

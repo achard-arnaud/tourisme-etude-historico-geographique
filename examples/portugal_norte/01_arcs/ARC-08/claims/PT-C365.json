@@ -1,0 +1,16 @@
+{
+  "id": "PT-C365",
+  "arc": "ARC-08",
+  "hil": "HIL-07",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "L’ultimatum britannique de 1890 vise les prétentions territoriales portugaises entre l’Angola et le Mozambique.",
+  "claim": "L’ultimatum britannique de 1890 vise les prétentions territoriales portugaises entre l’Angola et le Mozambique.",
+  "bounded_by": "Distinguer prétentions et contrôle du territoire.",
+  "run": "PT-R23",
+  "source_ids": [
+    "PT-S303"
+  ]
+}

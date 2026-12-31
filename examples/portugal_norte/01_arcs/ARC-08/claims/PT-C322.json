@@ -1,0 +1,16 @@
+{
+  "id": "PT-C322",
+  "arc": "ARC-08",
+  "hil": "HIL-02",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le 4 novembre 1877, l’ouverture du pont Maria Pia permet la liaison ferroviaire entre nord et sud au-dessus du Douro.",
+  "claim": "Le 4 novembre 1877, l’ouverture du pont Maria Pia permet la liaison ferroviaire entre nord et sud au-dessus du Douro.",
+  "bounded_by": "Il s’agit du franchissement ferroviaire, distinct du futur pont Luiz I.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S268"
+  ]
+}

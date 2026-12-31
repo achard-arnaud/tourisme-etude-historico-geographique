@@ -1,0 +1,16 @@
+{
+  "id": "PT-C359",
+  "arc": "ARC-08",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le gouvernement crée à Régua un entrepôt expérimental et transitoire en 1978.",
+  "claim": "Le gouvernement crée à Régua un entrepôt expérimental et transitoire en 1978.",
+  "bounded_by": "Ni abrogation générale ni bilan des volumes.",
+  "run": "PT-R23",
+  "source_ids": [
+    "PT-S299"
+  ]
+}

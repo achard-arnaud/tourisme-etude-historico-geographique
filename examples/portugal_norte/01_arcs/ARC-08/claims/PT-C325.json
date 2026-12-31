@@ -1,0 +1,16 @@
+{
+  "id": "PT-C325",
+  "arc": "ARC-08",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le soulèvement républicain de Porto du 31 janvier 1891 échoue dans le contexte des protestations contre la capitulation devant l’ultimatum britannique.",
+  "claim": "Le soulèvement républicain de Porto du 31 janvier 1891 échoue dans le contexte des protestations contre la capitulation devant l’ultimatum britannique.",
+  "bounded_by": "Le récit parlementaire est commémoratif. La République est proclamée en octobre 1910.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S271"
+  ]
+}

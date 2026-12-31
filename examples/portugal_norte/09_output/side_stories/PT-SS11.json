@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.2",
+  "class": "side_story",
+  "id": "PT-SS11",
+  "kind": "detour",
+  "status": "candidate",
+  "lineage_quality": "full",
+  "title": "La fille qui boudait la morue",
+  "arc": "ARC-08",
+  "related_arcs": [],
+  "purpose": "Reconstituer le trajet d’une denrée depuis le travail en mer et à terre jusqu’au marché intérieur.",
+  "reason_off_trunk": "Le changement de lieu, de période ou d’échelle demande un détour. Reconstituer le trajet d’une denrée depuis le travail en mer et à terre jusqu’au marché intérieur.",
+  "payoff": "Reconstituer le trajet d’une denrée depuis le travail en mer et à terre jusqu’au marché intérieur.",
+  "map_eligible": false,
+  "reader_policy": {
+    "min_age": 14,
+    "long_form": true
+  },
+  "lineage": {
+    "claim_ids": [
+      "PT-C12",
+      "PT-C197",
+      "PT-C198",
+      "PT-C199",
+      "PT-C200",
+      "PT-C201",
+      "PT-C202",
+      "PT-C203",
+      "PT-C204",
+      "PT-C205",
+      "PT-C206",
+      "PT-C207",
+      "PT-C210",
+      "PT-C211",
+      "PT-C213",
+      "PT-C264",
+      "PT-C279",
+      "PT-C353",
+      "PT-C354",
+      "PT-C355",
+      "PT-C356"
+    ],
+    "source_ids": [
+      "PT-S11",
+      "PT-S165",
+      "PT-S166",
+      "PT-S167",
+      "PT-S168",
+      "PT-S169",
+      "PT-S170",
+      "PT-S171",
+      "PT-S172",
+      "PT-S173",
+      "PT-S174",
+      "PT-S178",
+      "PT-S179",
+      "PT-S181",
+      "PT-S221",
+      "PT-S235",
+      "PT-S294",
+      "PT-S295",
+      "PT-S296",
+      "PT-S297"
+    ],
+    "bridge_ids": [],
+    "hil_ids": [
+      "HIL-01",
+      "HIL-03",
+      "HIL-04",
+      "HIL-05",
+      "HIL-06",
+      "HIL-07"
+    ],
+    "drift_paths": [],
+    "origin_paths": []
+  },
+  "placement": {
+    "section_anchor": "15. L’adresse qu’on vous donne",
+    "return_to": "anchor:À Porto, le pouvoir de l’Estado Novo"
+  },
+  "zoom_excursion": null,
+  "analysis": null,
+  "visual": null,
+  "content": {
+    "takeaway": "Reconstituer le trajet d’une denrée depuis le travail en mer et à terre jusqu’au marché intérieur.",
+    "body_markdown": "Le 20 septembre 1773, une femme de Vila Real écrit à son mari, le seigneur de Mateus, alors gouverneur de São Paulo au Brésil. Elle juge utile de faire traverser l’Atlantique à une plainte au sujet d’une fille du gouverneur. À en croire l’épistolière, il faut à cette jeune personne de la poule, de la poulette et des douceurs. Le bœuf la dégoûte. La morue aussi, écrit-elle. Or, dit-elle, c’est le seul poisson qui arrive jusque chez eux.\n\nOn aimerait entendre la version de la jeune fille. À défaut, sa mauvaise réputation à table nous vaut de savoir que le poisson de mer parvenait jusqu’à cette maison du Trás-os-Montes. Par quelle route ? La lettre s’en tient au menu. Un demi-siècle plus tard, parmi les marchandises que les muletiers acheminent dans la région depuis Lisbonne et Porto, on retrouve la morue en compagnie du riz, du sucre et du sel.\n\nC’est le sel qui permet de comprendre comment un poisson peut tenir compagnie à un sac de riz. Dès le début du XVIᵉ siècle, des navires partent chaque printemps de France, d’Espagne et du Portugal pour Terre-Neuve. Dans la pêche dite verte, une forte salaison permet de garder les prises jusqu’au retour. À terre, les jours où l’Église prescrit de s’abstenir de viande ouvrent un débouché au poisson. Pour qui habite loin de la côte, la morue salée a une qualité précieuse. Elle peut attendre son jour.\n\nÀ Fécamp, en mars 1903, soixante-treize navires appareillent pour la pêche à la morue. Sur le dessin d’un trois-mâts terre-neuvier publié par le musée, on reconnaît le métier du navire à ce qu’il emporte sur son pont. Sous le mât de misaine, à l’avant, des chevalets appelés rances soutiennent des piles de petites embarcations. Ce sont les doris. Une fois sur les lieux de pêche, le grand voilier devient le point de ralliement de ces petits bateaux. Le patron du doris y revient livrer sa prise.\n\nLe musée de Fécamp nous a laissés sur le pont du voilier. Un récit publié à Ílhavo, au Portugal, nous fait descendre au ras de l’eau. Ici, le bateau s’appelle un dóri. À l’avant, le pêcheur se tient debout, seul. Ses épaisses moufles de laine le protègent du froid. Mais il a un autre ennemi, le fil qui lui scie les mains quand il remonte le poisson. Il fait courir la ligne dans la rainure d’un anneau en caoutchouc, la nepa. Le poids de chaque morue passe un instant par ce petit creux.\n\nÀ l’échelle du pays, la morue occupe une place assez singulière pour que l’Estado Novo lui consacre une commission. Un décret du 5 juin 1934 la charge d’en réglementer le commerce. Trois ans plus tard, en 1937, naissent deux des navires de la flotte blanche portugaise qui iraient pêcher à Terre-Neuve, le Creoula et le Santa Maria Manuela.\n\nEt quand les bateaux rentrent, qui retourne le poisson ? À Ílhavo, c’est par ce geste qu’une exposition de 2025 rappelle le travail des femmes dans les séchoirs. Pour certaines, la saison de la morue pouvait alterner avec celle des travaux agricoles. Deux calendriers se rejoignaient dans les revenus d’un même foyer, selon ce que la terre et la mer donnaient à faire.\n\nOn aurait tort de croire qu’il suffit, pour sécher une morue, de l’exposer à l’air. Dans la préparation qui porte aujourd’hui le nom de Bacalhau de Cura Tradicional Portuguesa, le salage précède le séchage. Entre les deux, il faut défaire une pile entière de poissons déjà pressés pour la refaire couche par couche. Les premiers du dessus finissent tout en bas. La pile repart sous la presse. Il s’agit là d’une spécialité bien précise. On ignore quelle préparation avait tant déplu à la jeune fille de Vila Real.\n\nÀ Terre-Neuve aussi, le calendrier a changé. En juillet 1992, le Canada ferme la pêche à la morue du Nord. Trente-deux ans séparent le moratoire de la réouverture commerciale de 2024. Dans la zone désignée par le code 2J3KL, le Canada autorise alors jusqu’à 18 000 tonnes de prises. La limite fait plus que doubler dès la campagne suivante, à 38 000 tonnes. Pour 2026–2027, elle est fixée à 59 000 tonnes. Le chiffre dit jusqu’où les pêcheurs peuvent aller. Pour connaître les prises réelles, il faudrait les comptes du débarquement.",
+    "legacy_titles": []
+  },
+  "render": {
+    "label": "Petit détour",
+    "marker": "[SIDE-STORY:PT-SS11]",
+    "required_in_reader": false
+  }
+}

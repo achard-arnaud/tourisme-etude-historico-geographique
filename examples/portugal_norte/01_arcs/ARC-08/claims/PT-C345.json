@@ -1,0 +1,16 @@
+{
+  "id": "PT-C345",
+  "arc": "ARC-08",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le texte cité propose une réclamation à l’industriel, puis un recours à l’État.",
+  "claim": "Le texte cité propose une réclamation à l’industriel, puis un recours à l’État.",
+  "bounded_by": "Proposition de recours, sans résultat attesté.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S288"
+  ]
+}

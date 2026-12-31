@@ -1,0 +1,16 @@
+{
+  "id": "PT-C320",
+  "arc": "ARC-07",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "En août 1833, une offensive libérale à l’est met fin à treize mois de siège de Porto.",
+  "claim": "En août 1833, une offensive libérale à l’est met fin à treize mois de siège de Porto.",
+  "bounded_by": "Le dénouement militaire local précède la fin de la guerre civile.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S266"
+  ]
+}

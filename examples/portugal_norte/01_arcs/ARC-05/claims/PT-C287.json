@@ -1,0 +1,16 @@
+{
+  "id": "PT-C287",
+  "arc": "ARC-05",
+  "hil": "HIL-08",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Alarcão situe Cale à Porto et envisage qu’un débarcadère situé en face, sur la rive de Gaia, ait porté une forme du nom Portus Cale.",
+  "claim": "Alarcão situe Cale à Porto et envisage qu’un débarcadère situé en face, sur la rive de Gaia, ait porté une forme du nom Portus Cale.",
+  "bounded_by": "Hypothèse toponymique. L’occupation romaine des deux rives ne suffit pas à identifier le port par son nom.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S241"
+  ]
+}

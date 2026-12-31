@@ -1,0 +1,16 @@
+{
+  "id": "PT-C283",
+  "arc": "ARC-05",
+  "hil": "HIL-08",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Dans les interventions synthétisées autour de la Sé, des tessons anciens côtoient une lacune. Aucun dépôt antérieur au milieu du Ier millénaire avant notre ère n’y a été isolé.",
+  "claim": "Dans les interventions synthétisées autour de la Sé, des tessons anciens côtoient une lacune. Aucun dépôt antérieur au milieu du Ier millénaire avant notre ère n’y a été isolé.",
+  "bounded_by": "La borne désigne le seuil examiné. Une occupation au Bronze reste envisageable. Aucun acte de fondation ne se déduit des tessons.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S238"
+  ]
+}

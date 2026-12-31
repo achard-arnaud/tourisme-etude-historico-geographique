@@ -1,0 +1,16 @@
+{
+  "id": "PT-C361",
+  "arc": "ARC-07",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Philippe II d’Espagne fait avancer ses troupes sur le Portugal en 1580 pour obtenir le trône.",
+  "claim": "Philippe II d’Espagne fait avancer ses troupes sur le Portugal en 1580 pour obtenir le trône.",
+  "bounded_by": "Distinguer opération militaire et reconnaissance aux Cortes.",
+  "run": "PT-R23",
+  "source_ids": [
+    "PT-S300"
+  ]
+}

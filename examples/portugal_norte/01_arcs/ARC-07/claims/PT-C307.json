@@ -1,0 +1,16 @@
+{
+  "id": "PT-C307",
+  "arc": "ARC-07",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "En 1406 la seigneurie de Porto passe de l’évêque au roi.",
+  "claim": "En 1406 la seigneurie de Porto passe de l’évêque au roi.",
+  "bounded_by": "Le transfert des pouvoirs seigneuriaux ne signifie pas la disparition du pouvoir religieux.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S253"
+  ]
+}

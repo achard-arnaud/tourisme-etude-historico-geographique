@@ -1,0 +1,16 @@
+{
+  "id": "PT-C362",
+  "arc": "ARC-07",
+  "hil": "HIL-07",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "L’indépendance du Brésil proclamée par Pierre est associée au 7 septembre 1822.",
+  "claim": "L’indépendance du Brésil proclamée par Pierre est associée au 7 septembre 1822.",
+  "bounded_by": "À distinguer de la reconnaissance diplomatique.",
+  "run": "PT-R23",
+  "source_ids": [
+    "PT-S301"
+  ]
+}

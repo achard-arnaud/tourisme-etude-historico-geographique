@@ -1,0 +1,856 @@
+[
+  {
+    "id": "PT-S238",
+    "title": "Porto Vivo SRU, Plano de Gestão do Centro Histórico do Porto (2021)",
+    "url": "https://portovivosru.pt/files/uploads/cms/sru/5/files/16/2021_Plano_de_Gest%C3%A3o_do_CHP_Patrim%C3%B3nio_Mundial.pdf",
+    "date": "-1000",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Porto Vivo SRU",
+    "scope": "Porto Vivo SRU, Plano de Gestão do Centro Histórico do Porto (2021)",
+    "limitations": "La borne désigne le seuil examiné. Une occupation au Bronze reste envisageable. Aucun acte de fondation ne se déduit des tessons.",
+    "claims_supported": [
+      "PT-C283",
+      "PT-C284"
+    ]
+  },
+  {
+    "id": "PT-S239",
+    "title": "António Manuel S. P. Silva, As muralhas romanas do Porto. Um balanço arqueológico (2010–2011)",
+    "url": "https://ler.letras.up.pt/uploads/ficheiros/9310.pdf",
+    "date": "-200",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "António Manuel S. P. Silva",
+    "scope": "António Manuel S. P. Silva, As muralhas romanas do Porto. Um balanço arqueológico (2010–2011)",
+    "limitations": "Fourchette indicative. Les fouilles de la rue D. Hugo remontent aux années 1980. Les réfections empêchent d’attribuer tous les tronçons à une construction préromaine unique.",
+    "claims_supported": [
+      "PT-C285"
+    ]
+  },
+  {
+    "id": "PT-S240",
+    "title": "António Manuel S. P. Silva, Ocupação da época romana na cidade do Porto (2010)",
+    "url": "https://dialnet.unirioja.es/descarga/articulo/3282795.pdf",
+    "date": "284",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "António Manuel S. P. Silva",
+    "scope": "António Manuel S. P. Silva, Ocupação da época romana na cidade do Porto (2010)",
+    "limitations": "La datation de la compilation sous Dioclétien est proposée. Ce relevé ne prouve aucune cérémonie de dénomination par Brutus.",
+    "claims_supported": [
+      "PT-C286"
+    ]
+  },
+  {
+    "id": "PT-S241",
+    "title": "Jorge de Alarcão, Notas de arqueologia, epigrafia e toponímia III (2005)",
+    "url": "https://dialnet.unirioja.es/descarga/articulo/1428199.pdf",
+    "date": "-100",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Jorge de Alarcão",
+    "scope": "Jorge de Alarcão, Notas de arqueologia, epigrafia e toponímia III (2005)",
+    "limitations": "Hypothèse toponymique. L’occupation romaine des deux rives ne suffit pas à identifier le port par son nom.",
+    "claims_supported": [
+      "PT-C287",
+      "PT-C290"
+    ]
+  },
+  {
+    "id": "PT-S242",
+    "title": "Museu do Porto, Casa do Infante",
+    "url": "https://museudoporto.pt/estacao/casa-do-infante/",
+    "date": "1",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Museu do Porto",
+    "scope": "Museu do Porto, Casa do Infante",
+    "limitations": "Fourchette romaine indicative. L’identification résidentielle relève de l’interprétation du musée. La profession du propriétaire reste inconnue.",
+    "claims_supported": [
+      "PT-C288",
+      "PT-C301"
+    ]
+  },
+  {
+    "id": "PT-S243",
+    "title": "A. M. S. P. Silva et M. L. Real, Arqueologia e história da cidade do Porto no período tardo-antigo e alti-medieval (2022)",
+    "url": "https://www.museuarqueologicodocarmo.pt/publicacoes/arqueologia_historia/serie_13/Vol_73/P1_art01_AH_Vol73_web.pdf",
+    "date": "453",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "A. M. S. P. Silva et M. L. Real",
+    "scope": "A. M. S. P. Silva et M. L. Real, Arqueologia e história da cidade do Porto no período tardo-antigo e alti-medieval (2022)",
+    "limitations": "453–456 date la frappe. Ni l’arrivée des pièces sur le Douro ni le volume des échanges ne se déduisent de ces deux trouvailles.",
+    "claims_supported": [
+      "PT-C289",
+      "PT-C293",
+      "PT-C294",
+      "PT-C296"
+    ]
+  },
+  {
+    "id": "PT-S244",
+    "title": "Francesco Renzi et Andrea Mariani, Sobre as origens da diocese do Porto na Alta Idade Média (2020)",
+    "url": "https://ojs.letras.up.pt/index.php/Port/article/download/9171/8409/30360",
+    "date": "572",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Francesco Renzi et Andrea Mariani",
+    "scope": "Francesco Renzi et Andrea Mariani, Sobre as origens da diocese do Porto na Alta Idade Média (2020)",
+    "limitations": "La localisation de sa résidence et la chronologie d’un éventuel transfert restent discutées. La division ecclésiastique attribuée à Lugo en 569 ne tranche pas.",
+    "claims_supported": [
+      "PT-C291",
+      "PT-C292"
+    ]
+  },
+  {
+    "id": "PT-S245",
+    "title": "Mário Jorge Barroca, Fortificações e Povoamento no Norte de Portugal (Séc. IX a XI)",
+    "url": "https://ojs.letras.up.pt/index.php/Port/article/download/4219/3959/12723",
+    "date": "878",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Mário Jorge Barroca",
+    "scope": "Mário Jorge Barroca, Fortificações e Povoamento no Norte de Portugal (Séc. IX a XI)",
+    "limitations": "Ces mouvements à l’échelle régionale excluent un front immobile sur le Douro jusqu’en 1095. Ils ne décrivent pas chaque changement de maître dans Porto.",
+    "claims_supported": [
+      "PT-C295"
+    ]
+  },
+  {
+    "id": "PT-S246",
+    "title": "Doação da rainha D. Tareja, dans Foral dado ao Porto por D. Hugo",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Foral_dado_ao_Porto_por_D._Hugo_e_doa%C3%A7%C3%B5es_que_lhe_fez_a_S%C3%B1ra._D._Tereza_e_seu_filho_o_S%C3%B1r._D._Affonso_Henriques_e_tambem_a_carta_do_couto_da_Igreja_de_Cedofeita_%28IA_foraldadoaoporto00hugo%29.pdf",
+    "date": "1120",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Doação da rainha D. Tareja",
+    "scope": "Doação da rainha D. Tareja, dans Foral dado ao Porto por D. Hugo",
+    "limitations": "Texte consulté en traduction portugaise éditée. La donation du bourg est distincte du règlement des habitants de 1123.",
+    "claims_supported": [
+      "PT-C297",
+      "PT-C299"
+    ]
+  },
+  {
+    "id": "PT-S247",
+    "title": "Museu do Porto, Foral de D. Hugo, uma herança com 900 anos",
+    "url": "https://museudoporto.pt/recurso/um-objeto-e-seus-discursos-foral-de-d-hugo-uma-heranca-com-900-anos/",
+    "date": "1123",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Museu do Porto",
+    "scope": "Museu do Porto, Foral de D. Hugo, uma herança com 900 anos",
+    "limitations": "1123 date le texte transmis. Le support conservé est postérieur.",
+    "claims_supported": [
+      "PT-C298"
+    ]
+  },
+  {
+    "id": "PT-S248",
+    "title": "Quando os bispos eram senhores da cidade. A escrita na Sé do Porto na Idade Média",
+    "url": "https://research.unl.pt/ws/portalfiles/portal/175835199/2026_Mem_rias.pdf",
+    "date": "1123",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Quando os bispos eram senhores da cidade. A escrita na Sé do Porto na Idade Média",
+    "scope": "Quando os bispos eram senhores da cidade. A escrita na Sé do Porto na Idade Média",
+    "limitations": "1123 marque le cadre ancien du foral. Les conflits sont discontinus et ponctués d’accords. Les acteurs ne se répartissent pas mécaniquement entre ville haute et basse.",
+    "claims_supported": [
+      "PT-C300"
+    ]
+  },
+  {
+    "id": "PT-S249",
+    "title": "Câmara Municipal do Porto, 2.ª Revisão do PDM do Porto",
+    "url": "https://www.cm-porto.pt/files/uploads/cms/cmp/45/files/95/40-pdmp-ecd-ocup-solo.pdf",
+    "date": "1350",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Câmara Municipal do Porto",
+    "scope": "Câmara Municipal do Porto, 2.ª Revisão do PDM do Porto",
+    "limitations": "Le début du chantier se situe vers le milieu du siècle et précède le règne de Fernando.",
+    "claims_supported": [
+      "PT-C302"
+    ]
+  },
+  {
+    "id": "PT-S250",
+    "title": "Ben Trowbridge, The Anglo-Portuguese Treaty of Windsor, History of government",
+    "url": "https://history.blog.gov.uk/2016/05/09/historys-unparalleled-alliance-the-anglo-portuguese-treaty-of-windsor-9th-may-1386/",
+    "date": "1386",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Ben Trowbridge",
+    "scope": "Ben Trowbridge, The Anglo-Portuguese Treaty of Windsor, History of government",
+    "limitations": "Des accords anglo-portugais existaient déjà. La notice ne mesure aucun effet sur les vins.",
+    "claims_supported": [
+      "PT-C303"
+    ]
+  },
+  {
+    "id": "PT-S251",
+    "title": "FLUP, regestes de la commune juive de Porto, 1386 et 1388",
+    "url": "https://ler.letras.up.pt/uploads/ficheiros/6027.pdf",
+    "date": "1386",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "FLUP",
+    "scope": "FLUP, regestes de la commune juive de Porto, 1386 et 1388",
+    "limitations": "Regeste d’un acte inséré dans celui de 1388. Ce mandat ne date pas l’emménagement des familles.",
+    "claims_supported": [
+      "PT-C304",
+      "PT-C306"
+    ]
+  },
+  {
+    "id": "PT-S252",
+    "title": "Diocese do Porto, Duques de Edimburgo visitaram a catedral do Porto",
+    "url": "https://www.diocese-porto.pt/pt/noticias/not%C3%ADcias/duques-de-edimburgo-visitaram-a-catedral-do-porto/",
+    "date": "1387",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Diocese do Porto",
+    "scope": "Diocese do Porto, Duques de Edimburgo visitaram a catedral do Porto",
+    "limitations": "Cérémonie distincte de l’acte diplomatique de Windsor.",
+    "claims_supported": [
+      "PT-C305"
+    ]
+  },
+  {
+    "id": "PT-S253",
+    "title": "FLUP, étude du pouvoir municipal portuan, chap. II",
+    "url": "https://sigarra.up.pt/flup/pt/pub_geral.show_file?pi_doc_id=30448",
+    "date": "1406",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "FLUP",
+    "scope": "FLUP, étude du pouvoir municipal portuan, chap. II",
+    "limitations": "Le transfert des pouvoirs seigneuriaux ne signifie pas la disparition du pouvoir religieux.",
+    "claims_supported": [
+      "PT-C307"
+    ]
+  },
+  {
+    "id": "PT-S254",
+    "title": "Universidade do Porto, étude de la contribution portuane aux campagnes nord-africaines",
+    "url": "https://repositorio-aberto.up.pt/server/api/core/bitstreams/d8434860-5005-4883-99d5-e5bb41c2bd54/content",
+    "date": "1415",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Universidade do Porto",
+    "scope": "Universidade do Porto, étude de la contribution portuane aux campagnes nord-africaines",
+    "limitations": "L’étude évoque aussi des réquisitions. L’armement ne prouve ni l’unanimité des marchands ni un menu.",
+    "claims_supported": [
+      "PT-C308"
+    ]
+  },
+  {
+    "id": "PT-S255",
+    "title": "Visit Porto, Lendas do Porto",
+    "url": "https://visitporto.travel/pt-PT/poi/66058bbc43ba49000178fa33",
+    "date": "1415",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Visit Porto",
+    "scope": "Visit Porto, Lendas do Porto",
+    "limitations": "1415 est la date de l’épisode raconté. La première attestation du surnom reste à établir.",
+    "claims_supported": [
+      "PT-C309"
+    ]
+  },
+  {
+    "id": "PT-S256",
+    "title": "Universidade do Porto, étude des judiarias du Porto médiéval",
+    "url": "https://repositorio-aberto.up.pt/server/api/core/bitstreams/c31a0139-40fb-4b2c-9ff4-d4075e270e48/content",
+    "date": "1496",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Universidade do Porto",
+    "scope": "Universidade do Porto, étude des judiarias du Porto médiéval",
+    "limitations": "Ce jalon juridique ne permet pas de dater le départ de chaque famille ou les baptêmes forcés.",
+    "claims_supported": [
+      "PT-C310"
+    ]
+  },
+  {
+    "id": "PT-S257",
+    "title": "Visit Porto, Rua das Flores",
+    "url": "https://backoffice.visitporto.travel/pt-PT/poi/5cd04b56f979e000012c5e25",
+    "date": "1521",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Visit Porto",
+    "scope": "Visit Porto, Rua das Flores",
+    "limitations": "L’ouverture précède l’Union ibérique. Elle ne date pas les façades actuelles.",
+    "claims_supported": [
+      "PT-C311"
+    ]
+  },
+  {
+    "id": "PT-S258",
+    "title": "Cláudia Sofia Nunes Duarte, Judeus portugueses em Amesterdão no século XVII, 2019",
+    "url": "https://ler.letras.up.pt/uploads/ficheiros/17431.pdf",
+    "date": "1601",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Cláudia Sofia Nunes Duarte",
+    "scope": "Cláudia Sofia Nunes Duarte, Judeus portugueses em Amesterdão no século XVII, 2019",
+    "limitations": "La famille du rédacteur vient de Porto. L’autrice évoque aussi la visite inquisitoriale de 1618. L’échantillon ne mesure ni le flux total ni la cause de chaque départ.",
+    "claims_supported": [
+      "PT-C312"
+    ]
+  },
+  {
+    "id": "PT-S259",
+    "title": "Instituto dos Vinhos do Douro e Porto, História do Vinho do Porto",
+    "url": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/historia/",
+    "date": "1756",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Instituto dos Vinhos do Douro e Porto",
+    "scope": "Instituto dos Vinhos do Douro e Porto, História do Vinho do Porto",
+    "limitations": "L’objectif réglementaire ne prouve ni son efficacité ni une primauté mondiale.",
+    "claims_supported": [
+      "PT-C313"
+    ]
+  },
+  {
+    "id": "PT-S260",
+    "title": "Universidade do Porto, 250 Anos da criação da Aula Náutica do Porto",
+    "url": "https://repositorio-aberto.up.pt/server/api/core/bitstreams/0d27b646-38ce-4091-9516-a32fca86dadf/content",
+    "date": "1757",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Universidade do Porto",
+    "scope": "Universidade do Porto, 250 Anos da criação da Aula Náutica do Porto",
+    "limitations": "Corrige février 1756. La note donne plusieurs bilans des exécutions.",
+    "claims_supported": [
+      "PT-C314"
+    ]
+  },
+  {
+    "id": "PT-S261",
+    "title": "Irmandade dos Clérigos, Conjunto Arquitetónico Clérigos",
+    "url": "https://www.torredosclerigos.pt/torre-museu-igreja/",
+    "date": "1753",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Irmandade dos Clérigos",
+    "scope": "Irmandade dos Clérigos, Conjunto Arquitetónico Clérigos",
+    "limitations": "La chronologie du chantier ne désigne pas le commerce du vin comme son financeur.",
+    "claims_supported": [
+      "PT-C315"
+    ]
+  },
+  {
+    "id": "PT-S262",
+    "title": "Visit Portugal, The Factory House (Feitoria Inglesa)",
+    "url": "https://www.visitportugal.com/en/content/the-factory-house-feitoria-inglesa",
+    "date": "1790",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Visit Portugal",
+    "scope": "Visit Portugal, The Factory House (Feitoria Inglesa)",
+    "limitations": "La date concerne l’édifice. Le réseau des négociants est antérieur.",
+    "claims_supported": [
+      "PT-C316"
+    ]
+  },
+  {
+    "id": "PT-S263",
+    "title": "RTP Ensina, O desastre da ponte das barcas",
+    "url": "https://ensina.rtp.pt/artigo/o-desastre-da-ponte-das-barcas/",
+    "date": "1809",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "RTP Ensina",
+    "scope": "RTP Ensina, O desastre da ponte das barcas",
+    "limitations": "RTP propose environ quatre mille morts. La notice ne donne pas de décompte vérifiable.",
+    "claims_supported": [
+      "PT-C317"
+    ]
+  },
+  {
+    "id": "PT-S264",
+    "title": "Assembleia da República, Revolução Liberal, proclamation reproduite",
+    "url": "https://www.parlamento.pt/Parlamento/Paginas/revolucao-liberal.aspx",
+    "date": "1820",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Assembleia da República",
+    "scope": "Assembleia da República, Revolução Liberal, proclamation reproduite",
+    "limitations": "Extrait du texte transmis par le Parlement. Le vote et l’entrée en vigueur viennent plus tard.",
+    "claims_supported": [
+      "PT-C318"
+    ]
+  },
+  {
+    "id": "PT-S265",
+    "title": "U.Porto, Mosteiro de S. Bento da Vitória",
+    "url": "https://sigarra.up.pt/up/pt/web_base.gera_pagina?P_pagina=1006591",
+    "date": "1832",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "U.Porto",
+    "scope": "U.Porto, Mosteiro de S. Bento da Vitória",
+    "limitations": "La notice situe le monastère près de la judiaria. Elle n’établit pas de continuité de parcelle.",
+    "claims_supported": [
+      "PT-C319"
+    ]
+  },
+  {
+    "id": "PT-S266",
+    "title": "Cláudia Alexandra Neves Vieira, O Cerco do Porto, representações no periódico Gazeta de Lisboa",
+    "url": "https://ler.letras.up.pt/uploads/ficheiros/16256.pdf",
+    "date": "1832",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Cláudia Alexandra Neves Vieira",
+    "scope": "Cláudia Alexandra Neves Vieira, O Cerco do Porto, representações no periódico Gazeta de Lisboa",
+    "limitations": "Le dénouement militaire local précède la fin de la guerre civile.",
+    "claims_supported": [
+      "PT-C320"
+    ]
+  },
+  {
+    "id": "PT-S267",
+    "title": "Infraestruturas de Portugal, Ponte Luiz I, 140 anos a ligar as margens do Douro",
+    "url": "https://www.infraestruturasdeportugal.pt/index.php/pt-pt/ponte-luiz-i-140-anos-ligar-margens-do-douro",
+    "date": "1843",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Infraestruturas de Portugal",
+    "scope": "Infraestruturas de Portugal, Ponte Luiz I, 140 anos a ligar as margens do Douro",
+    "limitations": "Cette date concerne l’ouvrage suspendu. Un pont de bateaux le précédait.",
+    "claims_supported": [
+      "PT-C321"
+    ]
+  },
+  {
+    "id": "PT-S268",
+    "title": "Infraestruturas de Portugal, 145º Aniversário da inauguração da Ponte Maria Pia",
+    "url": "https://www.infraestruturasdeportugal.pt/pt-pt/node/5889",
+    "date": "1877",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Infraestruturas de Portugal",
+    "scope": "Infraestruturas de Portugal, 145º Aniversário da inauguração da Ponte Maria Pia",
+    "limitations": "Il s’agit du franchissement ferroviaire, distinct du futur pont Luiz I.",
+    "claims_supported": [
+      "PT-C322"
+    ]
+  },
+  {
+    "id": "PT-S269",
+    "title": "Infraestruturas de Portugal, Ponte Luiz I",
+    "url": "https://servicos.infraestruturasdeportugal.pt/a-descobrir/obras-de-arte/ponte-luiz-i",
+    "date": "1881",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Infraestruturas de Portugal",
+    "scope": "Infraestruturas de Portugal, Ponte Luiz I",
+    "limitations": "L’ancienne association de Seyrig avec Eiffel ne suffit pas à attribuer cet ouvrage à Eiffel.",
+    "claims_supported": [
+      "PT-C323"
+    ]
+  },
+  {
+    "id": "PT-S270",
+    "title": "Porto Vivo SRU, Ilhas, enquadramento histórico",
+    "url": "https://www.portovivosru.pt/files/uploads/cms/sru/9/files/Ilhas_miolo_web.pdf",
+    "date": "1800",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Porto Vivo SRU",
+    "scope": "Porto Vivo SRU, Ilhas, enquadramento histórico",
+    "limitations": "Il s’agit d’un type ancien, sans date de première construction ici. Ces dimensions ne décrivent pas chaque logement.",
+    "claims_supported": [
+      "PT-C324"
+    ]
+  },
+  {
+    "id": "PT-S271",
+    "title": "Assembleia da República, commémoration du 31 de Janeiro de 1891",
+    "url": "https://app.parlamento.pt/webutils/docs/doc.pdf?Inline=true&fich=a2a01036-5583-42e0-9013-42b7d92e8c16.doc&path=6148523063484d364c793968636d356c6443397a6158526c6379394a5745786c5a79394562324e31625756756447397a5357357059326c6864476c32595339684d6d45774d54417a4e6930314e54677a4c5451795a5441744f5441784d7930304d6d49335a446b795a54686a4d5459755a47396a",
+    "date": "1891",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Assembleia da República",
+    "scope": "Assembleia da República, commémoration du 31 de Janeiro de 1891",
+    "limitations": "Le récit parlementaire est commémoratif. La République est proclamée en octobre 1910.",
+    "claims_supported": [
+      "PT-C325"
+    ]
+  },
+  {
+    "id": "PT-S272",
+    "title": "Museu da Presidência da República, Hino Nacional",
+    "url": "https://www.museu.presidencia.pt/pt/conhecer/simbolos-nacionais/hino-nacional/",
+    "date": "1890",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Museu da Presidência da República",
+    "scope": "Museu da Presidência da República, Hino Nacional",
+    "limitations": "La composition précède la révolte de Porto. Cette notice ne décrit pas l’exécution de la marche en janvier 1891.",
+    "claims_supported": [
+      "PT-C326"
+    ]
+  },
+  {
+    "id": "PT-S273",
+    "title": "INSA, Museu da Saúde, photographie du Serviço Municipal de Desinfeção, Porto",
+    "url": "https://museudasaudedigital.insa.min-saude.pt/ficha.aspx?IPR=-1&id=2947&lang=PO&ns=216000",
+    "date": "1899",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "INSA",
+    "scope": "INSA, Museu da Saúde, photographie du Serviço Municipal de Desinfeção, Porto",
+    "limitations": "L’alerte clinique et la confirmation de la peste sont deux moments distincts.",
+    "claims_supported": [
+      "PT-C327",
+      "PT-C328"
+    ]
+  },
+  {
+    "id": "PT-S274",
+    "title": "Infraestruturas de Portugal, 100 anos da Estação de São Bento",
+    "url": "https://www.infraestruturasdeportugal.pt/pt-pt/node/2699",
+    "date": "1916",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Infraestruturas de Portugal",
+    "scope": "Infraestruturas de Portugal, 100 anos da Estação de São Bento",
+    "limitations": "L’inauguration du bâtiment ne date pas la première circulation ferroviaire à cet endroit.",
+    "claims_supported": [
+      "PT-C329"
+    ]
+  },
+  {
+    "id": "PT-S275",
+    "title": "Porto Vivo SRU, Projecto base de documento estratégico",
+    "url": "https://portovivosru.pt/files/uploads/cms/1633513078-l6gAQMwa90.pdf",
+    "date": "1916",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Porto Vivo SRU",
+    "scope": "Porto Vivo SRU, Projecto base de documento estratégico",
+    "limitations": "L’opération commence avant la Monarchie du Nord de 1919 et la dictature militaire de 1926.",
+    "claims_supported": [
+      "PT-C330"
+    ]
+  },
+  {
+    "id": "PT-S276",
+    "title": "Assembleia da República, Grupo Parlamentar PS, commémoration de la fin de la Monarquia do Norte",
+    "url": "https://app.parlamento.pt/webutils/docs/doc.pdf?Inline=true&fich=f752c99b-8a95-4af1-8f47-1319e2bb4ce3.docx&path=khZEdnMcqzKfGzWTxS%252fP8yhD84cB4vqfX2cAnQ75Y8oY9pZQnvoS2EufScPZixu2XeUdm%252ft3qW6Rwei8rIaKO%252bYfzpnkvwIqSYCFAsWsHQ6Nl2ocOJqdUFgGePSKNopcYq9hokRCPcOW40NJV4ynfip89eWyeIrs6YoYZKWh%252fEDXiRBys5pnfKmz73ijsoURurFNbfbcT%252biB1qLgG98Mi5%252b9ZKss2TojmKK%252fiOiMTOXoQLjCfZIDSzjyuGTi8%252bgdlpbng6RYZIIaZiKtF%252bQlJPXmxYSofcOS9Bk%252fG%252fRU9bLKSH5IDhctuHBEcwfEmdJvYQ2wvbAjCxJGwR5p3%252bvYfA5Mhlx9u0KalSgW0jETsh5NjTQGrM16vQ7un2Iofw%252f3J%252fvRfCalB%252bKWm3Qq%252fAkNeQ%253d%253d",
+    "date": "1919",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Assembleia da República",
+    "scope": "Assembleia da República, Grupo Parlamentar PS, commémoration de la fin de la Monarquia do Norte",
+    "limitations": "La source distingue la contre-révolution amorcée le 13 janvier de la restauration proclamée le 19. Elle ne s’étend pas à l’ensemble du pays.",
+    "claims_supported": [
+      "PT-C331"
+    ]
+  },
+  {
+    "id": "PT-S277",
+    "title": "Assembleia da República, Debates Parlamentares, Estado Novo",
+    "url": "https://debates.parlamento.pt/catalogo/r2",
+    "date": "1926",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Assembleia da República",
+    "scope": "Assembleia da República, Debates Parlamentares, Estado Novo",
+    "limitations": "La date d’arrivée de Salazar à la présidence du Conseil n’est pas celle de la mise en place constitutionnelle de l’Estado Novo.",
+    "claims_supported": [
+      "PT-C332"
+    ]
+  },
+  {
+    "id": "PT-S278",
+    "title": "RTP, O meu coração ficará no Porto, documentário sobre candidato a Belém Humberto Delgado em 1958",
+    "url": "https://www.rtp.pt/noticias/pais/o-meu-coracao-ficara-no-porto-documentario-sobre-candidato-a-belem-humberto-delgado-em-1958_a380522",
+    "date": "1958",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "RTP",
+    "scope": "RTP, O meu coração ficará no Porto, documentário sobre candidato a Belém Humberto Delgado em 1958",
+    "limitations": "Ce récit de presse sur un documentaire ne donne ni comptage précis ni mesure des intentions de vote.",
+    "claims_supported": [
+      "PT-C333"
+    ]
+  },
+  {
+    "id": "PT-S279",
+    "title": "Serralves, A nossa casa, visita ao Bairro da Bouça",
+    "url": "https://www.serralves.pt/atividades-serralves/2505-a-nossa-casa-visita-ao-bairro-da-bouca/",
+    "date": "1974",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Serralves",
+    "scope": "Serralves, A nossa casa, visita ao Bairro da Bouça",
+    "limitations": "La date du programme révolutionnaire ne vaut pas achèvement de l’ensemble.",
+    "claims_supported": [
+      "PT-C334"
+    ]
+  },
+  {
+    "id": "PT-S280",
+    "title": "UNESCO, Centro Histórico do Porto",
+    "url": "https://whc.unesco.org/document/133245",
+    "date": "1996",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "UNESCO",
+    "scope": "UNESCO, Centro Histórico do Porto",
+    "limitations": "Le périmètre patrimonial ne se confond ni avec la commune ni avec l’ancienne freguesia de la Sé.",
+    "claims_supported": [
+      "PT-C335"
+    ]
+  },
+  {
+    "id": "PT-S281",
+    "title": "Assembleia da República, Voto n.º 496/XIV",
+    "url": "https://app.parlamento.pt/webutils/docs/doc.pdf?Inline=true&fich=aa6fcd23-1e7f-48ea-bc27-3edb56adbe41.docx&path=6148523063484d364c793968636d356c6443397a6158526c6379395953565a4d5a5763765247396a6457316c626e52766330466a64476c32615752685a47565159584a735957316c626e52686369396859545a6d593251794d7930785a54646d4c5451345a574574596d4d794e79307a5a5752694e545a685a474a6c4e4445755a47396a65413d3d",
+    "date": "2001",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Assembleia da República",
+    "scope": "Assembleia da República, Voto n.º 496/XIV",
+    "limitations": "Le district de Porto et la ville de Porto sont distincts. Cet accident a lieu en amont des ponts urbains.",
+    "claims_supported": [
+      "PT-C336"
+    ]
+  },
+  {
+    "id": "PT-S282",
+    "title": "Metro do Porto, O Metro do Porto",
+    "url": "https://www.metrodoporto.pt/uploads/writer_file/document/224/20121205110234226793.pdf",
+    "date": "2002",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Metro do Porto",
+    "scope": "Metro do Porto, O Metro do Porto",
+    "limitations": "Il s’agit de la première section du réseau métropolitain.",
+    "claims_supported": [
+      "PT-C337"
+    ]
+  },
+  {
+    "id": "PT-S283",
+    "title": "Casa da Música, A Casa",
+    "url": "https://casadamusica.com/a-casa/",
+    "date": "2001",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Casa da Música",
+    "scope": "Casa da Música, A Casa",
+    "limitations": "Le millésime de l’événement culturel diffère de la date d’inauguration du bâtiment.",
+    "claims_supported": [
+      "PT-C338"
+    ]
+  },
+  {
+    "id": "PT-S284",
+    "title": "Município do Porto, Delimitação da Área de Reabilitação Urbana do Centro Histórico do Porto",
+    "url": "https://portaldomunicipe.cm-porto.pt/documents/20122/336274/ORU_CHP.pdf/b0fb405d-6d16-c9ca-0cba-1aeb8a153215?t=1620312571390",
+    "date": "1981",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Município do Porto",
+    "scope": "Município do Porto, Delimitação da Área de Reabilitação Urbana do Centro Histórico do Porto",
+    "limitations": "La baisse commence bien avant le récent essor touristique. Ce total ne concerne ni la seule Sé ni le périmètre exact du bien UNESCO.",
+    "claims_supported": [
+      "PT-C339"
+    ]
+  },
+  {
+    "id": "PT-S285",
+    "title": "Universidade do Porto, rapport joint au budget municipal de Porto 2025, annexe III",
+    "url": "https://www.cm-porto.pt/files/uploads/cms/Anexo%20III%20-%20Relatorio%202025%20%281%29.pdf",
+    "date": "2022",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Universidade do Porto",
+    "scope": "Universidade do Porto, rapport joint au budget municipal de Porto 2025, annexe III",
+    "limitations": "Ce sont des nuitées, pas des personnes. Les éditions statistiques varient, conserver les ordres de grandeur entre rapports.",
+    "claims_supported": [
+      "PT-C340"
+    ]
+  },
+  {
+    "id": "PT-S286",
+    "title": "Diário da República, Aviso n.º 24792/2026/2",
+    "url": "https://files.diariodarepublica.pt/2s/2026/10/195000000/0052000540.pdf",
+    "date": "2024",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Diário da República",
+    "scope": "Diário da República, Aviso n.º 24792/2026/2",
+    "limitations": "La ligne concerne la commune entière. Le rapprochement avec 2022 donne environ 4,8 puis 6,3 millions de nuitées, sans isoler le centre ni mesurer l’effet sur les loyers.",
+    "claims_supported": [
+      "PT-C341"
+    ]
+  },
+  {
+    "id": "PT-S287",
+    "title": "INE, Estatísticas de Rendas da Habitação ao Nível Local, 2024, destaque 645844109",
+    "url": "https://ine.pt/xportal/xmain?DESTAQUESdest_boui=645844109&DESTAQUESmodo=2&xpgid=ine_destaques&xpid=INE",
+    "date": "2024",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "INE",
+    "scope": "INE, Estatísticas de Rendas da Habitação ao Nível Local, 2024, destaque 645844109",
+    "limitations": "L’aire métropolitaine inclut d’autres communes. Ni les baux en cours ni le niveau des loyers à la Sé ne se déduisent de ce chiffre.",
+    "claims_supported": [
+      "PT-C342"
+    ]
+  },
+  {
+    "id": "PT-S288",
+    "title": "E. C. Cordeiro Gonçalves, Mutualismo ou tentativa de sindicalismo católico? (2007)",
+    "url": "https://ojs.letras.up.pt/index.php/historia/article/download/3744/3499/10866",
+    "date": "1899",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "E. C. Cordeiro Gonçalves",
+    "scope": "E. C. Cordeiro Gonçalves, Mutualismo ou tentativa de sindicalismo católico? (2007)",
+    "limitations": "Pas de montant ni de preuve de versement individuel.",
+    "claims_supported": [
+      "PT-C343",
+      "PT-C344",
+      "PT-C345"
+    ]
+  },
+  {
+    "id": "PT-S289",
+    "title": "António Valpaços, O associativismo de classe dos ourives no Porto (2020)",
+    "url": "https://ler.letras.up.pt/uploads/ficheiros/18243.pdf",
+    "date": "1909",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "António Valpaços",
+    "scope": "António Valpaços, O associativismo de classe dos ourives no Porto (2020)",
+    "limitations": "La décision ne prouve pas l’application de cet horaire.",
+    "claims_supported": [
+      "PT-C346",
+      "PT-C347"
+    ]
+  },
+  {
+    "id": "PT-S290",
+    "title": "RTP Ensina, Manifestis Probatum",
+    "url": "https://ensina.rtp.pt/artigo/a-bula-manifestis-probatum-o-documento-fundador-do-reino/",
+    "date": "1179",
+    "tier": "T0",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "RTP Ensina",
+    "scope": "RTP Ensina, Manifestis Probatum",
+    "limitations": "Traduction citée. La reconnaissance pontificale ne date pas la première prise de titre.",
+    "claims_supported": [
+      "PT-C348"
+    ]
+  },
+  {
+    "id": "PT-S291",
+    "title": "Managing Social Inequality, Social Science History",
+    "url": "https://www.cambridge.org/core/journals/social-science-history/article/managing-social-inequality-confraternal-charity-in-portugal-and-its-overseas-colonies/46888BE5BB88B24BA08C1BD30846F47D",
+    "date": "1497",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Managing Social Inequality",
+    "scope": "Managing Social Inequality, Social Science History",
+    "limitations": "Échelle du royaume. Aucun parcours individuel n’en découle.",
+    "claims_supported": [
+      "PT-C349"
+    ]
+  },
+  {
+    "id": "PT-S292",
+    "title": "Universidade do Porto, étude historique sur le judaïsme à Porto",
+    "url": "https://ler.letras.up.pt/uploads/ficheiros/8238.pdf",
+    "date": "1543",
+    "tier": "T1",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "Universidade do Porto",
+    "scope": "Universidade do Porto, étude historique sur le judaïsme à Porto",
+    "limitations": "Cérémonies publiques. Aucun bilan des condamnations n’est déduit.",
+    "claims_supported": [
+      "PT-C350",
+      "PT-C351"
+    ]
+  },
+  {
+    "id": "PT-S293",
+    "title": "RTP Ensina, A aclamação de Filipe I e o Pacto de Tomar",
+    "url": "https://ensina.rtp.pt/artigo/a-aclamacao-de-filipe-i-e-o-pacto-de-tomar/",
+    "date": "1581",
+    "tier": "T2",
+    "anchor_role": "corroborating bridge",
+    "provenance": "index_cache",
+    "author_or_institution": "RTP Ensina",
+    "scope": "RTP Ensina, A aclamação de Filipe I e o Pacto de Tomar",
+    "limitations": "Engagements, non bilan de leur application.",
+    "claims_supported": [
+      "PT-C352"
+    ]
+  }
+]

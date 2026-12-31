@@ -1,0 +1,16 @@
+{
+  "id": "PT-C328",
+  "arc": "ARC-08",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "À Porto, la lutte contre la peste de 1899 associe contrôle des ports et gares, isolement des malades et désinfection à domicile, y compris des matelas.",
+  "claim": "À Porto, la lutte contre la peste de 1899 associe contrôle des ports et gares, isolement des malades et désinfection à domicile, y compris des matelas.",
+  "bounded_by": "La notice décrit les mesures, sans quantifier leur efficacité respective.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S273"
+  ]
+}

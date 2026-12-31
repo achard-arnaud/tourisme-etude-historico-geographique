@@ -1,0 +1,16 @@
+{
+  "id": "PT-C347",
+  "arc": "ARC-08",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Dans la maison Correia, les ouvriers restent en grève à la fin du mois.",
+  "claim": "Dans la maison Correia, les ouvriers restent en grève à la fin du mois.",
+  "bounded_by": "Cet atelier ne représente pas tous les métiers.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S289"
+  ]
+}

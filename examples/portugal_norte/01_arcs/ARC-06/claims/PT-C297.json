@@ -1,0 +1,16 @@
+{
+  "id": "PT-C297",
+  "arc": "ARC-06",
+  "hil": "HIL-05",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "En 1120, Thérèse donne le bourg à l’église de Santa Maria de Porto, à l’évêque Hugo et à ses successeurs.",
+  "claim": "En 1120, Thérèse donne le bourg à l’église de Santa Maria de Porto, à l’évêque Hugo et à ses successeurs.",
+  "bounded_by": "Texte consulté en traduction portugaise éditée. La donation du bourg est distincte du règlement des habitants de 1123.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S246"
+  ]
+}

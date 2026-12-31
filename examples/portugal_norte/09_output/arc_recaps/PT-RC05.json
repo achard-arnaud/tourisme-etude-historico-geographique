@@ -1,0 +1,58 @@
+{
+  "id": "PT-RC05",
+  "arc": "ARC-05",
+  "class": "arc_recap",
+  "schema_version": "1.0",
+  "status": "candidate",
+  "causal_schema": {
+    "drivers": [
+      {
+        "summary": "Sur la route d’Olisipo à Bracara, l’Itinéraire d’Antonin place Calem au dernier relais avant Braga.",
+        "claim_id": "PT-C286"
+      }
+    ],
+    "amplifiers": [
+      {
+        "summary": "Sur le site de la future douane, la Casa do Infante conserve des sols en mosaïque que le musée associe à une demeure romaine aisée.",
+        "claim_id": "PT-C288"
+      }
+    ],
+    "constraints": [
+      {
+        "summary": "Dans les interventions synthétisées autour de la Sé, des tessons anciens côtoient une lacune. Aucun dépôt antérieur au milieu du Ier millénaire avant notre ère n’y a été isolé.",
+        "claim_id": "PT-C283"
+      }
+    ],
+    "consequences": [
+      {
+        "summary": "Alarcão situe Cale à Porto et envisage qu’un débarcadère situé en face, sur la rive de Gaia, ait porté une forme du nom Portus Cale.",
+        "claim_id": "PT-C287"
+      }
+    ]
+  },
+  "protagonists": [
+    {
+      "name": "Voyageurs sur la route de Braga",
+      "objective": "Identifier le relais avant Bracara",
+      "claim_ids": [
+        "PT-C286",
+        "PT-C288",
+        "PT-C283",
+        "PT-C287"
+      ]
+    }
+  ],
+  "what_changed": [
+    "La route nomme le relais. Les vestiges ne désignent pas une rive unique."
+  ],
+  "prepares_next": [
+    {
+      "bullet": "Quand le nom de Portucale entre-t-il dans les actes des puissants ?",
+      "bridge_ids": []
+    }
+  ],
+  "render": {
+    "marker": "[ARC-RECAP:PT-RC05]",
+    "required_in_reader": false
+  }
+}

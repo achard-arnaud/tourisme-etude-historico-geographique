@@ -1,0 +1,16 @@
+{
+  "id": "PT-C289",
+  "arc": "ARC-06",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Deux monnaies d’argent du roi suève Requiário, frappées à Braga, ont été retrouvées dans le bâtiment romain de la Casa do Infante.",
+  "claim": "Deux monnaies d’argent du roi suève Requiário, frappées à Braga, ont été retrouvées dans le bâtiment romain de la Casa do Infante.",
+  "bounded_by": "453–456 date la frappe. Ni l’arrivée des pièces sur le Douro ni le volume des échanges ne se déduisent de ces deux trouvailles.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S243"
+  ]
+}

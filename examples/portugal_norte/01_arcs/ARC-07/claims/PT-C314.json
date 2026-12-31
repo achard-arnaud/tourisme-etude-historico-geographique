@@ -1,0 +1,16 @@
+{
+  "id": "PT-C314",
+  "arc": "ARC-07",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La révolte dite des taverniers contre la compagnie des vins a lieu à Porto le 23 février 1757.",
+  "claim": "La révolte dite des taverniers contre la compagnie des vins a lieu à Porto le 23 février 1757.",
+  "bounded_by": "Corrige février 1756. La note donne plusieurs bilans des exécutions.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S260"
+  ]
+}

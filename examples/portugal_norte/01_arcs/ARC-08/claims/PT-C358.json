@@ -1,0 +1,16 @@
+{
+  "id": "PT-C358",
+  "arc": "ARC-08",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le préambule rappelle que la création de l’entrepôt exclusif de Gaia y a réuni les exportateurs de porto.",
+  "claim": "Le préambule rappelle que la création de l’entrepôt exclusif de Gaia y a réuni les exportateurs de porto.",
+  "bounded_by": "Rappel historique de 1986. Les caves existaient avant la contrainte.",
+  "run": "PT-R23",
+  "source_ids": [
+    "PT-S299"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C293",
+  "arc": "ARC-06",
+  "hil": "HIL-08",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Silva et Real confrontent un récit qui place la conquête de Portucale en 716 à une hypothèse liée aux opérations régionales de 713–714.",
+  "claim": "Silva et Real confrontent un récit qui place la conquête de Portucale en 716 à une hypothèse liée aux opérations régionales de 713–714.",
+  "bounded_by": "Les témoins divergent sur la date et sur les chefs. L’année 716 est une tradition à attribuer.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S243"
+  ]
+}

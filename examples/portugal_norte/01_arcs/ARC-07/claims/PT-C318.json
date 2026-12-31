@@ -1,0 +1,16 @@
+{
+  "id": "PT-C318",
+  "arc": "ARC-07",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Une proclamation du soulèvement de Porto du 24 août 1820 demande que les Cortes préparent une constitution.",
+  "claim": "Une proclamation du soulèvement de Porto du 24 août 1820 demande que les Cortes préparent une constitution.",
+  "bounded_by": "Extrait du texte transmis par le Parlement. Le vote et l’entrée en vigueur viennent plus tard.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S264"
+  ]
+}

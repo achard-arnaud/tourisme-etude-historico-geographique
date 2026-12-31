@@ -1,0 +1,16 @@
+{
+  "id": "PT-C330",
+  "arc": "ARC-08",
+  "hil": "HIL-02",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Après révision du projet, le chantier des Aliados débute en 1916. L’avenue prend forme à la fin des années vingt.",
+  "claim": "Après révision du projet, le chantier des Aliados débute en 1916. L’avenue prend forme à la fin des années vingt.",
+  "bounded_by": "L’opération commence avant la Monarchie du Nord de 1919 et la dictature militaire de 1926.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S275"
+  ]
+}

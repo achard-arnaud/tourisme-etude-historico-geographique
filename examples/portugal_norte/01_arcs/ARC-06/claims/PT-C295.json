@@ -1,0 +1,16 @@
+{
+  "id": "PT-C295",
+  "arc": "ARC-06",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Barroca distingue la progression vers Coimbra en 878, un repli vers le Douro entre 986 et 997 et la prise de Coimbra en 1064.",
+  "claim": "Barroca distingue la progression vers Coimbra en 878, un repli vers le Douro entre 986 et 997 et la prise de Coimbra en 1064.",
+  "bounded_by": "Ces mouvements à l’échelle régionale excluent un front immobile sur le Douro jusqu’en 1095. Ils ne décrivent pas chaque changement de maître dans Porto.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S245"
+  ]
+}

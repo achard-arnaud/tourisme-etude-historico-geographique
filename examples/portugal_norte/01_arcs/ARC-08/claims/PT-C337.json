@@ -1,0 +1,16 @@
+{
+  "id": "PT-C337",
+  "arc": "ARC-08",
+  "hil": "HIL-02",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le 7 décembre 2002, la ligne bleue ouvre de Trindade à Senhor de Matosinhos. Le métro reste gratuit jusqu’au lancement du service payant en janvier 2003.",
+  "claim": "Le 7 décembre 2002, la ligne bleue ouvre de Trindade à Senhor de Matosinhos. Le métro reste gratuit jusqu’au lancement du service payant en janvier 2003.",
+  "bounded_by": "Il s’agit de la première section du réseau métropolitain.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S282"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C356",
+  "arc": "ARC-08",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La fiche portugaise de la spécialité traditionnelle décrit un empilage du poisson salé, puis un transfert couche par couche qui inverse l’ordre des couches avant un nouveau pressage.",
+  "claim": "La fiche portugaise de la spécialité traditionnelle décrit un empilage du poisson salé, puis un transfert couche par couche qui inverse l’ordre des couches avant un nouveau pressage.",
+  "bounded_by": "Procédé défini pour cette spécialité dans la fiche contemporaine. Aucun lien établi avec le poisson de Vila Real en 1773.",
+  "run": "PT-R23",
+  "source_ids": [
+    "PT-S297"
+  ]
+}

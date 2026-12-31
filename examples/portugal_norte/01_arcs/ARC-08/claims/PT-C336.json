@@ -1,0 +1,16 @@
+{
+  "id": "PT-C336",
+  "arc": "ARC-08",
+  "hil": "HIL-02",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le 4 mars 2001, un pilier du pont Hintze Ribeiro s’effondre entre Castelo de Paiva et Entre-os-Rios, dans la commune de Penafiel.",
+  "claim": "Le 4 mars 2001, un pilier du pont Hintze Ribeiro s’effondre entre Castelo de Paiva et Entre-os-Rios, dans la commune de Penafiel.",
+  "bounded_by": "Le district de Porto et la ville de Porto sont distincts. Cet accident a lieu en amont des ponts urbains.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S281"
+  ]
+}

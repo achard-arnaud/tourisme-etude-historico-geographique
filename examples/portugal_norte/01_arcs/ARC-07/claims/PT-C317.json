@@ -1,0 +1,16 @@
+{
+  "id": "PT-C317",
+  "arc": "ARC-07",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Le 29 mars 1809, lors de l’entrée de Soult à Porto, le pont de bateaux cède sous la foule qui tente de fuir.",
+  "claim": "Le 29 mars 1809, lors de l’entrée de Soult à Porto, le pont de bateaux cède sous la foule qui tente de fuir.",
+  "bounded_by": "RTP propose environ quatre mille morts. La notice ne donne pas de décompte vérifiable.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S263"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C342",
+  "arc": "ARC-08",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "En 2024, le loyer médian des nouveaux baux est de 8,85 €/m² dans l’aire métropolitaine de Porto, contre 7,97 €/m² au Portugal.",
+  "claim": "En 2024, le loyer médian des nouveaux baux est de 8,85 €/m² dans l’aire métropolitaine de Porto, contre 7,97 €/m² au Portugal.",
+  "bounded_by": "L’aire métropolitaine inclut d’autres communes. Ni les baux en cours ni le niveau des loyers à la Sé ne se déduisent de ce chiffre.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S287"
+  ]
+}

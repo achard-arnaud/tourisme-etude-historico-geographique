@@ -1,0 +1,16 @@
+{
+  "id": "PT-C323",
+  "arc": "ARC-08",
+  "hil": "HIL-02",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Théophile Seyrig conçoit pour la Société Willebroeck le pont métallique à deux tabliers qui relie Porto à Gaia et remplace le pont suspendu. Il est inauguré le 31 octobre 1886.",
+  "claim": "Théophile Seyrig conçoit pour la Société Willebroeck le pont métallique à deux tabliers qui relie Porto à Gaia et remplace le pont suspendu. Il est inauguré le 31 octobre 1886.",
+  "bounded_by": "L’ancienne association de Seyrig avec Eiffel ne suffit pas à attribuer cet ouvrage à Eiffel.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S269"
+  ]
+}

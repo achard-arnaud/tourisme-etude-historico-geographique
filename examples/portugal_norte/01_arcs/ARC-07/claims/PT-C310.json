@@ -1,0 +1,16 @@
+{
+  "id": "PT-C310",
+  "arc": "ARC-07",
+  "hil": "HIL-05",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "L’étude place la fin du quartier juif institutionnel de l’Olival à l’édit d’expulsion du 5 décembre 1496.",
+  "claim": "L’étude place la fin du quartier juif institutionnel de l’Olival à l’édit d’expulsion du 5 décembre 1496.",
+  "bounded_by": "Ce jalon juridique ne permet pas de dater le départ de chaque famille ou les baptêmes forcés.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S256"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C331",
+  "arc": "ARC-08",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La restauration monarchique du Nord, qui hisse le drapeau bleu et blanc au gouvernement civil de Porto, dure du 19 janvier au 13 février 1919.",
+  "claim": "La restauration monarchique du Nord, qui hisse le drapeau bleu et blanc au gouvernement civil de Porto, dure du 19 janvier au 13 février 1919.",
+  "bounded_by": "La source distingue la contre-révolution amorcée le 13 janvier de la restauration proclamée le 19. Elle ne s’étend pas à l’ensemble du pays.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S276"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C343",
+  "arc": "ARC-08",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Pendant la peste, les catholiques appuient la contestation de l’aide accordée aux familles privées de travail.",
+  "claim": "Pendant la peste, les catholiques appuient la contestation de l’aide accordée aux familles privées de travail.",
+  "bounded_by": "Pas de montant ni de preuve de versement individuel.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S288"
+  ]
+}

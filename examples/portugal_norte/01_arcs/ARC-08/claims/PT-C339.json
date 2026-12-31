@@ -1,0 +1,16 @@
+{
+  "id": "PT-C339",
+  "arc": "ARC-08",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Les quatre anciennes paroisses de Miragaia, São Nicolau, Vitória et Sé comptent ensemble 27 961 habitants en 1981 et 13 218 en 2001, soit environ 53 % de baisse.",
+  "claim": "Les quatre anciennes paroisses de Miragaia, São Nicolau, Vitória et Sé comptent ensemble 27 961 habitants en 1981 et 13 218 en 2001, soit environ 53 % de baisse.",
+  "bounded_by": "La baisse commence bien avant le récent essor touristique. Ce total ne concerne ni la seule Sé ni le périmètre exact du bien UNESCO.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S284"
+  ]
+}

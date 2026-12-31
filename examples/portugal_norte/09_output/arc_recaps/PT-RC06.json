@@ -1,0 +1,58 @@
+{
+  "id": "PT-RC06",
+  "arc": "ARC-06",
+  "class": "arc_recap",
+  "schema_version": "1.0",
+  "status": "candidate",
+  "causal_schema": {
+    "drivers": [
+      {
+        "summary": "En 1120, Thérèse donne le bourg à l’église de Santa Maria de Porto, à l’évêque Hugo et à ses successeurs.",
+        "claim_id": "PT-C297"
+      }
+    ],
+    "amplifiers": [
+      {
+        "summary": "Silva associe les exemptions du foral d’Hugo à l’attraction de résidents.",
+        "claim_id": "PT-C214"
+      }
+    ],
+    "constraints": [
+      {
+        "summary": "Le foral de 1123 encadre la vente d’une maison entre habitants et prévoit l’intervention de l’évêque ou de son représentant, le meirinho.",
+        "claim_id": "PT-C299"
+      }
+    ],
+    "consequences": [
+      {
+        "summary": "La bourgeoisie en quête d’autonomie cherche appui auprès des rois dans des conflits récurrents avec la seigneurie épiscopale jusqu’en 1406.",
+        "claim_id": "PT-C300"
+      }
+    ]
+  },
+  "protagonists": [
+    {
+      "name": "Hugo",
+      "objective": "Attirer des habitants et surveiller les ventes",
+      "claim_ids": [
+        "PT-C297",
+        "PT-C214",
+        "PT-C299",
+        "PT-C300"
+      ]
+    }
+  ],
+  "what_changed": [
+    "Les bourgeois s’appuient sur les rois dans leurs conflits avec la seigneurie épiscopale."
+  ],
+  "prepares_next": [
+    {
+      "bullet": "Que peut demander le roi au port qui passe sous son autorité ?",
+      "bridge_ids": []
+    }
+  ],
+  "render": {
+    "marker": "[ARC-RECAP:PT-RC06]",
+    "required_in_reader": false
+  }
+}

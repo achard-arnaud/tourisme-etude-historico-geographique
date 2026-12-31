@@ -1,0 +1,58 @@
+{
+  "id": "PT-RC07",
+  "arc": "ARC-07",
+  "class": "arc_recap",
+  "schema_version": "1.0",
+  "status": "candidate",
+  "causal_schema": {
+    "drivers": [
+      {
+        "summary": "Le droit sur le vin portugais ne doit pas dépasser les deux tiers du droit sur la même quantité de vin français.",
+        "claim_id": "PT-C44"
+      }
+    ],
+    "amplifiers": [
+      {
+        "summary": "En septembre 1754 les commissionnaires anglais de Porto écrivent aux producteurs sur la crise du vin.",
+        "claim_id": "PT-C257"
+      }
+    ],
+    "constraints": [
+      {
+        "summary": "La révolte dite des taverniers contre la compagnie des vins a lieu à Porto le 23 février 1757.",
+        "claim_id": "PT-C314"
+      }
+    ],
+    "consequences": [
+      {
+        "summary": "L’IVDP situe la première délimitation du Douro en 1757.",
+        "claim_id": "PT-C183"
+      }
+    ]
+  },
+  "protagonists": [
+    {
+      "name": "Commissionnaires anglais",
+      "objective": "Alerter les producteurs sur la crise du vin",
+      "claim_ids": [
+        "PT-C44",
+        "PT-C257",
+        "PT-C314",
+        "PT-C183"
+      ]
+    }
+  ],
+  "what_changed": [
+    "Le contrôle des provenances remonte de la ville vers le vignoble."
+  ],
+  "prepares_next": [
+    {
+      "bullet": "Comment les ponts et le chemin de fer redistribuent-ils les accès ?",
+      "bridge_ids": []
+    }
+  ],
+  "render": {
+    "marker": "[ARC-RECAP:PT-RC07]",
+    "required_in_reader": false
+  }
+}

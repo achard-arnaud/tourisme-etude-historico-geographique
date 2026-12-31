@@ -1,0 +1,16 @@
+{
+  "id": "PT-C312",
+  "arc": "ARC-07",
+  "hil": "HIL-05",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Dans le corpus étudié à Amsterdam au XVIIe siècle, Duarte identifie dix-sept personnes venues de Porto.",
+  "claim": "Dans le corpus étudié à Amsterdam au XVIIe siècle, Duarte identifie dix-sept personnes venues de Porto.",
+  "bounded_by": "La famille du rédacteur vient de Porto. L’autrice évoque aussi la visite inquisitoriale de 1618. L’échantillon ne mesure ni le flux total ni la cause de chaque départ.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S258"
+  ]
+}

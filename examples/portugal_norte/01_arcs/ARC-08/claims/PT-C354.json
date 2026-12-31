@@ -1,0 +1,16 @@
+{
+  "id": "PT-C354",
+  "arc": "ARC-08",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "L’exposition présentée par Ílhavo rappelle que le séchage saisonnier de la morue pouvait alterner avec des travaux agricoles et procurer un complément de revenu aux familles.",
+  "claim": "L’exposition présentée par Ílhavo rappelle que le séchage saisonnier de la morue pouvait alterner avec des travaux agricoles et procurer un complément de revenu aux familles.",
+  "bounded_by": "Retour historique publié en 2025. Les revenus et la proportion de saisonnières restent inconnus.",
+  "run": "PT-R23",
+  "source_ids": [
+    "PT-S295"
+  ]
+}

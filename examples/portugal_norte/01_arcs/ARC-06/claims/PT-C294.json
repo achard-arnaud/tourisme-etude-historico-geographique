@@ -1,0 +1,16 @@
+{
+  "id": "PT-C294",
+  "arc": "ARC-06",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "L’annale de Lorvão attribue la prise de Portucale à Vímara Peres en 868.",
+  "claim": "L’annale de Lorvão attribue la prise de Portucale à Vímara Peres en 868.",
+  "bounded_by": "Citation latine indirecte. La notice ne qualifie pas Vímara de comte et ne décrit ni commandement royal explicite ni repeuplement d’une ville vide.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S243"
+  ]
+}

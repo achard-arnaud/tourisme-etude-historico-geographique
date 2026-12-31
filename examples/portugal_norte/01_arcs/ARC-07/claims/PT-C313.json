@@ -1,0 +1,16 @@
+{
+  "id": "PT-C313",
+  "arc": "ARC-07",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La compagnie du Haut-Douro est créée le 10 septembre 1756 pour contrôler notamment la provenance des vins.",
+  "claim": "La compagnie du Haut-Douro est créée le 10 septembre 1756 pour contrôler notamment la provenance des vins.",
+  "bounded_by": "L’objectif réglementaire ne prouve ni son efficacité ni une primauté mondiale.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S259"
+  ]
+}

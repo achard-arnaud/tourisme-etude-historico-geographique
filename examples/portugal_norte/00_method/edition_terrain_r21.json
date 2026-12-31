@@ -1,0 +1,15 @@
+{
+  "file": "report.md",
+  "sha256": "aac0c7e06a4f9662a39ef75365d9a16ab2bab0f3e7e48f3942f2c22389f43f31",
+  "base": "mouture_r21.md",
+  "base_commit": "74b3ba200b2a3c48436d4a0b0fd20c2c7887a68c",
+  "field_head": "fa9d2a0d3330803d5f306892ebbb0eaf32614342",
+  "detours": {
+    "detour-cloitre-bourse.md": "70c136c7f3ed3e28449f6549c1868c6bf726d9d084f3c74e3b977921fe8ff011",
+    "detour-deux-freres-exils.md": "a9ce48d60b37f03df93bec29847e9814c3069bcc3013a3c7a205d14b17924bfc",
+    "detour-douro-porto-champagne.md": "c2c1f70f00ef988c3db632320078a821256409d5352f2b478fe17c60490c99d9",
+    "detour-petitions-greve.md": "9e632d35ab1e76a8f2df0e8f231509ab8c5427fa9010070e2269e460d0bd6e29",
+    "detour-porto-rio-carmo.md": "05f0d42ec3a49fe72ac7187fdb7b877c3cf5fafb5be65460a64d34be7e6d082b",
+    "detour-ricardo-douro.md": "6c51c4f430599a18551f604d22240e95320ff6a3a9c726abb3f400ababc89307"
+  }
+}

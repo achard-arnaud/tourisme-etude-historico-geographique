@@ -1,0 +1,16 @@
+{
+  "id": "PT-C296",
+  "arc": "ARC-06",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Dans son récit de l’expédition d’Almanzor vers Compostelle, Ibn Idari rapporte qu’en 997 la flotte a servi de pont pour faire franchir le fleuve aux troupes.",
+  "claim": "Dans son récit de l’expédition d’Almanzor vers Compostelle, Ibn Idari rapporte qu’en 997 la flotte a servi de pont pour faire franchir le fleuve aux troupes.",
+  "bounded_by": "Chronique rédigée vers 1312, lue en traduction indirecte. La traversée ne documente pas la prise de la ville.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S243"
+  ]
+}

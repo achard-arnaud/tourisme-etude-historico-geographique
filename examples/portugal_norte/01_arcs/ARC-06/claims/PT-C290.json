@@ -1,0 +1,16 @@
+{
+  "id": "PT-C290",
+  "arc": "ARC-06",
+  "hil": "HIL-08",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "Hydace emploie la forme Portumcalem dans le récit de la fuite du roi suève Requiário en 456.",
+  "claim": "Hydace emploie la forme Portumcalem dans le récit de la fuite du roi suève Requiário en 456.",
+  "bounded_by": "Citation latine transmise par Alarcão. La rive sur laquelle le roi fut capturé reste discutée.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S241"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C302",
+  "arc": "ARC-07",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z4",
+  "statement": "La nouvelle enceinte, presque achevée vers 1370, suit la berge du Douro jusqu’à Miragaia.",
+  "claim": "La nouvelle enceinte, presque achevée vers 1370, suit la berge du Douro jusqu’à Miragaia.",
+  "bounded_by": "Le début du chantier se situe vers le milieu du siècle et précède le règne de Fernando.",
+  "run": "PT-R22",
+  "source_ids": [
+    "PT-S249"
+  ]
+}
