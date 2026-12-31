@@ -54,6 +54,8 @@ def replay(out, until=8, core=False):
     chapters = []
     changes = []
     graph = []
+    limits = {}
+    links = {}
     for number in range(1, until + 1):
         patch = read(out / "passes" / f"{number:02}.json")
         check(patch["pillar"] == number, "pass order")
@@ -67,6 +69,12 @@ def replay(out, until=8, core=False):
                 text = pieces[key]["text"]
                 check(text.count(before) == 1 and before != after, "stale edit " + key)
                 pieces[key]["text"] = text.replace(before, after)
+        limits.update(patch.get("limits", {}))
+        if "echoes" in patch:
+            links = read(out / patch["echoes"])
+            check(links.keys() == {r["passage"] for r in old} - delayed, "missing echoes")
+            check(all(link["echo"] in used and link["echo"] != k and link["mechanism"].strip()
+                      for k, link in links.items()), "bad echo")
         for fid, source in patch.get("restore", {}).items():
             check(fid in reserve and fid not in read(project / "00_method/reprise.json")["exceptions"],
                   "unreviewed reinstatement")
@@ -101,10 +109,10 @@ def replay(out, until=8, core=False):
                                pillar=f"HIL-{number:02}", question=item["question"])
             used.append(key)
         check(patch["add"] and patch["decision"], "empty pass")
-        changes.append(dict(pillar=number, order=used, edited=list(patch["edits"]),
+        changes.append(dict(pillar=number, order=[k for c in chapters for k in c["order"]], edited=list(patch["edits"]),
                             added=[i["id"] for i in patch["add"]],
-                            sha256=digest(encode([(k, pieces[k]) for k in
-                                                [p for c in chapters for p in c["order"]]]))))
+                            sha256=digest(encode([(c["title"], [(k, pieces[k]) for k in c["order"]])
+                                                  for c in chapters]))))
     blocks = ["# " + cfg["title"], "[Sources et preuves](matrice.csv)"]
     routes = cfg["routes"]
     side_at = {}
@@ -146,7 +154,10 @@ def replay(out, until=8, core=False):
                     route = routes[q]
                     echo = p.get("echo", route["return"] if key != route["return"] else route["home"])
                     mechanism = p.get("mechanism", route["mechanism"])
-                    limit = atom.get("limit", legacy.get("limite"))
+                    if key in links:
+                        echo = links[key]["echo"]
+                        mechanism = links[key]["mechanism"]
+                    limit = limits.get(fid) or atom.get("interpretive_limit") or atom.get("limit", legacy.get("limite"))
                     claim = legacy.get("assertion", atom["claim_id"])
                     validate_use(atom, reserve, claim_id=claim, context=p["text"], objection=limit)
                     rows.append([atom["source_id"], atom.get("url", legacy.get("url")), atom["locator"],
