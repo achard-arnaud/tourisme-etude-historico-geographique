@@ -34,3 +34,18 @@ listes JSON à la racine de `08_questions`. Chaque autre pièce doit figurer dan
 `target` ou un motif `reserve`. Les textes routés servent à lancer l’enquête.
 Les photographies restent des notices en attente de revue. Les deux modes de
 rédaction ne chargent aucune photo privée.
+
+## #151 · Distribution effective des pièces
+
+La PR #153 a raccordé le registre aux dossiers. Une mutation restait invisible,
+la répétition d’un identifiant dans une affectation. La conversion en ensemble
+effaçait le doublon. Le lecteur refuse désormais cet écart et rapproche le
+contenu de chaque dossier de ses affectations, même si d’autres arcs reçoivent
+les mêmes pièces. En retirant un fragment juste avant l’écriture du dossier,
+le test échoue dans les deux modes. Les références aux sources et assertions
+doivent aussi parvenir dans le dossier.
+
+Sur Porto, `build_packets` reconstitue 13 dossiers par mode, avec 305 pièces
+distinctes. La rubrique `evidence.fragment_review` distingue 209 extraits
+seulement indexés, 89 avec contexte et limite explicites et 7 réserves.
+Chaque emploi dans une édition exige encore la revue de portée.

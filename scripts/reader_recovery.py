@@ -56,6 +56,7 @@ def join_evidence(project, ledger, shared, claims):
     """No newest-file heuristic, no read of a finished chapter in fresh mode."""
     config = project / "00_method/reprise.json"
     if not config.exists():
+        check("recovery" not in shared["story_scaffold"], "missing recovery contract")
         return
     from audit_source_coverage import audit
     spec = ledger.json(config)
@@ -88,11 +89,41 @@ def join_evidence(project, ledger, shared, claims):
             limit=shared["sources"][row["source_id"]]["limitations"],
             reading_status=spec.get("exceptions", {}).get(fid, "candidate"))
         shared["routing"].setdefault(by_id[cid]["arc"], set()).add(fid)
+    pinned_ids = {row["id"] for row in material["fragments"]}
+    exceptions = spec.get("exceptions", {})
+    check(exceptions.keys() <= pinned_ids and all(isinstance(v, str) and v.strip()
+          for v in exceptions.values()), "unknown or unexplained exception")
+    shared["review"] = {
+        row["id"]: ("reserved" if row["id"] in exceptions else
+                    "context_attached" if row.get("context") and row.get("interpretive_limit")
+                    else "indexed_only")
+        for row in material["fragments"]
+    }
     for qid, fids in spec["retrieval"].items():
-        check(qid in topics and fids and set(fids) <= shared["fragments"].keys(),
+        check(qid in topics and isinstance(fids, list) and fids
+              and len(fids) == len(set(fids)) and set(fids) <= pinned_ids,
               "invalid retrieval: " + qid)
         shared["routing"].setdefault(topics[qid], set()).update(fids)
     check(topics.keys() == spec["retrieval"].keys(), "missing retrieval assignment")
+    arcs = {d.name for d in (project / "01_arcs").iterdir() if d.is_dir()}
+    check(shared["routing"].keys() <= arcs, "unreachable fragment route")
+
+
+def check_packet(arc, packet, shared):
+    """Check delivery per arc, even if a different arc also received the same ID."""
+    evidence = packet["evidence"]
+    rows = evidence["fragments"]
+    delivered = {row["id"] for row in rows}
+    check(len(rows) == len(delivered), "duplicate packet fragment: " + arc)
+    expected = shared["routing"].get(arc, set())
+    check(expected <= delivered, "lost routed fragment: " + arc)
+    claims = {r["id"] for r in evidence["claims"] + evidence["cross_arc_claims"]}
+    sources = {r["id"] for r in evidence["sources"]}
+    for row in rows:
+        if row["id"] in expected:
+            check(row["claim_id"] in claims and row["source_id"] in sources,
+                  "broken packet anchor: " + row["id"])
+    evidence["fragment_review"] = {fid: shared["review"][fid] for fid in sorted(expected)}
 
 
 def validate_use(fragment, exceptions, *, claim_id, context, objection):

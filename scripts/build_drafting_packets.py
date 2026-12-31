@@ -384,7 +384,7 @@ def build_packets(project: Path, output: Path, mode: str="iterative", journal: P
     }
 
     all_claims=_records(project,ledger,"01_arcs/*/claims/*.json")
-    from reader_recovery import join_evidence
+    from reader_recovery import check_packet, join_evidence
     join_evidence(project, ledger, shared, all_claims)
     known_claim_ids={str(c.get("id")) for c in all_claims if c.get("id")}
     claimed_fragment_ids=set()
@@ -403,6 +403,8 @@ def build_packets(project: Path, output: Path, mode: str="iterative", journal: P
     packet_paths=[]; summaries=[]
     for arc_dir in sorted(p for p in (project/"01_arcs").iterdir() if p.is_dir()):
         packet=build_packet(project,arc_dir,shared,ledger,mode,journal)
+        if recovery:
+            check_packet(arc_dir.name, packet, shared)
         items=legacy_by_arc.get(arc_dir.name,[])
         packet["drafting_contract"]["legacy_fragment_bypass"]={
             "enabled":True,

@@ -83,3 +83,25 @@ class RecoveryTests(unittest.TestCase):
         write(path, views)
         with self.assertRaisesRegex(ValueError, "illustration"):
             build_scaffold(self.project)
+
+    def test_duplicates_and_packet_loss(self):
+        spec = read(self.spec)
+        target = next(iter(spec["retrieval"].values()))
+        target.append(target[0])
+        write(self.spec, spec)
+        with self.assertRaisesRegex(ValueError, "retrieval"):
+            build_packets(self.project, self.root / "duplicated", "from_scratch")
+        target.pop()
+        write(self.spec, spec)
+        from unittest.mock import patch
+        from build_drafting_packets import build_packet
+
+        def without_one(*args, **kwargs):
+            packet = build_packet(*args, **kwargs)
+            packet["evidence"]["fragments"].pop()
+            return packet
+
+        for mode in ("iterative", "from_scratch"):
+            with patch("build_drafting_packets.build_packet", side_effect=without_one):
+                with self.assertRaisesRegex(ValueError, "lost routed fragment"):
+                    build_packets(self.project, self.root / mode, mode)
