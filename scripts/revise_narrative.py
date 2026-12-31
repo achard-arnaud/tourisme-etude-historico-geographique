@@ -1,0 +1,118 @@
+"""Rebuild cumulative chapter reviews, then (and only then) incorporate side stories."""
+import argparse
+import csv
+import io
+import re
+from pathlib import Path
+
+from replay_narrative import read, encode, digest, check, replay, sha
+
+
+PARA = re.compile(r'<a id="([^"]+)"></a>\n\n([^\n]+)')
+
+
+def paragraphs(text):
+    pairs = PARA.findall(text)
+    check(len(pairs) == text.count('<a id=') == len(dict(pairs)) > 0, "paragraph inventory")
+    return dict(pairs)
+
+
+def replace(text, edits):
+    old = paragraphs(text)
+    check(edits.keys() <= old.keys(), "unknown paragraph")
+    for key, new in edits.items():
+        check(new.strip() and new != old[key] and "\n" not in new and "<" not in new, "invalid edit " + key)
+    return PARA.sub(lambda m: '<a id="' + m[1] + '"></a>\n\n' + edits.get(m[1], m[2]), text)
+
+
+def revise(text, patch, n):
+    check(patch["hil"] == n and patch["avant"] == digest(text), "stale checkpoint")
+    chapters = re.findall("^## (.+)$", text, re.M)
+    check(len(chapters) == len(patch["ecarts"]) and all(x.strip() for x in patch["ecarts"]), "chapter review")
+    check(patch["bilan"].strip() and patch["textes"], "no editorial delta")
+    result = replace(text, patch["textes"])
+    check(patch["apres"] == digest(result), "wrong revision")
+    return result
+
+
+def table(rows):
+    stream = io.StringIO()
+    writer = csv.DictWriter(stream, fieldnames=list(rows[0]), lineterminator="\n")
+    writer.writeheader()
+    writer.writerows(rows)
+    return stream.getvalue()
+
+
+def assemble(out, until=8, *, final=False):
+    project = out.parents[1]
+    pin = read(project / "00_method/review_r37.json")
+    base = project / pin["directory"]
+    check(sha(base / "edition.json") == pin["manifest_sha256"], "base manifest")
+    approved = (base / pin["manuscript"]).read_text(encoding="utf-8")
+    check(digest(approved) == pin["sha256"], "approved manuscript")
+    original = replay(base, core=True, reviewed=True)
+    text = original["recit.md"]
+    proof = []
+    history = []
+    for n in range(1, until + 1):
+        patch = read(out / f"passes/{n:02}.json")
+        text = revise(text, patch, n)
+        history.append(dict(run=f"PT-R{38+n}", hil=n, avant=patch["avant"], apres=patch["apres"],
+                            passages=list(patch["textes"]), bilan=patch["bilan"]))
+        for item in patch["preuves"]:
+            check(item["passage"] in patch["textes"] and item["pilier"] == f"HIL-{n:02}", "unlinked proof")
+            check(digest(item["extrait"]) == item["sha256"] and item["extrait"].strip(), "bad excerpt")
+            proof.append(item)
+    rows = list(csv.DictReader(io.StringIO(original["matrice.csv"])))
+    if final:
+        check(until == 8, "premature layout")
+        layout = read(out / "montage.json")
+        check(layout["gel"] == digest(text), "different frozen core")
+        core = paragraphs(text)
+        all_text = paragraphs(approved)
+        stories = read(base / "montage.json")["sides"]
+        check(layout["detours"].keys() == stories.keys(), "missing side")
+        edits = {k: v for k, v in core.items() if v != all_text[k]}
+        for key, story in stories.items():
+            side = layout["detours"][key]
+            check(side["accueil"] == story["after"] and side["retour"] == story["return"], "landing")
+            keys = list(all_text)
+            span = keys[keys.index(side["accueil"])+1:keys.index(side["retour"])]
+            check(span and all(k.startswith(key + "-") and k not in core for k in span), "bad side span")
+            check(side["textes"] and side["textes"].keys() <= set(span), "side edits outside span")
+            edits.update(side["textes"])
+        text = replace(approved, edits)
+        result = paragraphs(text)
+        check({k: result[k] for k in result if k in core} == core, "core changed")
+        check([k for k in result if k in core] == list(core), "reordered core")
+        check(sha(base / "matrice.csv") == read(base / "edition.json")["outputs"]["matrice.csv"], "old matrix")
+        rows = list(csv.DictReader((base / "matrice.csv").read_text(encoding="utf-8").splitlines(True)))
+    ids = set(paragraphs(text))
+    existing = {r["fragment"] for r in rows}
+    assertions = {r["assertion"] for r in rows}
+    for item in proof:
+        check(item["fragment"] not in existing and item["assertion"] not in assertions, "duplicate proof")
+        existing.add(item["fragment"])
+        assertions.add(item["assertion"])
+        rows.append({k: item[k] for k in rows[0]})
+    check(all(all(r.values()) and r["passage"] in ids for r in rows), "incomplete proof")
+    if final:
+        check(all(r["rappel"] in ids and r["rappel"] != r["passage"] for r in rows), "invalid echo")
+    return {"recit.md": text, "journal.json": encode(history), "matrice.csv": table(rows)}
+
+
+if __name__ == "__main__":
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("edition", type=Path)
+    cli.add_argument("--until", type=int, choices=range(1, 9))
+    cli.add_argument("--export", type=Path, help="new directory only")
+    args = cli.parse_args()
+    outputs = assemble(args.edition.resolve(), args.until or 8, final=args.until is None)
+    if args.export:
+        args.export.mkdir()
+    for name, payload in outputs.items():
+        if args.export:
+            (args.export / name).write_bytes(payload.encode())
+        else:
+            check((args.edition / name).read_bytes() == payload.encode(), "stale " + name)
+    print(digest(outputs["recit.md"]), len(paragraphs(outputs["recit.md"])), "paragraphs")
