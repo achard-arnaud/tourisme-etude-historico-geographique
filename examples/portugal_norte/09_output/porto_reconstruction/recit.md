@@ -42,9 +42,17 @@ De quel côté du Douro finissait l’autorité de l’évêque de Porto ? Aprè
 
 À qui s’adresserait-on, à Porto, pour vendre sa maison au voisin ? Au même homme. En 1120, la comtesse Thérèse a donné le bourg à l’église de Santa Maria de Porto, à Hugo et à ses successeurs. Trois ans plus tard, l’évêque en fixe les règles dans une charte, le foral. Le jeudi saint, une maison doit un sou. Pour la vendre, il faut l’accord de l’évêque ou de son officier, le meirinho. Si une nécessité pressante oblige l’habitant à quitter le bourg, l’un ou l’autre a même la priorité pour acheter. Le prix, en revanche, sera estimé par les hommes de la ville. Pour faire entrer les bourgeois dans l’histoire de la Sé, il suffit d’attendre qu’on leur demande ce que vaut la maison.
 
+<a id="H02"></a>
+
+Les exemptions du foral ont pu servir à attirer des habitants, comme le propose Silva. Relisons pourtant la charte du point de vue du nouvel arrivant. S’il vient pour les avantages qu’on lui offre, il accepte aussi qu’un autre ait son mot à dire le jour où il voudra vendre. Une seule maison peut valoir au prélat un revenu, à la ville un ménage de plus et à ce ménage une liberté de mouvement moins grande qu’il ne l’espérait.
+
 <a id="P02"></a>
 
 La donatrice avait donné à l’évêque des raisons de tenir à ses droits sur Porto. Elle n’avait pas acheté sa fidélité. Quand les familles des Sousas, des Mendes et des Ribadouros quittent son entourage, les évêques de Porto et de Coimbra les suivent. La place prise par les Trava, une grande famille galicienne, menace les chances de leurs concurrents. En 1128, à São Mamede près de Guimarães, ceux qui se sont rangés derrière le fils de Thérèse battent les forces de la mère. Pour qui vient de vendre sa maison à Porto, le renversement est singulier. La comtesse a perdu le pouvoir. Le seigneur qui doit approuver la vente est du côté des vainqueurs.
+
+<a id="H01"></a>
+
+On a fait de São Mamede la première victoire du Portugal sur l’étranger. Essayons de reconnaître les deux nations dans la maison du vainqueur. Son père était bourguignon, sa mère fille du roi de León. Lui-même avait grandi chez les Mendes, précisément l’une des familles que l’on voit s’éloigner de sa mère. Pour les hommes de cette maison, défendre le garçon qu’ils ont élevé et retrouver une place auprès du pouvoir ont pu être une seule et même cause.
 
 <a id="A2-03"></a>
 
@@ -156,7 +164,11 @@ Il faut aussi nourrir ceux qui restent à terre. Dans la première moitié du XV
 
 <a id="C2-07"></a>
 
-Sur une carte des routes, les archipels sont de commodes points d’appui. À hauteur d’habitant, les différences sont considérables. Aux Canaries, il faut compter avec la résistance des insulaires et les ambitions castillanes. En 1479, les deux couronnes s’entendent à Alcáçovas pour laisser ces îles à la Castille. Au Cap-Vert, inhabité à l’arrivée des Portugais, le privilège de 1466 permet aux colons d’aller acheter des captifs sur la côte d’Afrique. À Ribeira Grande, on les rassemble avant de les déporter. La possibilité même de mener ces opérations entre dans la valeur du privilège. Aux Canaries, la Couronne de Castille prend elle-même en main une seconde phase de la conquête. Sur la carte des souverains, le partage est réglé. Sur les îles habitées, il faut encore imposer cette décision.
+Sur une carte des routes, les archipels sont de commodes points d’appui. À hauteur d’habitant, les différences sont considérables. Aux Canaries, il faut compter avec la résistance des insulaires et les ambitions castillanes. En 1479, les deux couronnes s’entendent à Alcáçovas pour laisser ces îles à la Castille. Au Cap-Vert, inhabité à l’arrivée des Portugais, le privilège du 12 juin 1466 permet aux habitants de Santiago d’aller acheter des captifs sur la côte d’Afrique. Le roi se réserve la zone d’Arguim et interdit d’emporter notamment des armes et des navires comme marchandises. À Ribeira Grande, on les rassemble avant de les déporter. La possibilité même de mener ces opérations entre dans la valeur du privilège. Aux Canaries, la conquête dirigée par la Couronne de Castille s’étend de 1478 à 1496 pour Grande Canarie, La Palma et Tenerife. Elle avait commencé avant le traité. Elle dure encore dix-sept ans après lui.
+
+<a id="H03"></a>
+
+Le mot qui trompe ici est celui de peuplement. Pour le roi qui veut fixer des habitants à Santiago, entrer dans la traite est un avantage offert à ceux qu’il souhaite voir rester. Pour ceux qu’on arrache à la côte pour les déporter, cette même permission organise le départ forcé. On ne retrouvera pas leurs lieux de naissance en consultant la liste des faveurs accordées aux insulaires.
 
 <a id="A4-03"></a>
 
@@ -386,7 +398,7 @@ Entre 1808 et 1811, à Lisbonne, le nombre des navires qui sortent du port augme
 
 <a id="D3-08"></a>
 
-À Porto, un négociant, João Ferreira Viana, participe au cercle politique du Sinédrio. Le précédent constitutionnel espagnol du printemps 1820 encourage les libéraux. Le 24 août, une proclamation du soulèvement de Porto demande aux Cortes de préparer une constitution. La même assemblée peut donc toucher à la répartition des pouvoirs et aux revenus d’un prélat.
+À Porto, un négociant, João Ferreira Viana, participe au cercle politique du Sinédrio. Dans la lecture qu’en propose le Parlement portugais, le précédent constitutionnel espagnol du printemps 1820 encourage les libéraux. Le 24 août, une proclamation du soulèvement de Porto demande aux Cortes de préparer une constitution. La même assemblée peut donc toucher à la répartition des pouvoirs et aux revenus d’un prélat.
 
 <a id="A4-05"></a>
 
@@ -406,7 +418,7 @@ Les exilés savent ce qu’il en coûte de tenir Porto sans appui au large. Le 1
 
 <a id="D3-09"></a>
 
-En 1832, Pierre prend pied dans le nord du Portugal à la tête des libéraux. Les forces de Michel l’assiègent à Porto. À l’Olival, sur les hauteurs où la communauté juive avait autrefois négocié son bail, les moines quittent São Bento da Vitória. Le monastère devient hôpital. À quoi sert l’encerclement si l’on ne ferme pas la bouche du fleuve ? Le ravitaillement par mer reste irrégulier, mais les partisans de Michel ne l’interrompent jamais tout à fait. Le 1er juin 1833, Palmela et l’amiral anglais Charles Napier arrivent avec des renforts. Bientôt, du port assiégé sort une expédition qui va débarquer à l’autre bout du pays, en Algarve. Les libéraux prennent Lisbonne le 24 juillet. À Porto, il faut encore attendre l’offensive d’août, à l’est, pour sortir de treize mois de siège. Le fleuve a laissé passer des troupes. Il a cessé de rapporter comme autrefois. Dès 1832, la guerre prive la Compagnie des vins de la capacité de percevoir nombre de ses impôts, deux ans avant leur suppression. On pouvait tenir les assiégés loin des campagnes voisines sans les empêcher d’atteindre par mer la capitale.
+En 1832, Pierre prend pied dans le nord du Portugal à la tête des libéraux. Les forces de Michel l’assiègent à Porto. À l’Olival, sur les hauteurs où la communauté juive avait autrefois négocié son bail, les moines quittent São Bento da Vitória. À quoi sert l’encerclement si l’on ne ferme pas la bouche du fleuve ? Le ravitaillement par mer reste irrégulier, mais les partisans de Michel ne l’interrompent jamais tout à fait. Le 1er juin 1833, Palmela et l’amiral anglais Charles Napier arrivent avec des renforts. Bientôt, du port assiégé sort une expédition qui va débarquer à l’autre bout du pays, en Algarve. Les libéraux prennent Lisbonne le 24 juillet. À Porto, il faut encore attendre l’offensive d’août, à l’est, pour sortir de treize mois de siège. Le fleuve a laissé passer des troupes. Il a cessé de rapporter comme autrefois. Dès 1832, la guerre prive la Compagnie des vins de la capacité de percevoir nombre de ses impôts, deux ans avant leur suppression. On pouvait tenir les assiégés loin des campagnes voisines sans les empêcher d’atteindre par mer la capitale.
 
 ## 10 · La ville des négociants cherche son port
 
@@ -522,6 +534,10 @@ Il suffit pourtant d’aller jusqu’aux Açores pour mesurer combien la géogra
 
 Le plan de 1956 promet au moins six mille logements en dix ans. La cible sera atteinte fin 1966. Mesurons le changement depuis la petite maison à façade unique. On offre un loyer modique aux familles des bâtiments à démolir. Pour entrer, elles reçoivent une autorisation municipale à titre précaire. Ce dernier mot survivra au régime. En 2007, une femme titulaire d’une de ces autorisations réclame la remise du logement qu’occupe une autre personne. En 2013, les juges ont encore à décider devant quel tribunal elle peut se présenter. Ils l’envoient devant la juridiction administrative. On ignore qui a finalement tourné la clé.
 
+<a id="H04"></a>
+
+Le plan permettait aussi de déplacer des habitants vers la périphérie. Mettons côte à côte les deux plans qu’il faudrait dessiner pour juger ce que chacun a gagné. Sur celui de l’appartement, on mesurerait la surface, on chercherait la fenêtre et la salle de bains. Sur celui de la ville, on tracerait depuis la nouvelle porte le trajet vers l’usine, l’école et la maison de celle qui garde les enfants. Un succès sur le premier dessin peut s’accompagner d’une perte sur le second. Pour la mesurer il nous manque les deux adresses du même ménage.
+
 <a id="E2-06"></a>
 
 Dans la rue, d’autres choix se dessinent. En mai 1958, à Porto, des milliers de personnes accueillent le candidat d’opposition Humberto Delgado. L’année suivante commence pour l’évêque António Ferreira Gomes un exil forcé de dix ans. Le prédécesseur qui avait patronné le Cercle catholique disposait d’une autorité sur les affaires de la ville. Son lointain successeur pouvait désormais être tenu à distance de sa propre cathédrale.
@@ -532,7 +548,7 @@ En 1961, l’armée indienne met fin à la domination portugaise à Goa. Salazar
 
 <a id="E2-07"></a>
 
-En 1968, Marcelo Caetano succède à Salazar. Il reste à la tête du gouvernement jusqu’en 1974. Pour beaucoup de familles, la décision de partir se joue bien avant le changement d’homme à Lisbonne. Avec les guerres d’Angola, de Guinée et du Mozambique, le départ peut devenir une manière de se soustraire à la mobilisation. C’est le motif que donne Luís Rego de son passage en France. À la gare d’Hendaye, dès 1964, l’administration française organise la régularisation des arrivants. De la fin des années cinquante au milieu des années soixante-dix, le nombre de Portugais en France passe d’environ vingt mille à sept cent cinquante mille. Chacun a son histoire. Remontons vers la frontière au nord de Bragança.
+En 1968, Marcelo Caetano succède à Salazar. Il reste à la tête du gouvernement jusqu’en 1974. Pour beaucoup de familles, la décision de partir se joue bien avant le changement d’homme à Lisbonne. Avec les guerres d’Angola, de Guinée et du Mozambique, le départ peut devenir une manière de se soustraire à la mobilisation. C’est le motif que donne Luís Rego de son passage en France. À la gare d’Hendaye, dès 1964, l’administration française organise la régularisation des arrivants. D’après le Musée national de l’histoire de l’immigration, de la fin des années cinquante au milieu des années soixante-dix, le nombre de Portugais en France passe d’environ vingt mille à sept cent cinquante mille. Chacun a son histoire. Remontons vers la frontière au nord de Bragança.
 
 <a id="S04"></a>
 
@@ -602,7 +618,7 @@ Au tournant du siècle, le centre que l’on avait voulu conserver pour ses habi
 
 <a id="E4-04"></a>
 
-Pendant ce temps, la ville donne de nouvelles raisons de venir. Le Portugal a accès dès 1986 aux instruments financiers des Communautés européennes. Porto, capitale européenne de la culture en 2001, imagine pour l’occasion une Casa da Música qui ouvrira à Boavista en 2005. Deux décomptes municipaux donnent l’échelle de l’accueil dans la ville entière, 4,8 millions de nuitées en 2022 et près de 6,3 millions en 2024. Un voyageur qui passe cinq nuits en fournit cinq à la statistique. Depuis décembre 2024, chaque nuitée imposable rapporte trois euros à la ville.
+Pendant ce temps, la ville donne de nouvelles raisons de venir. Le Portugal a accès dès 1986 aux instruments financiers des Communautés européennes. Pour leur attribuer une salle de spectacle, il faudrait encore en retrouver le plan de financement. Porto, capitale européenne de la culture en 2001, imagine pour l’occasion une Casa da Música qui ouvrira à Boavista en 2005. Deux décomptes municipaux donnent l’échelle de l’accueil dans la ville entière, 4,8 millions de nuitées en 2022 et près de 6,3 millions en 2024. Un voyageur qui passe cinq nuits en fournit cinq à la statistique. Depuis décembre 2024, chaque nuitée imposable rapporte trois euros à la ville.
 
 <a id="B4-02"></a>
 
@@ -620,6 +636,10 @@ Où dort ce monde ? Pour limiter l’ouverture de nouveaux hébergements, Porto 
 
 À Vitória, cela fait mille neuf établissements face à mille six cent soixante-huit logements de référence. Combien de ces établissements étaient auparavant le domicile d’une famille ? Les deux registres ne le disent pas. Et le loyer médian des nouveaux baux, 8,85 euros le mètre carré en 2024 dans l’aire métropolitaine, nous emmène bien trop loin de Vitória pour dire ce qu’un ménage devrait payer pour revenir dans sa rue.
 
+<a id="H05"></a>
+
+Pour écrire le prochain chapitre de l’histoire de Vitória, je chercherais une maison dont on puisse suivre la porte. Dans le dossier de l’évêque Hugo, une vente avait un prix, des témoins, un homme chargé de donner son accord. Ici, il faudrait pouvoir rapprocher la fin d’un bail, le départ de ses occupants et l’ouverture du premier séjour de courte durée, puis retrouver ces occupants. S’ils ont acheté la maison voisine ou s’ils ont dû quitter Porto, le compteur d’eau peut raconter exactement la même histoire.
+
 <a id="E4-07"></a>
 
-À Rio de Onor, une entaille sur le bâton de la communauté réservait une place dans le compte à chaque maison. Les absents aux travaux communs pouvaient devoir du vin aux autres. Le premier jour de 1976, deux émigrés revenus au village arrivaient en tête du vote pour désigner les responsables. À Porto, sur le chemin de Compostelle, les cordonniers avaient eu à défendre les lits des pèlerins contre les marchands qui y mettaient leur sel et leurs cuirs. Il fallait alors faire une place à celui qui passerait une nuit. Au fond de l’allée, derrière l’étroite porte de l’ilha, la question s’est retournée. Quelle place laisse-t-on à celui qui voudrait y passer sa vie ?
+À Rio de Onor, une entaille sur le bâton de la communauté réservait une place dans le compte à chaque maison. Les absents aux travaux communs pouvaient devoir du vin aux autres. Le premier jour de 1976, deux émigrés revenus au village arrivaient en tête du vote pour désigner les responsables. À Porto, sur le chemin de Compostelle, les cordonniers avaient reçu la charge de loger les pèlerins. Des marchands avaient trouvé dans une maison d’accueil de quoi entreposer du sel et des cuirs. Il fallait alors faire une place à celui qui passerait une nuit. Au fond de l’allée, derrière l’étroite porte de l’ilha, la question s’est retournée. Quelle place laisse-t-on à celui qui voudrait y passer sa vie ?

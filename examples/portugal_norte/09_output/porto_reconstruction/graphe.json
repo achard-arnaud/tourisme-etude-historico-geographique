@@ -625,5 +625,27 @@
     "echo": "B4-01",
     "scope": "Scénographie et période de recherche.",
     "limit": "Aucun décompte d’admissions déduit."
+  },
+  {
+    "source": "PT-SXD",
+    "fragment": "PT-XH011",
+    "assertion": "PT-CXH011",
+    "pillar": "HIL-08",
+    "mechanism": "Départager une explication nationale et une lecture par les intérêts de la noblesse.",
+    "passage": "H01",
+    "echo": "P03",
+    "scope": "Éducation d’Afonso dans la famille Mendes.",
+    "limit": "L’intérêt des acteurs est une interprétation."
+  },
+  {
+    "source": "PT-SX67217bc6",
+    "fragment": "PT-XH031",
+    "assertion": "PT-CXH031",
+    "pillar": "HIL-08",
+    "mechanism": "Identifier le point de vue du rédacteur du privilège.",
+    "passage": "H03",
+    "echo": "C2-09",
+    "scope": "La concession aux habitants de Santiago vise le peuplement et réserve notamment Arguim.",
+    "limit": "Synthèse de la clause, sans décompte des captifs."
   }
 ]

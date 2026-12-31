@@ -1,0 +1,164 @@
+{
+  "pillar": 8,
+  "decision": "Éprouver le récit sans la vidéo ni les détours. Contredire les lectures rétrospectives du sentiment national, de l’empire acquis et de la ville vidée par le seul tourisme. Revoir la chronologie du siège et de l’Olival, borner chaque objection et rendre sa place à la décision du ménage.",
+  "edits": {
+    "C2-07": [
+      [
+        "le privilège de 1466 permet aux colons",
+        "le privilège du 12 juin 1466 permet aux habitants de Santiago"
+      ],
+      [
+        "À Ribeira Grande,",
+        "Le roi se réserve la zone d’Arguim et interdit d’emporter notamment des armes et des navires comme marchandises. À Ribeira Grande,"
+      ],
+      [
+        "Aux Canaries, la Couronne de Castille prend elle-même en main une seconde phase de la conquête. Sur la carte des souverains, le partage est réglé. Sur les îles habitées, il faut encore imposer cette décision.",
+        "Aux Canaries, la conquête dirigée par la Couronne de Castille s’étend de 1478 à 1496 pour Grande Canarie, La Palma et Tenerife. Elle avait commencé avant le traité. Elle dure encore dix-sept ans après lui."
+      ]
+    ],
+    "D3-08": [
+      [
+        "Le précédent constitutionnel espagnol du printemps 1820 encourage les libéraux.",
+        "Dans la lecture qu’en propose le Parlement portugais, le précédent constitutionnel espagnol du printemps 1820 encourage les libéraux."
+      ]
+    ],
+    "D3-09": [
+      [
+        " Le monastère devient hôpital.",
+        ""
+      ]
+    ],
+    "E2-07": [
+      [
+        "De la fin des années cinquante au milieu des années soixante-dix, le nombre de Portugais en France",
+        "D’après le Musée national de l’histoire de l’immigration, de la fin des années cinquante au milieu des années soixante-dix, le nombre de Portugais en France"
+      ]
+    ],
+    "E4-04": [
+      [
+        "Le Portugal a accès dès 1986 aux instruments financiers des Communautés européennes.",
+        "Le Portugal a accès dès 1986 aux instruments financiers des Communautés européennes. Pour leur attribuer une salle de spectacle, il faudrait encore en retrouver le plan de financement."
+      ]
+    ],
+    "E4-07": [
+      [
+        "les cordonniers avaient eu à défendre les lits des pèlerins contre les marchands qui y mettaient leur sel et leurs cuirs.",
+        "les cordonniers avaient reçu la charge de loger les pèlerins. Des marchands avaient trouvé dans une maison d’accueil de quoi entreposer du sel et des cuirs."
+      ]
+    ]
+  },
+  "add": [
+    {
+      "id": "H01",
+      "after": "P02",
+      "question": "PT-Q02",
+      "echo": "P03",
+      "mechanism": "Départager une explication nationale et une lecture par les intérêts de la noblesse.",
+      "text": "On a fait de São Mamede la première victoire du Portugal sur l’étranger. Essayons de reconnaître les deux nations dans la maison du vainqueur. Son père était bourguignon, sa mère fille du roi de León. Lui-même avait grandi chez les Mendes, précisément l’une des familles que l’on voit s’éloigner de sa mère. Pour les hommes de cette maison, défendre le garçon qu’ils ont élevé et retrouver une place auprès du pouvoir ont pu être une seule et même cause.",
+      "refs": [],
+      "atoms": [
+        {
+          "id": "PT-XH011",
+          "source_id": "PT-SXD",
+          "url": "https://fenix.iseg.ulisboa.pt/downloadFile/1126033050836544/A.%20R.%20Disney%20-%20A%20History%20of%20Portugal%20and%20the%20Portuguese%20Empire_%20From%20Beginnings%20to%201807%20%28Volume%201%29%20%282009%29.pdf#page=106",
+          "locator": "Disney, A History of Portugal, I, 2009, PDF p. 106",
+          "excerpt": "His upbringing had been entrusted to the Mendes family",
+          "sha256": "760c9174338fa6fe3eb276ac9f0401279666dde07da82e39d650fdc6a1710109",
+          "scope": "Éducation d’Afonso dans la famille Mendes.",
+          "limit": "L’intérêt des acteurs est une interprétation.",
+          "claim_id": "PT-CXH011",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "H02",
+      "after": "A2-02",
+      "question": "PT-Q02",
+      "echo": "E2-05",
+      "mechanism": "Comparer le droit de s’installer et la liberté de céder un logement.",
+      "text": "Les exemptions du foral ont pu servir à attirer des habitants, comme le propose Silva. Relisons pourtant la charte du point de vue du nouvel arrivant. S’il vient pour les avantages qu’on lui offre, il accepte aussi qu’un autre ait son mot à dire le jour où il voudra vendre. Une seule maison peut valoir au prélat un revenu, à la ville un ménage de plus et à ce ménage une liberté de mouvement moins grande qu’il ne l’espérait.",
+      "refs": [
+        "PT-F064",
+        "PT-F228"
+      ],
+      "atoms": []
+    },
+    {
+      "id": "H03",
+      "after": "C2-07",
+      "question": "PT-Q07",
+      "echo": "C2-09",
+      "mechanism": "Identifier le point de vue du rédacteur du privilège.",
+      "text": "Le mot qui trompe ici est celui de peuplement. Pour le roi qui veut fixer des habitants à Santiago, entrer dans la traite est un avantage offert à ceux qu’il souhaite voir rester. Pour ceux qu’on arrache à la côte pour les déporter, cette même permission organise le départ forcé. On ne retrouvera pas leurs lieux de naissance en consultant la liste des faveurs accordées aux insulaires.",
+      "refs": [
+        "PT-F105"
+      ],
+      "atoms": [
+        {
+          "id": "PT-XH031",
+          "source_id": "PT-SX67217bc6",
+          "url": "https://apsa.us/ellipsis/6/pimentel.pdf#page=1",
+          "locator": "Pimentel, p. 1, § sur la lettre du 12 juin 1466",
+          "excerpt": "excepto na área de Arguim",
+          "sha256": "41acc7dadd3df2dd766d44ad6dfc531184b2091d4061a8774c04a5b307354605",
+          "scope": "La concession aux habitants de Santiago vise le peuplement et réserve notamment Arguim.",
+          "limit": "Synthèse de la clause, sans décompte des captifs.",
+          "claim_id": "PT-CXH031",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "H04",
+      "after": "E2-05",
+      "question": "PT-Q14",
+      "echo": "P10",
+      "mechanism": "Reloger un ménage peut accroître sa distance au travail.",
+      "text": "Le plan permettait aussi de déplacer des habitants vers la périphérie. Mettons côte à côte les deux plans qu’il faudrait dessiner pour juger ce que chacun a gagné. Sur celui de l’appartement, on mesurerait la surface, on chercherait la fenêtre et la salle de bains. Sur celui de la ville, on tracerait depuis la nouvelle porte le trajet vers l’usine, l’école et la maison de celle qui garde les enfants. Un succès sur le premier dessin peut s’accompagner d’une perte sur le second. Pour la mesurer il nous manque les deux adresses du même ménage.",
+      "refs": [
+        "PT-F130",
+        "PT-F174",
+        "PT-F301"
+      ],
+      "atoms": []
+    },
+    {
+      "id": "H05",
+      "after": "E4-06",
+      "question": "PT-Q14",
+      "echo": "A2-02",
+      "mechanism": "Revenir de la statistique à l’acte qui ferait preuve.",
+      "text": "Pour écrire le prochain chapitre de l’histoire de Vitória, je chercherais une maison dont on puisse suivre la porte. Dans le dossier de l’évêque Hugo, une vente avait un prix, des témoins, un homme chargé de donner son accord. Ici, il faudrait pouvoir rapprocher la fin d’un bail, le départ de ses occupants et l’ouverture du premier séjour de courte durée, puis retrouver ces occupants. S’ils ont acheté la maison voisine ou s’ils ont dû quitter Porto, le compteur d’eau peut raconter exactement la même histoire.",
+      "refs": [
+        "PT-F228",
+        "PT-F303",
+        "PT-F304"
+      ],
+      "atoms": []
+    }
+  ],
+  "restore": {
+    "PT-F064": {
+      "id": "PT-S182",
+      "url": "https://assp.pt/assets/Bilhetes_Informativos/2021/bi220/bi220.pdf#page=16",
+      "reason": "Présenter une interprétation attribuée, sans déduire une hausse des effectifs.",
+      "limit": "Effet démographique à mesurer."
+    },
+    "PT-F130": {
+      "id": "PT-S236",
+      "url": "https://recil.ulusofona.pt/bitstreams/f4b5f687-c533-47e5-9733-d2b4b2aea6c0/download#page=30",
+      "reason": "Distinguer le périmètre possible et la destination réelle des ménages.",
+      "limit": "Ne chiffre pas les navettes."
+    }
+  },
+  "limits": {
+    "PT-F151": "Les fonctions du complexe ne datent pas chacune de 1325.",
+    "PT-F113": "Le précédent espagnol ne suffit pas à expliquer les décisions du Sinédrio.",
+    "PT-F169": "Seul le départ des moines est retenu. La fonction hospitalière attend une lecture élargie.",
+    "PT-F132": "Estimation attribuée au musée. Ne pas assimiler nationalité et lieu de naissance.",
+    "PT-F043": "La conquête de 1510 précède le transfert de 1530.",
+    "PT-F105": "La clause est relue dans Pimentel. La permission ne dénombre aucun transport."
+  },
+  "echoes": "echos.json"
+}
