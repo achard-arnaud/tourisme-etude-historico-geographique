@@ -1,0 +1,20 @@
+{
+  "id": "PT-B20",
+  "from_claim": "PT-C423",
+  "to_claim": "PT-C314",
+  "source_ids": [
+    "PT-S361",
+    "PT-S260"
+  ],
+  "result": "U",
+  "comparative": true,
+  "home_claim": "PT-C423",
+  "comparator_claim": "PT-C314",
+  "bounded_by": "Le recours d’une propriété n’explique pas l’émeute.",
+  "transmission_channel": "Les coûts du classement apparaissent chez les exclus et dans la contestation.",
+  "time_lag": "1757–1759 → 1757–1757",
+  "scale": "Z3 → Z4",
+  "confounders": "Le recours d’une propriété n’explique pas l’émeute.",
+  "transportability": "Comparaison bornée au mécanisme décrit",
+  "integration_action": "Examiner avec la limite indiquée, sans promotion causale"
+}

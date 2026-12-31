@@ -1,0 +1,123 @@
+{
+  "commit": "526546d594bcec2544edb03960e792a6e4f6a2b1",
+  "command": "python scripts/build_from_scratch_packets.py --project examples/portugal_norte --output .baseline",
+  "packets": [
+    {
+      "arc": "ARC-01",
+      "claims": 76,
+      "bridges": 0,
+      "side_stories": 9,
+      "questions": 0,
+      "hils": 7,
+      "sources": 105,
+      "fragments": 0,
+      "unlinked_arc_fragments": 0,
+      "intakes": 0,
+      "persisted_claims": 76,
+      "legacy_virtual_claims": 0
+    },
+    {
+      "arc": "ARC-02",
+      "claims": 48,
+      "bridges": 2,
+      "side_stories": 7,
+      "questions": 0,
+      "hils": 7,
+      "sources": 86,
+      "fragments": 0,
+      "unlinked_arc_fragments": 0,
+      "intakes": 0,
+      "persisted_claims": 48,
+      "legacy_virtual_claims": 0
+    },
+    {
+      "arc": "ARC-03",
+      "claims": 70,
+      "bridges": 1,
+      "side_stories": 6,
+      "questions": 0,
+      "hils": 7,
+      "sources": 86,
+      "fragments": 0,
+      "unlinked_arc_fragments": 0,
+      "intakes": 0,
+      "persisted_claims": 70,
+      "legacy_virtual_claims": 0
+    },
+    {
+      "arc": "ARC-04",
+      "claims": 88,
+      "bridges": 3,
+      "side_stories": 7,
+      "questions": 0,
+      "hils": 8,
+      "sources": 107,
+      "fragments": 0,
+      "unlinked_arc_fragments": 0,
+      "intakes": 0,
+      "persisted_claims": 88,
+      "legacy_virtual_claims": 0
+    },
+    {
+      "arc": "ARC-05",
+      "claims": 6,
+      "bridges": 0,
+      "side_stories": 0,
+      "questions": 0,
+      "hils": 4,
+      "sources": 5,
+      "fragments": 0,
+      "unlinked_arc_fragments": 0,
+      "intakes": 0,
+      "persisted_claims": 6,
+      "legacy_virtual_claims": 0
+    },
+    {
+      "arc": "ARC-06",
+      "claims": 13,
+      "bridges": 0,
+      "side_stories": 1,
+      "questions": 0,
+      "hils": 5,
+      "sources": 14,
+      "fragments": 0,
+      "unlinked_arc_fragments": 0,
+      "intakes": 0,
+      "persisted_claims": 13,
+      "legacy_virtual_claims": 0
+    },
+    {
+      "arc": "ARC-07",
+      "claims": 28,
+      "bridges": 0,
+      "side_stories": 5,
+      "questions": 0,
+      "hils": 8,
+      "sources": 58,
+      "fragments": 0,
+      "unlinked_arc_fragments": 0,
+      "intakes": 0,
+      "persisted_claims": 28,
+      "legacy_virtual_claims": 0
+    },
+    {
+      "arc": "ARC-08",
+      "claims": 37,
+      "bridges": 0,
+      "side_stories": 1,
+      "questions": 0,
+      "hils": 8,
+      "sources": 47,
+      "fragments": 0,
+      "unlinked_arc_fragments": 0,
+      "intakes": 0,
+      "persisted_claims": 37,
+      "legacy_virtual_claims": 0
+    }
+  ],
+  "reference": "09_output/porto_chronologique/paragraphes_v3.json",
+  "observations": {
+    "P016": "56 mots, Compostelle en 997",
+    "P059": "64 mots sur Rio de Onor"
+  }
+}

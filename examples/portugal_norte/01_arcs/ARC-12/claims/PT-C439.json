@@ -1,0 +1,16 @@
+{
+  "id": "PT-C439",
+  "arc": "ARC-12",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Avec l’occupation de Porto par les libéraux en 1832, la Compagnie perd une partie de sa capacité de perception.",
+  "claim": "Avec l’occupation de Porto par les libéraux en 1832, la Compagnie perd une partie de sa capacité de perception.",
+  "bounded_by": "L’arrêt effectif de la collecte et l’extinction juridique de nombreux droits en 1834 sont distincts.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S377"
+  ]
+}

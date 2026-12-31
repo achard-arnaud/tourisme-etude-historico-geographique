@@ -1,0 +1,16 @@
+{
+  "id": "PT-C372",
+  "arc": "ARC-11",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z4",
+  "statement": "Les quatre angles peints font lire des dates entre septembre 1833 et octobre 1842.",
+  "claim": "Les quatre angles peints font lire des dates entre septembre 1833 et octobre 1842.",
+  "bounded_by": "Les dates peintes ne datent pas la réalisation des peintures. La notice de l’association explicite leur signification.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S310"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.2",
+  "class": "side_story",
+  "id": "PT-SS17",
+  "kind": "detour",
+  "status": "candidate",
+  "lineage_quality": "full",
+  "title": "Après Castillon, où acheter son vin ?",
+  "arc": "ARC-12",
+  "related_arcs": [],
+  "purpose": "Comparer les dates des ruptures dans les ventes anglaises et l’exemple de Ricardo.",
+  "reason_off_trunk": "Comparer les dates des ruptures dans les ventes anglaises et l’exemple de Ricardo. Les conflits modifient les prix et les voies de ravitaillement.",
+  "payoff": "Les conflits modifient les prix et les voies de ravitaillement.",
+  "map_eligible": false,
+  "reader_policy": {
+    "min_age": 14,
+    "long_form": false
+  },
+  "lineage": {
+    "claim_ids": [
+      "PT-C171",
+      "PT-C303",
+      "PT-C305",
+      "PT-C421",
+      "PT-C422",
+      "PT-C425",
+      "PT-C426",
+      "PT-C427",
+      "PT-C428",
+      "PT-C44"
+    ],
+    "source_ids": [
+      "PT-S138",
+      "PT-S250",
+      "PT-S252",
+      "PT-S359",
+      "PT-S360",
+      "PT-S363",
+      "PT-S364",
+      "PT-S365",
+      "PT-S366"
+    ],
+    "bridge_ids": [],
+    "hil_ids": [
+      "HIL-01",
+      "HIL-02",
+      "HIL-03",
+      "HIL-07",
+      "HIL-08"
+    ],
+    "drift_paths": [],
+    "origin_paths": []
+  },
+  "placement": {
+    "section_anchor": "Trois heures pour revoir les siens",
+    "return_to": "anchor:Dans le bas de Porto, les négociants britanniques"
+  },
+  "zoom_excursion": null,
+  "analysis": null,
+  "visual": null,
+  "content": {
+    "takeaway": "Les conflits modifient les prix et les voies de ravitaillement.",
+    "body_markdown": "Mettons-nous du côté des clients du Nord. Le 9 mai 1386, l’Angleterre et le Portugal scellent à Windsor une alliance que le mariage de Jean Ier et de Philippa de Lancastre, célébré l’année suivante à la Sé de Porto, vient inscrire dans la vie de la ville. Près de sept décennies plus tard, l’Angleterre perd la Guyenne. Après Castillon, en 1453, où ses marchands vont-ils prendre le vin qu’ils achetaient à Bordeaux ?\n\nÀ Bordeaux, entre autres. Dans les livres de douane dépouillés par Flávio Miranda et Hilario Casado Alonso, les échanges de Bristol avec la ville passée au roi de France s’intensifient dès les années 1460. Les Anglais ont perdu une province. Ils peuvent encore acheter son vin. Entre 1461 et 1504, pour les années dont les deux chercheurs ont retrouvé les comptes, le Portugal représente pourtant 18 % des entrées de vin à Bristol. Les officiers de la douane nous donnent une bonne raison de naviguer plus au sud. Du côté du sucre, la part portugaise atteint 71 %. Et la grande affaire portugaise de Bristol se traite alors à Lisbonne.\n\nChangeons d’échelle et d’unité. Cette fois, on mesure en hectolitres les achats de vin de la Grande-Bretagne. Le pays importe presque le même volume en 1677 et en 1713, 154 000 puis 152 200 hectolitres. En 1677, la France fournit 61 % du vin et le Portugal 1 %. En 1713, la France est tombée à 16 %, le Portugal atteint 37 %. Voilà une substitution de grande ampleur. Elle se dessine plus de deux cents ans après Castillon.\n\nEntre ces deux dates se sont interposées les guerres et les douanes. En 1703, le traité de Methuen rouvre le Portugal aux lainages britanniques. En échange, à quantité égale, le droit anglais sur le vin portugais ne pourra dépasser les deux tiers de celui que paierait le vin français. Même alors, pour atteindre Porto il faut faire un dernier détour. Une bonne part des premiers achats britanniques au Portugal s’était portée vers Viana do Castelo, plus au nord. L’expansion des plantations sur les coteaux du Douro donne à Porto davantage de vin à expédier.\n\nEn 1817, David Ricardo fait tenir l’affaire dans quatre nombres. Imaginons deux lots, l’un de drap, l’autre de vin. Au Portugal, il faudrait pour les produire en un an respectivement 90 et 80 travailleurs. En Angleterre, 100 et 120. Échanger un lot contre l’autre permettrait au Portugal d’acquérir avec le travail de 80 personnes le drap qui lui en aurait demandé 90. L’Angleterre en économiserait 20. L’élégance du calcul tient à ce que même le pays le plus habile dans les deux métiers gagne à l’échange. Elle a son prix. Il faut laisser sur le quai la corde, le temps du retour, les droits de douane et le nom de celui qui a le droit de charger."
+  },
+  "render": {
+    "label": "Petit détour",
+    "marker": "[SIDE-STORY:PT-SS17]",
+    "required_in_reader": false
+  }
+}

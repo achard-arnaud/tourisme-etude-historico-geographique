@@ -1,0 +1,16 @@
+{
+  "id": "PT-C367",
+  "arc": "ARC-10",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z4",
+  "statement": "Le cartel attribue à 1766 un coffre en bois polychrome destiné aux requêtes et pétitions soumises pour approbation.",
+  "claim": "Le cartel attribue à 1766 un coffre en bois polychrome destiné aux requêtes et pétitions soumises pour approbation.",
+  "bounded_by": "Le cartel est une source directe de la présentation de l’objet. Aucune liste de pétitionnaires.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S305"
+  ]
+}

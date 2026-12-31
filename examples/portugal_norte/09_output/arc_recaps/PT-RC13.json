@@ -1,0 +1,55 @@
+{
+  "id": "PT-RC13",
+  "arc": "ARC-13",
+  "class": "arc_recap",
+  "schema_version": "1.0",
+  "status": "candidate",
+  "causal_schema": {
+    "drivers": [
+      {
+        "summary": "Carlos, négociant passé par le Pará, est le frère du cardinal Américo. Leur père dirigea l’Association commerciale de Porto.",
+        "claim_id": "PT-C447"
+      }
+    ],
+    "amplifiers": [
+      {
+        "summary": "L’association professionnelle des orfèvres réserve 30 % de ses recettes à une caisse d’assistance.",
+        "claim_id": "PT-C450"
+      }
+    ],
+    "constraints": [
+      {
+        "summary": "L’attribution d’un logement du plan de 1956 passe par une autorisation municipale à titre précaire.",
+        "claim_id": "PT-C451"
+      }
+    ],
+    "consequences": [
+      {
+        "summary": "Les associations d’habitants doivent choisir la nouvelle implantation quand le relogement sur place est impraticable.",
+        "claim_id": "PT-C452"
+      }
+    ]
+  },
+  "protagonists": [
+    {
+      "name": "Associations de résidents",
+      "objective": "Choisir le terrain sur lequel habiter",
+      "claim_ids": [
+        "PT-C452"
+      ]
+    }
+  ],
+  "what_changed": [
+    "La décision de loger un ménage peut désormais faire l’objet d’un choix collectif des habitants."
+  ],
+  "prepares_next": [
+    {
+      "bullet": "Que gagnait Porto au passage des pèlerins, et à qui revenait la charge de les accueillir ?",
+      "bridge_ids": []
+    }
+  ],
+  "render": {
+    "marker": "[ARC-RECAP:PT-RC13]",
+    "required_in_reader": false
+  }
+}

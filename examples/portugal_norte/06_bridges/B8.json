@@ -1,0 +1,20 @@
+{
+  "id": "PT-B8",
+  "from_claim": "PT-C393",
+  "to_claim": "PT-C408",
+  "source_ids": [
+    "PT-S331",
+    "PT-S346"
+  ],
+  "result": "U",
+  "comparative": true,
+  "home_claim": "PT-C393",
+  "comparator_claim": "PT-C408",
+  "bounded_by": "Reprise statutaire, ni continuité du bâton ni perception constatée.",
+  "transmission_channel": "Le règlement en vin est repris dans les statuts du conseil transfrontalier.",
+  "time_lag": "1900–1959 → 2005–2005",
+  "scale": "Z3 → Z3",
+  "confounders": "Reprise statutaire, ni continuité du bâton ni perception constatée.",
+  "transportability": "Comparaison bornée au mécanisme décrit",
+  "integration_action": "Examiner avec la limite indiquée, sans promotion causale"
+}

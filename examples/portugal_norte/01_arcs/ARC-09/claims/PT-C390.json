@@ -1,0 +1,16 @@
+{
+  "id": "PT-C390",
+  "arc": "ARC-09",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Dias donne deux lits pour l’hôpital des Palmeiros en 1307 et dix en 1521.",
+  "claim": "Dias donne deux lits pour l’hôpital des Palmeiros en 1307 et dix en 1521.",
+  "bounded_by": "Capacités publiées pour deux années, sans taux d’occupation ni attribution exclusive aux pèlerins. Les indications monétaires voisines sont ambiguës.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S328"
+  ]
+}

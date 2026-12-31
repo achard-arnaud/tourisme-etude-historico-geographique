@@ -1,0 +1,16 @@
+{
+  "id": "PT-C402",
+  "arc": "ARC-10",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "En 1731, l’assistance médicale à domicile suppose appartenance, résidence dans les murs et preuve de pauvreté.",
+  "claim": "En 1731, l’assistance médicale à domicile suppose appartenance, résidence dans les murs et preuve de pauvreté.",
+  "bounded_by": "L’épuisement des recettes et des exclusions médicales restreignent ce droit. Aucun taux de refus observé.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S340"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "PT-B11",
+  "from_claim": "PT-C400",
+  "to_claim": "PT-C401",
+  "source_ids": [
+    "PT-S338",
+    "PT-S339"
+  ],
+  "result": "U",
+  "comparative": true,
+  "home_claim": "PT-C400",
+  "comparator_claim": "PT-C401",
+  "bounded_by": "Aucune correction silencieuse du montant.",
+  "transmission_channel": "Le calcul par fondatrice met le commentaire à l’épreuve du registre.",
+  "time_lag": "1686–1686 → 1686–1686",
+  "scale": "Z3 → Z3",
+  "confounders": "Aucune correction silencieuse du montant.",
+  "transportability": "Comparaison bornée au mécanisme décrit",
+  "integration_action": "Examiner avec la limite indiquée, sans promotion causale"
+}

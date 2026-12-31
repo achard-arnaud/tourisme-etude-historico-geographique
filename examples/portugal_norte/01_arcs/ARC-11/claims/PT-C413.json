@@ -1,0 +1,16 @@
+{
+  "id": "PT-C413",
+  "arc": "ARC-11",
+  "hil": "HIL-05",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Les archives datent la synagogue portugaise d’Amsterdam de 1675.",
+  "claim": "Les archives datent la synagogue portugaise d’Amsterdam de 1675.",
+  "bounded_by": "L’édifice ne date ni la première présence ni l’égalité des droits.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S351"
+  ]
+}

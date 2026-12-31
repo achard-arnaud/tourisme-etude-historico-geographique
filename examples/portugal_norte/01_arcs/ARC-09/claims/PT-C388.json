@@ -1,0 +1,16 @@
+{
+  "id": "PT-C388",
+  "arc": "ARC-09",
+  "hil": "HIL-05",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Le Voto de Santiago, supprimé par décret du 23 juillet 1822, pesait sur les détenteurs d’attelages de bœufs. L’auteur en indique les parts dans les revenus de deux institutions du Nord vers 1820.",
+  "claim": "Le Voto de Santiago, supprimé par décret du 23 juillet 1822, pesait sur les détenteurs d’attelages de bœufs. L’auteur en indique les parts dans les revenus de deux institutions du Nord vers 1820.",
+  "bounded_by": "Les deux pourcentages portent sur des institutions et des bases différentes. Ils ne mesurent ni le trafic pèlerin ni un transfert à Compostelle.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S326"
+  ]
+}

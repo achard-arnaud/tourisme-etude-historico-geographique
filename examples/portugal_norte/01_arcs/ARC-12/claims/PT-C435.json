@@ -1,0 +1,16 @@
+{
+  "id": "PT-C435",
+  "arc": "ARC-12",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Le tablier inférieur du pont Luiz I est achevé en 1888, deux ans après l’inauguration du tablier supérieur.",
+  "claim": "Le tablier inférieur du pont Luiz I est achevé en 1888, deux ans après l’inauguration du tablier supérieur.",
+  "bounded_by": "Les deux notices viennent du même gestionnaire. Achèvement et ouverture au trafic ne sont pas synonymes.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S373"
+  ]
+}

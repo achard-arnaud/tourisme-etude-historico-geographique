@@ -1,0 +1,20 @@
+{
+  "id": "PT-B19",
+  "from_claim": "PT-C417",
+  "to_claim": "PT-C422",
+  "source_ids": [
+    "PT-S355",
+    "PT-S360"
+  ],
+  "result": "U",
+  "comparative": true,
+  "home_claim": "PT-C417",
+  "comparator_claim": "PT-C422",
+  "bounded_by": "Flux et siècles distincts.",
+  "transmission_channel": "Le même fleuve met en relation deux problèmes de fret et de retour.",
+  "time_lag": "1570–1599 → 1757–1757",
+  "scale": "Z1 → Z3",
+  "confounders": "Flux et siècles distincts.",
+  "transportability": "Comparaison bornée au mécanisme décrit",
+  "integration_action": "Examiner avec la limite indiquée, sans promotion causale"
+}

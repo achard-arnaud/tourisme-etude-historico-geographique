@@ -1,0 +1,16 @@
+{
+  "id": "PT-C394",
+  "arc": "ARC-10",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Le 1er janvier 1976, deux émigrés revenus au village arrivent en tête du vote des responsables.",
+  "claim": "Le 1er janvier 1976, deux émigrés revenus au village arrivent en tête du vote des responsables.",
+  "bounded_by": "Observation pour une élection. Le nombre de maisons membres ne dénombre ni les habitants ni toutes les maisons du village.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S332"
+  ]
+}

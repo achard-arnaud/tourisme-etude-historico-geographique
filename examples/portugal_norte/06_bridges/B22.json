@@ -1,0 +1,20 @@
+{
+  "id": "PT-B22",
+  "from_claim": "PT-C432",
+  "to_claim": "PT-C249",
+  "source_ids": [
+    "PT-S370",
+    "PT-S209"
+  ],
+  "result": "U",
+  "comparative": true,
+  "home_claim": "PT-C432",
+  "comparator_claim": "PT-C249",
+  "bounded_by": "Un témoignage ne mesure pas la fréquence.",
+  "transmission_channel": "Les attentes à la barre donnent un sens à la recherche d’un abri.",
+  "time_lag": "1855–1855 → 1895–1895",
+  "scale": "Z3 → Z4",
+  "confounders": "Un témoignage ne mesure pas la fréquence.",
+  "transportability": "Comparaison bornée au mécanisme décrit",
+  "integration_action": "Examiner avec la limite indiquée, sans promotion causale"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C432",
+  "arc": "ARC-12",
+  "hil": "HIL-02",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z3",
+  "statement": "Rennie rapporte qu’une attente à la barre pouvait durer autant qu’un aller-retour au Brésil.",
+  "claim": "Rennie rapporte qu’une attente à la barre pouvait durer autant qu’un aller-retour au Brésil.",
+  "bounded_by": "Témoignage lu dans la citation portugaise de l’APDL. Il décrit une extrémité et ne donne ni navires identifiables ni moyenne.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S370"
+  ]
+}

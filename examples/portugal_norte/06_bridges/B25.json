@@ -1,0 +1,20 @@
+{
+  "id": "PT-B25",
+  "from_claim": "PT-C280",
+  "to_claim": "PT-C446",
+  "source_ids": [
+    "PT-S236",
+    "PT-S384"
+  ],
+  "result": "U",
+  "comparative": true,
+  "home_claim": "PT-C280",
+  "comparator_claim": "PT-C446",
+  "bounded_by": "Ni maintien ni retour universels.",
+  "transmission_channel": "Le relogement change quand les habitants participent à la conception.",
+  "time_lag": "1956–1966 → 1974–2006",
+  "scale": "Z4 → Z3",
+  "confounders": "Ni maintien ni retour universels.",
+  "transportability": "Comparaison bornée au mécanisme décrit",
+  "integration_action": "Examiner avec la limite indiquée, sans promotion causale"
+}

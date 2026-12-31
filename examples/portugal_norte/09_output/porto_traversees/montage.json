@@ -1,0 +1,118 @@
+{
+  "placements": {
+    "PT-Q01": {
+      "home": "A3",
+      "return": "B2",
+      "reading": "Les terres du passeur ramènent au coût des lits. Qui finance l’accueil quand l’usager n’en paie pas le prix ?"
+    },
+    "PT-Q02": {
+      "home": "A2",
+      "return": "B2",
+      "reading": "Hugo arrive de Compostelle. Un siècle après, Rome sollicite le prélat de cette même ville au sujet des franciscains de Porto."
+    },
+    "PT-Q03": {
+      "home": "B1",
+      "return": "E4",
+      "reading": "La maison décomptée sur le bâton revient dans le calcul des adresses. L’unité de compte change avec le droit en jeu."
+    },
+    "PT-Q04": {
+      "home": "B2",
+      "return": "E1",
+      "reading": "Le coffre des requêtes revient à côté de la caisse des ouvriers. Le droit de demander diffère du pouvoir de décider."
+    },
+    "PT-Q05": {
+      "home": "B4",
+      "return": "C1",
+      "reading": "Une part des recettes douanières paie le palais dont les quatre médaillons célèbrent des actes de droit."
+    },
+    "PT-Q06": {
+      "home": "C1",
+      "return": "B2",
+      "reading": "Relire les admissions de l’ordre à la lumière du statut des nouveaux-chrétiens. Un nom ou une profession ne livre pas une croyance."
+    },
+    "PT-Q07": {
+      "home": "C3",
+      "return": "D2",
+      "reading": "Le cuivre et le vin imposent de séparer ce qui se négocie, ce qui franchit un port et ce que garde chaque partie."
+    },
+    "PT-Q08": {
+      "home": "C2",
+      "return": "D3",
+      "reading": "La liaison du Brésil avec le Nord change de sens quand les ports s’ouvrent. On peut continuer à transporter et perdre son rôle d’intermédiaire."
+    },
+    "PT-Q09": {
+      "home": "D1",
+      "return": "E2",
+      "reading": "Le tonneau vide pose la question du retour. Le train qui déplace les mariniers transporte aussi ceux qui partent."
+    },
+    "PT-Q10": {
+      "home": "D2",
+      "return": "C2",
+      "reading": "L’interruption du commerce français et les intérêts des acheteurs du Nord suivent des rythmes qui ne coïncident pas avec les changements de souveraineté."
+    },
+    "PT-Q11": {
+      "home": "D3",
+      "return": "B4",
+      "reading": "Le siège réapparaît dans les murs et les recettes des bâtiments réaffectés après les combats."
+    },
+    "PT-Q12": {
+      "home": "E1",
+      "return": "B3",
+      "reading": "L’association qui reçoit une supplique choisit les ayants droit. Le tour des fondatrices répartit autrement la charge."
+    },
+    "PT-Q13": {
+      "home": "E3",
+      "return": "C4",
+      "reading": "La cale, le contrat et l’atelier ne laissent pas voir les mêmes travailleurs. Le menu de la famille en révèle d’autres."
+    },
+    "PT-Q14": {
+      "home": "E4",
+      "return": "A4",
+      "reading": "Le dortoir encombré de marchandises et la rue vouée aux séjours courts ramènent la question de la place disponible pour autrui."
+    }
+  },
+  "figures": {
+    "A": {
+      "title": "Qui prend en charge le passage ?",
+      "chart": "flowchart TD\n    V[\"Terres et vignes\"] -->|revenu| P[\"Passeur de Moledo\"]\n    P -->|traversée| H[\"Voyageurs\"]\n    C[\"Cordonniers de Porto\"] -->|entretien| L[\"Lits des Palmeiros\"]\n    L -->|accueil| H\n    M[\"Sel et cuirs\"] -->|encombrent| L"
+    },
+    "B": {
+      "title": "Deux formes de réciprocité, à des époques différentes",
+      "chart": "flowchart TD\n    A[\"Maisons de Rio\"] --> B[\"Tours de travail\"]\n    B -->|absence| C[\"Décision des mordomos\"]\n    C -->|amende| A\n    D[\"Membres du tiers-ordre\"] --> E[\"Caisse\"]\n    E --> F[\"Examen des requêtes\"]\n    F -->|secours sous conditions| D"
+    },
+    "C": {
+      "title": "Deux places où négocier, une route à armer",
+      "chart": "flowchart TD\n    H[\"Maison d’Augsbourg\"] -->|métaux| P[\"Commerce portugais\"]\n    P -->|poivre| H\n    P --- L[\"Lisbonne\"]\n    P --- A[\"Anvers\"]\n    L -->|armement| I[\"Route des Indes\"]\n    I -->|épices| L\n    A -->|revente| E[\"Marchés européens\"]"
+    },
+    "D": {
+      "title": "Plusieurs droits, plusieurs destinataires",
+      "chart": "flowchart TD\n    V[\"Vignes du Douro\"] -->|vin| Q[\"Quais et chais\"]\n    Q -->|fûts vides| V\n    Q --> R[\"Prélèvements sur le vin\"]\n    R --> T[\"Barre et travaux publics\"]\n    R --> M[\"Académie de commerce\"]\n    R --> C[\"Chapitre et autres bénéficiaires\"]"
+    },
+    "E": {
+      "title": "Deux manières d’attribuer une adresse",
+      "chart": "flowchart TD\n    A[\"Qui choisit ?\"] --> B[\"Logement municipal\"]\n    B --> C[\"Autorisation précaire\"]\n    A --> D[\"Opérations SAAL\"]\n    D --> E[\"Choix du terrain par les habitants\"]\n    C --> F[\"Peut-on rester ?\"]\n    E --> F"
+    }
+  },
+  "reserve": {
+    "PT-F014": "La confirmation du privilège ne reconstitue pas la route des troupeaux.",
+    "PT-F031": "La charte et sa juridiction sont traitées avec la clause de vente.",
+    "PT-F054": "Un plafond annuel isolé ne mesure pas la pêche débarquée.",
+    "PT-F059": "Inscription d’une fête distincte du système d’amendes.",
+    "PT-F063": "Garder le détail de gréement pour la comparaison illustrée avec Fécamp.",
+    "PT-F064": "Ne pas déduire une stratégie de peuplement de la seule exemption.",
+    "PT-F065": "Le changement de seigneurie est déjà daté par la pièce du dossier C.",
+    "PT-F067": "Une date de création ne prouve pas une recette.",
+    "PT-F069": "Confirmation en doublon avec la charte au chapitre D1.",
+    "PT-F086": "Le dispositif de Lisbonne appelle une carte distincte.",
+    "PT-F102": "Le registre de Dinis permet un test plus proche de la question linguistique.",
+    "PT-F116": "La scène de Barqueiros suit une autre ligne.",
+    "PT-F127": "Estimation de prix incertaine sans série comparable.",
+    "PT-F128": "Les départs de Lisbonne ne mesurent pas les profits de Porto.",
+    "PT-F130": "La procédure d’admission éclaire mieux le droit de rester que le seul périmètre.",
+    "PT-F150": "La catégorie bourgeoisie recouvre des intérêts divergents.",
+    "PT-F152": "Le chantier du mur ne suffit pas à documenter le bail.",
+    "PT-F161": "L’ouverture de la rue seule ne renseigne pas sur ses résidents.",
+    "PT-F180": "Réserver la percée des Aliados à un plan avant et après.",
+    "PT-F186": "Événement en amont à distinguer du pont de bateaux de 1809."
+  }
+}

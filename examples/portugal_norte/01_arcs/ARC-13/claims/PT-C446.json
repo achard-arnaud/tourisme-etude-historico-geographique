@@ -1,0 +1,16 @@
+{
+  "id": "PT-C446",
+  "arc": "ARC-13",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Après le 25 avril 1974, le SAAL associe brigades techniques et habitants. Siza intervient à São Victor et à Bouça.",
+  "claim": "Après le 25 avril 1974, le SAAL associe brigades techniques et habitants. Siza intervient à São Victor et à Bouça.",
+  "bounded_by": "Programme de visite universitaire rétrospectif, pas de mesure des réinstallations.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S384"
+  ]
+}

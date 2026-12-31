@@ -1,0 +1,20 @@
+{
+  "id": "PT-B9",
+  "from_claim": "PT-C167",
+  "to_claim": "PT-C395",
+  "source_ids": [
+    "PT-S77",
+    "PT-S333"
+  ],
+  "result": "U",
+  "comparative": true,
+  "home_claim": "PT-C167",
+  "comparator_claim": "PT-C395",
+  "bounded_by": "Témoignage daté, aucune règle universelle.",
+  "transmission_channel": "La sanction chiffrée prend appui sur la capacité à priver du pâturage.",
+  "time_lag": "1950–1950 → 1950–1950",
+  "scale": "Z4 → Z3",
+  "confounders": "Témoignage daté, aucune règle universelle.",
+  "transportability": "Comparaison bornée au mécanisme décrit",
+  "integration_action": "Examiner avec la limite indiquée, sans promotion causale"
+}

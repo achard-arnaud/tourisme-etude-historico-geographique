@@ -1,0 +1,16 @@
+{
+  "id": "PT-C400",
+  "arc": "ARC-10",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Le registre attribue le coût de 250 000 réis du refuge à neuf fondatrices, dont cinq veuves.",
+  "claim": "Le registre attribue le coût de 250 000 réis du refuge à neuf fondatrices, dont cinq veuves.",
+  "bounded_by": "Transcription publiée. Le registre dit les parts égales sans préciser ici la ventilation comptable du dernier réal.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S338"
+  ]
+}

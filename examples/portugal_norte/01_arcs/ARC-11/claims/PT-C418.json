@@ -1,0 +1,16 @@
+{
+  "id": "PT-C418",
+  "arc": "ARC-11",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Barros décrit le partage du risque entre navires dans la traite et donne l’exemple de Simão Vaz.",
+  "claim": "Barros décrit le partage du risque entre navires dans la traite et donne l’exemple de Simão Vaz.",
+  "bounded_by": "Exemple d’une pratique dans la même étude que C9. Les unités comptables ne restituent pas la vie des captifs.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S356"
+  ]
+}

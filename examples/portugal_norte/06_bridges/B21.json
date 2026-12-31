@@ -1,0 +1,20 @@
+{
+  "id": "PT-B21",
+  "from_claim": "PT-C431",
+  "to_claim": "PT-C406",
+  "source_ids": [
+    "PT-S369",
+    "PT-S344"
+  ],
+  "result": "U",
+  "comparative": true,
+  "home_claim": "PT-C431",
+  "comparator_claim": "PT-C406",
+  "bounded_by": "La destruction ne désigne pas le bénéficiaire.",
+  "transmission_channel": "La guerre transforme l’usage des immeubles et l’approvisionnement.",
+  "time_lag": "1832–1833 → 1834–1842",
+  "scale": "Z3 → Z3",
+  "confounders": "La destruction ne désigne pas le bénéficiaire.",
+  "transportability": "Comparaison bornée au mécanisme décrit",
+  "integration_action": "Examiner avec la limite indiquée, sans promotion causale"
+}

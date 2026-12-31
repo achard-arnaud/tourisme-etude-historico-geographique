@@ -1,0 +1,16 @@
+{
+  "id": "PT-C374",
+  "arc": "ARC-09",
+  "hil": "HIL-02",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z3",
+  "statement": "Le diocèse décrit une variante de la Via da Prata par Quintanilha, Vinhais et Segirei.",
+  "claim": "Le diocèse décrit une variante de la Via da Prata par Quintanilha, Vinhais et Segirei.",
+  "bounded_by": "Un itinéraire publié en 2022 ne date ni la plaque photographiée ni le premier passage des pèlerins.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S312"
+  ]
+}

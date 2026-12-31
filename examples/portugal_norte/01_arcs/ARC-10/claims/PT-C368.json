@@ -1,0 +1,16 @@
+{
+  "id": "PT-C368",
+  "arc": "ARC-10",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z4",
+  "statement": "On lit un renvoi au secrétariat sur le panneau du coffre sous l’emblème.",
+  "claim": "On lit un renvoi au secrétariat sur le panneau du coffre sous l’emblème.",
+  "bounded_by": "Lecture partielle, la serrure masque plusieurs lettres. Les bras croisés ne prouvent pas la parenté des donateurs.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S306"
+  ]
+}

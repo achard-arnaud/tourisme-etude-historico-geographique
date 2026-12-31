@@ -1,0 +1,16 @@
+{
+  "id": "PT-C451",
+  "arc": "ARC-13",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "L’attribution d’un logement du plan de 1956 passe par une autorisation municipale à titre précaire.",
+  "claim": "L’attribution d’un logement du plan de 1956 passe par une autorisation municipale à titre précaire.",
+  "bounded_by": "L’arrêt statue sur la compétence du juge. Le droit applicable à d’autres programmes et l’issue du litige restent hors champ.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S389"
+  ]
+}

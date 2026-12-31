@@ -1,0 +1,16 @@
+{
+  "id": "PT-C443",
+  "arc": "ARC-13",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "La gare occupe l’emplacement du couvent de São Bento de Avé-Maria.",
+  "claim": "La gare occupe l’emplacement du couvent de São Bento de Avé-Maria.",
+  "bounded_by": "La notice situe les bâtiments sans décrire les conditions du transfert de propriété.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S381"
+  ]
+}

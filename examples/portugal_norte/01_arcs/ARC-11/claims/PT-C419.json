@@ -1,0 +1,16 @@
+{
+  "id": "PT-C419",
+  "arc": "ARC-11",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "La ville de Lagos rappelle la vente de personnes capturées en Afrique en 1444.",
+  "claim": "La ville de Lagos rappelle la vente de personnes capturées en Afrique en 1444.",
+  "bounded_by": "Le site commémoratif est proche de la place. L’édifice actuel est plus tardif.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S357"
+  ]
+}

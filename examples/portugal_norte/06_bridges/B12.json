@@ -1,0 +1,20 @@
+{
+  "id": "PT-B12",
+  "from_claim": "PT-C406",
+  "to_claim": "PT-C407",
+  "source_ids": [
+    "PT-S344",
+    "PT-S345"
+  ],
+  "result": "U",
+  "comparative": true,
+  "home_claim": "PT-C406",
+  "comparator_claim": "PT-C407",
+  "bounded_by": "Ne pas confondre affectation et encaissement.",
+  "transmission_channel": "La concession du lieu se double d’un droit temporaire sur une recette.",
+  "time_lag": "1834–1842 → 1842–1842",
+  "scale": "Z3 → Z3",
+  "confounders": "Ne pas confondre affectation et encaissement.",
+  "transportability": "Comparaison bornée au mécanisme décrit",
+  "integration_action": "Examiner avec la limite indiquée, sans promotion causale"
+}

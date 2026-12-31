@@ -33,6 +33,51 @@ def load_graph(project, inputs):
     return nodes, edges
 
 
+def hil_note(project, hil, *, allow_lecture=False):
+    if not re.fullmatch(r"HIL-[\w-]+", hil):
+        raise ValueError("invalid HIL")
+    root = project / "02_hil"
+    folders = [root / hil, *files(root, hil + "_*")]
+    for name in (("questions.md", "lecture.md") if allow_lecture else ("questions.md",)):
+        matches = [p / name for p in folders if checked_path(p / name).is_file()]
+        if len(matches) > 1:
+            raise ValueError(f"ambiguous HIL note: {hil}")
+        if matches:
+            return matches[0]
+    raise ValueError(f"missing HIL note: {hil}")
+
+
+def register_context(project, focus, claims, inputs):
+    """Keep editorial questions separate from bounded, claim-specific probes."""
+    root = checked_path(project / "08_questions")
+    paths = files(root, "question_register*.json") if root.is_dir() and focus else []
+    if not paths:
+        return []
+    arcs = {}
+    for key, sha in inputs.items():
+        if not Path(key).match("01_arcs/*/claims/*.json"):
+            continue
+        raw = read(project / key)
+        if digest(raw) != sha:
+            raise ValueError("claim changed during question review")
+        cid = required(read_json(raw), "id")
+        if cid in focus:
+            arcs.setdefault(Path(key).parts[1], set()).add(claims[cid]["hil"])
+    records = []
+    for path in paths:
+        raw = read(path)
+        inputs[path.relative_to(project).as_posix()] = digest(raw)
+        for item in rows(read_json(raw), path.name):
+            arc, hil = item.get("arc"), item.get("hil")
+            # Older registers also carry topic lists or omit the pillar.
+            if not isinstance(arc, str) or arc not in arcs or not isinstance(hil, str) or not hil.startswith("HIL-"):
+                continue
+            note = hil_note(project, required(item, "hil"), allow_lecture=True)
+            inputs[note.relative_to(project).as_posix()] = digest(read(note))
+            records.append({**item, "hil_in_focused_arc": hil in arcs[arc], "test_status": "not_run"})
+    return list(index(records, lambda q: required(q, "id"), "registered question").values())
+
+
 def questions_for(plan, project, focus, claims, inputs):
     questions = []
     for item in rows(plan.get("questions"), "questions"):
@@ -40,7 +85,7 @@ def questions_for(plan, project, focus, claims, inputs):
         hil = required(item, "hil")
         if cid not in focus or claims[cid]["hil"] != hil or not re.fullmatch(r"HIL-[\w-]+", hil):
             raise ValueError("question outside focused HIL or claim")
-        path = project / "02_hil" / hil / "questions.md"
+        path = hil_note(project, hil)
         inputs[path.relative_to(project).as_posix()] = digest(read(path))
         fields = ("question", "mechanism", "alternative", "falsifier", "stop")
         question = {key: required(item, key) for key in fields}
@@ -180,6 +225,7 @@ def review(project, plan, run_id, agent, evidence=None, catalog=None,
     if unknown:
         raise ValueError(f"unknown focus IDs: {sorted(unknown)}")
     questions = questions_for(plan, project, selected, result["claims"], inputs)
+    registered = register_context(project, selected, result["claims"], inputs) if (project / "00_method/reprise.json").is_file() else []
     engine = {name: digest(read(Path(__file__).parent / name)) for name in MODULES}
     fixed = {name: sha for name, sha in inputs.items() if name not in ("evidence", "catalog")}
     scope = {"run_id": run_id, "case_id": result["case_id"], "snapshot_sha256": digest(encode(fixed)),
@@ -204,6 +250,7 @@ def review(project, plan, run_id, agent, evidence=None, catalog=None,
             "attempt": 2 if before is not None else 1, "agent": agent, "focus": plan["focus"],
             "previous_sha256": previous_sha256, "status": status, "stop": stop,
             "structural": structural, "evidence": findings, "questions": questions, "proposals": proposals,
+            **({"registered_questions": registered} if registered else {}),
             "withdrawn_objections": withdrawn,
             "before": before, "after": after, "checks_run": ["source_coverage", "explicit_endpoints",
                                                             "claim_source_fragment_join", "snapshot_binding"],

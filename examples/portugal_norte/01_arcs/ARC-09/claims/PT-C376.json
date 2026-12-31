@@ -1,0 +1,16 @@
+{
+  "id": "PT-C376",
+  "arc": "ARC-09",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Le Memorial latin anonyme cité par les auteurs place en 716 la prise de Portucale, que la chronologie en annexe envisage dès la campagne de 713–714.",
+  "claim": "Le Memorial latin anonyme cité par les auteurs place en 716 la prise de Portucale, que la chronologie en annexe envisage dès la campagne de 713–714.",
+  "bounded_by": "Les datations sont de nature différente. L’annexe raisonne sur une extension régionale.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S314"
+  ]
+}

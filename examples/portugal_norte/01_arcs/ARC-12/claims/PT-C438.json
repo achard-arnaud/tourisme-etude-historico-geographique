@@ -1,0 +1,16 @@
+{
+  "id": "PT-C438",
+  "arc": "ARC-12",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Deux contributions distinctes de 480 réis par pipe vendue sont affectées à la barre et aux travaux publics de Porto.",
+  "claim": "Deux contributions distinctes de 480 réis par pipe vendue sont affectées à la barre et aux travaux publics de Porto.",
+  "bounded_by": "Même montant et même type d’assiette ne donnent pas la charge totale d’une cargaison identifiable.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S376"
+  ]
+}

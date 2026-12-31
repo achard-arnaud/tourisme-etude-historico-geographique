@@ -1,0 +1,20 @@
+{
+  "id": "PT-B23",
+  "from_claim": "PT-C249",
+  "to_claim": "PT-C444",
+  "source_ids": [
+    "PT-S209",
+    "PT-S382"
+  ],
+  "result": "U",
+  "comparative": true,
+  "home_claim": "PT-C249",
+  "comparator_claim": "PT-C444",
+  "bounded_by": "Le métier et la conserverie ont leur histoire propre.",
+  "transmission_channel": "Relier le changement de site portuaire à la division locale du travail.",
+  "time_lag": "1895–1895 → 2014–2014",
+  "scale": "Z4 → Z3",
+  "confounders": "Le métier et la conserverie ont leur histoire propre.",
+  "transportability": "Comparaison bornée au mécanisme décrit",
+  "integration_action": "Examiner avec la limite indiquée, sans promotion causale"
+}

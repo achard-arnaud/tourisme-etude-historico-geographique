@@ -1,0 +1,16 @@
+{
+  "id": "PT-C379",
+  "arc": "ARC-09",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "La conquête de Lisbonne et Santarém en 1147 est suivie d’une nouvelle campagne en Galice puis de la défaite face à Ferdinand II à Badajoz en 1169.",
+  "claim": "La conquête de Lisbonne et Santarém en 1147 est suivie d’une nouvelle campagne en Galice puis de la défaite face à Ferdinand II à Badajoz en 1169.",
+  "bounded_by": "La notice donne une interprétation des intentions qu’il faut distinguer du simple ordre des événements.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S317"
+  ]
+}

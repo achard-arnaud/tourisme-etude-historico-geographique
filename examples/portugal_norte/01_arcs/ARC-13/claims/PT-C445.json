@@ -1,0 +1,16 @@
+{
+  "id": "PT-C445",
+  "arc": "ARC-13",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Pinhais avertit que les limites de capture de sardines peuvent affecter ce que voit le visiteur.",
+  "claim": "Pinhais avertit que les limites de capture de sardines peuvent affecter ce que voit le visiteur.",
+  "bounded_by": "Conditions de visite, aucun tonnage ni constat de visite le 31 décembre.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S383"
+  ]
+}

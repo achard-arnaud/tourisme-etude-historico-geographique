@@ -1,0 +1,16 @@
+{
+  "id": "PT-C447",
+  "arc": "ARC-13",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Carlos, négociant passé par le Pará, est le frère du cardinal Américo. Leur père dirigea l’Association commerciale de Porto.",
+  "claim": "Carlos, négociant passé par le Pará, est le frère du cardinal Américo. Leur père dirigea l’Association commerciale de Porto.",
+  "bounded_by": "La parenté ne documente ni don au Cercle ni appartenance à un tiers-ordre.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S385"
+  ]
+}

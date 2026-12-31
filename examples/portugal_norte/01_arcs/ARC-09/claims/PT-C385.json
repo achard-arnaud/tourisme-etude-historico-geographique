@@ -1,0 +1,16 @@
+{
+  "id": "PT-C385",
+  "arc": "ARC-09",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Le 16 février 1307 les cordonniers de Porto reçoivent par donation l’hôpital des Palmeiros destiné à accueillir les pèlerins pauvres de Saint-Jacques, à l’aller comme au retour.",
+  "claim": "Le 16 février 1307 les cordonniers de Porto reçoivent par donation l’hôpital des Palmeiros destiné à accueillir les pèlerins pauvres de Saint-Jacques, à l’aller comme au retour.",
+  "bounded_by": "Le document institue une prise en charge. La date de fondation de la maison ne s’en déduit pas.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S323"
+  ]
+}

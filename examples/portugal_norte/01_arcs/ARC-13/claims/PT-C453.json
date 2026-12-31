@@ -1,0 +1,16 @@
+{
+  "id": "PT-C453",
+  "arc": "ARC-13",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Le seuil de restriction des nouveaux enregistrements se mesure à partir de 15 établissements pour 100 logements permanents ou de longue durée identifiés par compteur.",
+  "claim": "Le seuil de restriction des nouveaux enregistrements se mesure à partir de 15 établissements pour 100 logements permanents ou de longue durée identifiés par compteur.",
+  "bounded_by": "Les exceptions du texte interdisent de conclure à l’interdiction universelle des locations.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S391"
+  ]
+}

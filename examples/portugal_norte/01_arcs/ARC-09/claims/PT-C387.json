@@ -1,0 +1,16 @@
+{
+  "id": "PT-C387",
+  "arc": "ARC-09",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Selon Cruz, le stockage de sel et de cuirs par des marchands gênait l’accueil des pèlerins dans une maison des cordonniers dont l’usage fut rétabli en 1398.",
+  "claim": "Selon Cruz, le stockage de sel et de cuirs par des marchands gênait l’accueil des pèlerins dans une maison des cordonniers dont l’usage fut rétabli en 1398.",
+  "bounded_by": "Les denrées sont celles rapportées par l’historien. Ne pas les présenter comme le texte de la lettre royale ni compter deux événements.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S325"
+  ]
+}

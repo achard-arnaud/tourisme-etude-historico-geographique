@@ -1,0 +1,16 @@
+{
+  "id": "PT-C377",
+  "arc": "ARC-09",
+  "hil": "HIL-05",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Hugo, ancien chanoine de Compostelle, sollicite en 1114 l’intervention de Diego Gelmírez dans sa dispute avec Coimbra pour les églises de la Terra de Santa Maria.",
+  "claim": "Hugo, ancien chanoine de Compostelle, sollicite en 1114 l’intervention de Diego Gelmírez dans sa dispute avec Coimbra pour les églises de la Terra de Santa Maria.",
+  "bounded_by": "Démarche d’un évêque, sans preuve de dépendance politique du bourg envers Compostelle.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S315"
+  ]
+}

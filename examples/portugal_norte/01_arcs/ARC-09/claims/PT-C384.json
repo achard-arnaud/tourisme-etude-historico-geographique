@@ -1,0 +1,16 @@
+{
+  "id": "PT-C384",
+  "arc": "ARC-09",
+  "hil": "HIL-02",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z3",
+  "statement": "En 1522 le récit du retour d’Örtel mentionne des dépenses par étape puis l’absence à Porto du bateau souhaité pour Lisbonne. Münzer témoigne d’un passage dans l’autre sens en 1494.",
+  "claim": "En 1522 le récit du retour d’Örtel mentionne des dépenses par étape puis l’absence à Porto du bateau souhaité pour Lisbonne. Münzer témoigne d’un passage dans l’autre sens en 1494.",
+  "bounded_by": "Le voyageur note ses dépenses, sans les attribuer à un impôt ni en donner une ventilation constante. Ne pas additionner des monnaies ambiguës.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S322"
+  ]
+}

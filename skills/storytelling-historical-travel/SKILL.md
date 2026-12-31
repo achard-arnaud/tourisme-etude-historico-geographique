@@ -44,6 +44,10 @@ The proofread mode may not silently add evidence, promote a claim, change confid
    - never rebuilt by sorting evidence arcs alphabetically;
    - `reader_scaffold.json` controls the chronological trunk.
 
+   **Gap review before drafting.** For projects with `00_method/reprise.json`, compare the frozen prior reader, notes and photo observations with the scaffold in a separate review pass. Keep the prior reader outside fresh writing packets. Record the missing mechanism, objection, intended insertion and return for each question. Run the scaffold and both packet builders. Check the unique fragment IDs, counts by arc and routed field texts before distributing work. Field material triggers research and does not establish a fact on its own.
+
+   Assign each part its question, local material, adjacent bridges and handoff. Review independent parts in parallel and reopen the receiving part when its handoff changes. Reconcile held-out material, short contributions, placements and reader identity after the cross-part read. Lock the candidate separately from the canonical reader. For the Porto example run `python examples/portugal_norte/00_method/check_r24.py`. Keep the actual reader and annexes out of the global context.
+
 2. **Evidence control plane**
    - claims, bridges, questions, source registers, uncertainty and HIL;
    - claims are an **ossature / contract**, not the prose unit;

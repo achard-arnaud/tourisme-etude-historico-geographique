@@ -1,0 +1,16 @@
+{
+  "id": "PT-C429",
+  "arc": "ARC-12",
+  "hil": "HIL-07",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z1",
+  "statement": "En 1808, les maisons britanniques encore actives à Porto expédient 1 817 pipes de vin sur les 37 306 recensées.",
+  "claim": "En 1808, les maisons britanniques encore actives à Porto expédient 1 817 pipes de vin sur les 37 306 recensées.",
+  "bounded_by": "Les données portent sur la maison qui expédie depuis Porto et non sur la nationalité du client final. Même étude que PT-F109 et PT-F110.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S367"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.2",
+  "class": "side_story",
+  "id": "PT-SS15",
+  "kind": "detour",
+  "status": "candidate",
+  "lineage_quality": "full",
+  "title": "Neuf femmes pour douze places",
+  "arc": "ARC-10",
+  "related_arcs": [],
+  "purpose": "Vérifier qui finance le refuge et qui en occupe les chambres.",
+  "reason_off_trunk": "Vérifier qui finance le refuge et qui en occupe les chambres. Le tour de garde fait de l’assistance une dépense répétée.",
+  "payoff": "Le tour de garde fait de l’assistance une dépense répétée.",
+  "map_eligible": false,
+  "reader_policy": {
+    "min_age": 14,
+    "long_form": false
+  },
+  "lineage": {
+    "claim_ids": [
+      "PT-C392",
+      "PT-C395",
+      "PT-C400",
+      "PT-C401",
+      "PT-C402"
+    ],
+    "source_ids": [
+      "PT-S330",
+      "PT-S333",
+      "PT-S338",
+      "PT-S339",
+      "PT-S340"
+    ],
+    "bridge_ids": [],
+    "hil_ids": [
+      "HIL-03",
+      "HIL-04",
+      "HIL-06",
+      "HIL-08"
+    ],
+    "drift_paths": [],
+    "origin_paths": []
+  },
+  "placement": {
+    "section_anchor": "Une poule tous les deux jours",
+    "return_to": "anchor:Dans ce coin de Porto, que reste-t-il à"
+  },
+  "zoom_excursion": null,
+  "analysis": null,
+  "visual": null,
+  "content": {
+    "takeaway": "Le tour de garde fait de l’assistance une dépense répétée.",
+    "body_markdown": "Le premier « hôpital » des tertiaires avait pour lui une qualité qui l’empêchait de servir à leurs nouveaux projets. On pouvait y rester pour le restant de ses jours. Pour les administrateurs qui voulaient un jour accueillir des malades, les soigner et libérer des lits après guérison, c’était un sérieux obstacle. Pour Maria de Mattos et Margarida Francisca, c’était tout le prix de la maison.\n\nRevenons au 28 juin 1686. Les administrateurs se disent émus de voir des membres de leur ordre finir dans la misère. Ils ont aussi honte de les voir mendier sous l’habit de saint François. Ils décident de réserver à douze femmes invalides un refuge dans le petit jardin attenant à la chapelle. L’ordre a d’autres travaux en cours et fort peu d’argent. Le livre de fondation consacre alors près d’une page à des femmes qui pourraient passer inaperçues à côté des grands noms du négoce.\n\nMariana da Costa, Izabel de Albuquerque, Dorothea de Jesus, Luiza Marques et Isabel Soares sont veuves. Ignez, Maria de Mesquita, Paula Pinta et Benta de Abreu sont mariées. Les neuf acceptent de payer la maison, à parts égales selon le registre. Le chantier s’achève le 19 novembre. Le dimanche 24, après la fête, deux autres veuves passent la porte. Maria de Mattos y devient Maria de Santa Isabel et Margarida Francisca prend le nom de Margarida do Sacramento. Le projet comptait douze places. Ce soir-là, il y a deux pensionnaires.\n\nLes comptes résistent à une division trop simple. Une étude chiffre la part de chacune des fondatrices à 25 555 réis. Multipliez par neuf, vous trouvez 229 995 réis. Or le livre et l’étude s’accordent sur un coût de 250 000. D’où viennent les 20 005 réis de différence ? La transcription du livre donne le total et l’égalité des parts. Il faudrait les quittances ou les écritures du trésorier pour dire ce que chacune a réellement payé. Rien ne permet d’imputer ce trou dans notre calcul à la caisse des neuf femmes.\n\nLe livre est bien plus précis sur un autre point. Une fois la fête finie, la maison n’a aucun revenu pour faire vivre les pensionnaires. Les fondatrices se proposent de les entretenir à leurs frais, chacune à son tour, mois après mois, jusqu’à ce que le refuge ait de quoi s’en charger. Bien plus tard, à Rio de Onor, le tour de rôle amènera un voisin au troupeau. À Porto, il met à la charge d’une femme le prochain mois de deux autres. Une maison peut se donner en un jour. Il faut une autre invention pour y passer sa vieillesse."
+  },
+  "render": {
+    "label": "Petit détour",
+    "marker": "[SIDE-STORY:PT-SS15]",
+    "required_in_reader": false
+  }
+}

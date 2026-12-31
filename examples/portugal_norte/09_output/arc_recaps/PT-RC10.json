@@ -1,0 +1,56 @@
+{
+  "id": "PT-RC10",
+  "arc": "ARC-10",
+  "class": "arc_recap",
+  "schema_version": "1.0",
+  "status": "candidate",
+  "causal_schema": {
+    "drivers": [
+      {
+        "summary": "Les statuts de 1660 associent l’admission au tiers-ordre laïc de Porto à une enquête de pureté de sang.",
+        "claim_id": "PT-C398"
+      }
+    ],
+    "amplifiers": [
+      {
+        "summary": "Le registre attribue le coût de 250 000 réis du refuge à neuf fondatrices, dont cinq veuves.",
+        "claim_id": "PT-C400"
+      }
+    ],
+    "constraints": [
+      {
+        "summary": "En 1731, l’assistance médicale à domicile suppose appartenance, résidence dans les murs et preuve de pauvreté.",
+        "claim_id": "PT-C402"
+      }
+    ],
+    "consequences": [
+      {
+        "summary": "La concession de 1842 s’accompagne d’une recette décennale assise sur les produits passant par la douane de Porto.",
+        "claim_id": "PT-C407"
+      }
+    ]
+  },
+  "protagonists": [
+    {
+      "name": "Fondatrices du refuge",
+      "objective": "Réunir les fonds nécessaires à la maison",
+      "claim_ids": [
+        "PT-C400",
+        "PT-C401"
+      ]
+    }
+  ],
+  "what_changed": [
+    "Au secours entre membres s’ajoute un transfert de biens et de recettes au profit des négociants."
+  ],
+  "prepares_next": [
+    {
+      "bullet": "De qui la Bourse raconte-t-elle l’histoire quand elle parle au nom du commerce ?",
+      "bridge_ids": []
+    }
+  ],
+  "render": {
+    "marker": "[ARC-RECAP:PT-RC10]",
+    "required_in_reader": false
+  }
+}

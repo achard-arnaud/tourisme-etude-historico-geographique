@@ -1,0 +1,16 @@
+{
+  "id": "PT-C386",
+  "arc": "ARC-09",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Dias repère dans l’administration des Palmeiros les conflits d’usage dès 1398 puis les legs immobiliers, cotisations, amendes et émoluments d’examen des cordonniers.",
+  "claim": "Dias repère dans l’administration des Palmeiros les conflits d’usage dès 1398 puis les legs immobiliers, cotisations, amendes et émoluments d’examen des cordonniers.",
+  "bounded_by": "Les règlements et financements de différentes époques ne peuvent être projetés ensemble en 1307. Les recettes annuelles et l’effectivité des prescriptions ne sont pas établies.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S324"
+  ]
+}

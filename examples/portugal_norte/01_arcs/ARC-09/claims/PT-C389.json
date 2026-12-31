@@ -1,0 +1,16 @@
+{
+  "id": "PT-C389",
+  "arc": "ARC-09",
+  "hil": "HIL-07",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z1",
+  "statement": "La série anglaise compte 61 licences en 1434, pour environ 2 990 places si toutes sont utilisées, puis 15 licences en 1451.",
+  "claim": "La série anglaise compte 61 licences en 1434, pour environ 2 990 places si toutes sont utilisées, puis 15 licences en 1451.",
+  "bounded_by": "Autorisations potentielles sur un axe maritime anglais, sans valeur de fréquentation réelle pour le chemin portugais.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S327"
+  ]
+}

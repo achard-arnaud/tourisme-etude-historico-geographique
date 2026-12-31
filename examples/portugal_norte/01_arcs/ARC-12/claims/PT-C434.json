@@ -1,0 +1,16 @@
+{
+  "id": "PT-C434",
+  "arc": "ARC-12",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "En 1986 le décret exempte de la réserve minimale de 150 000 litres les propriétaires exportant du vin embouteillé issu exclusivement de leurs vignes.",
+  "claim": "En 1986 le décret exempte de la réserve minimale de 150 000 litres les propriétaires exportant du vin embouteillé issu exclusivement de leurs vignes.",
+  "bounded_by": "Texte abrogé, pertinent pour 1986. L’exemption porte sur le minimum de stock, sans supprimer les autres contrôles.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S372"
+  ]
+}

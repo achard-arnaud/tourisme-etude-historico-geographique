@@ -1,0 +1,16 @@
+{
+  "id": "PT-C382",
+  "arc": "ARC-09",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Pendant la brève intervention de Fernando Ier en Galice, la monarchie portugaise fait approvisionner La Corogne par mer et émet de la monnaie dans la région.",
+  "claim": "Pendant la brève intervention de Fernando Ier en Galice, la monarchie portugaise fait approvisionner La Corogne par mer et émet de la monnaie dans la région.",
+  "bounded_by": "L’identification d’un type monétaire est attribuée à l’auteur. Elle ne démontre ni contrôle permanent ni calcul de recettes du pèlerinage.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S320"
+  ]
+}

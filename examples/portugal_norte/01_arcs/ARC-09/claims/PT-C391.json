@@ -1,0 +1,16 @@
+{
+  "id": "PT-C391",
+  "arc": "ARC-09",
+  "hil": "HIL-06",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Nakajima cite le durcissement de la surveillance inquisitoriale des frontières parmi les obstacles aux pèlerinages étrangers dès le XVIe siècle.",
+  "claim": "Nakajima cite le durcissement de la surveillance inquisitoriale des frontières parmi les obstacles aux pèlerinages étrangers dès le XVIe siècle.",
+  "bounded_by": "Synthèse de travaux antérieurs et pluralité des facteurs. Ne mesure ni le recul à Porto, ni la voie anglaise du siècle précédent.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S329"
+  ]
+}

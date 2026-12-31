@@ -1,0 +1,16 @@
+{
+  "id": "PT-C422",
+  "arc": "ARC-12",
+  "hil": "HIL-01",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Au retour de Porto avec les pipes vides, une halte volontaire en route ne doit pas dépasser trois heures consécutives.",
+  "claim": "Au retour de Porto avec les pipes vides, une halte volontaire en route ne doit pas dépasser trois heures consécutives.",
+  "bounded_by": "Édit lu en transcription indirecte. La règle ne fixe ni la durée du voyage, ni celle des arrêts forcés.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S360"
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "title": "Le Douro à contre-courant",
+  "question": "Qui peut retarder une barque, refuser une récolte ou faire entrer une armée dans Porto ?",
+  "gap": "Les chapitres 10 à 13 juxtaposent la délimitation et les taverniers, la chute du pont et le retour des alliés, le siège et l’expédition en Algarve, puis le rail et Leixões. Le fonctionnement matériel de ces passages manque. La comparaison de Bristol avec les séries britanniques et l’objection de Ricardo, présentes dans 05_sources/castillon.md, manquent à la démonstration. La section finale sur Gaia omet l’échec pratique de Régua et l’exception de stock du décret de 1986.",
+  "strategy": "Partir de la pipe vide. Rendre visibles les deux sens de circulation, l’opposition entre le temps du batelier et celui de la compagnie, puis le droit de faire embarquer une récolte. Comparer les marchés anglais à échelle constante à l’intérieur de chaque série. Rejouer le franchissement en 1809 et le ravitaillement en 1832. Fermer sur la concurrence entre amarrage, entreposage et emplois. Si la géographie suffisait, le droit de vendre varierait au rythme des travaux du port. Or les calendriers divergent.",
+  "hil": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8
+  ],
+  "chapters": [
+    {
+      "title": "Trois heures pour revoir les siens",
+      "kind": "chapter",
+      "bridge": "La Junta de Porto se demande si le vin du Piar peut partir vers le Nord. À Bristol, qu’allait-on réellement chercher au Portugal ?",
+      "paragraphs": [
+        {
+          "text": "À Porto, une fois le vin déchargé, à qui appartient le temps du batelier ? En août 1757, le roi le compte en heures. Sur le chemin du retour, avec ses pipes vides, le patron du bateau ne doit s’attarder volontairement en aucun point du fleuve plus de trois heures consécutives avant sa destination. « Volontairement », précise le règlement. Il arrive au Douro de disposer lui-même du temps des hommes.",
+          "refs": [
+            "PT-F272",
+            "PT-F271"
+          ]
+        },
+        {
+          "text": "Suivons l’un de ces grands fûts à contre-courant. À la descente, le patron du rabelo, debout en hauteur, dirige le bateau à fond plat avec une longue rame, l’espadela. Pour remonter, il faut parfois sauter à terre. Les hommes s’attellent à la sirga, le câble de halage. À Barqueiros, l’entaille que laisse dans la corde le frottement contre un rocher porte un nom, garito. À qui regarde les rabelos depuis un quai de Gaia, il manque pour comprendre le prix du voyage ce bout de corde usé sur les pierres, loin en amont.",
+          "refs": [
+            "PT-F271",
+            "PT-F272",
+            "PT-F208"
+          ]
+        },
+        {
+          "text": "À Barqueiros, la mémoire du village conserve une autre raison de s’arrêter. Les femmes venaient sur le sable du Piar ou au vieux quai du Bernardo attendre leurs frères et leurs maris. On y chantait, on dansait. Bernardino Vieira de Oliveira rapproche ces retrouvailles du règlement royal. Il ne dit pas combien de patrons ont payé pour une quatrième heure à terre. Pour la famille, l’homme qui arrive a fini son voyage. Pour ceux qui, plus haut, attendent de quoi charger le prochain vin, le voyage continue.",
+          "refs": [
+            "PT-F272"
+          ]
+        },
+        {
+          "text": "Le Piar pose aux gens de Porto une autre difficulté. En 1753, des médecins britanniques vont jusqu’à déconseiller le vin du Douro, qu’ils disent vénéneux. La même année, 21 107 pipes partent pourtant pour l’Angleterre. Le doute sur la qualité peut gagner le marché sans que les commandes s’effondrent aussitôt.",
+          "refs": [
+            "PT-F291"
+          ]
+        },
+        {
+          "text": "En septembre 1754, les commissionnaires anglais de Porto écrivent à leurs correspondants du Douro. Ils accusent les producteurs de mêler des vins médiocres aux meilleurs. Ils menacent d’attendre les commandes de l’étranger avant d’acheter. Pour un vigneron qui comptait sur une avance afin de payer les travaux de la vigne, la menace est redoutable. La réponse du haut Douro retourne l’accusation. Qui donc a donné ces instructions de fabrication, sinon les marchands eux-mêmes ? Quand le séisme du 1er novembre 1755 détruit la douane de Lisbonne, il y a plus d’un an que la querelle a commencé sur le Douro.",
+          "refs": [
+            "PT-F292",
+            "PT-F027",
+            "PT-F028"
+          ]
+        },
+        {
+          "text": "Le 10 septembre 1756, la Couronne institue une compagnie chargée entre autres de surveiller la provenance du vin du Haut-Douro. Deux contestations donnent à voir jusqu’où s’étend désormais l’autorité de cette compagnie. La première éclate à Porto, le 23 février 1757, avec la révolte des taverniers. La seconde prend la forme d’une requête au roi. Lourenço de Azevedo Pinto, de Barqueiros, veut comprendre ce qui est arrivé à sa propriété du Piar. En 1757, son domaine figurait à l’intérieur de la zone dont les vins étaient destinés à l’expédition. En novembre 1758, il se retrouve dehors.",
+          "refs": [
+            "PT-F163",
+            "PT-F164",
+            "PT-F029",
+            "PT-F273"
+          ]
+        },
+        {
+          "text": "Pinto a pour lui, dit-il, les clients du Nord qui lui achetaient son vin. Les hommes consultés invoquent un argument qu’on peut encore aller examiner sur place. La propriété touche le Douro. Dans leur avis, l’aptitude du vin à voyager tient aussi à sa proximité de l’eau. Le 28 juin 1759 à Porto, la Junta recommande la réintégration de la quinta. La réponse du roi nous échappe. Ce jour-là du moins, le propriétaire a réussi à faire reconnaître à des gens assis à Porto la valeur de quelques pas entre sa vigne et un bateau.",
+          "refs": [
+            "PT-F273"
+          ]
+        }
+      ],
+      "id": "D1"
+    },
+    {
+      "title": "Après Castillon, où acheter son vin ?",
+      "kind": "detour",
+      "bridge": "Le calcul de Ricardo distingue pays producteur et pays acheteur. Dans les registres de Porto, la guerre oblige à identifier aussi celui qui expédie.",
+      "paragraphs": [
+        {
+          "text": "Mettons-nous du côté des clients du Nord. Le 9 mai 1386, l’Angleterre et le Portugal scellent à Windsor une alliance que le mariage de Jean Ier et de Philippa de Lancastre, célébré l’année suivante à la Sé de Porto, vient inscrire dans la vie de la ville. Près de sept décennies plus tard, l’Angleterre perd la Guyenne. Après Castillon, en 1453, où ses marchands vont-ils prendre le vin qu’ils achetaient à Bordeaux ?",
+          "refs": [
+            "PT-F153",
+            "PT-F155",
+            "PT-F275"
+          ]
+        },
+        {
+          "text": "À Bordeaux, entre autres. Dans les livres de douane dépouillés par Flávio Miranda et Hilario Casado Alonso, les échanges de Bristol avec la ville passée au roi de France s’intensifient dès les années 1460. Les Anglais ont perdu une province. Ils peuvent encore acheter son vin. Entre 1461 et 1504, pour les années dont les deux chercheurs ont retrouvé les comptes, le Portugal représente pourtant 18 % des entrées de vin à Bristol. Les officiers de la douane nous donnent une bonne raison de naviguer plus au sud. Du côté du sucre, la part portugaise atteint 71 %. Et la grande affaire portugaise de Bristol se traite alors à Lisbonne.",
+          "refs": [
+            "PT-F275"
+          ]
+        },
+        {
+          "text": "Changeons d’échelle et d’unité. Cette fois, on mesure en hectolitres les achats de vin de la Grande-Bretagne. Le pays importe presque le même volume en 1677 et en 1713, 154 000 puis 152 200 hectolitres. En 1677, la France fournit 61 % du vin et le Portugal 1 %. En 1713, la France est tombée à 16 %, le Portugal atteint 37 %. Voilà une substitution de grande ampleur. Elle se dessine plus de deux cents ans après Castillon.",
+          "refs": [
+            "PT-F276"
+          ]
+        },
+        {
+          "text": "Entre ces deux dates se sont interposées les guerres et les douanes. En 1703, le traité de Methuen rouvre le Portugal aux lainages britanniques. En échange, à quantité égale, le droit anglais sur le vin portugais ne pourra dépasser les deux tiers de celui que paierait le vin français. Même alors, pour atteindre Porto il faut faire un dernier détour. Une bonne part des premiers achats britanniques au Portugal s’était portée vers Viana do Castelo, plus au nord. L’expansion des plantations sur les coteaux du Douro donne à Porto davantage de vin à expédier.",
+          "refs": [
+            "PT-F276",
+            "PT-F277",
+            "PT-F010",
+            "PT-F011"
+          ]
+        },
+        {
+          "text": "En 1817, David Ricardo fait tenir l’affaire dans quatre nombres. Imaginons deux lots, l’un de drap, l’autre de vin. Au Portugal, il faudrait pour les produire en un an respectivement 90 et 80 travailleurs. En Angleterre, 100 et 120. Échanger un lot contre l’autre permettrait au Portugal d’acquérir avec le travail de 80 personnes le drap qui lui en aurait demandé 90. L’Angleterre en économiserait 20. L’élégance du calcul tient à ce que même le pays le plus habile dans les deux métiers gagne à l’échange. Elle a son prix. Il faut laisser sur le quai la corde, le temps du retour, les droits de douane et le nom de celui qui a le droit de charger.",
+          "refs": [
+            "PT-F278",
+            "PT-F271",
+            "PT-F272",
+            "PT-F011"
+          ]
+        }
+      ],
+      "id": "D2",
+      "side_story": "PT-SS17"
+    },
+    {
+      "title": "Comment ravitailler une ville assiégée ?",
+      "kind": "chapter",
+      "bridge": "L’embouchure qui assure la survie militaire laisse aussi des navires de commerce attendre au large. Le même site change de fonction selon qui le regarde.",
+      "paragraphs": [
+        {
+          "text": "Dans le bas de Porto, les négociants britanniques en vin se retrouvent à la Factory House, achevée en 1790. Remontons vers la tour des Clérigos. À son sommet, la confrérie des Clercs a fait poser en 1763 la croix de fer qui couronne l’œuvre de Nicolau Nasoni. L’architecte travaillait à l’église depuis 1732.",
+          "refs": [
+            "PT-F166",
+            "PT-F165",
+            "PT-F066"
+          ]
+        },
+        {
+          "text": "Entre la maison des négociants et le clocher des Clercs, comment suivre l’argent du vin ? Ouvrons les comptes de la Compagnie. Deux sommes identiques y figurent pour des travaux différents. D’après les décrets de 1790, sur la vente du vin, 480 réis par pipe vont aux ouvrages de la barre, à l’entrée du fleuve. Un autre droit de 480 réis par pipe revient à la commission des travaux publics de Porto. Et dans les années 1828 à 1832, lorsque la Compagnie perçoit la canadagem, un droit de 1 300 réis par bateau chargé de certaines catégories de vin, on retrouve parmi les bénéficiaires le marquis d’Abrantes, l’évêque et le chapitre de la cathédrale. L’évêque a perdu la seigneurie de la ville en 1406. Des siècles plus tard, des bateaux qui entrent à Porto lui procurent encore des revenus.",
+          "refs": [
+            "PT-F288",
+            "PT-F287",
+            "PT-F157"
+          ]
+        },
+        {
+          "text": "Pour trouver l’argent du bâtiment où l’on enseignera aux pilotes à naviguer, il faut pousser la porte d’une taverne. En 1803, on a prévu pour l’Académie royale de marine et de commerce un réal par quartilho, une petite mesure de vin vendu à Porto et dans le district réservé à la Compagnie. On prélèvera la somme de juin à novembre, pendant dix ans. En 1825, le droit existe toujours. On décide même de le percevoir douze mois sur douze.",
+          "refs": [
+            "PT-F286"
+          ]
+        },
+        {
+          "text": "Revenons à la Factory House. Au plus fort de la crise de 1808, que reste-t-il du pouvoir des négociants anglais sur les quais ? Sur les 37 306 pipes qui partent cette année-là, les maisons britanniques restées en activité en expédient 1 817. À peine une sur vingt. La Compagnie et les autres entreprises portugaises en expédient 35 489. L’ensemble a reculé de près d’un quart en un an. Ces comptes donnent le nom de ceux qui chargent à Porto. Ils ne disent pas chez qui, en Angleterre ou ailleurs, on va déboucher les bouteilles.",
+          "refs": [
+            "PT-F109",
+            "PT-F110",
+            "PT-F279",
+            "PT-F166"
+          ]
+        },
+        {
+          "text": "La France de Napoléon exige que les ports portugais se ferment aux navires anglais. En 1807, les forces françaises et espagnoles entrent au Portugal. Sous protection de la marine britannique, la famille royale s’embarque pour le Brésil. Dès l’année suivante, l’ordre qui fait retirer les troupes espagnoles de Porto vient de Galice. L’évêque préside la junte constituée en ville, qui proclame le 19 juin la fin du gouvernement français. En 1809, des Espagnols combattent aux côtés des Britanniques et des Portugais.",
+          "refs": [
+            "PT-F077",
+            "PT-F078",
+            "PT-F079",
+            "PT-F081",
+            "PT-F082",
+            "PT-F083",
+            "PT-F085"
+          ]
+        },
+        {
+          "text": "Le 29 mars 1809, à l’entrée des Français de Soult, les habitants se précipitent vers Gaia. Le pont fait de bateaux cède sous la foule. Combien ont péri dans le Douro ? Les comptes du vin ont une précision qui manque au dénombrement des morts. Six semaines plus tard, regardons depuis la Serra do Pilar, côté Gaia, vers le séminaire en amont de Porto. C’est le passage que choisit Wellesley. Selon le récit de la Société historique britannique du Portugal, des hommes de la brigade de Hill traversent dans des barques à vin. Le 12 mai, les troupes anglo-portugaises reprennent la ville. La même économie fluviale qui ramène les pipes vides vers les vignes vient de fournir à l’armée un moyen de transport.",
+          "refs": [
+            "PT-F167",
+            "PT-F280",
+            "PT-F084",
+            "PT-F272"
+          ]
+        },
+        {
+          "text": "Une commande perdue peut être plus difficile à reconquérir qu’une ville. Dès 1808, le Brésil ouvre sous conditions ses ports aux nations amies. Un acheteur britannique de coton peut désormais traiter directement au Brésil. Les accords de 1810 confortent cette ouverture, au détriment notamment des intermédiaires de Lisbonne. Où retrouver les Britanniques dans les comptes de Porto ? Pour les 37 bâtiments partis de Porto vers le Brésil en 1811, aucune maison britannique n’est inscrite comme destinataire. Il suffit de tourner la page de l’étude de Domingos Oliveira Silva pour découvrir que des Britanniques utilisent alors le nom de maisons portugaises pour servir leurs clients en Angleterre. Cela ne révèle aucun destinataire caché au Brésil. Cela montre combien il est difficile de savoir pour qui travaille un bateau.",
+          "refs": [
+            "PT-F080",
+            "PT-F087",
+            "PT-F088",
+            "PT-F111",
+            "PT-F279",
+            "PT-F290"
+          ]
+        },
+        {
+          "text": "À Porto, un négociant, João Ferreira Viana, participe au cercle politique du Sinédrio. Le précédent constitutionnel espagnol du printemps 1820 encourage les libéraux. Le 24 août, une proclamation du soulèvement de Porto demande aux Cortes de préparer une constitution. Le 7 septembre 1822, le prince Pierre lance au Brésil le cri d’indépendance dont le pays retiendra la date. Dix ans plus tard, il revient prendre pied dans le nord du Portugal à la tête des libéraux. Les forces de son frère Michel, partisan du pouvoir absolu, l’assiègent à Porto. À l’Olival, sur les hauteurs où la communauté juive avait autrefois négocié son bail, les moines quittent São Bento da Vitória. En 1832, le monastère devient hôpital.",
+          "refs": [
+            "PT-F112",
+            "PT-F113",
+            "PT-F089",
+            "PT-F168",
+            "PT-F212",
+            "PT-F213",
+            "PT-F156",
+            "PT-F169"
+          ]
+        },
+        {
+          "text": "À quoi sert l’encerclement si l’on ne ferme pas la bouche du fleuve ? Le ravitaillement par mer reste irrégulier, mais les partisans de Michel ne l’interrompent jamais tout à fait. Le 1er juin 1833, Palmela et l’amiral anglais Charles Napier arrivent avec des renforts. Bientôt, du port assiégé sort une expédition qui va débarquer à l’autre bout du pays, en Algarve. Les libéraux prennent Lisbonne le 24 juillet. À Porto, il faut encore attendre l’offensive d’août, à l’est, pour sortir de treize mois de siège. Le fleuve a laissé passer des troupes. Il a cessé de rapporter comme autrefois. Dès 1832, la guerre prive la Compagnie des vins de la capacité de percevoir nombre de ses impôts, deux ans avant leur suppression. On pouvait tenir les assiégés loin des campagnes voisines sans les empêcher d’atteindre par mer la capitale.",
+          "refs": [
+            "PT-F090",
+            "PT-F281",
+            "PT-F214",
+            "PT-F170",
+            "PT-F289"
+          ]
+        }
+      ],
+      "id": "D3"
+    },
+    {
+      "title": "Le port qui voulait garder ses quais",
+      "kind": "chapter",
+      "bridge": "Revenir de la ligne de ceinture et de la maîtrise des stocks aux mariniers dépossédés du transport et aux logements ouvriers de Porto.",
+      "paragraphs": [
+        {
+          "text": "Un bateau attend devant Porto. Un autre a le temps d’aller au Brésil et d’en revenir. C’est l’exemple choisi le 14 juin 1855 par l’ingénieur John Rennie pour donner la mesure des difficultés d’entrée dans le Douro. Il a retenu un cas extrême. Mais il suffit de suivre depuis la Foz le chemin d’un bâtiment qui veut rejoindre la Ribeira pour saisir le problème. Des rochers affleurent, d’autres demeurent cachés. En crue, le fleuve peut rendre le passage impraticable. Le reste du temps, les sables qui s’accumulent sur la barre réduisent la profondeur disponible sous la coque. Or les navires demandent de plus en plus d’eau.",
+          "refs": [
+            "PT-F282"
+          ]
+        },
+        {
+          "text": "En gagnant vers le nord la côte de Matosinhos, on trouve, à quelque cinq kilomètres de l’embouchure, des rochers qui peuvent au contraire servir d’abri. Les leixões ont des défenseurs depuis longtemps. En 1775, un pilote de navires de guerre, Jozé Gomes da Cruz, suggère de combler certains intervalles entre eux avec de vieux navires chargés de pierres. Reste à convaincre les gens de Porto. Pour un armateur dont le navire risque de se perdre, l’intérêt d’un abri se compte en vies et en cargaisons. Pour le propriétaire d’un magasin sur les quais du Douro, la même opération risque de mettre cinq kilomètres de côte entre la marchandise et sa porte.",
+          "refs": [
+            "PT-F283",
+            "PT-F282"
+          ]
+        },
+        {
+          "text": "L’un des dessins les plus révélateurs de cette hésitation date de 1879. George H. Hastings y figure un canal. Les navires entreraient à Leixões, puis gagneraient le Douro par l’intérieur des terres. On aurait ainsi gardé à la fois la sécurité de l’abri et le voisinage de la Bourse, des magasins et de la douane. Le canal reste sur le papier. Quand le chantier de Leixões est mis au concours en 1883, on prévoit d’abord un refuge où les bâtiments pourront attendre que la barre du Douro soit franchissable. Le port d’abri est achevé en 1895.",
+          "refs": [
+            "PT-F283",
+            "PT-F099"
+          ]
+        },
+        {
+          "text": "Entre-temps, trois ponts ont répondu à trois façons de traverser le Douro. Le pont suspendu Pênsil est en service dès 1843. En 1877, le pont Maria Pia donne au train une liaison entre le nord et le sud du pays. L’ouvrage de Théophile Seyrig donne à Porto et à Gaia deux hauteurs où se rejoindre. Mais si l’on vient à l’inauguration de 1886, il vaut mieux habiter en haut. Le tablier inférieur ne sera achevé qu’en 1888. Entre les deux, en 1887, la ligne du Douro a atteint la liaison avec Salamanque. À Leixões en revanche, après des décennies de projets qui auraient ramené le train vers la douane au fil du littoral, c’est par l’intérieur que la ligne de ceinture rejoindra Contumil. L’inauguration officielle attend septembre 1938.",
+          "refs": [
+            "PT-F171",
+            "PT-F172",
+            "PT-F115",
+            "PT-F283",
+            "PT-F285"
+          ]
+        },
+        {
+          "text": "Il subsiste une autre façon d’obliger le vin à faire halte sur l’une des deux rives. En 1926, pour en garantir l’origine, l’État regroupe les exportateurs de porto dans un périmètre réservé à Gaia. En 1978, il crée à titre expérimental un entrepôt à Régua, près des vignes. La société qui devait l’exploiter ne voit jamais le jour. En 1986 enfin, des producteurs peuvent expédier leur vin en bouteilles depuis la région délimitée. Il faut normalement garder au moins 150 000 litres de porto en stock. Une phrase du décret dispense de ce minimum le propriétaire qui n’exporte en bouteilles que le vin tiré de ses propres raisins. Le droit de vendre au loin vient de changer pour celui qui possède bien des vignes, mais peu de réserves.",
+          "refs": [
+            "PT-F208",
+            "PT-F209",
+            "PT-F210",
+            "PT-F284"
+          ]
+        },
+        {
+          "text": "Dans les salles de l’Institut des vins du Douro et de Porto, à côté du texte qui a donné naissance à la Compagnie, on peut parcourir du regard une suite de récoltes mémorables. Choisissons une année. Quand pourra-t-on en vendre le vin en bouteilles ? Il faudrait encore lire l’étiquette. Un Late Bottled Vintage, le LBV, vient d’une seule récolte et passe plus de temps à attendre sa mise en bouteilles qu’un Vintage. Même à vendange identique, l’un des négociants devra trouver de quoi payer plus longtemps la place dans le chai.",
+          "refs": [
+            "PT-F223",
+            "PT-F270"
+          ]
+        },
+        {
+          "text": "Retournons une dernière fois à Barqueiros. Le 14 juillet 1879, d’après les souvenirs de Monteiro Ramalho, les gens du village se sont levés tôt et sont partis en foule vers la gare du Bernardo. Au sifflet de la locomotive Andorinha, ils ont couru à sa rencontre sur la voie. Des fleurs, des branches, des jupes de toutes les couleurs. L’homme qui rapporte cette scène un siècle plus tard pense aux mariniers dont les bateaux ont fini par perdre le travail au profit du train. Sur le quai d’une gare, on peut voir ce qu’un pays vient de gagner en temps de transport. Pour savoir ce qu’il en reste aux familles, il faut rentrer chez elles.",
+          "refs": [
+            "PT-F274",
+            "PT-F271"
+          ]
+        }
+      ],
+      "id": "D4"
+    }
+  ],
+  "review": "La contre-lecture a séparé le temps réglementé du temps de trajet, une recommandation du succès du requérant, les entrées en douane de Bristol d’une série nationale en hectolitres et l’origine du capital du lieu de destination. La perte possible d’une commande de coton est une illustration du contournement, jamais une identification de clients dans le relevé de 1811. La réserve de 150 000 litres est replacée dans le régime de 1986 avec son exception. Le retour à Barqueiros confronte mémoire de fête et interprétation rétrospective du chômage. La baisse de l’emploi fluvial reste à mesurer. Seconde vérification de toutes les pièces utilisées. Le bas du pont Luiz I, achevé en 1888, ne peut être emprunté lors de l’inauguration du haut en 1886. La lettre de 1754 était adressée aux correspondants du Douro. La poursuite de la lecture rend leur réponse et le risque sur les avances. Pour PT-F068, le lien vers l’article isolé est donné en D21, qui porte également l’objection des expéditions de 1753. La thèse de Southampton identifiée et relue au-delà des extraits apporte une réserve sur les noms des maisons commerciales. L’enquête fiscale distingue les bénéficiaires et les assiettes, puis la fin effective de la collecte. Les anciennes pièces PT-F027, 028, 087, 088, 089, 112, 113, 168, 169 et 212 sont restées accessibles seulement dans les extraits indexés pour cette passe.",
+  "arc": "ARC-12",
+  "recap": "PT-RC12"
+}

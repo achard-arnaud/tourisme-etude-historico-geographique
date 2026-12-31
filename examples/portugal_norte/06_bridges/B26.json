@@ -1,0 +1,20 @@
+{
+  "id": "PT-B26",
+  "from_claim": "PT-C446",
+  "to_claim": "PT-C385",
+  "source_ids": [
+    "PT-S384",
+    "PT-S323"
+  ],
+  "result": "U",
+  "comparative": true,
+  "home_claim": "PT-C446",
+  "comparator_claim": "PT-C385",
+  "bounded_by": "Retour thématique, causalité exclue.",
+  "transmission_channel": "Des choix collectifs distribuent des places limitées dans la ville.",
+  "time_lag": "1974–2006 → 1307–1307",
+  "scale": "Z3 → Z3",
+  "confounders": "Retour thématique, causalité exclue.",
+  "transportability": "Comparaison bornée au mécanisme décrit",
+  "integration_action": "Examiner avec la limite indiquée, sans promotion causale"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "PT-C411",
+  "arc": "ARC-11",
+  "hil": "HIL-05",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Le résumé signale la participation de nouveaux-chrétiens portugais à la charité chrétienne et aux processions à Anvers.",
+  "claim": "Le résumé signale la participation de nouveaux-chrétiens portugais à la charité chrétienne et aux processions à Anvers.",
+  "bounded_by": "L’observation s’arrête au milieu du XVIe siècle. Les pratiques publiques ne révèlent pas les consciences.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S349"
+  ]
+}

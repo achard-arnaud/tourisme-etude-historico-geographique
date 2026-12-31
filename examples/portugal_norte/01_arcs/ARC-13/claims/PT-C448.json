@@ -1,0 +1,16 @@
+{
+  "id": "PT-C448",
+  "arc": "ARC-13",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Le cardinal Américo patronne le Cercle catholique des ouvriers de Porto, actif au 192 de la Rua dos Mártires da Liberdade à compter du 28 juillet 1898.",
+  "claim": "Le cardinal Américo patronne le Cercle catholique des ouvriers de Porto, actif au 192 de la Rua dos Mártires da Liberdade à compter du 28 juillet 1898.",
+  "bounded_by": "Le patronage de l’évêque diffère des tâches de direction.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S386"
+  ]
+}

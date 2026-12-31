@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.2",
+  "class": "side_story",
+  "id": "PT-SS16",
+  "kind": "detour",
+  "status": "candidate",
+  "lineage_quality": "full",
+  "title": "Le cuivre de la Santa Maria",
+  "arc": "ARC-11",
+  "related_arcs": [],
+  "purpose": "Suivre le cuivre jusqu’à la remise matérielle de la cargaison.",
+  "reason_off_trunk": "Suivre le cuivre jusqu’à la remise matérielle de la cargaison. Les clauses de vente du cuivre laissent ouverte la répartition des gains en Inde.",
+  "payoff": "Les clauses de vente du cuivre laissent ouverte la répartition des gains en Inde.",
+  "map_eligible": false,
+  "reader_policy": {
+    "min_age": 14,
+    "long_form": false
+  },
+  "lineage": {
+    "claim_ids": [
+      "PT-C09",
+      "PT-C124",
+      "PT-C127",
+      "PT-C133",
+      "PT-C166",
+      "PT-C187",
+      "PT-C188",
+      "PT-C189",
+      "PT-C414",
+      "PT-C415",
+      "PT-C416",
+      "PT-C419"
+    ],
+    "source_ids": [
+      "PT-S09",
+      "PT-S134",
+      "PT-S135",
+      "PT-S136",
+      "PT-S155",
+      "PT-S156",
+      "PT-S157",
+      "PT-S352",
+      "PT-S353",
+      "PT-S354",
+      "PT-S357"
+    ],
+    "bridge_ids": [],
+    "hil_ids": [
+      "HIL-03",
+      "HIL-06",
+      "HIL-07"
+    ],
+    "drift_paths": [],
+    "origin_paths": []
+  },
+  "placement": {
+    "section_anchor": "Le bateau qui repart chargé",
+    "return_to": "anchor:Vu d’Anvers, le poivre fait l’intérêt du voyage."
+  },
+  "zoom_excursion": null,
+  "analysis": null,
+  "visual": null,
+  "content": {
+    "takeaway": "Les clauses de vente du cuivre laissent ouverte la répartition des gains en Inde.",
+    "body_markdown": "Le 30 janvier 1520, João Bonita, maître de la *Santa Maria*, reconnaît avoir reçu en Flandre du facteur royal Francisco Pessoa mille *centanais* de cuivre à remettre aux officiers de la Casa da Índia de Lisbonne. Ce petit document n’apparaît ici que par la notice de la Torre do Tombo. Il apporte une réponse inattendue à une question née sur la route de la cannelle, au Sri Lanka. Une fois les épices vendues en Europe, que pouvait-on bien charger pour le retour ?\n\nÀ Anvers, la maison Höchstetter d’Augsbourg avait vendu du cuivre et du laiton au comptoir portugais en 1504 et acheté des épices de l’Inde. Rien ne dit que ce soit elle qui ait livré le cuivre de Bonita seize ans plus tard. Mais on peut suivre un envoyé portugais jusqu’à Augsbourg. À l’automne 1519, Rui Fernandes de Almada y négocie un contrat sur le cuivre et le poivre. Dans une lettre au roi, il presse son maître d’accepter. Il y va de la présence même des Allemands au Portugal.\n\nLes Höchstetter envisagent de quitter Lisbonne. Pour continuer à traiter avec la Couronne, ils peuvent se contenter d’Anvers, où leur comptoir est voisin de celui des Portugais. De Lisbonne, il faut armer des navires pour faire le tour de l’Afrique. À Anvers, quelques pas suffisent pour aller négocier le poivre. Quel argument reste-t-il au roi pour convaincre ces marchands d’entretenir deux maisons ?\n\nEn 1497, le récit du départ de Vasco de Gama compte quatre navires. Deux grandes *naus*, une caravelle et une unité de ravitaillement. On cherchera en vain le galion dans cette liste. Bien plus tard, le voyageur François Pyrard distingue les caraques du service régulier et les galions de Biscaye qu’il voit citer pour les départs extraordinaires. Un navire que l’on peut mobiliser en renfort n’est pas nécessairement celui qui entretient la ligne. À Lisbonne, une description du siècle suivant compte 227 charpentiers de marine et 100 calfats à la Ribeira das Naus. Pour comparer le chantier du roi et ceux du Douro, il nous faudrait à Porto le même état des métiers. Pour savoir qui avance le prix d’une expédition, il faut encore changer de document.\n\nEn 1505, Lucas Rem rapporte un contrat conclu avec le roi pour armer trois navires. Jürgen Pohle évalue la mise à 65 400 cruzados. La même année, les Höchstetter participent pour 4 000 cruzados à l’expédition de Francisco de Almeida aux côtés d’autres maisons allemandes et italiennes. Diviser la seconde somme par la première donnerait un pourcentage d’une précision séduisante. Il faudrait commencer par s’assurer que les deux écritures concernent exactement les mêmes bâtiments et les mêmes charges.\n\nEn confiant de l’argent au roi, une maison peut espérer une part du bénéfice. Qui paie si la coque disparaît ? La clause de perte nous manque pour trancher l’idée d’une sous-traitance du risque aux Italiens. Rien, dans le reçu de Bonita, ne dit non plus si son cuivre a servi à fondre des armes. Et à Lagos, sur la côte de l’Algarve, on vendait déjà des captifs en 1444. La traite portugaise précédait de plus d’un demi-siècle le départ de Gama."
+  },
+  "render": {
+    "label": "Petit détour",
+    "marker": "[SIDE-STORY:PT-SS16]",
+    "required_in_reader": false
+  }
+}

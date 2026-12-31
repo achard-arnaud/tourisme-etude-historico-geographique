@@ -1,0 +1,16 @@
+{
+  "id": "PT-C450",
+  "arc": "ARC-13",
+  "hil": "HIL-04",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "L’association professionnelle des orfèvres réserve 30 % de ses recettes à une caisse d’assistance.",
+  "claim": "L’association professionnelle des orfèvres réserve 30 % de ses recettes à une caisse d’assistance.",
+  "bounded_by": "Le règlement ne prouve aucun versement aux grévistes de Correia.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S388"
+  ]
+}

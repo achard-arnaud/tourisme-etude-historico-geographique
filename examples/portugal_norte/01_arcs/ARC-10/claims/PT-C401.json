@@ -1,0 +1,16 @@
+{
+  "id": "PT-C401",
+  "arc": "ARC-10",
+  "hil": "HIL-08",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "context",
+  "zoom": "Z3",
+  "statement": "L’étude indique 25 555 réis par fondatrice, montant incompatible avec le total de 250 000 réis si l’on multiplie par neuf.",
+  "claim": "L’étude indique 25 555 réis par fondatrice, montant incompatible avec le total de 250 000 réis si l’on multiplie par neuf.",
+  "bounded_by": "Écart critique interne de 20 005 réis, sans preuve de déficit historique. Vérifier la page imprimée et les pièces de caisse.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S339"
+  ]
+}

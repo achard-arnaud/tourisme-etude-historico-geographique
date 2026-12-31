@@ -1,0 +1,16 @@
+{
+  "id": "PT-C414",
+  "arc": "ARC-11",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "La maison d’Augsbourg vend du cuivre et du laiton et achète des épices à Anvers en 1504. Elle participe aussi au financement de 1505.",
+  "claim": "La maison d’Augsbourg vend du cuivre et du laiton et achète des épices à Anvers en 1504. Elle participe aussi au financement de 1505.",
+  "bounded_by": "Pas de compte unique de troc ni de bilan de l’empire.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S352"
+  ]
+}

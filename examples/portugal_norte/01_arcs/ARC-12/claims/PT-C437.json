@@ -1,0 +1,16 @@
+{
+  "id": "PT-C437",
+  "arc": "ARC-12",
+  "hil": "HIL-03",
+  "type": "source_fact",
+  "confidence": "C",
+  "causal_role": "mechanism",
+  "zoom": "Z3",
+  "statement": "Le marquis d’Abrantes, l’évêque et le chapitre de Porto bénéficient de la canadagem perçue sur certains bateaux de vin.",
+  "claim": "Le marquis d’Abrantes, l’évêque et le chapitre de Porto bénéficient de la canadagem perçue sur certains bateaux de vin.",
+  "bounded_by": "Le tarif de 1 300 réis par bateau concerne le vinho de ramo ou separado, sans restitution de la part de chaque bénéficiaire.",
+  "run": "PT-R24",
+  "source_ids": [
+    "PT-S375"
+  ]
+}
