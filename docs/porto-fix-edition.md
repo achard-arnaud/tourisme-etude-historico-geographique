@@ -21,3 +21,11 @@ Le chemin canonique pointait vers `09_output/report.md`. La reconstruction R25 v
 Le mode `--write` restaure uniquement une édition conforme à la revue. Pour un autre livre, garder un répertoire et des empreintes propres. Ne jamais modifier les empreintes historiques pour substituer une édition à une autre.
 
 La même commande de tests a réussi (11 tests à cette étape). La substitution du texte valide de `porto_chronologique`, même avec sa nouvelle empreinte locale, échoue. Un autre répertoire, une collision avec la sortie canonique et une modification des annexes ou du manifeste échouent également.
+
+## #150 · Deux reconstructions indépendantes hors ligne
+
+Avant la correction, la suite générale sollicitait déjà Porto via `test_candidate_rebuild`, mais une seule recomposition ne comparait pas deux environnements vierges. La CI appelle maintenant explicitement les audits PT-R24 et PT-R25, les deux contrôles du projet, les validations R19, R23 et R24, puis le test de double reconstruction.
+
+Rejouer avec `python -m unittest -v tests.test_offline_edition`. Deux répertoires temporaires reçoivent chacun une copie du projet et des scripts. Les sept fichiers publiés en sont retirés avant le calcul. Chaque processus Python isolé régénère les pièces avec la même révision des sources, les mêmes décisions et les mêmes entrées de partie. Un crochet d’audit refuse les appels aux sockets et le lancement d’un programme externe par le moteur Python. Il est testé par ouverture locale d’une socket. Ce garde-fou contre une dépendance accidentelle n’est pas un bac à sable pour du code hostile.
+
+Les deux tests réussissent. Les SHA-256 des sept fichiers concordent entre les deux reconstructions et avec le dépôt. Le récit porte l’empreinte `946f735537016e2f368627c6488d59cd4620f5159ca7dbcd28f874d56bd69690`. Le test porte sur l’assemblage du livre R25 et de ses annexes, sans tirer de conclusion sur sa qualité littéraire.
